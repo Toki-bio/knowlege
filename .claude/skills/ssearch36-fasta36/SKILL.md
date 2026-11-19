@@ -25,11 +25,12 @@ worker threads; each program is the driver linked against a different
 `drop*.c` "comparison function" (`dropgsw2.c` = Smith-Waterman for ssearch36 and
 lalign36, `dropnfa.c` = ktup heuristic for fasta36, `dropnnw2.c` = global for
 gg/glsearch36). The scan phase returns one best score per library entry (per
-strand), E-values are fitted to the whole score distribution (regression of
-score vs log length by default), and only for entries below `-E` are alignments
+strand), E-values are fitted to the whole score distribution (`-z 1` asks for a
+regression of score vs log length, but on genome chunks the fit fails and falls back
+to MLE; see `references/genome-scan-behaviour.md`), and only for entries below `-E` are alignments
 computed, recursively finding further non-overlapping local alignments inside
 the same entry. Library sequences longer than 150,000 residues are silently split
-into 150-residue-overlapping chunks that are scored and reported as separate
+into 149,990-residue pieces overlapping by 150 that are scored and reported as separate
 entries.
 
 ## Where to look (read on demand)
@@ -42,6 +43,7 @@ entries.
 | Farrar striped SW, 8/16-bit lanes, overflow fallback, DNA matrix and gap defaults, -f/-g/-r/-s | `references/smith-waterman-simd.md` |
 | E-values: -z modes, regression, shuffles, -Z, -E/-z interplay, behaviour with few long sequences | `references/statistics.md` |
 | Chunking of huge sequences (-N), one score per chunk, how many HSPs per entry, -E "e1 e2", -d/-b/-K | `references/library-chunking-and-hsps.md` |
+| **A genome scan, start here:** pieces and overlaps, the two hidden E gates, which statistics a chunk really gets, why hits depend on chunk size; verified at 36.3.8h + HEAD and measured on KIT | `references/genome-scan-behaviour.md` |
 | -T, buffers, memory, expected speed, what is not SIMD | `references/threading-performance.md` |
 | fasta36 ktup / -c / -Xo / -A for DNA, lalign36 (SIM, -K) | `references/fasta-heuristic-lalign.md` |
 | -m 8 / 8C / 8CB / 9c / 10 columns, per-HSP coordinates | `references/io-formats.md` |
@@ -70,10 +72,12 @@ with `architecture.md` when the task is unfamiliar.
    and after 500 chunks with more than 1/3 overflows the search switches to
    16-bit permanently (`dropgsw2.c:801-826`, `smith_waterman_sse2.c:421-424`).
 5. Library entries longer than `MAXLIB` = 150,000 (`src/defs.h:93`) are split
-   into chunks with a fixed 150-residue overlap (`comp_lib9.c:893-894`,
-   `compacc2.c:155-174`); `-N` can only make chunks smaller. Each chunk is an
-   independent entry labelled `name:k` (`mshowbest.c:493-496`) but coordinates
-   are reported in whole-sequence space via `l_offset` (`mshowbest.c:633-636`).
+   into pieces of 149,990 with a fixed 150-residue overlap, a new piece every 149,840
+   (`comp_lib9.c:893-894`, `nmgetlib.c:587`, reset_maxn in `compacc2e.c`); `-N` can only
+   make pieces smaller. Each piece is an independent entry (the `name:k` label is the link
+   name only; the `-m 8` subject id is the plain name), and coordinates are reported in
+   whole-sequence space via `l_offset` (`mshowbest.c:633-636`). A hit inside the overlap is
+   printed twice.
 6. The scan keeps one best score per chunk per strand (`compacc2.c:2490-2611`).
    Multiple HSPs appear only in the alignment phase: `nsw_malign()` recursively
    aligns the library segments left and right of each alignment while the
@@ -81,13 +85,16 @@ with `architecture.md` when the task is unfamiliar.
    score equivalent of `e_cut_r` (`comp_lib9.c:1534-1550`). No count cap in
    ssearch36; `-K` applies to lalign36 only (`initfa.c:1201-1204`).
 7. Default statistics `-z 1`: weighted regression of best score on ln(length)
-   over up to 60,000 sampled entries (`scaleswn.c:429-537`, `defs.h:106`). With
-   fewer than 500 scored entries the program automatically shuffles every
-   library entry and refits (`comp_lib9.c:1079-1096`); with fewer than 10 it
-   falls back to Altschul-Gish parameters (`scaleswn.c:289`).
+   (`scaleswn.c:429-537`), which needs 5 length bins; pieces of one length fail it and
+   fall back to MLE. With fewer than 500 kept (piece, strand) records, i.e. under about
+   250 pieces (37.5 Mb), every piece is shuffled and MLE is fitted to the shuffled scores;
+   above that, censored MLE (MLE_cen) on the real scores. Measured on KIT: switch between
+   36 and 39 Mb. With fewer than 10 points `-z 3` (`scaleswn.c:289`).
 8. For DNA the E-value database size is total residues / library entry length
-   unless `-Z` is given (`scaleswn.c:2694-2699`); `-Z` for DNA:DNA only started
-   working in July 2025 (`doc/readme.v36:34-38`).
+   unless `-Z` is given (`scaleswn.c:2694-2699`); under MLE the entry length cancels, so E
+   grows with total chunk length only (same E for a copy on a 5 kb scaffold and in a 60 Mb
+   entry, KIT). `-Z` for DNA:DNA only started working in July 2025 (`doc/readme.v36:34-38`);
+   in 36.3.8h it changes only the secondary threshold.
 9. Work unit for threads is a buffer of ~5000 entries (`comp_lib9.c:821-830`),
    so a genome of 20,000 150-kb chunks gives at most a few buffers per thread;
    `-T` defaults to all CPUs (`doinit.c:255`).
@@ -109,3 +116,8 @@ with `architecture.md` when the task is unfamiliar.
 ## Change log
 
 - 2026-10-11: initial digest at `6d6718a`.
+- 2026-11-19: `references/genome-scan-behaviour.md` added (re-verified at tag
+  `v36.3.8h_04-May-2020` = the KIT build, and HEAD `da94699`, plus measurements on KIT);
+  facts 5, 7, 8 corrected; corrections listed at the top of `library-chunking-and-hsps.md`
+  and `statistics.md`. Note: ssearch36 compiles `compacc2e.c`; line numbers here citing
+  `compacc2.c` point at a file that is not built.

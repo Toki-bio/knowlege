@@ -1,5 +1,19 @@
 # Library handling: huge sequences, scores per entry, multiple HSPs
 
+> **Corrections 2026-11-19** (re-verified at 36.3.8h and HEAD; details and evidence in
+> `genome-scan-behaviour.md`):
+> - ssearch36 compiles `compacc2e.c`, not `compacc2.c`; `compacc2.c` line numbers below are for a file that is not built.
+> - Pieces are 149,990 residues, a new piece every 149,840 (overlap 150); 200 Mbp gives about 1,335 pieces.
+> - The `:k` and `_r` suffixes go into the link name only; the `-m 8` subject id is the plain name.
+> - `repeat_thresh`: `E1_to_s` divides by the number of pieces (`p = e_val/db_size`), not by the DNA factor L/n1.
+> - `-E e1` (one value): e_cut_r = e1/10 in 36.3.8h (KIT); the "1.0 if e1 >= 1, else e1" rule is HEAD only.
+> - On genome chunks the `-z 1` regression fails (one length bin) and falls back to MLE: shuffled MLE below about
+>   250 pieces (37.5 Mb), censored MLE (MLE_cen) above. It does not "degenerate to mean/variance".
+> - Under MLE, E and bits do not depend on piece length (the last, shorter piece is not "off the fitted line").
+> - Shuffling triggers below 500 (piece, strand) records = 250 pieces, not 500 chunks / 75 Mbp; each distinct piece
+>   is shuffled about 501/pieces times as a whole.
+> - `-Z` changes DNA E-values only in HEAD; in 36.3.8h it changes only the secondary threshold.
+
 ## 1. A 200 Mbp chromosome is split into 150,000-residue chunks
 
 | Step | Code |
