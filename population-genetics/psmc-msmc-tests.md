@@ -8,7 +8,7 @@ type: reference
 # Published tests of PSMC, MSMC/MSMC2 and SMC++: what has been checked, and what was found
 
 A catalogue of published studies that **tested** how robust or biased single- and few-genome demographic
-curves are, rather than just using them. One entry = one study and one test. Compiled 2026-11-22.
+curves are, rather than just using them. One entry = one study and one test. Compiled 2026-11-22; extended 2026-12-04.
 
 **Methods covered.** PSMC (pairwise sequentially Markovian coalescent; Li & Durbin 2011);
 MSMC (multiple sequentially Markovian coalescent; Schiffels & Durbin 2014), MSMC2 (its second version) and
@@ -20,7 +20,11 @@ sampled histories) and cobraa (coalescence-based reconstruction of ancestral adm
 **Other abbreviations.** Ne = effective population size; ROH = runs of homozygosity; IBD = identity by descent;
 IICR = inverse instantaneous coalescence rate (the quantity PSMC actually estimates); SFS = site frequency
 spectrum; HMM = hidden Markov model; tMRCA = time to the most recent common ancestor; FNR = false-negative rate
-(of heterozygote calls).
+(of heterozygote calls). Added 2026-12-04: SNP = single-nucleotide polymorphism; TE = transposable element;
+BGS = background selection (loss of linked variation through selection against harmful mutations); DFE =
+distribution of fitness effects; B-map = map of the strength of background selection along the genome; eSMC = a
+sequentially Markovian coalescent method (the survey does not expand the name); SLiM and msprime = simulation
+programs; ONT = Oxford Nanopore Technologies long reads; HiFi = PacBio high-fidelity long reads.
 
 **How the entries were checked.** Every source was opened. Every quote below was matched, word for word, against
 full text fetched on 2026-11-22 (PubMed Central XML or HTML, the journal supplement for Freedman et al. 2014,
@@ -28,10 +32,11 @@ the bioRxiv full text for Hilgers et al. 2025). Entries marked *abstract only* q
 Figures and supplementary figures were mostly not viewed; where an entry relies on a figure, the text that
 describes it is quoted instead.
 
-**Counts.** (1) ROH / inbreeding masking: 6 · (2) data quality, reference, assembly: 8 · (3) structure and gene
-flow: 6 · (4) time intervals and false peaks: 5 · (5) method benchmarks: 8 · (6) mutation-rate and generation-time
-scaling: 4 · (7) selection, recombination, phasing: 5. Several studies appear in more than one category, once
-per test.
+**Counts (50 entries after the 2026-12-04 extension; 42 on 2026-11-22).** (1) ROH / inbreeding masking: 6 · (2) data
+quality, reference, assembly: 12 · (3) structure and gene flow: 7 · (4) time intervals and false peaks: 6 · (5) method
+benchmarks: 8 · (6) mutation-rate and generation-time scaling: 4 · (7) selection, recombination, phasing: 7. Several
+studies appear in more than one category, once per test. The 2026-12-04 extension (from the survey
+`LIT_psmc_stability.md`) adds 8 entries and extends 2 existing ones (Mazet et al. 2016, Prasad et al.) with a second DOI.
 
 ---
 
@@ -142,6 +147,9 @@ per test.
   > "We show that while reference genome phylogenetic distance has an impact on demographic analyses, it is not pronounced until using a reference genome with >3% divergence from the target species." — Abstract
   > "As for genetic diversity estimates, we find that increased phylogenetic distance has a pronounced impact; heterozygosity estimates deviate incrementally as phylogenetic distance increases. Moreover, runs of homozygosity are removed when mapping to any non-conspecific assembly." — Abstract
 - **Access:** abstract only (preprint; the published-journal version was not opened)
+- **Added 2026-12-04:** Journal version: Prasad A, Lorenzen ED, Westbury MV (2022), *Molecular Ecology Resources*, [doi:10.1111/1755-0998.13457](https://doi.org/10.1111/1755-0998.13457) (DOI checked against Crossref by the 2026-12-04 survey; the survey read the bioRxiv preprint full text, not the journal version). Extra detail from the preprint text: 12 cetacean and 8 paleognath references of increasing distance were used, plus cross-species scaffolded assemblies as references. For the rowi kiwi, PSMC was strongly different with distant references; scaffolding against another species rescued the kiwi result but not the beluga one (fragmented assembly).
+  > "the PSMC results of the rowi kiwi were vastly different when mapping to phylogenetic distant references" — Results, Rowi kiwi (preprint)
+  > "This suggests that contiguity may not influence the pattern as much as the scale, and may still be useful for investigating relative changes in Ne rather than absolute values of Ne itself" — Discussion (preprint)
 
 ### Divergence-time (hPSMC) inference with low-coverage, unphased genomes
 - **Source:** Cahill JA, Soares AER, Green RE, Shapiro B (2016). Inferring species divergence times using pairwise sequential Markovian coalescent modelling and low-coverage genomic data. *Philosophical Transactions of the Royal Society B* 371:20150138. [doi:10.1098/rstb.2015.0138](https://doi.org/10.1098/rstb.2015.0138)
@@ -169,6 +177,38 @@ per test.
   > "PSMC-FAC optimizes trajectory similarity rather than recovering true demography." — Discussion
 - **Access:** full text (PMC13113865)
 
+### Repeat masking by class: *Populus trichocarpa* and human
+- **Source:** Patil AB, Vijay N (2021). Repetitive genomic regions and the inference of demographic history. *Heredity* 127:151-166. [doi:10.1038/s41437-021-00443-8](https://doi.org/10.1038/s41437-021-00443-8)
+- **Data:** *Populus trichocarpa* (poplar) and human genomes; PSMC, MSMC, SMC++ and Stairway Plot.
+- **Tested:** Whether masking repeats with RepeatMasker (all repeats, and each repeat class separately) changes the inferred Ne history.
+- **Found:** Masked poplar data gave lower Ne in the distant past and higher Ne in recent times; masked human data gave lower Ne at all times. The effect depended on repeat class (LTR-Gypsy and Copia polymorphisms are reliable). There was a weak negative correlation between the repeat abundance of a time interval and its Ne. The survey records only masked versus unmasked comparisons, not random masks of equal size.
+  > "masking of repeat regions leads to lower estimates of effective population size (Ne) in the distant past in contrast to an increase in Ne estimates in recent times" — Abstract
+- **Access:** abstract only (Europe PMC); the full text was not read
+
+### Simulated false SNPs and missing SNPs (eSMC, MSMC, MSMC2, SMC++)
+- **Source:** Sellinger T, Abu Awad D, Tellier A (2021). Limits and convergence properties of the sequentially Markovian coalescent. *Molecular Ecology Resources*. [doi:10.1111/1755-0998.13416](https://doi.org/10.1111/1755-0998.13416) (preprint: [doi:10.1101/2020.07.23.217091](https://doi.org/10.1101/2020.07.23.217091))
+- **Data:** simulations; the methods compared were eSMC, MSMC, MSMC2 and SMC++.
+- **Tested:** Adding 10% spurious SNPs (as with no quality filtering) versus removing SNPs at random.
+- **Found:** More than 10% spurious SNPs gave a strong over-estimate of population size in recent time; randomly missing SNPs had no effect in the far past and only a mild effect in recent time.
+  > "having more than 10% of spurious SNPs (e.g. no quality filtering) can lead to a strong over-estimation of population size in recent time but that missing SNPs have no effects on inferences in the far past and only mild effects on inferences of recent time" — Results
+- **Access:** full text of the bioRxiv v2 preprint (10.1101/2020.07.23.217091); the journal version was not read, so check the wording against it before quoting
+
+### Simulated removal of transposable-element sequence (eSMC)
+- **Source:** Sellinger T, Abu Awad D, Tellier A (2021), as in the previous entry. [doi:10.1111/1755-0998.13416](https://doi.org/10.1111/1755-0998.13416) (preprint: [doi:10.1101/2020.07.23.217091](https://doi.org/10.1101/2020.07.23.217091))
+- **Data:** simulations with transposable-element (TE) insertions; the quoted result is for eSMC.
+- **Tested:** TE insertions left unmasked versus unmapped or removed from the data.
+- **Found:** Removing TE-affected sequence caused no bias in the inferred demography, but the mutation-rate parameter theta was over-estimated, more so the more sequence was removed.
+  > "If TEs are unmapped/removed from the data set, there does not appear to be any bias in the estimated demographic history when using eSMC" — Results
+- **Access:** full text of the bioRxiv v2 preprint; the journal version was not read
+
+### Woolly mammoth: false heterozygous calls and strand support of SNPs
+- **Source:** Rogers RL, Slatkin M (2017). Excess of genomic defects in a woolly mammoth on Wrangel island. *PLoS Genetics* 13:e1006601. [doi:10.1371/journal.pgen.1006601](https://doi.org/10.1371/journal.pgen.1006601)
+- **Data:** woolly mammoth genomes; PSMC, heterozygosity, and the strand support (read direction) of SNPs.
+- **Tested:** Not a designed test of PSMC; the authors checked whether SNP calls have symmetrical read support on the two strands, as a check on low-quality genomes.
+- **Found:** Two low-quality genomes had 30-38 heterozygous sites per 10 kb, against 11-14 in clean ones, and also abnormal PSMC results and many SNPs with asymmetrical read support.
+  > "These sequences display abnormal PSMC results (Figure S4), high heterozygosity (Figure S5), and many SNPs with asymmetrical read support (Figure S6)" — Results
+- **Access:** arXiv preprint text (arXiv:1606.06336), searched for the PSMC passages only; the journal version was not read
+
 ---
 
 ## 3. Population structure, the IICR and gene flow
@@ -182,6 +222,7 @@ per test.
   > "We found that the PSMC performed impressively well and generally reconstructed the IICR with great precision" — Discussion (unstructured case)
   > "We formalize a parameter, the inverse instantaneous coalescence rate, and show that it is equivalent to a population size only in panmictic models, and is mostly misleading for structured models." — Abstract
 - **Access:** full text (PMC4806692)
+- **Added 2026-12-04:** The same study exists as a preprint, [doi:10.1101/031062](https://doi.org/10.1101/031062) (DOI checked against Crossref by the 2026-12-04 survey; preprint title there: "On the importance of being structured: instantaneous coalescence rates and a re-evaluation of human evolution"; also arXiv:1511.02778). The survey read the preprint text and quotes the same spurious-decline/increase result.
 
 ### Rodríguez et al.: structured coalescent reproduces human and Neanderthal PSMC curves
 - **Source:** Rodríguez W, Mazet O, Grusea S, Arredondo A, Corujo-Dutra JM, Boitard S, Chikhi L (2018). The IICR and the non-stationary structured coalescent: towards demographic inference with arbitrary changes in population structure. *Heredity* 121:663-678. [doi:10.1038/s41437-018-0148-0](https://doi.org/10.1038/s41437-018-0148-0)
@@ -226,6 +267,14 @@ per test.
   > "PSMC detects a false peak instead of a flat population size, whereas cobraa infers changes in population A that more closely reflect the simulated values." — Results (text on Fig. 3, simulated structured model)
   > "In light of the repeated evidence for ancestral population structure and admixture summarized above, PSMC's assumption of an unstructured evolutionary history is questionable" — Results
 - **Access:** full text (PMC11985351)
+
+### Hawks: gene flow from a divergent population makes waves in inferred Ne
+- **Source:** Hawks J (2017). Introgression makes waves in inferred histories of effective population size. *Human Biology*. [doi:10.1353/hub.2017.0011](https://doi.org/10.1353/hub.2017.0011) (arXiv:1703.09564)
+- **Data:** simulations (the survey, which read only the abstract, does not name the inference method).
+- **Tested:** Inferred histories of effective population size when there was gene flow (introgression) from a divergent population.
+- **Found:** Introgression produced waves of larger inferred Ne.
+  > "inference of past population size depends upon the pattern of gene flow and introgression among past populations" — Abstract
+- **Access:** abstract only (arXiv)
 
 ---
 
@@ -283,6 +332,14 @@ per test.
   > "specifying change points was achieved by providing a time-segment pattern (as required by the method) that placed the change points as close to the desired ones as possible. This yielded a close match in most cases, with minor inaccuracies in more recent times and very ancient times." — Results, simulation set-up
   > "the population size is strongly overestimated around 10, 000 generation before present. This is likely due to the fact that we infer many demographic parameters" — Results (CHIMP-L)
 - **Access:** full text (PMC9518926)
+
+### Beta-PSMC: beta-shaped Ne inside each time interval
+- **Source:** Liu X, Ji J, Chen H (2022). Beta-PSMC: uncovering more detailed population history using beta distribution. *BMC Genomics* 23:785. [doi:10.1186/s12864-022-09021-6](https://doi.org/10.1186/s12864-022-09021-6)
+- **Data:** simulations and Adelie penguin data; PSMC versus Beta-PSMC.
+- **Tested:** Whether letting Ne follow a beta-shaped curve inside each time interval (instead of a constant) improves the history, especially in recent time.
+- **Found:** PSMC gave poor estimates for recent history (under 10 thousand years ago); Beta-PSMC improved them.
+  > "PSMC provides poor estimates of population sizes for recent history (<10KYA)" — Discussion
+- **Access:** full text (Europe PMC)
 
 ---
 
@@ -454,6 +511,25 @@ per test.
   > "From a direct comparison with triophased data we find that population size estimates are better if unphased sites are included in the analysis (taken as multiple observations in the HMM, see below) while for relative cross coalescence rate estimates, unphased sites generate severe artifacts in recent time intervals" — Online Methods
 - **Access:** full text (PMC4116295)
 
+### Cousins et al. 2024 (PSMC+): background selection simulated with an exon map
+- **Source:** Cousins T, Tabin D, Patterson N, Reich D, Durvasula A (2024). Accurate inference of population history in the presence of background selection. bioRxiv (preprint). [doi:10.1101/2024.01.18.576291](https://doi.org/10.1101/2024.01.18.576291)
+- **Data:** SLiM forward simulations with an exon map, a distribution of fitness effects (DFE) and a recombination map; PSMC and the authors' corrected method PSMC+.
+- **Tested:** How background selection (BGS) biases PSMC, and whether a correction using a B-map or distance to exons removes the bias.
+- **Found:** PSMC underestimated Ne by about 15% at all times under BGS, but the general shape of the curve was accurate; the correction needs a B-map or distance-to-exon information.
+  > "PSMC, in contrast, produced biased estimates of effective population size (15% relative bias" — Results 4.1
+  > "we find empirically that the general shape is accurate" — Results 4.1
+- **Access:** full text (bioRxiv preprint); a peer-reviewed version was not found. Not the same paper as Cousins, Scally and Durbin 2025 (cobraa).
+
+### Simulated recombination-rate and mutation-rate heterogeneity
+- **Source:** Sellinger T, Abu Awad D, Tellier A (2021), see section 2. [doi:10.1111/1755-0998.13416](https://doi.org/10.1111/1755-0998.13416) (preprint: [doi:10.1101/2020.07.23.217091](https://doi.org/10.1101/2020.07.23.217091))
+- **Data:** simulations; recombination rate varied 5-fold along 40 Mb or between scaffolds; mutation rate varied between scaffolds. Li and Durbin 2011 (single simulated sequence, variable mutation rate and hotspots) is quoted by the survey as the contrast.
+- **Tested:** The effect of rate heterogeneity on the inferred demography.
+- **Found:** Recombination-rate heterogeneity gave no strong bias but more variance and "waves", and could give a false two-fold Ne variation. A mutation-rate change between scaffolds made the demography poorly estimated; Li and Durbin found PSMC close to the truth with variable mutation rate and hotspots.
+  > "when recombination rate is heterogeneous along the genome by a factor 5, it is not untypical to falsely estimate a two-fold variation of Ne even though the true Ne is constant in time" — Results
+  > "if the mutation rate changes from one scaffold to the other, demographic history is poorly estimated" — Results
+  > "To test the robustness of the model, we introduced variable mutation rates and recombination hotspots in the simulation" — Li and Durbin 2011, Results
+- **Access:** Sellinger: full text of the bioRxiv v2 preprint, journal version not read. Li and Durbin: full text (see sections 2 and 4).
+
 ---
 
 ## Leads that were checked and contain no test
@@ -471,7 +547,8 @@ per test.
   demographic inference is to identify and remove such runs of homozygosity, then repeating the analysis and
   checking for any changes in the inferences (Freedman et al., 2014)"). Orozco-terWengel 2016 *Heredity*
   ([doi:10.1038/hdy.2016.9](https://doi.org/10.1038/hdy.2016.9)) is a commentary on Mazet et al. 2016.
-* **Not PSMC/MSMC/SMC++ tests:** Ewing & Jensen 2016 *Mol Ecol* (approximate Bayesian computation; abstract only),
+* **Not PSMC/MSMC/SMC++ tests:** Ewing & Jensen 2016 *Mol Ecol* (approximate Bayesian computation; abstract only;
+  [doi:10.1111/mec.13390](https://doi.org/10.1111/mec.13390), added 2026-12-04; the 2026-12-04 survey also did not open it and makes no claim from it),
   Pouyet et al. 2018 *eLife* (SFS-based inference), Arredondo et al. 2021 *Heredity* (SNIF, a method that fits island
   models to PSMC curves), Barroso et al. 2019 *PLoS Genet* (iSMC; effect of demography on recombination maps),
   Johri et al. 2022 *PLoS Biol* (recommendations), Lauterbur et al. 2023 *eLife* (stdpopsim catalog; no accuracy test).
@@ -485,6 +562,9 @@ per test.
 
 ## Not opened (so not entered)
 
+Update 2026-12-04: Cousins, Tabin et al. 2024 (PSMC+) and Sellinger et al. (eSMC) below were read in the 2026-12-04
+survey and are now entered (sections 2 and 7); Cousins et al. 2024 was read from the bioRxiv full text.
+
 Robinson et al. 2016 *Curr Biol* island fox (journal page refused the request; no PMC copy); the Xue et al. 2015
 supplement; Kardos et al. 2017 *Genetics*; the lead "Lu et al. 2022 *Mol Ecol*" (I could not identify which paper was
 meant); Cousins, Tabin, Patterson, Reich & Durvasula 2024 bioRxiv (PSMC+, background selection, X chromosome versus
@@ -493,6 +573,37 @@ Liu & Fu 2015 and Stairway Plot 2; Schiffels & Wang 2020 (MSMC2 chapter); Sellin
 2019 (Relate); Scally & Durbin 2012; Akopyan et al. 2025 *Cell* (reference choice; abstract does not name the Ne
 method). No published test of sex chromosomes or of recombination hotspots on SMC curves was found and opened in
 this round; that is a gap in this catalogue, not evidence that none exists.
+
+---
+
+## Gaps: nothing published was found that tests these (found 2026-12-04)
+
+From the open-search survey of 2026-12-04 (`LIT_psmc_stability.md`); "not found" means not found by that search, not
+proven absent.
+
+1. **Reference choice:** only Prasad et al. (two vertebrates, short reads, PSMC only; section 2) tests it. No test of
+   a congener reference at a given divergence, of reference haplotype 1 versus 2, or of a pseudo-haploid versus a
+   diploid or phased reference; no test for MSMC2 or SMC++.
+2. **Assembly-based heterozygosity** (alignment of the two haplotype assemblies) versus read-based calls as PSMC
+   input: only variant-calling comparisons outside PSMC were found; nothing on PSMC.
+3. **Sequencing platform and caller:** no test of ONT or HiFi derived calls in PSMC. (A secondary-source claim about
+   a beetle PSMC from HiFi versus Illumina could not be verified.) Nothing on the choice of variant caller (Clair3,
+   DeepVariant, bcftools). A GitHub question (smcpp issue 209) asks whether SMC++ works with long reads; no answer
+   was found in the text fetched.
+4. **Sex chromosomes** in PSMC (X versus autosomes): no test found. **SMC++ and ROH:** SMC++ has a crude
+   `--missing-cutoff` option and no evaluation of it was found (the Atlantic cod entry in section 1 is the only case).
+5. **Random-mask controls of equal size:** no published study found that controls for the amount of data removed;
+   Patil and Vijay compare masked with unmasked only (section 2).
+6. **Masking coding or conserved sequence in a real genome:** PSMC+ proposes a distance-to-exon correction (preprint,
+   section 7); no peer-reviewed test on non-model rodents was found.
+7. **Bin size (-s), -t and -r, iteration count and convergence:** no systematic study; Li and Durbin 2011 and Mather
+   et al. 2020 give advice only.
+8. **PHLASH robustness:** no independent sensitivity test found. A preprint, doi:10.1101/2024.03.25.586640, turned up
+   as a search hit but was not opened; its title and authors were not recorded, so whether it is the preprint of
+   Terhorst 2025 (section 5) is not established here.
+9. **Time-scaling uncertainty** (mutation rate, generation time) is analytic; no study of how it interacts with the
+   unreliable recent zone (under about 20 thousand years ago).
+10. **Combined effects** (structure, rate heterogeneity, ROH and background selection in one simulation): none found.
 
 ---
 
