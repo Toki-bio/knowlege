@@ -23,12 +23,12 @@ MIR = mammalian-wide interspersed repeat; nt = nucleotide; bp = base pair; ES ce
 full-text XML (these have no printed pages, so locators are section names); pages without a usable text layer were read from page
 images. Every quote was matched word for word against the text extracted from the same PDF or XML (only whitespace, line
 breaks and line-end hyphens may differ); quotes read from page images are marked "transcribed from scan" and were not
-machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 29 of
+machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 33 of
 278.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (29)</h2>
+<h2 id="index-of-works">Index of works (33)</h2>
 <p class="lit-index-sec">1. Discovery of the split promoter in tRNA and 5S genes (1981-1990)</p>
 <ol><li value="1"><a href="#src-1">Galli et al. 1981 - Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements</a></li><li value="2"><a href="#src-2">Hofstetter et al. 1981 - A split promoter for a eucaryotic tRNA gene</a></li><li value="3"><a href="#src-3">Ciliberto et al. 1983 - Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III</a></li><li value="4"><a href="#src-4">Kassavetis et al. 1990 - <em>S. cerevisiae</em> TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors</a></li></ol>
 <p class="lit-index-sec">2. Reviews, consensus strings and weight matrices</p>
@@ -40,7 +40,9 @@ machine-checked. Box strings are given as printed, with each paper's own numberi
 <p class="lit-index-sec">5. SINE structure reviews and genome-wide Pol III occupancy</p>
 <ol><li value="21"><a href="#src-21">Kramerov &amp; Vassetzky 2005 - Short retroposons in eukaryotic genomes</a></li><li value="22"><a href="#src-22">Gogolevsky et al. 2009 - 5S rRNA-derived and tRNA-derived SINEs in fruit bats</a></li><li value="23"><a href="#src-23">Akasaki et al. 2010 - Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish</a></li><li value="24"><a href="#src-24">Canella et al. 2010 - Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells</a></li><li value="25"><a href="#src-25">Schnabl-Baumgartner et al. 2026 - ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment</a></li></ol>
 <p class="lit-index-sec">6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)</p>
-<ol><li value="26"><a href="#src-26">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="27"><a href="#src-27">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="28"><a href="#src-28">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="29"><a href="#src-29">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li></ol>
+<ol><li value="26"><a href="#src-26">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="27"><a href="#src-27">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="28"><a href="#src-28">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="29"><a href="#src-29">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li><li value="30"><a href="#src-30">Ferrari et al. 2020 - TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation</a></li><li value="31"><a href="#src-31">Lari et al. 2025 - RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection</a></li></ol>
+<p class="lit-index-sec">7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)</p>
+<ol><li value="32"><a href="#src-32">Moldovan et al. 2025 - Identification of a minimal Alu domain required for retrotransposition</a></li><li value="33"><a href="#src-33">Ustyantsev et al. 2026 - Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -1184,6 +1186,180 @@ The polyadenylation scheme from earlier HeLa work: the signal AAUAAA, a beta sig
 
 </details>
 
+<hr class="entry-sep" id="src-30">
+
+### Ferrari R, de Llobet Cucalon LI, Di Vona C, Le Dilly F, Vidal E, Lioutas A, et al. (2020). TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation. Mol Cell 77:475-487.e11.
+
+[doi:10.1016/j.molcel.2019.10.020](https://doi.org/10.1016/j.molcel.2019.10.020) · [PubMed 31759822](https://pubmed.ncbi.nlm.nih.gov/31759822/) · Read: full text (Europe PMC PMC7014570 XML)
+
+TFIIIC, the general Pol III factor that recognises the A and B boxes, also binds Alu elements that are not Pol III templates. The authors starved T47D breast cancer cells of serum for 16 h and mapped TFIIIC (GTF3C2) and CTCF by ChIP-seq. TFIIIC sites rose and most of the new sites were Alu elements near promoters of cell-cycle genes, without Pol III or other Pol III machinery. ADNP, part of the ChAHP complex, marked these Alus; knocking it down cut TFIIIC peaks 5-fold. At the bound Alus, histone H3 lysine 18 acetylation (H3K18ac) rose, which the authors trace to a TFIIIC subunit's own acetyltransferase activity. Hi-C showed that the bound Alus loop to CTCF sites at distant cell-cycle gene promoters, and removing TFIIIC or one copy of one Alu lowered those genes. The evidence is mainly correlative ChIP/Hi-C in one main cell line with knockdowns, and the supplementary data were not available.
+
+**Key findings.**
+
+- TFIIIC recognises Alu elements (AEs) through the A and B boxes; human has more than 1.1 million Alus (Introduction, Discussion).
+- After serum starvation the share of TFIIIC peaks lying on Alus rose from about 30% (140 peaks) with serum to 89% (3,096 peaks) without serum; 92% increase in TFIIIC sites against 24% for CTCF; most new sites carry A and B box sequences, and the "extra TFIIIC" B-box consensus was found at only 14% of the new Alu sites (Results, first subsection, Figure 1A-C, Figure S1C).
+- The new TFIIIC-bound Alus lacked Pol III and other Pol III machinery, unlike tRNA genes; the same recruitment was seen in T98G, IMR90 and MCF10A cells; it reversed within 30 min of serum (Results, first subsection, Figures S1F, S1H, 1G).
+- ADNP and the ChAHP subunits copurified with TFIIIC; ADNP depletion cut TFIIIC peaks 5-fold; in mouse ES cells ADNP sits 95% on repeats, more than half of which are B1 and B2 SINEs (Results, second subsection, Figure 2, Figure S2).
+- H3K18ac (not H3K27ac or H3K9ac) rose at TFIIIC-bound Alus; about 80% of TFIIIC-bound Alus and 70% of those at Pol II promoters were H3K18-acetylated; p300 was low; GTF3C1 or GTF3C5 knockdown lowered H3K18ac (Results, third subsection, Figure 3).
+- Gene effects: 613 genes down and 252 up after GTF3C5 knockdown (not changed in control); over 30% (193) of the down genes contact a TFIIIC-bound Alu; deleting one copy of one TFIIIC-bound Alu cut UHRF1 expression by almost 50% in serum-starved cells (Results, fourth and last subsections, Figures 4C, 4E, 6F).
+
+**⚠ Weaknesses and contradictions.** - Numbers that do not fit together in the main text: the Results state "92% increase" in TFIIIC peaks, but 140 peaks being about 30% and 3,096 being 89% imply about 470 peaks with serum and about 3,480 without, which is a much larger rise (reader's arithmetic from Results, first subsection; Figure 1A with the totals was not available as text, so the 92% may refer to something else, such as the share of new sites).
+- Interpretation depends on a stress condition (serum starvation); in-vivo H3K18 acetylation by TFIIIC itself rests on knockdown of GTF3C1 and GTF3C5 and on earlier in-vitro HAT work; the authors say they cannot exclude another HAT recruited by TFIIIC (Results, third subsection). The ADNP ChIP was not done by the authors because of poor antibodies; they used public ADNP-eGFP data from K562 cells (Results, second subsection). A deletion test was done on one heterozygous clone of one locus (Results, last subsection).
+- Conflict with Varshney 2015: that paper finds TFIIIB, TFIIIC and Pol III on Alu (about 1,400 Pol III-bound Alu in HeLa, with Pol III recruitment the limiting step); here the starvation-induced TFIIIC-bound Alus lack Pol III and Pol III machinery (Results, first subsection; Figures S1F, S1H not available). These are likely different Alu subsets under different conditions, but the two papers do not reconcile them (reader's note).
+- Conflict with Schnabl-Baumgartner 2026: that paper reports that ChAHP blocks TFIIIB recruitment to SINEs, while Ferrari says ADNP/ChAHP pre-marks Alus and helps load TFIIIC (Results, second subsection). The authors themselves note an apparent conflict with Kaaij et al. 2019, where ChAHP shields against CTCF-motif spreading by SINEs, and answer that TFIIIC occupancy and serum were not studied there (Discussion). Here TFIIIC is not TFIIIB, so these may both hold (reader's note).
+- Agrees with Canella 2010 (TFIIIC near Pol II TSS), cited as "pioneering work" and critiqued as giving no mechanism (Discussion).
+- Compared with Kramerov and Vassetzky 2005: A and B boxes serve as TFIIIC sites even when no Pol III is present; the paper gives no A-B spacing or box sequence for the bound Alus in the main text.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+ChIP-seq peak calling used a Poisson threshold of 10^-8 and FDR below 1% (STAR Methods). TFIIIC was ChIPed with an antibody to GTF3C2 (TFIIIC110), plus BDP1 and RPC39 to check Pol III machinery. The nucleosome analysis (ATAC fragments of 180-250 bp, plus MNase data from NucMap) shows one or two nucleosomes centred on each bound Alu that lose signal after starvation (Results, third subsection, Figure 3C, Figure S3D). Hi-C (5-kb resolution) showed more TFIIIC-Alu to promoter contacts after starvation, and TFIIIC-CTCF contacts increased; co-immunoprecipitation showed more TFIIIC in CTCF complexes after starvation; about 70% of TFIIIC-looped genes gained H3K18ac (Results, fourth and fifth subsections, Figures 4 and 5). After serum was added back, the TFIIIC-activated genes rose within 3 h in control cells and not in GTF3C5-depleted cells (Results, Figure 6D). In the CRISPR experiment only a heterozygous clone was obtained; deleted allele 156 nt versus wild-type 509 nt in the PCR check (STAR Methods; Results, last subsection).
+
+Replicates and controls: knockdown efficiency about 80% (STAR Methods); two biological replicates pooled for several ChIPs (STAR Methods). The authors say TFIIIC acts here independently of Pol III through chromatin structure, which they present as the novel point (Discussion).
+
+**Quotes.**
+
+- "TFIIIC recognizes AEs by binding to the so-called A- and B-boxes" (Introduction)
+- "Only ∼30% (140) of the total TFIIIC peaks were located over AEs in the presence of serum, but this value increased to 89% (3,096) after SS" (Results, first subsection)
+- "In contrast to tRNA genes (tDNAs), neither Pol III nor other components of the Pol III machinery were found at the TFIIIC-bound AEs" (Results, first subsection)
+- "depletion of ADNP in T47D cells resulted in a 5-fold decrease in the total number of TFIIIC peaks upon SS" (Results, second subsection)
+- "Around 80% of all TFIIIC-bound AEs and 70% of AEs at Pol II promoters bound by TFIIIC were found acetylated at H3K18" (Results, third subsection)
+- "deletion of the AE in just one allele caused almost 50% decrease in the expression of UHRF1 upon SS" (Results, last subsection)
+
+</details>
+
+<hr class="entry-sep" id="src-31">
+
+### Lari A, Shah SB, Mao X, Sanghrajka P, Karijolich J, Lareau LF, et al. (2025). RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. Proc Natl Acad Sci U S A 122(32):e2507186122.
+
+[doi:10.1073/pnas.2507186122](https://doi.org/10.1073/pnas.2507186122) · [PubMed 40768347](https://pubmed.ncbi.nlm.nih.gov/40768347/) · Read: full text (Europe PMC PMC12358842 XML)
+
+Mouse gammaherpesvirus 68 (MHV68) infection makes B2 SINE RNA pile up in mouse fibroblasts. The authors asked why. ChIP-seq for the Pol III subunit Polr3A in NIH3T3 cells showed more Pol III on thousands of type II loci (B2 SINEs, tRNA genes), but this explained the RNA rise only partly. A convolutional neural network (SAMBAR-Net) trained to tell expressed from unexpressed B2 copies picked out the polyadenylation-related tau motif (TGT-containing) upstream of AATAAA. Knocking down Nudt21 (CFIm25) or CPSF30, but not CPSF73, cut B2 polyadenylation and RNA accumulation. CPSF30 sat on highly expressed B2 loci and tRNA genes in infected cells, and this needed the TFIIIB subunit Brf1. Public HeLa data showed CPSF30 peaks at Alu and tRNA genes too. The study is in mouse fibroblasts under infection; the human part is a reanalysis of one published data set.
+
+**Key findings.**
+
+- Polr3A ChIP-seq: 7,241 more Polr3A-occupied genes in infected than mock cells; 14,739 Pol III gene peaks in the metagene; 7,472 occupied B2 genes and 299 occupied tRNA genes; nearly half of occupied B2 genes and most tRNA genes showed little or no induction; only a weak correlation between Polr3A signal and RNA level (Results, first subsection, Figure 1).
+- About 350,000 B2 SINEs in the mouse genome all carry the same internal A/B box promoter, yet only a subset make detectable RNA after infection; the Pol III induction is largely at type II loci, not type I or III (Discussion, Introduction).
+- SAMBAR-Net separated expressed (RPKM 10 or more) from unexpressed (RPKM 0) B2 copies with AUC 0.85 (B2_Mm1a), 0.91 (B2_Mm1t), 0.97 (B2_Mm2); the top feature was a TGT-containing part of the tau motif; 27,482 of 27,943 expressed B2 loci (about 98%) carry the motif, and stronger motif scores go with higher RNA (Results, second subsection, Figure 2).
+- Northern blots: infection gave short B2 RNA plus a longer smear that collapsed after oligo(dT)/RNase H; Nudt21 knockdown lowered polyadenylation and abundance; CPSF30 knockdown did too; CPSF73 knockdown had minimal effect (Results, third subsection, Figure 3).
+- CPSF30 ChIP-seq: peaks at 107 highly expressed (RPKM 5,000 or more) B2 loci, signal much lower than Polr3A but twofold higher than at Pol II loci in mock cells; lost after Brf1 knockdown; also at tRNA genes (n = 295); ChIRP-MS recovered the CPSF complex with B2 RNA (Results, fourth to sixth subsections, Figures 4-6).
+- HeLa CPSF30 ChIP-seq (published): peaks at 7,270 Alu and 171 tRNA genes; only about 26% of the bound Alu and about 16% of tRNA genes lie in Pol II genes (Results, Figure 6D,E).
+
+**⚠ Weaknesses and contradictions.** - Abstract numbers: the Abstract carries no counts; the numbers in Results are consistent where they can be checked (27,482 of 27,943 is 98.4%). One small difference: occupied tRNA genes are 299 in the Figure 1D legend but 295 in the CPSF30 analysis (Figure 6A legend and Results, sixth subsection); the second set is defined as genes with detectable Polr3A peaks during infection, so it may be a different subset, but the text does not say (reader's note).
+- Mouse fibroblasts, one virus, 24 h; ChIP signal at repeats depends on stringent mapping of multi-copy loci (Results, first subsection), so counts of occupied B2 copies are lower bounds. The CNN is correlative: it shows the tau motif separates expressed from unexpressed copies, and the knockdowns support it, but the mechanism of CPSF recruitment is not shown (Discussion). Nudt21 knockdown reduced but did not abolish polyadenylation (Discussion).
+- The human Alu/tRNA CPSF30 result uses one published HeLa data set and a new MACS2 peak call by the authors (Results, sixth subsection); no Alu RNA polyadenylation is shown, and Alu has no encoded PAS (Results, Discussion). The authors themselves say recruitment there cannot be explained by PAS or tau.
+- Conflict with Varshney 2015 on repression mechanisms: the Introduction says SINEs are repressed by H3K9me3 and CpG methylation (refs 23-25, not named in the text); Varshney 2015 found that DNA methylation does not suppress Pol III occupancy or SINE RNA and that H3K9me3 does (reader's note; I cannot tell if Varshney is one of those references).
+- Copy numbers: Lari gives about 350,000 B2 SINEs in the mouse genome, while the digest of Borodulina 2025 (P6) records about 91,000 B2 copies (59,000 B2a); the two counts probably use different definitions (full-length versus all RepeatMasker hits) but neither text explains it (reader's note). Lari counts 27,943 expressed B2 loci in infected 3T3 cells and 7,472 Polr3A-occupied B2 genes; Borodulina finds 16,000-27,000 transcribed copies in uninfected cells and Varshney 2015 about 1,400 Pol III-bound Alu; the readouts (RNA versus ChIP), cell types and thresholds differ (reader's note).
+- Compared with Borodulina 2025: both show polyadenylated B2 Pol III RNA. Lari sees a tau-motif and CFIm25/CPSF30 dependence under infection; Borodulina focuses on T-rich terminators and poly(A) tails in uninfected cells. No direct conflict.
+- Compared with Schnabl-Baumgartner 2026: they find ChAHP blocks TFIIIB recruitment at SINEs; here Brf1 (TFIIIB) is required for Pol III and CPSF30 at B2 loci in infection. The two papers study different things (silencing versus induced recruitment) and do not contradict each other (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The CNN used the B2 sequence from the transcription start to 300 bp downstream, trained 1,500 epochs on an 80-10-10 split, with B3 and B3A left out because they were under-represented (Results, second subsection; Methods). Discriminative MEME gave a TGT-rich motif before the AATAAA as the top hit. Expression labels came from the authors' earlier SINE-seq data (GEO GSE85518); Polr3A and CPSF30 ChIP-seq are GEO GSE288677 (Data availability). Infection was MHV68 at MOI 5, harvest at 24 h; knockdown by siRNA (Figure 3 legend). B2 RNA measured by Northern and primer extension against 7SK as control (Figure 3D,G legend).
+
+The authors discuss that B3 and B3A lack intact tau motifs, which may explain their low expression; that Pol III has no CTD, so CPSF may be recruited via RNA, via Pol III or TFIIIB-associated factors, or polyadenylation may occur after normal T-tract termination in the nucleoplasm, which they cannot exclude; and that CPSF30 at tRNA genes and Alu occurs without a PAS or tau motif, so the recruiting feature is unknown (Discussion). Polyadenylation is said to stabilise B2 RNA, citing earlier work (Discussion).
+
+**Quotes.**
+
+- "We detected 7,241 additional Polr3A-occupied genes in MHV68-infected cells than in mock-infected cells" (Results, first subsection)
+- "The ~350,000 B2 SINEs in the mouse genome all contain the same internal type II A/B box promoter." (Discussion)
+- "~98% of expressed B2 SINE genes contained the motif of interest" (Results, second subsection)
+- "Depletion of CPSF30 prevented B2 SINE ncRNA polyadenylation during infection, but depletion of CPSF73 had minimal effect on polyadenylation relative to the control siRNA" (Results, third subsection)
+- "CPSF30 no longer occupied highly expressed B2 SINE loci in MHV68-infected cells lacking Brf1, indicating that Pol III occupancy is essential for virus-induced recruitment of CPSF30 to B2 SINE loci" (Results, fourth subsection)
+- "only ~26% of Alu genes and ~16% of tRNA genes bound by CPSF30 overlapped with Pol II-transcribed genes" (Results, sixth subsection)
+
+</details>
+
+## 7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)
+
+<hr class="entry-sep" id="src-32">
+
+### Moldovan JB, Yin J, Moran JV (2025). Identification of a minimal Alu domain required for retrotransposition. Nucleic Acids Res 53:gkaf526.
+
+[doi:10.1093/nar/gkaf526](https://doi.org/10.1093/nar/gkaf526) · [PubMed 40568936](https://pubmed.ncbi.nlm.nih.gov/40568936/) · Read: full text (Europe PMC PMC12199147 XML)
+
+An active Alu needs a Pol III promoter (A and B boxes) to be made as RNA, so deleting parts of Alu usually kills transcription and hides what else the RNA needs to retrotranspose. The authors avoided this by expressing Alu RNA from a Pol II (CMV) promoter in HeLa-HA cells and counting G418-resistant colonies after co-transfection with an L1 ORF2p driver (TMO2F3). Alu RNA made this way retrotransposed at about 90% of the standard Pol III construct. Deleting parts of the RNA showed that the first 46 nt of the 7SL-derived Alu domain (5' domain) give 86% of full activity, while the last 39 nt or the first 20 nt alone give only 7% and 12%. The 46-nt piece also pulled down SRP9/14 from HeLa extracts. This is a cell-culture assay with one cell line; it tests a single round of mobilisation from plasmids, not Pol III transcription.
+
+**Key findings.**
+
+- Alu is about 280-282 nt: two 7SL-derived monomers joined by an A-rich linker and ending in a poly(A) tract; the A and B boxes lie in the left monomer and transcription starts at or near the first Alu nucleotide; poly(A) tracts of 40 nt or more go with higher activity; about 1.1 million Alu copies, new germline insertion in about 1 in 40 births (Introduction, Figure 1A).
+- The standard Pol III construct AlumneoTet uses the A and B boxes plus a 66-bp 7SL enhancer upstream of the first Alu nucleotide and a four-T terminator after a 44-bp poly(A) (Results, first subsection). Pol II-driven Alu placed 51 nt downstream of the CMV start gave about 50% of this; Alu placed at the CMV start gave about 90% (Results, first subsection, Figure 1B,C).
+- Minimal domain: SA86 (86-nt 7SL Alu domain) about 95%, SA46 (nt 1-46) about 86%, AY46 (Alu Y left-monomer nt 2-47) about 73%, SA39 (nt 47-86) 7%, SA20 (first 20 nt) 12%, CMV-driven reporter without Alu 13% (Results, minimal-domain subsection, Figure 4A,B; AY46 in Supplementary Figure S3, not available).
+- SA46 and AY46 differ at seven nucleotides (about 85% identity), mostly in unpaired loops (Discussion).
+- Because SA46 has no internal promoter it cannot be copied again except by chance insertion next to a promoter and terminator; the authors propose this is why a truncated 7SL-like element did not succeed in evolution (Discussion). The 3' domain is likely still needed in a real element because it carries the B box (Discussion).
+
+**⚠ Weaknesses and contradictions.** - One cell line (HeLa-HA), plasmid constructs, a single round of retrotransposition, colony counts normalised to a reference construct; the paper does not test Pol III transcription of any Alu variant or the A and B box sequences themselves (Methods, Results).
+- Abstract and Results agree on 46 nt; no numeric mismatch found between them. The SA39 construct includes the 3' Alu domain, which the authors say carries the B box (Discussion), but they give no box coordinates, so the A-B spacing cannot be read from this paper (reader's note).
+- The claim that the 5' domain acts through SRP9/14 and ribosome association is a model; the paper shows binding in extracts and activity in the assay, not ribosome localisation of the reporters in cells (Figure 4E legend, Discussion). The lower RNA level of the three non-domain constructs (about 50% lower) is a partial confound the authors argue away (Results, Figure 4C).
+- Relation to sources in this batch: Kramerov and Vassetzky 2005 and Shaikh 1997 treat an intact internal promoter as required for an Alu to be transcribed and copied; Moldovan 2025 agrees for the natural element and shows only that the promoter can be bypassed by an outside promoter for one round. No conflict (reader's note).
+- Compared with Lari 2025 and Borodulina 2025: both describe polyadenylated Pol III SINE transcripts, whereas this paper stresses that Alu relies on its genome-encoded A-rich tail; the paper does not discuss polyadenylation of Pol III Alu transcripts, so there is no direct comparison.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Constructs: AlumneoTet (Pol III, Heidmann plasmid) is the reference; CEP AlumneoI (Alu 51 nt after the CMV start) and AlumneoI (Alu at the CMV start) carry a mneoI indicator with a gamma-globin intron and an SV40 polyadenylation signal; the Pol II transcript gets its 3' poly(A) by SV40 polyadenylation. A control without the CMV promoter gave no colonies, and a D702A reverse-transcriptase mutant of ORF2p gave single colonies only (Results, first subsection). Inverse PCR on colonies showed target-site duplications of 10-19 bp and 3' poly(A) tracts of about 19-119 A, insertion into the TTTT/A consensus, and in total 15 of 18 CMV-driven insertions with typical TPRT features and 3 of 18 with deletions or rearrangements (Discussion; the per-clone data are in Supplementary Figures S1-S3, not available, so the 18 cannot be reconstructed from the main text).
+
+Embedded Alu: an EGFP reporter with an Alu Y after the coding sequence (EGFP AlumneoI) gave about 10% of AlumneoI, whereas EGFP mneoI without Alu gave about 0.4% (Results, embedded-Alu subsection, Figure 2; Discussion). Alu at the 5' end of the transcript worked best (AlumneoI versus CEP AlumneoI). RNA levels were measured by RT-qPCR at 48 h: AlumneoI, SA86 and SA46 were similar, SA39, SA20 and CMV mneoI about 50% lower, which the authors say cannot explain the 80-90% drop in retrotransposition (Results, Figure 4C). Pull-downs used 5'-biotinylated RNA oligonucleotides; SA86 and SA46 retrieved SRP9 and SRP14 at similar levels, SA39 did not (Results, Figure 3). An external U6 promoter driving Alu-domain RNA also worked ("data not shown", Discussion).
+
+Methods: HeLa-HA only; 0.5 microgram driver plus 0.5 microgram reporter per six-well; G418 selection about 12 days; three or more independent experiments, n is given on each bar graph (Methods, Figure 1C and 4B legends).
+
+**Quotes.**
+
+- "Alu is the most active retrotransposon in the human genome, and it is estimated that a new germline Alu insertion occurs in ∼1 out of 40 human births" (Introduction)
+- "poly(A) tract lengths of 40 or more nucleotides are associated with higher rates of retrotransposition activity" (Introduction)
+- "Deletion mutagenesis demonstrated that a 46-nucleotide (nt) domain located at the 5′ end of the Alu RNA transcript is necessary for retrotransposition." (Abstract)
+- "gave rise to only 7% of the number of G418-resistant foci when compared to HeLa-HA cells co-transfected with TMO2F3 and AlumneoI" (Results, minimal-domain subsection; this is the SA39 construct)
+- "differ by seven nucleotides and share ∼85% sequence identity" (Discussion)
+- "Because SA46 and other truncated 5′ Alu RNAs do not contain intact RNA pol III promoters, they cannot undergo subsequent rounds of retrotransposition" (Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-33">
+
+### Ustyantsev IG, Kosushkin SA, Kramerov DA, Stasenko DV, Borodulina OR (2026). Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation. Animals 16:765.
+
+[doi:10.3390/ani16050765](https://doi.org/10.3390/ani16050765) · [PubMed 41828972](https://pubmed.ncbi.nlm.nih.gov/41828972/) · Read: full text (Europe PMC PMC12984919 XML)
+
+SINE C was known from rabbits. The authors searched five lagomorph genomes (three leporids, two pikas) with ssearch36 and sorted the copies with SubFam and FaSort into subfamilies C1 and C2. They found 1.1 to 1.65 million C copies per genome. C1 is the older, larger subfamily, present in rabbits, hares and pikas, and carries AATAAA motifs and Pol III terminators (a "T+" SINE). C2 arose later in leporids only, from a C1 copy that duplicated a 19-bp segment with a B box, which shortened the A-B distance from 42 to 33 nt. Copy comparison between genomes gave about 2-4 thousand new copies per million years. In rabbit embryo RNA-seq, Pol III C transcripts appear from the 16-cell stage. Deleting parts of one cloned C1 copy in HeLa cells showed that AATAAA plus an upstream polypyrimidine stretch drive polyadenylation. Several of the results are single-copy or reanalysis of public RNA-seq.
+
+**Key findings.**
+
+- Copy numbers per genome: rabbit 1,652,561, eastern cottontail 1,544,495, woolly hare 1,592,249, plateau pika 1,124,544, American pika 1,269,333; more than Alu (1.1 million in human) (Results 3.1, Table 1).
+- C1 is about five times as abundant as C2 in the rabbit (C1_a 1,223,187 and C1_b 87,349 versus C2 variants 20,584-98,743 each); C2 is absent from pikas; the Leporidae-Ochotonidae split is about 58 Mya, C2 arose no later than 16 Mya (Results 3.1, Discussion, Table 1).
+- Promoter: C2 has extra 13-bp, 13-bp and 7-bp regions; the first 13-bp region belongs to a 19-bp duplication carrying a B box, giving a second B box (the left one fits the consensus better); the A-B distance falls from 42 nt in C1 to 33 nt in C2 (Results 3.1 and 3.2, Figure 1). In leucine tRNAs the A-B distance is 42-44 nt, in glycine tRNAs 31 nt (Results 3.2).
+- Head origin: C1 and pika C1_P are most similar to leucine tRNA, rabbit C2 to glycine tRNA, with best similarity of 62-67%, below the 70% SINEBase threshold (Results 3.2, Figure S3, not available).
+- Terminators: TCTTT in 12% of young versus 34% of old rabbit C1 copies; strong terminators (TCT more than 3) absent in young copies, 4% in intermediate and 25% in old copies; poly(A) tail length used as an age proxy (Results 3.3, Figure 3A).
+- Activity: 45,000-67,000 lineage-specific C2 copies per leporid genome (rate 2.8-4.1 x 10^3 copies per million years) and 29,740 and 34,714 lineage-specific C1 copies in the two pikas (2.2-2.6 x 10^3 per million years) (Results 3.4, Table 2).
+- Polyadenylation: deletion of 42 nt (Delta42) starting 9 nt upstream of the first AATAAA cut polyadenylation to 45% of the parent; no further drop with larger deletions; no beta signal was found; a 35-nt polypyrimidine motif 16 nt upstream of the first PAS is called critical (Results 3.6, Discussion, Figure 5).
+- Transcription in rabbit embryos: low from the 16-cell stage, substantial at the morula; C2 share of Pol III C reads 59% (zygote), 76% (16-cell), 94% (morula) (Results 3.5, Figure 4).
+
+**⚠ Weaknesses and contradictions.** - Abstract mismatch (copy numbers): the Abstract says "1.2-1.6 million C copies"; Results 3.1 and Table 1 give 1,124,544 to 1,652,561, so the plateau pika count (1.12 million) is outside the Abstract range. The Conclusions and Simple Summary say "more than one million", which fits Table 1. (Abstract versus Results 3.1, Table 1.)
+- Other internal differences: divergence time of the leporid pair is 16.2 Mya in Table 2 but "13.4-16.4 Mya" in the Discussion (Discussion versus Table 2); the two pikas diverged 13 Mya (Results 3.1), 13.2 Mya (Results 3.4) and 13.3 Mya (Table 2); the Conclusions say C1 arose "no less than 60 million years ago" while the split is given as about 58 Mya (Results 3.1, Conclusions); the polypyrimidine motif is "35 nt" in the Discussion, while Delta42 minus Delta9 gives 33 nt (Discussion versus Results 3.6; reader's arithmetic, motif ends may be defined differently). The Introduction names the hare Lepus othus, Methods and Results Lepus oiostolus (Introduction versus Methods 2.1).
+- The Introduction's promoter spacing "30-40 bp" does not include the 42-nt C1 A-B distance reported in Results 3.2; this agrees in spirit with Stasenko 2023 (40 bp in 4.5SH, tRNA groups 32-34 and 41-43 bp) and goes beyond Kramerov and Vassetzky 2005 (30-35 bp) (reader's note). A and B box sequences of C1/C2 are shown only in Figure 1, which was not available as text.
+- Polyadenylation mapping rests on one cloned C1 copy in transfected HeLa cells (Results 3.6); the beta signal was not found and the residual polyadenylation after the largest deletion is unexplained (Discussion).
+- Embryo analysis is a reanalysis of public data; per-locus C2 expression could not be resolved, and C1/C2 ratios are read counts, not copy counts (Results 3.5). The claim that C2's stronger activation reflects better preserved A and B boxes is the authors' suggestion without a test (Discussion).
+- Lineage-specific copy counts depend on flank mapping (about 200 bp) and on genome assembly quality; rates assume the divergence times of TimeTree (Methods 2.2, Table 2 footnote).
+- Compared with Borodulina 2025 (digested in P6): both argue terminator elongation in old copies; here the rabbit C1 numbers (TCTTT 12% to 34%, strong terminators 0% to 25%) parallel that line of work. Compared with Kramerov and Vassetzky 2005: the 2005 consensus TGGCNNAGTGGN30-35GGTTCGANNCC would not fit a 42-nt A-B spacing, which the paper accepts for C1 as in leucine tRNA (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Genomes: five NCBI assemblies. Search: ssearch36 iterative pipeline (the Toki-bio sear2k pipeline), hits at least 90% of query length and at least 65% similarity, merged with bedtools, plus 50 bp flanks; subfamily calls with FaSort run ten times per locus, only consistent calls kept; presence/absence by mapping about 200-bp flanks with BWA-MEM (Methods 2.2). Table 1 gives mean copy similarity per variant (rabbit C1_a 58%, C1_b 79%, C2_a 82%, C2_b 87%, C2_c 89%, C2_d 94%; pika C1_Pa 48-51%, C1_Pb 62-71%, C1_Pc 83% in plateau pika only). Pika C1_Pb copies are more similar in American pika than in plateau pika, read as later activity (Results 3.1). C2_d is absent in woolly hare, and a variant C2_c' lacks the 7-bp sequence (Results 3.1, Figure S2, not available). The family is described as one family of two subfamilies, matching OcuSINEB (C1) and OcuSINEA (C2) of an earlier genome study (Results 3.1, Discussion).
+
+Terminators: in rabbit C1, TCTTT is the moderately efficient terminator and TCTT is a rudimentary one; in the young pika variant C1_Pc, TCTTT predominates (64-78%), in rabbit C1 rudimentary terminators predominate (58-64%) in copies with A11-20 and more than A20 tails; the authors say old copies regain strong terminators by elongation, mechanism unknown (Results 3.3, Discussion). Plasmid test: one rabbit C1 copy (oryCun2 chr7:27788599-27788937) cloned in pGem-T and transfected into HeLa cells; polyadenylation measured on Northern blots with a probe to the first 113 nt, three experiments, t-test; Delta9 and the CACCCATGT region (79 nt from the B box) had no effect, the TGTA of the tau core was not essential (substitution 88%, removal 100%), Delta32 near the B box reduced slightly (Results 3.6, Figure 5B, Figures S5 and S6 not available). For embryos, public rabbit RNA-seq (Oomen et al.) was re-mapped: reads with a 5' adapter and a 30-bp match to a C locus, loci with more than 10 reads kept; C2 reads could not be assigned to single loci, C1 loci show different timing patterns (Results 3.5, Figure S4, not available). Can SINE (178 bp) and C1 (333 bp) are the shortest and longest T+ SINEs studied by the group (Discussion).
+
+**Quotes.**
+
+- "1,652,561, 1,544,495, 1,592,249, 1,124,544, and 1,269,333 copies of SINEs C were found, respectively." (Results 3.1)
+- "Both tRNA genes and their SINE derivatives contain an internal pol III promoter composed of 11-nt box A and box B motifs separated by 30–40 bp." (Introduction)
+- "the emergence of the C2 subfamily from C1 was accompanied by a duplication of the B box-containing segment, reducing the A–B distance from 42 nt in C1 to 33 nt in C2" (Results 3.2)
+- "Only C1 qualifies as a T + SINE, retaining functional or rudimentary AATAAA motifs and pol III terminators." (Abstract)
+- "Low-level transcription is detectable from the 16-cell stage onwards, reaching substantial levels at the morula stage." (Results 3.5)
+- "AATAAA and an upstream polypyrimidine tract constitute the minimal cis-determinant for efficient C1 transcript polyadenylation." (Abstract)
+
+</details>
+
 ## Queue: papers still to be digested
 
 Tier 1 = cited on the A/B box page; 2 = other SINE papers of the research; 3 = the rest. Processed a few at a time.
@@ -1277,14 +1453,10 @@ Tier 1 = cited on the A/B box page; 2 = other SINE papers of the research; 3 = t
 | 1 | 2016 | Borodulina OR | Polyadenylation of RNA transcribed from mammalian SINEs by RNA polymerase III: Complex requirements for nucleotide sequences. | [10.1016/j.bbagrm.2015.12.003](https://doi.org/10.1016/j.bbagrm.2015.12.003) |
 | 1 | 2018 | Abascal-Palacios G | Structural basis of RNA polymerase III transcription initiation. | [10.1038/nature25441](https://doi.org/10.1038/nature25441) |
 | 1 | 2018 | Vorländer MK | Molecular mechanism of promoter opening by RNA polymerase III. | [10.1038/nature25440](https://doi.org/10.1038/nature25440) |
-| 1 | 2020 | Ferrari R | TFIIIC Binding to Alu Elements Controls Gene Expression via Chromatin Looping and Histone Acetylation. | [10.1016/j.molcel.2019.10.020](https://doi.org/10.1016/j.molcel.2019.10.020) |
 | 1 | 2021 | Ustyantsev IG | Identification of nucleotide sequences and some proteins involved in polyadenylation of RNA transcribed by Pol III from SINEs. | [10.1080/15476286.2020.1857942](https://doi.org/10.1080/15476286.2020.1857942) |
 | 1 | 2024 | Cantarella S | Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. | [10.1093/nar/gkae615](https://doi.org/10.1093/nar/gkae615) |
 | 1 | 2024 | Savina EA | Structural Features of DNA in tRNA Genes and Their Upstream Sequences. | [10.3390/ijms252111758](https://doi.org/10.3390/ijms252111758) |
-| 1 | 2025 | Moldovan JB | Identification of a minimal Alu domain required for retrotransposition. | [10.1093/nar/gkaf526](https://doi.org/10.1093/nar/gkaf526) |
-| 1 | 2025 | Lari A | RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. | [10.1073/pnas.2507186122](https://doi.org/10.1073/pnas.2507186122) |
 | 1 | 2026 | Verstraten R | Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. | [10.1038/s41467-025-68230-1](https://doi.org/10.1038/s41467-025-68230-1) |
-| 1 | 2026 | Ustyantsev IG | Family C of Short Interspersed Elements in the Genomes of Lagomorphs: Structure, Evolution, Transcription and Transcript Polyadenylation. | [10.3390/ani16050765](https://doi.org/10.3390/ani16050765) |
 | 2 | 1979 | De Robertis EM | Transcription and processing of cloned yeast tyrosine tRNA genes microinjected into frog oocytes. | [10.1038/278137a0](https://doi.org/10.1038/278137a0) |
 | 2 | 1981 | Duncan CH | Structural analysis of templates and RNA polymerase III transcripts of Alu family sequences interspersed among the human beta-like globin genes. | [10.1016/0378-1119(81)90007-x](https://doi.org/10.1016/0378-1119(81)90007-x) |
 | 2 | 1981 | Haynes SR | Low molecular weight RNAs transcribed in vitro by RNA polymerase III from Alu-type dispersed repeats in Chinese hamster DNA are also found in vivo. | [10.1073/pnas.78.10.6130](https://doi.org/10.1073/pnas.78.10.6130) |
