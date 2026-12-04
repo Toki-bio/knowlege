@@ -1120,13 +1120,20 @@ definition.
 
 ### Liu J, Paulsen S, Wang W, Nobel A, Prins J (2005). Mining approximate frequent itemsets from noisy data. *ICDM 2005*, pp. 721-724; and Liu J, Paulsen S, Sun X, Wang W, Nobel A, Prins J (2006). Mining approximate frequent itemsets in the presence of noise: algorithm and analysis. *SIAM International Conference on Data Mining*.
 
-[doi:10.1109/icdm.2005.93](https://doi.org/10.1109/icdm.2005.93) and [doi:10.1137/1.9781611972764.36](https://doi.org/10.1137/1.9781611972764.36) · Read: in full by an agent (text layer interleaves two columns; definition checked in the main session)
+[doi:10.1109/icdm.2005.93](https://doi.org/10.1109/icdm.2005.93) and [doi:10.1137/1.9781611972764.36](https://doi.org/10.1137/1.9781611972764.36) · Read: ICDM 2005 paper in full by an agent (text layer interleaves two columns; definition checked in the main session), re-checked page by page by a second agent (notes `C:\work\aln_combos\reading\liu2005_notes.md`); the SIAM 2006 paper has not been re-checked (PDF `C:\Temp\lit\liu_sdm.pdf`)
 
-Approximate frequent itemsets (AFI): two tolerances, one per row (each copy has most of the letters) and one per
-column (each letter is carried by most of the copies). The column bound stops a set from including a letter that
-almost none of its carriers have.
+Approximate frequent itemsets (AFI). A set of items I is an AFI if there is a group of carrier rows T, at least a
+minimum share of all rows, such that each row of T has at least a fraction 1 - ε_r of the items, and each item is
+present in at least a fraction 1 - ε_c of the rows of T. In the owner's terms: each carrier copy has most of the
+letters, and each letter is carried by most of the carriers. The column bound is what Yang's error-tolerant itemsets
+lack: it stops a set from including a letter that almost none of its carriers have. The ICDM paper gives only a
+brute-force algorithm (the property does not shrink nicely from larger to smaller sets) and tests it on planted
+0/1 blocks with uniform random bit flips (1-20 %), scored by how much of each block is recovered and how much spurious
+material is found, plus one biogeography map.
 
-**⚠ Weaknesses and contradictions.** Read by an agent; tolerances are user-chosen; no significance or stability test.
+**⚠ Weaknesses and contradictions.** ε_r, ε_c and the minimum support are chosen by the user; no null, no significance
+and no test across samples; the column bound holds only within the carriers T, not over all copies. Validation is on
+uniform noise, unlike the uneven, CpG-heavy decay of SINE copies (judgement).
 
 <hr class="entry-sep" id="src-62">
 
@@ -1168,28 +1175,49 @@ however, the design of a known-answer control: plant letter sets in simulated co
 
 ### Besson J, Pensa RG, Robardet C, Boulicaut JF (2006). Constraint-based mining of fault-tolerant patterns from Boolean data. *KDID 2005*, LNCS 3933.
 
-[doi:10.1007/11733492_4](https://doi.org/10.1007/11733492_4) · Read: in full by an agent, PDF `C:\work\aln_combos\11733492_4.pdf`
+[doi:10.1007/11733492_4](https://doi.org/10.1007/11733492_4) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\besson2006_notes.md`), PDF `C:\work\aln_combos\11733492_4.pdf`
 
-Fault-tolerant concepts: at most delta missing letters per carrier and per letter. Its "delta-closure" (letters
-present in all but delta carriers) is the piece the record chose to borrow for decayed copies.
+Three kinds of fault-tolerant "bi-sets" (a group of rows with a group of columns), compared with exact formal concepts.
+The main one, the dense and relevant bi-set (DRBS), allows at most δ zeros per row and per column inside the block
+(in the owner's terms: each carrier may lack up to δ letters of the set, and each letter may be absent from up to δ
+carriers), and adds a relevance condition with a second number ε: every row or column outside the block must have
+at least ε more zeros than any inside it, so carriers stand apart from non-carriers. A second kind (CBS) keeps the δ
+bounds with only a weak relevance condition; a third, built by δ-closure (letters present in all but δ carriers),
+bounds columns only. On a 30 x 15 table with three planted blocks and random flips of 1-40 %, DRBS recovers the
+blocks best below 15 % noise; on 329 meningitis patients, δ = 5 already gives blocks with contradictory properties.
 
-**⚠ Weaknesses and contradictions.** Read by an agent. Delta is an absolute count and does not scale with set size.
+**⚠ Weaknesses and contradictions.** δ and ε are absolute counts set by the user (the authors keep δ small relative
+to block size with size constraints). No null, no significance, no resampling: the only check is recovery of planted
+blocks under uniform noise. The paper itself prefers DRBS to the δ-closure. The relevance condition, carriers
+separated from non-carriers by a margin, is the part closest to the owner's need to tell a set's carriers from the
+rest of the family (judgement).
 
 <hr class="entry-sep" id="src-64">
 
 ### Pensa RG, Boulicaut JF (2005). From local pattern mining to relevant bi-cluster characterization. *IDA 2005*, LNCS 3646; and Pensa RG, Robardet C, Boulicaut JF (2006). Supporting bi-cluster interpretation in 0/1 data by means of local patterns. *Intelligent Data Analysis* 10:457-472.
 
-[doi:10.1007/11552253_27](https://doi.org/10.1007/11552253_27) and [doi:10.3233/ida-2006-10505](https://doi.org/10.3233/ida-2006-10505) · Read: in full by an agent, PDFs `C:\Temp\lit\ida05.pdf`, `C:\Temp\lit\idaj.pdf`
+[doi:10.1007/11552253_27](https://doi.org/10.1007/11552253_27) and [doi:10.3233/ida-2006-10505](https://doi.org/10.3233/ida-2006-10505) · Read: in full by an agent; both versions re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\pensa2005_notes.md`), PDFs `C:\Temp\lit\ida05.pdf` (conference), `C:\Temp\lit\idaj.pdf` (journal)
 
-Delta-bi-sets applied to *Plasmodium* gene-expression data, with a symmetric area-overlap score between two
-collections of patterns. That score could compare the combination tables of two 100-copy samples.
+Local patterns ("bi-sets": a set of objects with a set of properties, each set listed with its supporting objects)
+are used to describe and check the groups found by bi-clustering; δ-bi-sets (sets whose properties hold in all but δ
+of their objects) are mined, among other data, on *Plasmodium* gene-expression data. Collections of patterns are
+compared with a score σ based on the shared area (objects × properties) of the best-matching pattern in the other
+collection. In the conference paper σ is one-directional, averaged over the reference collection only; the journal
+version makes it symmetric, averaging both directions. It is tested only by recovering three planted blocks from a
+noised copy of one 30 x 15 table; the journal adds 100 runs of a co-clustering algorithm, which give different
+groups each time.
 
-**⚠ Weaknesses and contradictions.** Read by an agent; overlap is measured on the same rows, so comparing different samples needs a letters-only version.
+**⚠ Weaknesses and contradictions.** No null and no significance; the output explodes (227 031 formal concepts on
+a 435 x 48 table). σ measures area shared on the same objects, so it compares two collections from the same rows,
+not from two independent samples of copies; using it on two 100-copy samples would need a version based on the
+letters alone (the page's suggestion, not the paper's). In the journal the printed similarity formula disagrees with
+its own worked Example 1, which follows the conference formula.
 
 <details markdown="1">
 <summary>Quote</summary>
 
-- "We consider local patterns which are bi-sets, i.e., sets of objects associated to sets of properties"
+- "We consider local patterns which are bi-sets, i.e., sets of objects associated to sets of properties" (journal abstract)
+- "where Cr is the collection of formal concepts in reference r, Nr = |Cr|, Ca is a noised collection" (conference, p. 5)
 
 </details>
 
@@ -1197,11 +1225,31 @@ collections of patterns. That score could compare the combination tables of two 
 
 ### Kuznetsov SO, Ignatov DI (2009). Concept stability for constructing taxonomies of web-site users. arXiv:0905.1424.
 
-[doi:10.48550/arXiv.0905.1424](https://doi.org/10.48550/arXiv.0905.1424) · Read: in full by an agent, `C:\Temp\lit\kor.pdf`
+[doi:10.48550/arXiv.0905.1424](https://doi.org/10.48550/arXiv.0905.1424) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\kuznetsov2009_notes.md`), `C:\Temp\lit\kor.pdf`
 
-Shows that the most stable concepts are not the largest ones: stable groups can be small.
+A short application paper. A concept is a closed set of attributes together with all objects that have them (in the
+owner's terms: a closed set of letters with its full list of carrier copies). Its stability index is the share of all
+2^|A| subsets of the carriers A whose common attributes are still exactly the same set: "how much the concept intent
+depends on particular objects of the extent", or "how likely we are to still observe a common group of interests if
+we ignore several users". Concepts above a stability threshold are compared with the largest concepts (an "iceberg")
+on data of web-site visitors: the two selections "look correlated, but nevertheless, substantially different", and
+the stable set "contained very important, but not large groups of users".
 
-**⚠ Weaknesses and contradictions.** Read by an agent; web-user data.
+**⚠ Weaknesses and contradictions.** One qualitative comparison on web data: no threshold value, no stability values,
+no algorithm (2^|A| subsets cannot be listed for about 100 carriers; see Babin & Kuznetsov 2012 for the estimate) and
+no null. The printed formula has a typo in the text layer ("B′ = A" where the words require that the subset's common
+attributes equal the intent). Stability asks whether a set survives dropping some of its own carriers, which is
+related to, but not the same as, the owner's test of recurrence in independent new samples of copies. The original
+definition is in Kuznetsov 2007 (above).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "The stability index of a concept indicates how much the concept intent depends on particular objects of the extent." (p. 3)
+- "the stability index shows how likely we are to still observe a common group of interests if we ignore several users" (p. 3)
+- "The set of stable extents contained very important, but not large groups of users." (p. 3)
+
+</details>
 
 <hr class="entry-sep" id="src-66">
 
@@ -1263,11 +1311,20 @@ They suggest a threshold (logarithmic stability above 5) for a concept to reflec
 
 ### Buzmakov A, Egho E, Jay N, Kuznetsov SO, Napoli A, Raïssi C (2015). On mining complex sequential data by means of FCA and pattern structures. *International Journal of General Systems* 45:135-159.
 
-[doi:10.1080/03081079.2015.1072925](https://doi.org/10.1080/03081079.2015.1072925) · Read: in full by an agent (journal PDF and arXiv preprint), PDF `C:\work\aln_combos\03081079.2015.1072925.pdf`
+[doi:10.1080/03081079.2015.1072925](https://doi.org/10.1080/03081079.2015.1072925) · Read: in full by an agent (journal PDF and arXiv preprint); journal PDF re-checked page by page by a second agent against the existing entry, the bound on p. 5 checked against the page image in the main session (notes `C:\work\aln_combos\reading\buzmakov2015_notes.md`), PDF `C:\work\aln_combos\03081079.2015.1072925.pdf`
 
-Concept stability used to rank patterns in sequential patient-care data, to avoid being flooded by patterns. The arXiv preprint of this paper ([doi:10.48550/arXiv.1504.02255](https://doi.org/10.48550/arXiv.1504.02255)) gives a fast lower bound of stability from how many carriers a concept loses to its direct children (the Delta measure); stability 0.97 corresponds to Delta of about 5. (The working record lists the preprint as a separate paper; its arXiv page gives the same title.)
+Concept stability (the share of subsets of a concept's carriers whose common description is still the same) used to
+order patterns in sequences of hospital stays, so that an expert sees the most stable first; Table 5 lists patterns
+with stability rank and support (for example 287 patients). Computing stability exactly is slow, so the paper gives a
+quick bound from how many carriers a concept loses to each of its direct children, Δ(c, d): "Stab(c) ≤ 1 − max
+1/2^Δ(c,d)". This is an upper bound, so it screens: a concept whose smallest Δ is below a cut cannot be stable. For a
+stability threshold of 0.97 the cut is Δ ≥ −log2(1 − 0.97) = 5.06, which "find[s] all stable concepts (and some
+unstable)". The arXiv preprint ([doi:10.48550/arXiv.1504.02255](https://doi.org/10.48550/arXiv.1504.02255)) has the
+same title; the working record lists it as a separate paper.
 
-**⚠ Weaknesses and contradictions.** Read by an agent; medical event sequences, not aligned DNA.
+**⚠ Weaknesses and contradictions.** Medical event sequences, not aligned DNA. No null, no P value and no comparison
+between samples: stability is computed inside one data set, and the authors note that "stable concepts still depend
+on the data-set". The Δ screen is a necessary condition, not a measure of stability itself.
 
 <details markdown="1">
 <summary>Quote</summary>
