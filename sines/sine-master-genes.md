@@ -44,7 +44,7 @@ this page; entries say "none found" when there are none. Sources: 38.
 
 ## Model-relevant numbers
 
-From the 2026-12-04 survey. Rows marked "abstract only" quote a source that was not read in full.
+From the 2026-12-04 survey; every source quoted was read in full.
 
 | # | Parameter | Value | Organism / element | Source | Verbatim quote (locator) |
 |---|---|---|---|---|---|
