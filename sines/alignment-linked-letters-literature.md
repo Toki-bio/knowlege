@@ -32,7 +32,7 @@ chance alone gives.
 states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
 not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
 only from other papers or from a search summary). Every quote on this page was matched word for word against the text
-extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Fifteen entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002); wrong and overstated claims were corrected. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Twenty entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002, Agrawal et al. 1993, Hanhijärvi et al. 2009, Vreeken et al. 2011, Tatti & Vreeken 2012, Liu et al. 2006); wrong and overstated claims were corrected. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
 `C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
 listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
 
@@ -957,19 +957,25 @@ The parallel-coordinates idea that Parallel Sets adapts to categories. Lead from
 
 ### Agrawal R, Imielinski T, Swami A (1993). Mining association rules between sets of items in large databases. *Proceedings of ACM SIGMOD*, pp. 207-216.
 
-[doi:10.1145/170036.170072](https://doi.org/10.1145/170036.170072) · Read: in full by an agent, PDF `C:\work\aln_combos\170036.170072.pdf`
+[doi:10.1145/170036.170072](https://doi.org/10.1145/170036.170072) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\agrawal1993_notes.md`), PDF `C:\work\aln_combos\170036.170072.pdf`
 
 Frequent itemset mining, as in shopping baskets: each basket (here, each copy) holds items (here, letters at
-positions); find the sets of items that many baskets share. The search grows sets one item at a time and stops
-early, because a set that is rare cannot have a common superset. The expected count of a set if items were
-independent is the product of their frequencies, but the paper has no significance test.
+positions); find the sets of items that many baskets share, and rules X ⇒ I with support (the share of baskets that
+have all items of X and I) and confidence (the share of baskets with X that also have I). The safe pruning rule is
+that a superset cannot have more support than its subsets. The algorithm also estimates, from the item frequencies
+under independence, which extensions will be rare and skips counting them; when that prediction is wrong it costs an
+extra pass over the data. The paper says support "corresponds to statistical significance" but uses only a fixed
+minimum-support threshold.
 
-**⚠ Weaknesses and contradictions.** Read by an agent. Produces huge numbers of overlapping sets (every subset of a frequent set is frequent); the closed sets below remove that redundancy.
+**⚠ Weaknesses and contradictions.** The expected count under independence is used only to plan the search, never
+reported or tested: no null, no P value. Every subset of a frequent set is frequent, so the output is highly redundant
+(the paper states the worst case of 2^m sets; it reports only example rules); the closed sets below remove that
+redundancy. Items are free presence flags, with nothing to stop one basket holding two letters at the same position.
 
 <details markdown="1">
 <summary>Quote</summary>
 
-- "no superset of X + Ij has to be measured" (the pruning rule)
+- "no superset of X + Ij has to be measured" (in the paper this holds only if X + Ij "indeed turns out to be small")
 
 </details>
 
@@ -1151,20 +1157,32 @@ definition.
 
 ### Liu J, Paulsen S, Wang W, Nobel A, Prins J (2005). Mining approximate frequent itemsets from noisy data. *ICDM 2005*, pp. 721-724; and Liu J, Paulsen S, Sun X, Wang W, Nobel A, Prins J (2006). Mining approximate frequent itemsets in the presence of noise: algorithm and analysis. *SIAM International Conference on Data Mining*.
 
-[doi:10.1109/icdm.2005.93](https://doi.org/10.1109/icdm.2005.93) and [doi:10.1137/1.9781611972764.36](https://doi.org/10.1137/1.9781611972764.36) · Read: ICDM 2005 paper in full by an agent (text layer interleaves two columns; definition checked in the main session), re-checked page by page by a second agent (notes `C:\work\aln_combos\reading\liu2005_notes.md`); the SIAM 2006 paper has not been re-checked (PDF `C:\Temp\lit\liu_sdm.pdf`)
+[doi:10.1109/icdm.2005.93](https://doi.org/10.1109/icdm.2005.93) and [doi:10.1137/1.9781611972764.36](https://doi.org/10.1137/1.9781611972764.36) · Read: both in full by an agent; each re-checked page by page by a second agent (key claims checked in the main session, notes `C:\work\aln_combos\reading\liu2005_notes.md` and `C:\work\aln_combos\reading\liu2006_notes.md`). PDFs: ICDM `C:\work\aln_combos\icdm.2005.93.pdf`, SIAM `C:\work\aln_combos\1.9781611972764.36.pdf`.
 
 Approximate frequent itemsets (AFI). A set of items I is an AFI if there is a group of carrier rows T, at least a
 minimum share of all rows, such that each row of T has at least a fraction 1 - ε_r of the items, and each item is
 present in at least a fraction 1 - ε_c of the rows of T. In the owner's terms: each carrier copy has most of the
 letters, and each letter is carried by most of the carriers. The column bound is what Yang's error-tolerant itemsets
-lack: it stops a set from including a letter that almost none of its carriers have. The ICDM paper gives only a
-brute-force algorithm (the property does not shrink nicely from larger to smaller sets) and tests it on planted
-0/1 blocks with uniform random bit flips (1-20 %), scored by how much of each block is recovered and how much spurious
-material is found, plus one biogeography map.
+lack: "the ETI models do not preclude columns of zeros" (2006). The ICDM paper gives only a brute-force algorithm (the
+property does not shrink nicely from larger to smaller sets) and tests it on planted 0/1 blocks with uniform random bit
+flips (1-20 %), scored by how much of each block is recovered and how much spurious material is found, plus one
+biogeography map. The SIAM paper adds a level-wise algorithm with a noise-tolerant support threshold that shrinks with
+set size, builds the carrier list of a larger set from those of its subsets without rescanning, tests on a zoo
+animal-by-feature table, and gives two chance bounds for random 0/1 tables: the largest all-1 square expected by chance
+in a noisy n x n table, and the probability that a dense block appears outside a planted block (proof in a technical
+report by Sun and Nobel).
 
-**⚠ Weaknesses and contradictions.** ε_r, ε_c and the minimum support are chosen by the user; no null, no significance
-and no test across samples; the column bound holds only within the carriers T, not over all copies. Validation is on
-uniform noise, unlike the uneven, CpG-heavy decay of SINE copies (judgement).
+**⚠ Weaknesses and contradictions.** ε_r, ε_c and the minimum support are chosen by the user. The chance bounds are
+for blocks in an independent random table, not a P value for a given set, and none keeps row or column totals; no
+test across samples. The column bound holds only within the carriers T, not over all copies. Validation is on uniform
+noise, unlike the uneven, CpG-heavy decay of SINE copies (judgement).
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "the ETI models do not preclude columns of zeros." (2006, p. 4)
+
+</details>
 
 <hr class="entry-sep" id="src-62">
 
@@ -1460,11 +1478,19 @@ carrier lists.
 [doi:10.1145/1557019.1557065](https://doi.org/10.1145/1557019.1557065) · Read: in full by an agent (quotes re-checked in the main session), PDF `C:\work\aln_combos\1557019.1557065.pdf`
 
 The same row-and-column null, with p = (number of nulls at least as extreme + 1)/(number of nulls + 1), 1,000 nulls,
-and Benjamini-Hochberg FDR 0.05. The important idea is iterative: once the most significant set is found, it is kept
-fixed in the next randomizations, so the next set found is significant beyond what is already known. This is the
-formal version of the owner's "peeling" of subfamilies one by one.
+and Benjamini-Hochberg FDR 0.05. The important idea is iterative: once the most significant set is found, the
+randomizations are constrained to keep its frequency close to the observed one, so later sets are judged beyond what
+is already known. The constraint is soft (a swap that moves a kept frequency by one is still accepted with
+probability exp(−4) ≈ 0.018), because the exact version is intractable. In the experiments only sets of 2 and 3 items
+are tested, for 10 rounds, adding the set with the smallest P value each round; half of the rows are used to find
+candidates and the other half to compute P values, against selection bias. The idea resembles the owner's "peeling"
+of subfamilies one by one (the page's comparison, not the paper's).
 
-**⚠ Weaknesses and contradictions.** Read by an agent; computationally heavy (many nulls per round).
+**⚠ Weaknesses and contradictions.** Computationally heavy (randomizing one matrix took 64 ms without constraints and
+5,200 ms with them on one data set). There is no stopping rule: a fixed number of rounds, and the number of
+significant sets barely falls over 10 rounds; adding constraints can even make other sets more significant. The
+authors warn that "Selecting itemsets in another fashion may produce very different results." No test of recurrence
+across samples; counts only, no carrier lists.
 
 <details markdown="1">
 <summary>Quote</summary>
@@ -1501,20 +1527,30 @@ summary.
 
 ### Vreeken J, van Leeuwen M, Siebes A (2011). Krimp: mining itemsets that compress. *Data Mining and Knowledge Discovery* 23:169-214.
 
-[doi:10.1007/s10618-010-0202-x](https://doi.org/10.1007/s10618-010-0202-x) · Read: in full by an agent (quotes re-checked in the main session), PDF `C:\work\aln_combos\s10618-010-0202-x.pdf`
+[doi:10.1007/s10618-010-0202-x](https://doi.org/10.1007/s10618-010-0202-x) · Read: in full by an agent (quotes re-checked in the main session), re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\krimp2011_notes.md`), PDF `C:\work\aln_combos\s10618-010-0202-x.pdf`
 
-Minimum description length: keep the sets that best compress the data. From millions of candidate sets it keeps a few
-hundred; closed sets are good candidates. A code table built on one sample could be used to compress another sample,
-a possible stability test.
+Minimum description length: keep the sets that best compress the data. Candidate sets (closed sets work about as
+well) are tried in a fixed order, and a set is kept only if the total size of the data plus the code table falls; the
+baseline code uses single items as if independent. From millions or billions of candidates it keeps "hundreds to
+thousands" (13 on Iris to 6,264 on Retail; 442 from 5.5 billion on Mushroom, where the number "stabilises at around
+400"); kept sets average about 6 items. Each kept set has a usage, how often it is used in a cover of the data without
+overlaps, which can be lower than its support. Code tables built on one part of the data classify unseen rows
+(10-fold cross-validation). A swap-randomisation check (1,000 randomised copies keeping row and column totals) on
+three data sets shows the real data compress better than their randomised copies; Wine, with 178 rows, passes.
 
-**⚠ Weaknesses and contradictions.** Heuristic and order-dependent; on small data the code table's own size dominates and blocks discovery (their 303-row example), which is a risk at 100 copies. The record chose De Bie's method over Krimp for this reason.
+**⚠ Weaknesses and contradictions.** Heuristic and order-dependent; no per-set expected count or P value. "Stability"
+in the paper means the result changes little when candidate sets are removed, on the same data; whether the same sets
+come back in another sample is not tested, and the idea of using one sample's code table to compress another is the
+page's, not the paper's. The remark that "the size of the code table is dominant, precluding" discovery concerns four
+very small classes of the Heart data in classification, not the 303-row data set as a whole, on which Krimp kept 79
+sets. Usage counts lose carriers to larger overlapping sets, so they are not carrier counts.
 
 <details markdown="1">
 <summary>Quotes</summary>
 
 - "closed frequent itemsets are a good alternative to be used as input for Krimp"
-- "stabilises at around 400"
-- "the size of the code table is dominant, precluding"
+- "stabilises at around 400" (Mushroom)
+- "it contains four very small classes. For such small databases, the size of the code table is dominant, precluding" (Heart classes, p. 37)
 
 </details>
 
@@ -1551,12 +1587,20 @@ no carrier lists.
 
 ### Tatti N, Vreeken J (2012). Comparing apples and oranges: measuring differences between exploratory data mining results. *Data Mining and Knowledge Discovery* 25:173-207.
 
-[doi:10.1007/s10618-012-0275-9](https://doi.org/10.1007/s10618-012-0275-9) · Read: in full by an agent (quotes re-checked in the main session), PDF `C:\work\aln_combos\s10618-012-0275-9.pdf`
+[doi:10.1007/s10618-012-0275-9](https://doi.org/10.1007/s10618-012-0275-9) · Read: in full by an agent (quotes re-checked in the main session), re-checked page by page by a second agent against the existing entry (notes `C:\work\aln_combos\reading\tatti2012_notes.md`), PDF `C:\work\aln_combos\s10618-012-0275-9.pdf`
 
-A distance between two sets of results; for exact tiles it equals the Jaccard dissimilarity of the cells they cover.
-It needs both results to come from the same rows.
+A distance between two sets of data-mining results. Each result is first turned into "tiles" (a set of rows with a
+set of columns; an itemset becomes a tile through its carrier rows), and the distance compares the maximum-entropy
+models built from the two tile sets, optionally on top of shared background knowledge. For exact tiles it reduces to
+the Jaccard dissimilarity of the cells they cover, after removing the cells already covered by the background. The
+distance can be 0 for different tile sets, and the triangle inequality holds only for exact tiles. (The data set
+called "DNA" in the experiments is tumour copy-number amplification data, not sequences.)
 
-**⚠ Weaknesses and contradictions.** Cannot compare two different 100-copy samples as written; sets would have to be compared by their letters (positions), not their carriers.
+**⚠ Weaknesses and contradictions.** The tiles must refer to shared row and column identities with mutually consistent
+frequencies, which is automatically true for results from one data set; the paper never compares results from
+different rows. So two different 100-copy samples cannot be compared as written; sets would have to be compared by
+their letters (positions), not their carriers (the page's inference). Turning results into tiles loses information.
+No per-set expected count, P value or test across samples.
 
 <details markdown="1">
 <summary>Quote</summary>
