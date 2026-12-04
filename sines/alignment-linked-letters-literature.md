@@ -32,7 +32,7 @@ chance alone gives.
 states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
 not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
 only from other papers or from a search summary). Every quote on this page was matched word for word against the text
-extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Twenty entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002, Agrawal et al. 1993, Hanhijärvi et al. 2009, Vreeken et al. 2011, Tatti & Vreeken 2012, Liu et al. 2006); wrong and overstated claims were corrected. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Twenty entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002, Agrawal et al. 1993, Hanhijärvi et al. 2009, Vreeken et al. 2011, Tatti & Vreeken 2012, Liu et al. 2006); wrong and overstated claims were corrected. Five sources known before only from search summaries were then read in full from open-access text (Galeone 2024 in the main session; Al Khalaf 2022, Chen 2016, Wheeler 2014 and Keilwagen & Grau 2015 by agents, quotes checked by script), and the COSEG entry was rewritten from its source code. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
 `C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
 listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
 
@@ -354,7 +354,8 @@ hypergeometric P value and Bonferroni correction. They met exactly the problems 
 false links, so TpG/CpA pairs were removed. Indels were removed. The two letters had to be at least 10 nt apart. Pairs
 needed at least 50 co-carriers. And older copies carry more mutations, which inflates all links "by a factor of up to
 4/3", so they corrected for copy age. They mention "triples or even n-tuples" but compute only pairs. Their tool is
-called AluCode; the method uses the "biprofiles" of Keich & Pevzner 2002.
+called AluCode; the method uses the "biprofiles" of Keich & Pevzner 2002. Price's programs were later extended to
+triples in the COSEG code (src-17).
 
 **Key points.**
 - Pairs, observed vs expected, P values: done. Triples: mentioned, not done. Lists of carriers: not given.
@@ -499,24 +500,44 @@ discriminatory.
 
 ### Hubley R. COSEG: identify repeat subfamilies using co-segregating mutations (software).
 
-[github.com/rmhubley/coseg](https://github.com/rmhubley/coseg) · Read: README (web page only)
+[github.com/rmhubley/coseg](https://github.com/rmhubley/coseg) · Read: README and the statistics part of `coseg.c` (main session; commit cea334a, 2024-07-30; local clone `C:\work\aln_combos\lit_wave6\coseg_src`, read only, not run)
 
-The tool behind the CoSeg approach. The README: "A program to identify repeat subfamilies using significant
-co-segregating ( 2-3 bp ) mutations." It finds pairs, and triples with an option. It has no display of the
-combinations.
+The tool behind the CoSeg approach. The program text: "A program to identify repeat subfamilies using significant
+co-segregating ( 2-3 bp ) mutations", and it "is derived from three C programs and several perl scripts written by
+Alkes Price" for Price et al. 2004 (src-12). Pairs of positions are always tested; option `-t` adds triples ("Use
+tri-segregating mutations"). For a triple, the original Price model (option `-k`) computes an exact probability: with
+the number of copies carrying each of the three mutations fixed and copies placed at random, the chance of the
+observed pair counts together with a triple count at least as large as observed (a sum of multinomial terms in
+`compute_tri_pvalue`). The default is "Andy Siegel's pvalue calculation" (2008), which starts from the expected triple
+share n1·n2·n3/n³ and a three-standard-deviation filter. Settings in the code: P threshold 0.001 for pairs and for
+the scaffold, Bonferroni correction over all position pairs (and all position triples) times 16 (or 64) letter
+combinations, positions at least 10 nt apart, at least 50 copies per subfamily, and CpG sites excluded
+(`DISALLOW_CG 1`). The output is subfamilies (name, count, P value, consensus), an assignment of every copy to a
+subfamily, and a subfamily tree; it does not write a table of letter combinations with their carriers.
 
-**⚠ Weaknesses and contradictions.** Only the README was read; no paper, so the statistics behind "significant" were not checked.
+**Key points.**
+- Triples with an observed-vs-expected probability exist here, in code, not in a paper.
+- No test that a combination recurs in independent samples; no display of the combinations.
+
+**⚠ Weaknesses and contradictions.** No paper describes the statistics; this entry is from the code. The Siegel
+default was read only up to its expected value and prefilter, so its final P value is not described here.
 
 <hr class="entry-sep" id="src-18">
 
 ### Al Khalaf R, Bernasconi A, Pinoli P, Ceri S (2022). Analysis of co-occurring and mutually exclusive amino acid changes and detection of convergent and divergent evolution events in SARS-CoV-2. *Computational and Structural Biotechnology Journal* 20:4238-4250.
 
-[doi:10.1016/j.csbj.2022.07.051](https://doi.org/10.1016/j.csbj.2022.07.051) · Read: search summary only (agent)
+[doi:10.1016/j.csbj.2022.07.051](https://doi.org/10.1016/j.csbj.2022.07.051) · Read: in full by an agent (PMC9352683 text, quotes checked by script); supplement not seen
 
-Outside repeats: pairs of mutations in SARS-CoV-2 genomes tested for co-occurrence with a hypergeometric test, with
-the sequences carrying each pair stored. The same observed-vs-expected logic as Price et al. 2004.
+Outside repeats: amino-acid changes in 8.2 million SARS-CoV-2 genomes. The 421 changes seen in at least 20,000
+sequences give 88,410 pairs, each tested with a hypergeometric test against the count expected from the two
+changes' frequencies. Both tails are used: "co-occurring and mutually exclusive pairs are found at the two tails of
+the hypergeometric distribution" (16,692 co-occurring pairs at P < 0.05; 69,903 mutually exclusive at P > 0.95).
+The carrier set is kept per single change; for pairs, tables give counts only. Pairs only: no triples.
 
-**⚠ Weaknesses and contradictions.** Not read; content from an agent's search summary.
+**⚠ Weaknesses and contradictions.** No multiple-testing correction is stated, and the two tails together take 98%
+of all pairs tested (judgement from the paper's counts). No hold-out or resampling of sequences; a 10,000-round
+Monte Carlo tests only the convergent/divergent event counts. The paper does not cite Price et al. 2004; the
+likeness is in method only. The text does not settle which tail function is implemented, and no code link is given.
 
 <hr class="entry-sep" id="src-19">
 
@@ -534,24 +555,48 @@ here, but with no expected count.
 
 ### Chen H, Zhou X, Zheng J, Kwoh CK (2016). Rules of co-occurring mutations characterize the antigenic evolution of human influenza A/H3N2, A/H1N1 and B viruses. *BMC Medical Genomics* 9.
 
-[doi:10.1186/s12920-016-0230-5](https://doi.org/10.1186/s12920-016-0230-5) · Read: search summary only (agent)
+[doi:10.1186/s12920-016-0230-5](https://doi.org/10.1186/s12920-016-0230-5) · Read: in full by an agent (PMC5260787 text, quotes checked by script); figures and additional files not seen
 
-Association rules over co-occurring mutations in influenza, sets of up to 7 mutations. The "transactions" are pairs
-of sampled sequences, not single sequences, and there is no expected count.
+Association rules X1,…,Xn ⇒ Y over mutated sites of influenza HA1, meant to go beyond pairs ("not limited to pairwise
+interactions"). A "transaction" is the list of sites that differ between one sequence of a year and one of the next
+year, drawn at random with replacement and repeated N times; so carriers are sampled sequence pairs, not copies.
+Items are sites, not letters at sites. Rules are kept by support and confidence thresholds only (for example support
+over 5000 and confidence over 0.8), set per data set. Rules are drawn as networks. Predicted mutations were compared
+with mutations observed in five later seasons. Code and additional files: github.com/Xinrui0523/comutation.
 
-**⚠ Weaknesses and contradictions.** Not read.
+**⚠ Weaknesses and contradictions.** No expected count, lift or P value; no test that a rule recurs in another
+sample; N is not given in the text; no maximum set size is stated (the "up to 7" given earlier here came from
+Galeone 2024, src-21).
 
 <hr class="entry-sep" id="src-21">
 
 ### Galeone V, Lee C, Monaghan MT, Bauer DC, Wilson LOW (2024). Evolutionary insights from association rule mining of co-occurring mutations in influenza hemagglutinin and neuraminidase. *Viruses* 16:1515.
 
-[doi:10.3390/v16101515](https://doi.org/10.3390/v16101515) · Read: search summary only (agent)
+[doi:10.3390/v16101515](https://doi.org/10.3390/v16101515) · Read: in full (main session), open-access text from PubMed Central (PMC11512220)
 
-FP-growth association rules giving clusters of 2 to 7 co-occurring mutations (64 clusters, including known
-antigenic-drift groups). A true higher-order set method, again with pairs of sequences as transactions and no
-expected count.
+6,915 influenza A/H3N2 hemagglutinin and neuraminidase sequences (North America, 2006-2020) are binned by flu season.
+A "transaction" is the set of amino-acid changes between one sequence of a season and one of the next season, drawn
+at random (N = 250 pairs per season transition, a value that gave "consistent results across different random seeds").
+Frequent sets come from FP-growth (minimum support 0.05), rules from confidence ≥ 0.5, and rules are kept if Zhang's
+metric, described as an extension of lift (observed against expected co-occurrence), exceeds 0.85. Result: 64 clusters
+of 2 to 7 co-occurring changes, 41 touching known antigenic sites and 38 spanning both proteins; shown as networks
+with edge width for support. The method is presented as an alternative to mutual information, which "only examines
+pairwise interactions".
 
-**⚠ Weaknesses and contradictions.** Not read.
+**⚠ Weaknesses and contradictions.** Transactions are pairs of sequences, not single sequences, so carriers are pairs
+and no carrier list per set is given. The observed-against-expected measure is used as a filter with a fixed cut, with
+no P value, null randomisation or correction. Stability is checked only across random seeds of the pair sampling, not
+across independent samples of sequences. The authors note that with 15 years of data "no clear pair or group of
+mutations" recurred.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "A value of N = 250 performed well, yielding consistent results across different random seeds"
+- "We included an additional metric, Zhang’s metric, for a more precise measure of confidence and an extension of Lift"
+- "A total of 64 clusters of mutations were found, representing small sets of mutations ranging from two to seven residues"
+
+</details>
 
 ---
 
@@ -796,21 +841,33 @@ letters across positions.
 
 ### Wheeler TJ, Clements J, Finn RD (2014). Skylign: a tool for creating informative, interactive logos representing sequence alignments and profile hidden Markov models. *BMC Bioinformatics* 15:7.
 
-[doi:10.1186/1471-2105-15-7](https://doi.org/10.1186/1471-2105-15-7) · Read: search summary only (agent)
+[doi:10.1186/1471-2105-15-7](https://doi.org/10.1186/1471-2105-15-7) · Read: in full by an agent (PMC3893531 text, quotes checked by script); figures seen only as legends
 
-Interactive logos of alignments and profile HMMs, including insert and gap information. No links between positions.
+Interactive logos of alignments and profile HMMs: one stack of letters per column, heights from information content
+against a background, with options for observed counts, sequence weighting and priors. Clicking a stack shows its
+letter and gap probabilities. Between positions it shows only insertion data (occupancy, insert probability, insert
+length).
 
-**⚠ Weaknesses and contradictions.** Not read.
+**⚠ Weaknesses and contradictions.** Every column is computed on its own; nothing links letters at different
+positions, so no combinations, carriers or null for them.
 
 <hr class="entry-sep" id="src-37">
 
 ### Keilwagen J, Grau J (2015). Varying levels of complexity in transcription factor binding motifs. *Nucleic Acids Research* 43:e119.
 
-[doi:10.1093/nar/gkv577](https://doi.org/10.1093/nar/gkv577) · Read: not read (Crossref match; the page was behind a captcha)
+[doi:10.1093/nar/gkv577](https://doi.org/10.1093/nar/gkv577) · Read: in full by an agent (PMC4605289 text, quotes checked by script); supplement and figure images not seen
 
-The original dependency logos: arcs connect positions whose letters depend on each other.
+The original dependency logos. Sequences are split recursively by the letters at the pair of most dependent positions
+(16 classes per split, at most 6 levels deep); partitions under 3% of the sequences are merged into another. Each
+partition is drawn as one row of coloured boxes with height proportional to its share. Above it, a graph joins
+positions with a significant dependency ("chi-squared test, Bonferroni corrected for multiple testing across all
+combinations of positions"); below it, an ordinary logo. A position's strength here is "the average of the three
+largest mutual information values" (DepLogo 2019 uses the sum of the N largest). Larger sets appear only as paths of
+the splitting (for example position 14 always C when 12 and 13 are T). Cross-validation is used, but only for the
+binding-site prediction models.
 
-**⚠ Weaknesses and contradictions.** Not read; see DepLogo 2019 for the method as read.
+**⚠ Weaknesses and contradictions.** Pairwise test only; no observed-vs-expected per letter combination, no carrier
+lists, no test that groups recur in another sample. The 3% merge hides rare combinations. ACGT only, no gaps.
 
 <hr class="entry-sep" id="src-38">
 
@@ -1613,9 +1670,9 @@ No per-set expected count, P value or test across samples.
 
 ## 7. What was not found
 
-- No published work combines per-position letter shares with a table of non-random letter combinations (pairs and larger) and their carrier counts for a repeat alignment. Price et al. 2004 come closest (pairs only); ARMiCoRe and the influenza association-rule papers have larger sets but no expected counts.
+- No published work combines per-position letter shares with a table of non-random letter combinations (pairs and larger) and their carrier counts for a repeat alignment. Price et al. 2004 come closest in print (pairs only). The COSEG code, built from Price's programs, also tests triples against an expected count, but reports subfamilies, not a table of combinations with carriers. ARMiCoRe and Chen et al. 2016 have larger sets with no expected count; Galeone et al. 2024 filter sets of 2 to 7 changes by Zhang's metric (observed against expected), with no P value, and their carriers are pairs of sequences, not copies.
 - No display ties an UpSet-like set matrix to the position axis of an alignment.
 - No application of concept lattices or concept stability to DNA, protein or SNP alignments was found.
 - No study tests whether whole letter combinations come back in independent random samples of copies of one family. The nearest is Jurka & Milosavljevic 1991, who found Alu splits in one set of copies and proved them in a second, independent set, but one hidden position at a time; outside biology, Buzmakov et al. 2014 (two disjoint samples of benchmark tables) and Yang et al. 2001 (validation on a second sample).
 - Only Price et al. 2004 correct for copy age; the swap null of Gionis et al. 2006 and the MaxEnt model of De Bie 2011 do it in general form.
-- The older Alu print literature, now read (except Labuda & Striker 1989, no PDF found), already holds parts of the idea: Britten et al. 1988 argue subfamilies from correlated changes and draw copies × diagnostic positions with dots for matches; Faulkner & Jurka 1988 test pairs of columns with a probability; Quentin 1988 and 1989 show letter shares per position and group copies by shared frequent changes; Jurka & Milosavljevic 1991 test, on an independent set of copies, whether the other letters predict a hidden one. None of them lists sets of three or more letters with carrier counts against an expected count, so that part has no precedent found; the rest does.
+- The older Alu print literature, now read (except Labuda & Striker 1989, no PDF found), already holds parts of the idea: Britten et al. 1988 argue subfamilies from correlated changes and draw copies × diagnostic positions with dots for matches; Faulkner & Jurka 1988 test pairs of columns with a probability; Quentin 1988 and 1989 show letter shares per position and group copies by shared frequent changes; Jurka & Milosavljevic 1991 test, on an independent set of copies, whether the other letters predict a hidden one. None of them lists sets of three or more letters with carrier counts against an expected count. The nearest later precedent is the COSEG code (triples with an exact probability, no carrier table); a published table of such sets with carriers was not found.
