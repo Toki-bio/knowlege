@@ -26,7 +26,7 @@ def label(head):
     names = [" ".join(w for w in a.split() if not re.fullmatch(r"[A-Z]{1,3}\.?", w)) or a for a in names]
     names = [a for a in names if a not in ("et al.", "et al")]
     who = names[0] if len(names) == 1 else f"{names[0]} & {names[1]}" if len(names) == 2 else f"{names[0]} et al."
-    t = re.match(r"(.*?[A-Za-z0-9)*]{2}[.?])(?:\s|$)", rest)          # title = up to the first sentence end (not "S.")
+    t = re.match(r"(.*?[A-Za-z0-9)]{2}\**[.?])(?:\s|$)", rest)          # title = up to the first sentence end (not "S.")
     return f"{who} {year} - {t.group(1).rstrip('.') if t else rest}"
 
 
