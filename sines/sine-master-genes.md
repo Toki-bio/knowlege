@@ -1,0 +1,1028 @@
+---
+title: SINE master genes, subfamily succession and decay of copies
+type: reference
+---
+
+> Type: reference
+
+# SINE master genes, subfamily succession and decay of copies: published sources
+
+What the literature says about where SINE copies come from (one master gene, a series of masters, or many source
+copies), how subfamilies follow one another, how copies decay after insertion (substitution rates, CpG, poly(A)
+tails, truncation), and how a source sequence can be recovered from decayed copies. Written for the SINE
+master-copy model (private repository Toki-bio/sine-master-model, `MODEL.md`). Compiled 2026-12-04.
+
+**Abbreviations.** SINE = short interspersed element; LINE = long interspersed element; L1 = LINE-1; ID =
+identifier SINE of rodents; BC1 = brain cytoplasmic RNA 1 gene; MIR = mammalian-wide interspersed repeat; SVA =
+SINE-VNTR-Alu element; LAVA = L1-Alu-VNTR-Alu element of gibbons; VNTR = variable number tandem repeat; CpG =
+cytosine followed by guanine; Myr = million years; Mya = million years ago; Ts/Tv = transitions/transversions;
+PCR = polymerase chain reaction; ML = maximum likelihood; PMC = PubMed Central.
+
+**How each entry was made.** Each source was read in full by a reader agent (the owner's PDFs, or full text from
+Europe PMC); the two human and mouse genome papers only in their repeat and substitution-rate sections. Every
+quote was matched word for word against the text extracted from the same file (`check_quotes.py`: only
+whitespace, line breaks and line-end hyphens may differ); quotes from the one scanned paper without a text layer
+(Arcot et al. 1995) were transcribed from the page images and are marked so. Page numbers are journal pages unless
+stated. "⚠ Weaknesses and contradictions" lists limits that matter to a reader and conflicts with other sources on
+this page; entries say "none found" when there are none. Sources: 24.
+
+## Model-relevant numbers
+
+From the 2026-12-04 survey. Rows marked "abstract only" quote a source that was not read in full.
+
+| # | Parameter | Value | Organism / element | Source | Verbatim quote (locator) |
+|---|---|---|---|---|---|
+| 1 | Neutral rate, non-CpG sites | 0.0015 per site per Myr | human Alu | Han et al. 2005 (citing Xing et al. 2004) | "Using a neutral mutation rate of 0.0015/site/Myr for non-CpG sites and a mutation rate of 0.0090/site/Myr for CpG sites (Xing et al. 2004)" (section "Age estimates for the AluYb8 insertions in chimpanzee and gorilla") |
+| 2 | Neutral rate, CpG sites | 0.0090 per site per Myr (6x non-CpG) | human Alu | same | same quote |
+| 3 | CpG : non-CpG substitution ratio | about 6 (AluY, AluS); non-linear when AluJ included | human Alu, 5296 copies, 20 subfamilies | Xing et al. 2004 | "Our results indicate a relatively constant CpG versus non-CpG substitution ratio of approximately 6 for the young (AluY) and intermediate (AluS) Alu subfamilies." (Abstract) |
+| 4 | "Textbook" CpG elevation | about 10x | general | Xing et al. 2004 | "It is generally thought that CpG dinucleotides mutate approximately ten times faster than other dinucleotides" (Abstract) |
+| 5 | CpG transition rate / overall rate | about 30 (great apes) to <15 (hedgehog) | 19 mammals, 1.7 Mb CFTR region | Hwang & Green 2004 | "there is a 2-fold variation in this ratio, from ≈30 in great apes to <15 in hedgehog" (Fig. 6 text; the ratio is "NCG→T rate to overall substitution rate") |
+| 6 | Change of CpG transition rate at mammalian radiation | 4- to 8-fold increase about 90 Mya | human repeats | Arndt et al. 2003 | "At around 90 MYA (around the time of the mammalian radiation), we find an abrupt fourfold to eightfold increase of the cytosine transition rate in CpG pairs compared with that of the reptilian ancestor." (Abstract) |
+| 7 | Average mammalian neutral rate | 2.2 x 10^-9 per bp per year (= 0.0022 per site per Myr) | placental mammals, 4-fold sites | Kumar & Subramanian 2002 (abstract read) | "Our results suggest that the average mammalian genome mutation rate is 2.2 x 10(-9) per base pair per year" (Abstract) |
+| 8 | Rates used to turn divergence into years | 0.105 % per Myr (pseudogenes, human-chimp) and 0.25 % per Myr (L1) | human | Marchani et al. 2009 | "The first DNA sequence mutation rate (0.105% per million years) ... The second DNA sequence mutation rate (0.25% per million years) is derived from sequence divergence between human-specific and orangutan-specific L1 subfamilies" (section "The age estimation procedures") |
+| 9 | Divergence-to-age scaling used for Alu subfamilies | 4 Myr per 1 % divergence from consensus | human Alu | Price et al. 2004 | "applying a constant scaling factor of 4 million years per 1% divergence from consensus sequence" (Figure 4 legend) |
+| 10 | CpG content of Alu | about 20 % of Alu sequence is CpG | human Alu | Xing et al. 2004 | "CpG dinucleotides make up about 20% of Alu sequences" (Abstract) |
+| 11 | Alu share of genome methylation | about 25 % | human | Deininger 2011 | "Alu elements are relatively rich in CpG residues, which appear to be widely subject to methylation and therefore are responsible for approximately 25% of all of the methylation in the genome" (section "Alu elements and gene regulation") |
+| 12 | Transition : transversion | about 2 : 1 | human processed RP pseudogenes | Zhang & Gerstein 2003 | "Overall, we found that nucleotide transitions are more common than transversions, by roughly a factor of two." (Abstract) |
+| 13 | Deletion : insertion | about 3 : 1 (3740 vs 1291); power-law length distribution | human processed RP pseudogenes | Zhang & Gerstein 2003 | "Overall, we found that deletions are about three times more common than insertions (3740 versus 1291). The frequencies of both these events follow characteristic power-law behavior associated with the size of the indel." (Abstract) |
+| 14 | Indel parameters used in a TE simulator (assumption, not a measurement) | indel rate 0.20 per substitution (ins 0.08, del 0.12), Zipf lengths, mean 1.7, max 20 | simulated TE families | Hubley et al. 2022 | "Indel lengths were modeled using a power law (Zipfian) probability distribution (insertion/deletion mean length = 1.7, insertion/deletion max length = 20) with an occurrence rate of 0.20 (insertion rate = 0.08, deletion rate = 0.12) relative to an average substitution rate of 1." (section "Sequence simulation") |
+| 15 | Diagnostic mutations along the master lineage, and their timing | 18 in total; 10 within about 40-25 Mya; 8 in the last 5 Myr; none in the 20 Myr between | human Alu | Shen, Batzer & Deininger 1991 | "There are 18 individual diagnostic mutations associated with the different subfamilies." / "Ten of them have occurred within an approximately 15-million-year time span, 40-25 million years ago, and 8 changes have occurred within the last 5 million years. Surprisingly, no changes appeared in the 20 million years separating these periods." (Abstract) |
+| 16 | Diagnostic positions in rodent ID | 6 positions define 4 major + 3 minor rat ID subfamilies; 130,000 copies; most formed in the last 3 Myr | rat ID | Kim & Deininger 1996 | "Statistical analyses support the grouping of 119 individual rat ID elements into four major and three minor subfamilies based on six diagnostic nucleotide positions." (Abstract) |
+| 17 | Number of statistically supported subfamilies; lower bound on source elements | 213 subfamilies (sizes about 50 to 60,000 copies); at least 143 source elements | human Alu, about 480,000 full-length copies | Price et al. 2004 | "Our evolutionary tree of 213 subfamilies implies that there are at least 143 Alu source elements. In contrast, the evolutionary tree of the 31 subfamilies currently reported in Repbase Update implies the existence of only 14 Alu source elements." (Figure 4 text) |
+| 18 | Replicative (source) sequences inside one subfamily | AluSc: 6-11 replicative sequences vs 3 CoSeg subfamilies; LAVA: 38-43 vs 14 | human AluSc; gibbon LAVA | Wacholder et al. 2014 | "In LAVA, 38–43 (99% credible region) replicative sequences were inferred even under the harsh 8 log penalty, many more than the 14 subfamilies identified by the CoSeg program ... More replicative sequences were also identified for AluSc than the three subfamilies given by CoSeg ... with 6–11 replicative sequences inferred among all priors considered" (section "Support for a large number of replicative LAVA sequences") |
+| 19 | Low-activity ("stealth") source rate | about 1.5 fixed copies per Myr for 10+ Myr, then about 2000 copies in the last 3-4 Myr | AluYb lineage, chimpanzee vs human | Han et al. 2005 | "the AluYb lineage still retained a very low retrotransposition activity (∼1.5 fixed copies/Myr in the chimpanzee genome) until the major expansion of the AluYb lineage in the human genome within the past 3–4 Myr" (section "The origin of the AluYb lineage") |
+| 20 | Gene conversion among young copies | 2 of 12 loci | chimpanzee AluYb | Han et al. 2005 | "Thus, the overall gene conversion rate (2/12) we observed here seems to be much" [sentence continues past the extracted text] (Figure 4 text) |
+| 21 | Divergence of the oldest Alu lineage | average about 52 changes per 280 bp (18.6 %) | human AluJ, 163,368 full-length copies | Bennett et al. 2008 | "the AluJ lineage has degraded to the point where the average copy has ∼52 changes relative to the 280-bp AluJo and AluJb consensus sequences (equivalent to 18.6% sequence variation)" (section "Functional analysis of the AluJ, S, and Y lineages") |
+| 22 | Divergence threshold for activity | no active copy below 90 % identity (more than 28 changes); about 10 % divergence makes activity "remote" | human Alu | Bennett et al. 2008; Cordaux & Batzer 2009 | "no elements below 10% variation (28 changes) were active" (Bennett, Figure 1 legend); "when an Alu copy reaches ~10% divergence from its subfamily consensus sequence, the likelihood that it continues to be active is remote" (Cordaux & Batzer, Box 2) |
+| 23 | Copies identical to consensus; potentially active copies | 852 intact consensus copies; up to 1836 "hot", 10,535 moderate, 36,664 low | human Alu | Bennett et al. 2008 | "All copies with intact consensus sequences are active in the mobilization assay (852 copies in the genome). ... we estimate that there are up to 1836 “hot” Alu copies that would be highly active in mobilization assays, 10,535 elements that would be moderately active, and 36,664 copies that would have low levels of activity" (section "Sequence variation also affects AluY mobilization") |
+| 24 | Positions that must be conserved for activity | 124 of about 280 | human Alu | Bennett et al. 2008 | "This led to the identification of 124 positions that are conserved in all known active Alu elements" (Figure 3 text) |
+| 25 | Current insertion rate | about 1 new Alu per 20 births | human | Cordaux et al. 2006 (abstract only) | "Both methods consistently yielded RR on the order of one new Alu insertion every approximately 20 births" (Abstract) |
+| 26 | Lineage-specific fixed insertions | about 5,000 human and 2,400 chimpanzee in about 6 Myr; about 250 orangutan in 12 Myr | primates | Deininger 2011 | "since their divergence about 6 million years ago, there have been about 2,400 and 5,000 lineage-specific insertions fixed, respectively" and "The orangutan has only acquired approximately 250 lineage-specific insertions in the last 12 million years" (section "Alu elements and genome evolution"; the sentence names "chimpanzee and human genomes" in that order, so 2,400 = chimpanzee, 5,000 = human) |
+| 27 | A-tail length distribution | Poisson, mean 21 (old AluS/J) and 26 (AluYa5); de novo disease inserts 40-97 bp | human Alu | Roy-Engel et al. 2002 Genome Res | "had a Poisson distribution of A-tail lengths with a mean size of 21 and 26, respectively. In contrast, the A-tails of very recent Alu insertions (disease causing) were all between 40 and 97 bp in length." (Abstract) |
+| 28 | Fraction of copies with long (40+ A) tails | about 0.1 % of all Alu; 4.1 % of Ya5/Ya5a2/Ya8; 3.0 % of Yb8/9; 0.17 % of AluY | human Alu | Roy-Engel et al. 2002 Genome Res | "The 1000 Alus with long A-tails represents approximately 0.1% (1000/1.1×106) of the total number of Alu elements" and "about 4.1% (113/2750) of their members in this category, followed by Alu Yb8/9 with about 3.0% (38/1900), Alu Y with only 0.17% (313/∼190,000)" (sections "Alu Elements With Long A-Tails Are Uncommon..." and Table 2 text) |
+| 29 | A-tail heterogeneity in old copies | most AluSx have longest pure A run < 20 | human AluSx (n = 276) vs AluYa5 (n = 206) | Comeaux et al. 2009 | "Most AluSx elements have their longest uninterrupted A stretch significantly shorter than 20 bases" (section "A-tail heterogeneity") |
+| 30 | 5' truncation of new SINE inserts | 3.5 % truncated (96.5 % full length) | de novo tagged Alu in HeLa cells | Wagstaff et al. 2012 | "In contrast to L1 inserts, 5' truncations of Alu inserts are rare, as most of the recovered inserts (96.5%) are full length." (Abstract) |
+| 31 | A-tail growth at insertion | many new inserts at least double the tail | de novo tagged Alu | Wagstaff et al. 2012 | "The A-tails of recovered inserts show significant expansion, with many at least doubling in length." (Abstract) |
+| 32 | Maximum divergence of old SINE copies | up to 35 % or more | mammalian SINEs | Vassetzky et al. 2021 | "Genomic SINE copies of a species can substantially vary (up to 35% nucleotide substitutions or even more in old SINEs)." (section "1. Introduction") |
+| 33 | Copy-to-copy vs copy-to-consensus distance | copies differ from each other by about twice their distance to the consensus | TE families (star-like) | Storer et al. 2021 (Dfam) | "individual copies of a TE are separated by, on average, twice as many mutations as they are from the original sequence approached by a consensus" (Fig. 1 text) |
+| 34 | CpG-adjusted Kimura divergence | at consensus CpG: 2 transitions count as 1; 1 transition counts 1/10; transversions normal | RepeatMasker utility | calcDivergenceFromAlign.pl (RepeatMasker source, GitHub) | "Two transition mutations are counted as a single transition, - One transition is counted as 1/10 of a standard transition, and - Transversions are counted normally" (POD documentation, lines 53-62) |
+| 35 | Equilibrium copy numbers (transposon model) | active n1 = νa/(κ + d); total n = (νi + νa)/d | theory | Brookfield & Johnson 2006 | "Thus, at equilibrium, n1 is νa /(κ + d). The equilibrium number of inactive elements, n2, is (νi + n1κ)/d, or ((νi + νa)κ + νid)/(d(κ + d)), with n = n1 + n2 = (νi + νa)/d elements in total." (section "METHODS AND ANALYTICAL RESULTS") |
+| 36 | MIR copy number | about 300,000 copies, 1-2 % of human DNA | human MIR | Smit & Riggs 1995 | "MIRs are the most common interspersed repeat in primates with an estimated 300,000 copies still discernible, which account for 1 to 2% of our DNA." (Abstract) |
+| 37 | Hot source fraction (L1, for comparison) | 6 hot of 80-100 competent L1 per genome | human L1 | Cordaux & Batzer 2009 | "an average human genome carries 80-100 retrotransposition-competent L1 copies, six of which (hot L1s) are probably responsible for the bulk of L1 retrotransposition" (section "Subfamily structure and source elements") |
+
+## 1. Master genes versus many sources
+
+### Shen, Batzer & Deininger (1991). Evolution of the master Alu gene(s). J Mol Evol 33:311-320.
+
+[doi:10.1007/BF02102862](https://doi.org/10.1007/BF02102862) · Read: full text (owner's PDF, bf02102862.pdf)
+
+The authors looked at the youngest Alu subfamilies in primates (Alu is the most common short repeat in the human genome). They took 38 of the least diverged Alu copies from the EMBL database plus some sequenced in their own lab. They lined them up with the subfamily consensus sequences and marked 18 "diagnostic" positions, where each younger subfamily differs from the older one. The positions fit a one-after-another order: each subfamily has all the changes of the previous one plus new ones. To date the changes, they used PCR (a copying test) on the same genomic spot in several primate species to see whether an Alu copy was present before or after each species split. Most changes cluster in two periods, with a 20-million-year gap between them in which the master gene did not change. They conclude that one master gene, or a relay of master genes, made essentially all Alus. They say plainly that the data cannot separate a single master gene from a sequential series of master genes. Old, very diverged Alus were left out as too hard to read, so the claim is strongest for the recent period.
+
+**For the master-copy model.**
+
+- 18 diagnostic mutations in about 65 Myr: AS = mutation 1; CS = mutations 2-10 (nine changes); HS-1 = 11-15; HS-2 = 16-18; each subfamily adds new changes to those of the previous one (p. 312; Fig. 1 legend p. 313).
+- Of 38 low-divergence Alus, 26 carry mutation 1; 7 of 20 CS copies carry only some CS changes, i.e. real intermediates, so the CS changes were not simultaneous in the master (p. 315).
+- Ages from divergence at 0.15% per Myr: PS 42, AS 39, CS 18, HS-1 2.7, HS-2 3.3 Myr; average divergence from the consensus 6.3, 5.8, 2.7, 0.4, 0.5% (p. 317). Divergence and diagnostic-mutation order correlate strongly but not absolutely; diagnostic mutations are the better age marker for a single copy (p. 311, p. 315).
+- PCR on orthologous loci: CS mutations 2, 3, 4, 5, 8, 9, 10 arose within at most 10 Myr after the owl monkey split and before the green monkey split; all CS mutations were in the master before the human/Old World monkey split (~25 Myr); the eight HS mutations arose within the last 4-6 Myr (p. 316, p. 317).
+- CpG decay: CpG sites mutate about 10 times faster than other sites in recent Alus; the master gene sequence is very CpG rich while copies are CpG depleted, which the authors take to mean the master sits in a hypomethylated place (p. 315, p. 318). Position 7 (a CpG) needs parallel mutations in several copies, so CpG sites are poor subfamily markers (p. 315).
+- Single versus several master genes: no evidence for gene conversion altering Alus; the authors favor one master gene but say it cannot be told apart from a sequential series; allelic variation, a tandem array with gene conversion, or weak short-lived masters are listed as ways to explain overlapping HS-1 and HS-2 (p. 317, p. 318, p. 319).
+- Amplification rate: about 85% of Alus made roughly 60-40 Myr ago (over 20,000 per Myr); HS subfamilies about 500 copies, 100-500 per Myr; the master's mutation rate (0.16% per Myr, 18 changes in 40 Myr) is about neutral, so little or no selection on it (p. 318, p. 319).
+
+**⚠ Weaknesses and contradictions.** - Only recent, low-divergence copies were analysed (38 from EMBL plus lab-sequenced HS copies); the authors admit they cannot rule out several coexisting master genes early in Alu history and that the single-master choice rests on simplicity (p. 317, p. 318).
+- Ages assume a constant neutral rate of 0.15% per Myr for non-CpG sites (p. 317); the PCR dating uses only seven loci, and galago gave no product (p. 315, p. 316).
+- Contradicted by later work: Price et al. 2004 state that the single master gene conjecture was shown to be incorrect (citing Matera 1990b, Jurka and Milosavljevic 1991, which Shen et al. themselves discuss, p. 317) and infer at least 143 Alu source elements; Han et al. 2005 propose low-activity "stealth driver" sources; Wacholder et al. 2014 find many more source sequences than subfamilies. Deininger 1992 (same batch) softens the claim to a very small group of masters.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Data and method. Sequences were picked from the EMBL 19 databank with a similarity search (FSTNSCAN) using the CS consensus as the query; the top 50 hits were taken and 12 dropped as identical copies or copies with large deletions or recombinations, leaving 38 (p. 312, p. 315). Lab-sequenced recent HS copies (names starting HSC or HSP) were added. Each copy was assigned to a subfamily by its bases at the 18 diagnostic positions; divergence was computed against a consensus that excluded diagnostic and CpG positions (p. 312). Fig. 2 (p. 314) arranges copies by order of diagnostic mutations: 16 of the 18 positions fit a strictly sequential build-up. Positions 6 (an A insertion in an A-rich stretch) and 7 (a CpG) do not, and the authors explain them as length instability and parallel CpG mutation, not as separate masters (p. 314, p. 315).
+
+Dating. Seven loci with Alu inserts were tested by PCR in human, chimp, gorilla, orangutan, green monkey, owl monkey and galago (galago did not amplify) (p. 315, p. 316; Fig. 3, Table 1 on p. 312). Locus HSP45C17 carries an Alu with only diagnostic mutation 1 and is present in owl monkey, so mutation 1 is older than 35 Myr; a dot blot with subfamily-specific oligonucleotides (Fig. 4, p. 316) agrees. PPHBBPSE carries all CS changes and is in green monkey, so the master already had them by about 25 Myr. The tandem pair at HSANFPRE (HSANFED inserted before HSANFED2; divergence 4.2% versus 0.5%) shows the order of insertion and matches the diagnostic content (p. 317). Fig. 5 (p. 317) maps the changes onto the primate tree.
+
+Main numbers. Average subfamily divergence falls from 6.3% (PS) to 0.4-0.5% (HS), giving the ages above; the first five CS copies, thought to be made while the master was still collecting mutations, average 4.5% (about 30 Myr) and PCR puts them at 25-35 Myr (p. 317). The discussion adds a rate argument: AS plus CS are about 15-18% of Alus, the HS subfamilies about 500 copies, so amplification was highest early and has fallen, possibly because the master accumulated damaging mutations (p. 318). The master's own rate of change is near the neutral rate (p. 319).
+
+**Quotes.**
+
+- "There are 18 individual diagnostic mutations associated with the different subfamilies. This analysis confirmed that the formation of each subfamily can be explained by the sequential accumulation of mutations relative to the previous subfamily." (p. 311; Summary)
+- "Surprisingly, no changes appeared in the 20 million years separating these periods." (p. 311; Summary)
+- "individual Alu family members are heavily depleted for CpG dinucleotides, with these positions mutating at 10 times the rate of other nucleotide positions" (p. 318; Discussion)
+- "there is no evidence for gene conversion or a similar mechanism altering Alu sequences" (p. 318; Discussion)
+- "Our data strongly suggest that at least the majority of Alu evolution over the last 40 Myr has been dominated by a single master gene (or less likely, a single relay of master genes)." (p. 319; Discussion)
+- "with as many as 18 changes in the master gene in the last 40 Myr, the master gene may be mutating at a rate of 0.16% per Myr." (p. 319; Discussion)
+
+</details>
+
+### Deininger, Batzer, Hutchison & Edgell (1992). Master genes in mammalian repetitive DNA amplification. Trends Genet 8:307-311.
+
+[doi:10.1016/0168-9525(92)90262-3](https://doi.org/10.1016/0168-9525(92)90262-3) · Read: full text (owner's PDF, 12af146391a202172c01e2b244ebf38635e517794dd58e619aaf083f7b704b87.pdf; the first page of the file belongs to a previous article and was skipped)
+
+This is a review, not a new data set. It pulls together evidence on subfamilies of the Alu short repeat and of the long repeat L1 in primates and rodents. The main idea is the "master gene model": only a very small number of copies are able to make new copies for a long time, and all other copies behave like dead pseudogenes. A change in a master gene shows up as a new subfamily, and its copies all carry that change. The evidence given is the sequential order of subfamily changes, three recently inserted Alus that are almost identical to each other, and two recent L1 insertions in the human factor VIII gene that share a close parent. They also discuss why masters are rare: low transcription of most copies, methylation, and the high mutation rate that follows. They state that such studies can only see masters that stay active at a high level for a long time, and that many other copies may have short, weak activity.
+
+**For the master-copy model.**
+
+- Subfamilies are defined by shared nucleotide variants at fixed positions and arose by amplification, not by any process that evens out existing copies; Alu subfamilies fit one series of sequential changes, each dependent on the previous subfamily (p. 307, p. 308).
+- Typical Alus are only 70-75% identical, but three recently inserted Alus were almost identical, which points to one master and not random draws from the whole population; three more random recent Alus, one in the NF1 gene, agree (p. 309).
+- Transposon model (every copy can amplify, exponential growth, many parallel subfamilies) versus master gene model (amplification set by the master, roughly linear, rate changes only if the master mutates); a copy may on rare occasions become a new master (Fig. 2, p. 309; p. 311).
+- Mouse L1: four subfamilies (V, F, C, A); their homology fits two or three master elements; one analysis of 30 5' sequences suggests F, C and A came from the same master at different times (personal communication) (p. 308).
+- Alu master gene sits in a methylation-free island while copies are heavily methylated; methylation or its high mutation rate may silence copies; a sequential replacement of the master locus is proposed (p. 310). The ID family has a single gene giving most specific transcripts; BC200 made only about two pseudogene copies (p. 310).
+- Masters can only be found if active at a high level for a long time; many copies may amplify weakly or be silenced fast; L1 masters are somewhat more numerous than Alu masters but still very few (p. 310, p. 311).
+- Early Alu subfamily analyses (several subfamilies in parallel) are hard because old, highly divergent copies and fast-mutating CpG sites blur the signal; recent subfamilies show a clearer sequential order (p. 308).
+
+**⚠ Weaknesses and contradictions.** - A review with no new numbers; the best L1 master evidence is a personal communication and in-press work (p. 308). The "three near-identical Alus" argument rests on very few copies (p. 309).
+- Its premise of "an extremely small group" of masters (p. 307) is contradicted by Price et al. 2004 (at least 143 Alu source elements; the single master conjecture "shown to be incorrect"), by Han et al. 2005 (low-activity "stealth driver" sources) and by Wacholder et al. 2014 (many more source sequences than subfamilies). The authors themselves note that only high, long-lived masters can be seen (p. 310), which fits those later findings.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+This is a Trends in Genetics review, so there is no new sample. It first sets out subfamily structure for Alu (p. 307-308) and L1 (p. 308). For Alu it relies on Shen 1991 (the order of 18 diagnostic changes), PCR dating of insertions at orthologous primate loci, and the observation that the youngest subfamilies have the most diagnostic changes but the least overall divergence; this suggests the older subfamily stops amplifying when a new one starts (p. 307). It notes computer analyses suggesting parallel early subfamilies but says they depend on CpG positions with extremely high mutation rates (p. 308), and that the most recent amplifications may include closely related parallel subfamilies, which could be several masters or allelic variation of one master locus (p. 308).
+
+The central argument (p. 308-309) is that subfamily structure arises by amplification, which requires that only a limited subset of members amplify. Fig. 1 (p. 308) is a schematic of a master A making copies that then mutate randomly, a mutation turning it into master B, and so on; younger subfamilies carry fewer random mutations. Fig. 2 (p. 309) contrasts the transposon model and the master gene model and states that under the master model the amplification rate depends only on the master and so is linear. The evidence offered is three near-identical recent Alu insertions plus three more, one in NF1 (p. 309), and two recent L1 insertions in the factor VIII gene whose full-length candidate parent (a functional L1 with open reading frames and reverse transcriptase) is called the best candidate for an isolated master (p. 309, p. 310).
+
+The second half asks why masters are few (p. 309-311): transcription of most copies is very low in vivo (p. 310); the 7SL-derived Alu master may carry upstream promoter sequence that copies lack (p. 310); methylation and the high CpG mutation rate may silence copies (p. 310); reverse-transcription ability and 3' end processing may matter (p. 310). It concludes that SINEs and LINEs are remarkably inefficient at making replication-competent copies, and that changes in a master would change the amplification rate sharply, as seen with Alu (p. 310, p. 311).
+
+**Quotes.**
+
+- "In contrast to the master genes, the vast majority of both SINEs and LINEs appear to behave like pseudogenes in their inability to undergo extensive amplification." (p. 307; Abstract)
+- "it does seem that the vast majority of Alu subfamilies can be explained by a single series of sequential subfamily changes, each dependent on the previous subfamily." (p. 308; Alu subfamilies)
+- "typical Alu family members show only about 70-75% sequence identity. This suggests that the three recent insertions were not progeny drawn at random from the very large Alu population, but were instead generated by a single Alu master gene." (p. 309; Subfamily formation)
+- "Evolutionary evidence suggests that the Alu master gene is present in a methylation-free island, whereas the copies are extensively methylated" (p. 310; Transcription from recent Alu and L1 subfamilies)
+- "Because all the subfamily studies are based on evolutionary analyses, they can only detect master genes that have been active at a relatively high level over a significant length of time." (p. 310; Implications of the master gene model)
+- "With the master gene model, amplification would be controlled by the state of the master genes, and thus the amplification rate would be very sensitive to changes in these genes." (p. 311; Implications of the master gene model)
+
+</details>
+
+### Kim, Martignetti, Shen, Brosius & Deininger (1994). Rodent BC1 RNA gene as a master gene for ID element amplification. PNAS 91:3607-3611.
+
+[doi:10.1073/pnas.91.9.3607](https://doi.org/10.1073/pnas.91.9.3607) · Read: full text (owner's PDF, pnas01131-0139.pdf)
+
+ID is a short repeat in rodents. BC1 is a single-copy gene in rodents whose RNA looks like an ID element. The authors compared ID copies with the BC1 gene in guinea pig, mouse and rat. In guinea pig they screened a genomic library and found a second BC1 gene (BC1-2), about 92% identical to the first, apparently made by DNA duplication; they also sequenced four guinea pig ID copies. For mouse and rat they collected ID copies from the EMBL database (4 mouse copies, 62 rat copies, from about 7225 rodent sequences). In each species the ID copies carry the same species-specific changes as that species' BC1 gene, so BC1 acts as a master gene. In rat, four subfamilies can be told apart by four diagnostic bases; the oldest matches BC1, but the three younger ones share a change (C at position 67) that is not found in any BC1 gene, so they came from a new master gene or genes. The sample of ID copies is small, and the second master is not identified.
+
+**For the master-copy model.**
+
+- Rat: 62 ID copies fall into four subfamilies by four diagnostic bases; average ages 9.8, 5.4, 3.6 and 2.8 Myr (neutral rate 0.5% per Myr); the diagnostic changes of types 2-4 accumulate progressively, so they were derived from each other in sequence (p. 3609).
+- Type 1 consensus equals the rat BC1 gene; types 2-4 share C67, absent from all rodent ID elements and BC1 genes, so a new master gene or genes formed after the rat/mouse split and caused the large ID copy increase in rat (p. 3607, p. 3611).
+- Mouse ID consensus equals the mouse BC1 gene at every position but one; mouse-specific BC1 changes T74 and G76 appear in all mouse IDs in the database (p. 3608). Guinea pig ID copies carry guinea pig-specific BC1 changes; three of four copies are closer to BC1-2 than to BC1-1 (p. 3608).
+- Copy numbers: rat about 130,000; guinea pig only 100-200; other rodents 1000-10,000 (p. 3607, p. 3608, p. 3611). Rat type 1 and mouse IDs have comparable numbers (p. 3611).
+- Gene conversion is named as the only alternative explanation for the BC1-ID coevolution, but studies suggest SINE families are not subject to significant gene conversion (p. 3610).
+- BC1 may have made the majority of IDs, or may have steered their evolution without making most of them if copies are active only briefly after formation and so stay close to the BC1 sequence (p. 3610). This bears on whether a master copy is identical to some copy.
+- A new master can arise by retroposition (copy without flanks, needs a favorable insertion site) or by DNA duplication of the whole gene with flanks, which looks more likely to give an active gene; the second guinea pig BC1 gene is an example (p. 3611).
+- CpG sites mutate much faster; heterogeneity near positions 29-32 of type 1 includes CpG sites. A GAACC motif in the A-tail is found in 10%, 50% and 75% of types 2, 3, 4 and lost more in older subfamilies, taken as A-rich region instability (p. 3609, p. 3610).
+
+**⚠ Weaknesses and contradictions.** - Small samples taken from a database (62 rat, 3-4 mouse, 4 guinea pig IDs); the new rat master gene(s) are inferred, not located (p. 3608, p. 3611). Ages assume a neutral rate of 0.5% per Myr (p. 3609).
+- Two positions (67 and position 5 in rat type 4) do not fit BC1 as master of rat types 2-4 (Fig. 5 legend, p. 3610); expression of the second guinea pig BC1 gene is not shown, and 10 of 10 brain BC1 cDNAs came from BC1-1 (p. 3610, p. 3611).
+- Same-batch support: Kim and Deininger 1996 and Kass 1996 confirm the second rat master line and the BC1 match in gerbil and deer mouse. The Alu-based later results (Price 2004; Han 2005; Wacholder 2014) concern Alu and L1, not ID; no direct contradiction found.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (p. 3607-3608). A guinea pig lambda genomic library (partial Sau3AI fragments) was screened at low stringency with a 75-bp ID probe; half a genome equivalent gave about 100 positive plaques, five were subcloned and sequenced, and the plaque frequency gives 100-200 ID copies per guinea pig genome. ID sequences from rodents were collected from EMBL 27 with a 30-nt search query from rat BC1 allowing 10 mismatches; severely truncated copies, tRNA pseudogenes and cDNA-derived sequences were excluded, because actively transcribed IDs would not be a random sample. This gave 3 mouse and 62 rat copies and none for hamster or guinea pig, in line with the copy-number differences (p. 3608).
+
+Guinea pig results (p. 3608, Figs. 1-2). BC1-1 and BC1-2 are 92% identical over about 600 bp, BC1-2 has a 70-bp deletion upstream, and both have a TATA-like element at -30 to -23, so the pair arose by DNA duplication, not retroposition; the coding regions differ at 10 positions. Each BC1 gene has one base found in none of the ID copies (A51 in BC1-1, G1' in BC1-2), taken to be new mutations since the copies were made. Mouse results (p. 3608, Fig. 3): the four mouse IDs share the BC1 consensus. Rat results (p. 3609-3610, Figs. 3-4): multiple alignment of 62 copies gave four diagnostic bases; type 1 (about 4.9% divergence) is the oldest, matches rat BC1 except heterogeneity at 29-32; the rat BC1 has C74 and A76 where mouse has T74 and G76, and only two rat IDs share the rat BC1 base at position 76, so the type 1 variation is read as a change of BC1 itself. Fig. 5 (p. 3610) summarises BC1 and ID diagnostic bases (positions 5, 51, 67, 72, 74, 76) across rat, mouse, hamster and guinea pig.
+
+Discussion (p. 3610-3611). The authors argue that BC1 is the original ID, that its A-rich region corresponds to the end of alanine tRNA, and that the missing flanking direct repeats fit its old age. They give several reasons why guinea pig amplifies so little (lower germ-line BC1 RNA, a shorter, more punctuated A-rich region, a poorer self-priming template) (p. 3611).
+
+**Quotes.**
+
+- "The other three subfamilies appear to have been derived from a new master gene(s), which has been responsible for the large increase in ID element copy number within the rat genome." (p. 3607; Abstract)
+- "When these three subfamilies are placed in order of formation, the diagnostic changes of each subfamily accumulate progressively, indicating that they have been sequentially derived from each other." (p. 3609; Results, Rat ID Elements)
+- "The only alternative explanation for this coevolution would be through a homogenization mechanism, such as gene conversion, and studies to date suggest that SINE families are not subject to a significant level of gene conversion" (p. 3610; Discussion)
+- "The close coevolution of the BC1 RNA gene with the ID repeats demonstrates that the BC1 gene is a master gene" (p. 3610; Discussion)
+- "Our rat ID data strongly support the presence of at least a second master gene. Therefore, it is clear that new master genes can form for SINEs, although this appears to be an extremely rare process." (p. 3611; Discussion)
+
+</details>
+
+### Kim & Deininger (1996). Recent amplification of rat ID sequences. J Mol Biol 261:322-327.
+
+[doi:10.1006/jmbi.1996.0464](https://doi.org/10.1006/jmbi.1996.0464) · Read: full text (owner's PDF, jmbi.1996.0464.pdf)
+
+The rat has about 130,000 copies of the ID repeat, far more than other rodents. The authors took 119 rat ID copies from the EMBL database and looked for positions that change more often than chance would allow (a Poisson test of mutation counts per position). From this they chose six diagnostic positions and sorted the copies into seven subfamilies: four major and three minor. The oldest subfamily (type 1) equals the ID part of the rat BC1 gene; the others share at least one change away from BC1 and are much less diverged, so a second line of master genes drove the recent burst. To date the burst, they tested five ID copies by PCR at the same spot in four rat species and found four of five inserted after the split of two main rat species, within the last 2-3 million years. They estimate about 100,000 copies were made in the last 3 million years, and that the periods of activity of consecutive subfamilies overlap.
+
+**For the master-copy model.**
+
+- 119 rat IDs give 7 subfamilies on six diagnostic positions (four major: types 1, 2a, 3, 4; three minor: 2b, 2c, 3.5); diagnostic changes accumulate from older to younger, i.e. sequential derivation (p. 322, p. 324).
+- A Poisson test split 76 positions into 53 random and 23 non-random; 13 of the 23 had significantly higher substitution rates, including eight CpG sites; CpG sites were judged poor subfamily markers because of fast CpG-to-TpG/CpA change (p. 323).
+- Type 1: 48 non-CpG substitutions, about 9.8 Myr, 18,000 copies per haploid genome; type 2a 3.4 Myr; type 3 2.0 Myr; type 4 1.9 Myr (0.5% per Myr neutral rate) (p. 324, Table 1).
+- CpG decay (share of CpG sites mutated) separates subfamilies of similar age: type 1 35.0%, type 2a 27.4%, type 3 18.7%, type 4 5.9%; type 1 and 2a are near the saturation point of about 33% (Britten) (p. 324, p. 325).
+- Type 2a and type 4 differ by only about 1.5 Myr in estimated age, yet type 2a CpG sites are mostly saturated while type 4 CpG sites are mostly intact; the authors suggest CpG methylation as a general brake on ID amplification (p. 325).
+- Four of five ID copies tested were absent from R. rattus, Berylmys and Leopoldamys and inserted within about the last 2 Myr; one type 2 copy dates to 3.5 to 2 Myr; about 100,000 copies were made in the last 3 Myr; a type 2c copy is polymorphic among strains (inserted around 100-300 years ago), so subfamilies may still be amplifying (p. 325, p. 326).
+- Types 2a, 3 and 4 have very similar estimated ages and differ mainly in CpG decay, so activity of consecutive subfamilies probably overlapped; the new master line is derived from BC1 by an unknown mechanism (p. 326, Fig. 3).
+
+**⚠ Weaknesses and contradictions.** - Ages of the minor subfamilies are imprecise because they rest on few sequences (p. 324); only five ID loci and four rat species were typed by PCR (p. 325); ages assume a neutral rate of 0.5% per Myr (p. 324, Table 1 footnote).
+- The sequences come from the EMBL database, not a systematic genome sample, and subfamily counts are small (p. 323); the second master line is inferred, no master copy is identified, and the origin from BC1 is "uncertain" (Fig. 3 legend, p. 326).
+- No direct contradiction found. Price 2004, Han 2005 and Wacholder 2014 study Alu and L1; their finding of many weak sources would not by itself contradict a small number of dominant ID sources, but the claim of "only a small number" rests on subfamily structure alone (p. 326).
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Subfamily detection (p. 323, Fig. 1). The authors argue that choosing diagnostic positions by eye is biased. They counted substitutions per position over the 119 copies, compared the distribution with a Poisson expectation (assuming all copies were identical at insertion and every position equally likely to mutate), and repeated a chi-square test after removing the most mutated position each time until the fit was accepted (p = 0.20 once positions with more than five substitutions were excluded). The removed 23 positions are the non-random ones; after discarding CpG sites and the border position 76, four positions were selected, and positions 22 and 31 were added because their substitutions are biased to one base and clustered in type 2, giving six (p. 323, p. 324).
+
+Subfamilies (p. 324, Fig. 2, Table 1). Type 1 has 15 copies (13% of the sample), 2a 31 (26%), 2c 4, 3 5, 3.5 24 (19%), 4 5; the sample totals 119 (Table 1 as printed; the minor-subfamily counts are small). Type 2b and 2c carry one extra change each over 2a; type 3.5 sits between 3 and 4 by the 5(C) change. Estimated copy number of type 1 is 18,000. Table 1 also lists how many copies carry the GAACC motif in the A-tail. Age estimates use non-CpG substitutions only, and the CpG decay column gives a second clock.
+
+PCR dating (p. 325, Table 2). Primers in the unique flanks of five ID loci were tested in R. norvegicus, R. rattus (2 Myr diverged), Berylmys (3.5 Myr) and Leopoldamys (5 Myr). The ABPG locus has two IDs: only the type 2 copy is shared by the two main rat species, while the type 3 and type 4 copies inserted independently afterwards. Three more loci (types 2, 3, 4) are only in R. norvegicus; the PROLAC type 2c copy is present in two commercial strains and absent in five of seven Sprague-Dawley rats, which the authors use to show that the locus is not fixed (p. 325, p. 326). The closing argument (p. 326) is about 100,000 copies in 3 Myr with a few active sources, and that the polymorphism makes rat IDs useful for rat phylogeny.
+
+**Quotes.**
+
+- "The consensus sequence of the oldest subfamily is identical to the ID region of the rat BC1 RNA gene, suggesting that the BC1 gene has dominated the early amplification of rat ID elements." (p. 322; Abstract)
+- "Type 3 and type 4 show a similar age, 2.0 and 1.9 myr, but the different levels of CpG decay, 18.7% and 5.9%, respectively, indicate that type 4 has formed more recently than type 3, on average." (p. 324; Structure and lineage of rat ID subfamilies)
+- "most CpG sites of the type 2a members are already saturated with mutations while most CpG sites of the type 4 members are still intact." (p. 325; Structure and lineage of rat ID subfamilies)
+- "indicate that the large portion of rat ID elements, about 100,000 copies, has been made within the past three million years." (p. 326; Conclusions)
+- "the overall subfamily structure suggests that only a small number of active ID elements are responsible for the large increase of rat ID elements." (p. 326; Conclusions)
+- "Thus, it is very likely that the amplification times of one subfamily might overlap with that of the next younger subfamily" (p. 326; Conclusions)
+
+</details>
+
+### Kass, Kim & Deininger (1996). Sporadic amplification of ID elements in rodents. J Mol Evol 42:7-14.
+
+[doi:10.1007/BF00163205](https://doi.org/10.1007/BF00163205) · Read: full text (owner's PDF, BF00163205.pdf)
+
+The ID repeat has very different copy numbers in different rodents. The authors measured ID copy numbers in nine rodents by dot blot (a DNA spot hybridisation) and by screening genomic libraries (deer mouse, gerbil, squirrel). They found about 25,000 copies in deer mouse, 1,500 in gerbil, 60,000 ID or ID-like in squirrel, 150,000 in rat, 4,000 in mouse, 1,000 in hamster, 200 in guinea pig and 200 in nutria. High numbers are scattered across the family tree, not a trend toward the rat, so amplification was sporadic. They also sequenced the BC1 gene (the proposed master) and several ID copies in gerbil, deer mouse and squirrel. Gerbil and deer mouse ID copies match their own BC1 gene, which supports BC1 as master gene. The authors suggest that rare new master genes, or lucky changes in BC1, explain the bursts. They call the copy-number estimates crude.
+
+**For the master-copy model.**
+
+- Copy numbers: deer mouse 25,000 (library screening, 2.7% of plaques, 3.3 kb inserts), gerbil 1,500, squirrel 60,000 (greatly reduced at high stringency, so divergent IDs or an ID-like family), rat 140,000-150,000, mouse 4,000, hamster 1,000, guinea pig and nutria about 200 (p. 7, p. 9, p. 10, Table 1).
+- Rat and mouse split about 25 Myr ago, so over 100,000 copies were made in the rat since; hamster and Peromyscus split 32 Myr ago, yet Peromyscus has more than a ten-fold excess (p. 7, p. 9).
+- Deer mouse IDs: about 3.5% divergence at non-CpG sites and over two-thirds of CpG positions mutated, higher than rat IDs; 12 clones sequenced lacked the newest BC1 changes (positions 48, 76, 77), so most IDs were made before those changes arose in BC1 (p. 11).
+- BC1 locus is conserved in rodents (one change in the ID part in P. maniculatus, none in P. californicus or gerbil); the authors read this as selection on a gene that has been "exapted" to a new function (p. 12).
+- ID copies can be "fossils" of evolutionary intermediates of the BC1 gene: one squirrel ID copy has one of seven squirrel BC1 variants (1 of 5 covered), and woodchuck IDs show most of them (p. 12).
+- Bursts are explained by new highly active master genes, by lucky changes in BC1 raising expression or self-priming, or by unrelated factors such as reverse transcriptase supply; the probability of a new master seems low (p. 12, p. 13).
+- Alu comparison: most Alus were made before the major primate radiation and amplification then fell; the recent human/ape HS subfamily has 2 copies in gorilla, 10-100 in chimp, 500-2,000 in human (p. 12, p. 13). No mechanism removing SINEs is known (p. 12).
+
+**⚠ Weaknesses and contradictions.** - The authors call the dot-blot copy numbers "relatively crude"; the squirrel value may include ID-like elements of another SINE family; guinea pig and nutria values drop with stringent washes (p. 9, p. 10). Only one to a few clones per species were sequenced (p. 11).
+- The cause of the bursts (new masters versus BC1 changes versus unrelated factors) is left open; no new master was found or tested (p. 12, p. 13). The paper's own Fig. 3 and text show the squirrel ID copy fits only one of the squirrel BC1 changes (p. 11, p. 12).
+- No direct contradiction found with Price 2004, Han 2005 or Wacholder 2014 (these deal with Alu and L1). Kim 1994 and Kim and Deininger 1996 agree on the BC1 and second-master picture.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (p. 8). Livers or spleen DNA from rat, mouse, guinea pig, hamster, seven Peromyscus species, squirrel, nutria and gerbil. Copy number was measured on a dot blot against plasmid standards with a BC1 probe, using a human single-copy estrogen receptor gene as a loading control, then scaled so that deer mouse equals 25,000, the value confirmed by library screening (p. 8, p. 9, Fig. 1, Table 1). Libraries from squirrel, gerbil and deer mouse were screened with a rat BC1 probe; copy number is the plaque fraction times the average insert size of at least ten clones (p. 8, p. 10). BC1 genes were obtained by PCR from gerbil and Peromyscus, and from squirrel brain RNA by RACE; ID copies were sequenced from the libraries (p. 8).
+
+Copy numbers (p. 9-10, Fig. 2). Dot-blot values at two wash stringencies agree for myomorph rodents, while squirrel, guinea pig and nutria drop sharply at high stringency, taken as divergent IDs. Fig. 2 puts the copy numbers on a rodent tree with split times (for example hamster versus deer mouse 32 Myr). The key point is that high and low numbers sit on neighbouring branches (deer mouse versus hamster; squirrel versus guinea pig and nutria), so no gradient toward the rat.
+
+BC1 and ID sequences (p. 11, Figs. 3-5). Regulatory sites (PSE, TATA, A and B boxes) are identical across myomorphs. Variants in the BC1 ID core are subgenus-specific within Peromyscus (positions 48, 76, 77; Fig. 4), and P. californicus has two forms at position 72, suggesting allelic variation. Guinea pig is highly variable in the 5' region and has a punctuated A-rich region. Deer mouse IDs (Fig. 5) match the Peromyscus consensus Pcon and lack the newest BC1 changes; gerbil IDs match gerbil BC1; one squirrel ID has one of five covered squirrel BC1 changes. The discussion (p. 12-13) lays out stochastic events, new masters and BC1 changes, and non-master factors (LINE activity, horizontal transfer, virus infection) as explanations.
+
+**Quotes.**
+
+- "This amplification has been highly sporadic in the order Rodentia and does not follow any phylogenetic trend." (p. 7; Abstract)
+- "Correspondence of the consensus sequence of individual ID elements in gerbil and deer mouse further confirms BC1 as a master gene in ID amplification." (p. 7; Abstract)
+- "They diverge at about 3.5% of the non-CpG positions and over two-thirds of the CpG positions have mutated." (p. 11; Results, ID Sequence Analysis)
+- "These ID copies can actually represent fossils of the various evolutionary intermediates that are formed during the evolution of the BC1 RNA gene" (p. 12; Discussion)
+- "These amplifications are easiest to explain by specific stochastic events occurring in those lineages that increased the amplification rate." (p. 12; Discussion)
+- "The probability of forming a new SINE master gene, possibly either by gene duplication or retroposition into a new sequence environment that is highly effective at amplifying, seems to be quite low" (p. 12; Discussion)
+
+</details>
+
+### Deininger P (2011). Alu elements: know the SINEs. Genome Biol 12:236.
+
+[doi:10.1186/gb-2011-12-12-236](https://doi.org/10.1186/gb-2011-12-12-236) · Read: full text (Europe PMC PMC3334610)
+
+This is a review, not a new data set. It describes the Alu element (about 280 bases, two diverged monomers from 7SL RNA, with an A-rich tail), over 1 million copies, about 11 % of the human genome. Alu copies depend on the LINE-1 protein ORF2p to copy themselves. The review explains why only a handful of the million copies can still amplify. It lists how an active copy decays after insertion: the A-tail shrinks and picks up mutations, then the body picks up CpG mutations, then other mutations. It describes the succession of subfamilies J, then S, then Y, each active because of very few source ("master") loci, and gives lineage-specific insertion counts for chimpanzee, human, macaque and orangutan. The rest covers recombination, human polymorphism and disease, somatic insertion, Alu in RNAs and gene regulation.
+
+**For the master-copy model.**
+
+- Only a handful of more than 1 million Alu copies can amplify; factors listed: flanking sequence and epigenetics at the locus, length of the unique 3' region, length and purity of the A-tail, and divergence of the body (Alu structure and amplification mechanism; Figure 2).
+- Decay order after insertion: A-tails shrink rapidly and get interrupted by non-A bases, then the body gets CpG mutations first, then other random mutations; this explains few active "master" or "source" copies (Alu structure and amplification mechanism).
+- Subfamily succession: J earliest, then S (Sx, Sq, Sp, Sc), then Y (Ya5 and Yb8 dominating in humans); a very limited number of source loci gives a limited, homogeneous set of active subfamilies at any time; amplification peaked with the S subfamilies (Alu elements and genome evolution).
+- Lineage-specific insertions since the human-chimp split (about 6 My): about 2,400 chimp and 5,000 human; 110,000 in rhesus macaque (measured over a longer time); about 250 in orangutan in 12 My, while L1 shows no such difference, so source-element changes are suspected (Alu elements and genome evolution).
+- The A-tail is encoded at each locus, not added by polyadenylation as in L1, so tails shrink and mutate locus by locus (Alu structure and amplification mechanism); Alu is about 25 % of genomic methylation, and methylated CpGs mutate to TpG, so CpG density is highest in young elements (Alu elements and gene regulation).
+
+**⚠ Weaknesses and contradictions.** A review: numbers are taken from cited studies, none re-derived; the decay order (tail, then CpG, then random) is stated as "will" without data in this paper. Macaque and human/chimp insertion counts cover different time spans, which the author admits cannot be compared (Alu elements and genome evolution). No CpG-to-non-CpG ratio is given, so the Xing 2004 (about 6) versus Batzer and Deininger 2002 (about tenfold) difference cannot be checked here. The paper says "a very limited number of source, or master, Alu loci" and "relatively few polymorphic elements", which agrees with Price 2004 (at least 143 sources) in spirit but gives no number; it does not mention the single-master conjecture being disproved, while citing Shen 1991 only in a reference. Direct conflict: none found.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The review is organised in sections on structure and mechanism (target-primed reverse transcription, Fig. 1), genome evolution (Fig. 3 shows Alu density per megabase and lineage-specific insertions across primates), human diversity (about one new Alu insert per 20 births; about 800 polymorphic Alus between two genomes; Table 1 lists disease insertions, mostly Ya5, Yb8, Yc1), somatic insertion, Alu in RNA, and gene regulation. A recurring methodological point is that most "Alu RNA" signals are Alu inside Pol II transcripts; Pol III Alu RNA is rare (about 100 molecules per HeLa cell).
+
+The author attributes species-specific differences in insertion rate to bottlenecks at speciation that fix different numbers or activity of source elements. No quantitative copy-population model is fitted. The review cites Shen et al. 1991 for the master-gene idea and the Deininger 1995 chapter "SINE master genes and population biology".
+
+**Quotes.**
+
+- "Only a handful of the greater than 1 million genomic Alu elements can amplify" (Alu structure and amplification mechanism)
+- "Different periods of evolutionary history have given rise to different subfamilies of Alu elements with a very limited and homogeneous group of subfamilies active in any given species because of a very limited number of source, or master, Alu loci" (Alu elements and genome evolution)
+- "The most rapid change will be that the long, relatively unstable A-tails will shrink rapidly" (Alu structure and amplification mechanism)
+- "Alu elements encode the A-tail separately at each locus rather than through post-transcriptional polyadenylation, as with L1." (Alu structure and amplification mechanism)
+- "Because methylated CpGs readily mutate to TpG, the higher density of methylation occurs in the younger elements." (Alu elements and gene regulation)
+- "The orangutan has only acquired approximately 250 lineage-specific insertions in the last 12 million years" (Alu elements and genome evolution)
+
+</details>
+
+### Batzer & Deininger (2002). Alu repeats and human genomic diversity. Nat Rev Genet 3:370-379.
+
+[doi:10.1038/nrg798](https://doi.org/10.1038/nrg798) · Read: full text (owner's PDF, nrg798.pdf)
+
+This is a review of what is known about Alu elements. Alus came from the 7SL RNA gene and have amplified in the last 65 million years to more than 1.1 million copies (over 10% of the human genome). The review covers the master-gene model (few source genes, subfamilies defined by diagnostic mutations that are inherited by their copies), the falling amplification rate, young human Alu subfamilies (about 5,000 elements), and Alu insertion polymorphism as a population marker. It also discusses the fast decay of CpG sites, the decay of A-rich tails into microsatellites, and gene conversion between Alus, giving published rates that differ strongly between studies. The numbers come from earlier papers by the same group and the human draft genome. The authors admit that the gene conversion level and its causes are not settled.
+
+**For the master-copy model.**
+
+- Only a few Alus are retrotransposition-competent master/source genes; "most new Alu copies are, by definition, non-functional fossil relics"; the A-tail and CpG decay are named as ways that single copies lose activity, so copies rarely act as long-lived drivers (p. 372).
+- Amplification rate: about one new insertion per primate birth early, about 1 in 200 births now (at least two orders of magnitude lower); most Alus duplicated more than 40 Mya (p. 372).
+- Subfamily structure: younger subfamilies carry all mutations of ancestors plus extra diagnostics (Ya5 five, Yb8 eight); older subfamilies up to 20% pairwise divergence, young ones as little as 0.1% (p. 372). Copy numbers in Fig. 2/3: Y >200,000; Sg1 40,000; Sx and J >850,000; Ya5 2,640; Yb8 1,852; Yc1 381; Yb9 79; Ya5a2 35 (p. 373-374).
+- Young subfamilies: ~5,000 elements inserted in 4-6 Myr since the African ape split; ~25% (~1,200) are polymorphic for presence; they are ~0.5% of Alus (p. 373).
+- CpG: about 24 CpGs per new element, about tenfold higher mutation rate, roughly half of SNPs in young Alus at CpG; one-third of human CpGs are in Alus (p. 376-377).
+- Microsatellites: more than 25% of simple sequence repeats in primates are associated with Alus; the 2 A-rich regions give at least 2.2 million potential sites; an Alu middle A-rich region in frataxin gives a GAA expansion (p. 376).
+- Gene conversion: tracts of 50-100 bp changing 1-2 diagnostics; ~20% of Ya5 converted toward Y over a few Myr, versus ~1% over 5-10 Myr for conversion of older Alus toward Ya5/Yb9 (p. 376-377). Higher divergence (about 15-20%) reduces recombination (p. 374).
+
+**⚠ Weaknesses and contradictions.** - Review: numbers are taken from earlier papers; the authors admit that no large-scale study has addressed gene conversion systematically, that 20% versus 1% conversion could reflect copy number or mismatch and cannot be separated, and that detection limits may underestimate conversion (p. 376-377).
+- The "approximately tenfold higher mutation rate" at CpG (p. 376) is given without a measured value here; Xing et al. 2004 (not read by me, per coordinator's note) measures a CpG/non-CpG ratio of about 6 for AluY/AluS and a non-CpG rate of 0.0015 per site per Myr, which conflicts with the tenfold figure.
+- The statement that a "few" Alus are masters (p. 372) is based on earlier subfamily work; Price 2004 (coordinator's note, not read by me) infers at least 143 source elements, which would be a conflict with a "few master genes" picture if "few" means a handful.
+- Wacholder 2014 (not read by me) says using a subfamily consensus as the single source overestimates substitution rates and divergence times; this paper gives ages only qualitatively (Fig. 2) so there is no direct conflict, but it describes Kapitonov and Jurka-type dating in the same literature.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The review begins with the history and structure of Alu (about 300 bp, bipartite, 7SL-derived, 31-bp insertion in the right half, A and B boxes, A5TACA6 middle region, 3' A-rich tail, direct repeats; Box 1, p. 370-371) and the retrotransposition mechanism (Pol III transcript, target-primed reverse transcription, LINE enzymes). It then explains subfamily structure: only a few elements are competent source genes, the promoter is not sufficient for transcription in vivo, copies carry 24 or more CpG, and the A-tail decay gives a second route to quiescence (p. 372). Fig. 1 aligns the Sx consensus with Sg, Y, Ya5, Ya8 and Yb8, showing the stepwise (hierarchical) mutations (p. 372).
+
+The sections on amplification and young subfamilies give the rate history and the Fig. 2/3 copy numbers (Y >200,000, Sg1 40,000, Sx and J >850,000, Ya5 2,640, Yb8 1,852, Yb9 79, Ya5a2 35, Yc1 381) with the proportion of insertion polymorphism per subfamily (Ya5a2 80%, Ya8 53%, Yc2 38%, Ya5 25%, Yc1 25%, Yb9 23%, Yb8 20%) and a time scale with monomeric phase and dimeric phase at about 55 Mya (p. 373-374). Alu insertion polymorphisms are presented as identical-by-descent markers with known ancestral state (absence) (p. 373-374). Later sections cover insertion mutations (about 0.1% of genetic disorders), Alu-mediated recombination (about 0.3% of genetic diseases; recombination depends on length of uninterrupted identity, so CpG decay can protect against it) and gene expression (p. 374-377).
+
+The sections that matter for the master-copy model are "Alu elements and simple sequence repeats" and "Alu elements and SNPs" (p. 375-377): the two A-rich regions give microsatellite seeds (citing Arcot 1995), and the gene conversion paragraph gives the 20% and 1% figures, the 50-100 bp tract length and a suggestion that conversion could be a second pathway of mobilization (like Tf2 in yeast), which does not change Alu copy number but changes subfamily copy numbers (p. 377).
+
+**Quotes.**
+
+- "Early in primate evolution, there was approximately one new Alu insertion in every primate birth. By contrast, the current rate of Alu amplification is estimated to be of the order of one Alu insertion in every 200 births" (p. 372; Alu amplification rate)
+- "individual Alu repeats seem to have very little chance of acting as long-lived amplification drivers for the expansion of Alu-element copy number" (p. 372; Alu source genes and subfamily structure)
+- "the high incidence of CpG dinucleotides in new Alu inserts predisposes them to an approximately tenfold higher mutation rate" (p. 376; Alu elements and SNPs)
+- "More than 25% of all the simple sequence repeats in primate genomes, including microsatellites, are associated with Alu elements" (p. 376; Alu elements and simple sequence repeats)
+- "In the case of relatively recently inserted Ya5 elements that were converted to the older and much higher copy number Alu Y subfamily, a conversion frequency of ~20% was observed over a few million years" (p. 376; Alu elements and SNPs)
+- "Although such a process will not influence the copy number of Alu elements, it can alter the copy number of specific subfamilies" (p. 377; Alu elements and SNPs)
+
+</details>
+
+### Levy, Knisbacher, Levanon & Havlin (2017). Integrating networks and comparative genomics reveals retroelement proliferation dynamics in hominid genomes. Sci Adv 3:e1701256.
+
+[doi:10.1126/sciadv.1701256](https://doi.org/10.1126/sciadv.1701256) · Read: full text (owner's PDF, sciadv.1701256.pdf); page numbers below are the "N of 13" article pages.
+
+The authors study SVA, a young composite repeat (SINE-VNTR-Alu) of apes, which is not a pure SINE but contains an Alu-like part. They took SVA copies from four ape genomes (2638 human, 2523 chimp, 2333 gorilla, 1695 orangutan) and built "similarity networks": each copy is a point and the link strength is the BLAST score (a sequence match score) between two copies. Groups of tightly linked copies ("communities") match the known RepeatMasker subfamilies with 97.6% precision in human and 99.0% in chimp, and the largest human subfamily (SVA_D) splits into six. They estimate how recent a community is from the identity of each copy to its closest relative. They check the age estimates with embryo RNA data and with 818 new human SVA insertions from 2422 genomes. By comparing orthologous insertions (same place in different species) they find two SVA copies, in the CABIN1 and NPLOC4 genes, that look like old master copies. They stress that the masters and active communities are predictions.
+
+**For the master-copy model.**
+
+- A new copy is identical to its source at insertion and then accumulates random mutations, so young communities are tightly linked and the median identity to the closest relative serves as a proxy for activity time; the authors call this "not exact" (p. 3, p. 4).
+- Each community is read as a burst of activity of one source element or a set of similar active sources; most SVAs are inactive because of truncation or post-insertion decay (p. 4).
+- Network expansion is linear for communities A to D, and one community (SVA_D1) spawns several others in human, chimp and gorilla (p. 3).
+- Active communities: human SVA_E, SVA_F and a novel SVA_D6; two to four active communities per non-human hominid; SVA_F has 6 large cliques (max 33 identical copies), SVA_E 5 (max 5); the youngest D1 subcommunity (D1d) gives 50% of D1 expression and most D1 human insertions (p. 4, p. 5, p. 6).
+- Linear order of subfamilies A to D suggests a single master element active over a long period; only two orthologous pairs (CABIN1 and NPLOC4; human SVA_D1a, orangutan SVA_A2_Pa or SVA_A) fit; one is the most probable master behind subfamilies B, C and D in the common ancestor of hominins (p. 6, p. 7).
+- Shared (old) elements in young communities are the best candidates for their founders; the CABIN1 and NPLOC4 copies are said to be only examples of a larger set of master elements, and are reverse-oriented in housekeeping genes (p. 6, p. 8).
+- Consensus divergence is the routine age measure, but maximal pairwise similarity and cliques find the youngest elements, which are not always closest to the consensus (p. 8). CpG decay is not analysed.
+
+**⚠ Weaknesses and contradictions.** - SVA is a young composite element in four ape genomes, so transfer to older pure SINE families is untested; the Alu analysis is called "preliminary" (p. 8). The master inference rests on only two ortholog pairs and is "tentative" (p. 6, p. 7); a single orthologous copy that differs between species could also arise by other routes (the authors favor the master explanation).
+- Activity times come from sequence identity and are called "not exact" (p. 4); assembly gaps and merged fragments in non-human genomes add error (p. 8, p. 9). The linear A to D series assumes a single long-lived master, which the paper itself treats as a hypothesis ("could be").
+- Possible tension with Price 2004 and Wacholder 2014 (many source elements, more than subfamilies): Levy also finds several parallel active communities per genome and says the two copies are examples of a larger set of masters (p. 8), so the conflict is partial; no direct contradiction found. Han 2005 stealth drivers are not tested here.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Data and network (p. 1-3, p. 8-9). SVA copies came from the UCSC RepeatMasker table for hg19, panTro3, gorGor3 and ponAbe2; fragmented copies were merged into full-length elements by rules (merge within 500 bp, add 5' hexamer simple repeats, bridge assembly gaps in the VNTR). Only the ~500-bp SINE-R region (and the ~360-bp Alu part for checking) was aligned, because the VNTR is repetitive and length-biased. Pairwise BLAST bit scores form a weighted network: in the human SINE network 510,045 links, about 15% of 3,478,293 possible (p. 2). Weak links were removed per node (keeping the strongest 25%, Pr = 0.25), and extremal optimisation community detection was run 100 times with a bootstrap threshold q = 0.8; about 1.8% of human nodes are "unstable" and sit between communities (p. 3, p. 9).
+
+Results on subfamilies (p. 3, Figs. 1-2). Communities agree with RepeatMasker SVA_A to SVA_F with 97.61% precision in human and 98.99% in chimp, and a second algorithm (Bornholdt) agrees. SVA_D (the largest, 809 elements in D1; 39-84 in the others) splits into D1 to D6, with distinct consensus sequences in a neighbour-joining tree. Comparative genomics (liftover across the four genomes) tells shared (ancient) elements from species-specific ones; Edmonds' optimum branching on community similarity gives the order of spawning (p. 3, p. 10). Community activity is dated by the median of maximal identity to the closest relative (Fig. 2 I-L), which correlates with the share of ancient shared elements (r = 0.924) (p. 4).
+
+Validation (p. 5-6, Fig. 3). Single-cell RNA data from human embryos show SVA expression jumping at the eight-cell stage and peaking at the morula; SVA_D1, an old community, gives the most expression, and its youngest subcommunity D1d gives half of it. Whole-genome data of 2422 people carry 818 SVA insertions; SVA_E and SVA_F are the most active, then D1, mostly D1d (p. 6). Master search (p. 6-7, Figs. 4-5): an all-hominid network (8488 of 9184 elements in communities of 20 or more) links species; two orthologs in CABIN1 and NPLOC4 are in SVA_A-like communities in orangutan but in SVA_D1a in human, with a 16-bp deletion separating them, and are absent in gibbon (p. 7, p. 8). Methods for the 818 insertions use discordant read pairs with reads mapped to a single community (p. 10-11).
+
+**Quotes.**
+
+- "The RE replication mechanism is such that a new RE is identical to its source element upon insertion. Over time, the new insertion accumulates mutations, as do all genomic sequences, which diverge it from its progenitor." (p. 3; Results)
+- "most SVAs in the genome are inactive due to truncation upon initial insertion or post-insertion degeneration, and only a limited set of source elements continues to be capable of mobilization." (p. 4; Results)
+- "In essence, each community in the RE networks resembles a burst of activity of an individual or set of similar active source elements." (p. 4; Results)
+- "These shared elements most probably contain the founders of their entire respective communities." (p. 6; Results)
+- "SVA behind the formation of subfamilies B, C, and D in the common ancestor of hominins" (p. 7; Results)
+- "These elements are intriguing examples, but they are only representatives of an entire set of master elements that can be identified in the cross-hominid network." (p. 8; Discussion)
+
+</details>
+
+### Smit & Riggs (1995). MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation. Nucleic Acids Res 23:98-102.
+
+[doi:10.1093/nar/23.1.98](https://doi.org/10.1093/nar/23.1.98) · Read: full text (owner's PDF, nar00001-0119.pdf)
+
+MIR is an old interspersed repeat found in all mammals, including marsupials. Earlier work saw only a 70-bp piece of it and said it was not a normal SINE. The authors screened GenBank for it, aligned over 80 sequences and built a 260-bp consensus. This consensus has the A and B boxes (internal promoter signals) and an A/T-rich tail, and the front part looks like a tRNA, so MIR is a classic tRNA-derived SINE. Copies are 25-35% diverged from the consensus and sit at the same places in different mammals, so they spread before the mammalian radiation. By counting MIRs in 670 kb of human sequence they estimate about 300,000 MIR copies (1-2% of human DNA) and 100,000 copies of a second old repeat, MIR2. Despite the large number of copies, they could not sort MIRs into subfamilies with confidence. A short central region is better conserved than the ends.
+
+**For the master-copy model.**
+
+- Consensus from over 80 aligned genomic sequences is taken as "an approximation of the original, transpositionally active element", i.e. a master reconstructed from heavily decayed copies (p. 99).
+- Copies are 25-35% diverged from the consensus, and flanking repeats are no longer recognizable (p. 99); blastn misses most copies (72 found by IFind versus 18 by blastn in the test contigs) (p. 100).
+- Copy number: 72 MIR and 26 MIR2 in 670 kb extrapolate to about 300,000 MIRs and 100,000 MIR2s; they are the most common repeats after Alu in primates (p. 98, p. 100); average remaining fragment length is 170 bp (MIR) and 100 bp (MIR2) (p. 100).
+- Age: MIRs occur at orthologous sites in several mammals and as fragments in the opossum genome, so amplification predates the eutherian/marsupial split and the mammalian radiation, at least in part (p. 98, p. 102). No numeric date is given.
+- No subfamilies could be defined with confidence, although some copies share a few possibly diagnostic changes; the authors state that subfamilies may exist but are hard to tell apart in highly diverged copies (p. 100).
+- A conserved central core (about 25 bp, positions 117-141) may reflect protein binding or another function; blastn-based conservation is confounded by gaps (p. 101, p. 102).
+
+**⚠ Weaknesses and contradictions.** - The copy-number estimate is an extrapolation from 72 MIRs in six human contigs (670,000 bp), and 25-35% divergence makes detection depend on the search program (p. 100). The timing is qualitative, from orthology, not from a dated divergence model (p. 98, p. 102).
+- No master gene or subfamily succession could be shown for MIR; the consensus is only "an approximation" of the active element (p. 99, p. 100).
+- No contradiction found: the later Alu and L1 papers (Price 2004, Han 2005, Wacholder 2014) do not address MIR.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Method (p. 98). GenBank release 82 was searched with the published 70-bp MIR consensus using the IFind program; recent elements such as Alu were removed, regions containing the sequence were compared in pairs, and the consensus was extended outward as far as entries stayed similar. New copies found with the extended consensus improved it in repeated rounds until adding copies no longer changed it. Blastn on the NCBI server was used to measure conservation of consensus fragments (cutoff set at one expected random hit).
+
+Results (p. 99-102, Figs. 1-5). More than 80 sequences give a 260-bp consensus (Fig. 1) whose 5' 80 bp have A and B boxes and look like tRNA (best matches Gln-tRNA, and the tRNA-like region of rodent B2; Fig. 2, Fig. 3 shows a cloverleaf with only one deviation, a six-residue anticodon loop). The previously described 70-bp MIR is only the central region; two further pieces (MER24 and DBR) described earlier as separate repeats are parts of the same element, and DBR also ends another 150-bp repeat, MIR2, whose distribution also predates the mammalian radiation (Fig. 4, with MIR2 at orthologous sites in pig, horse and human protamine 1 promoter) (p. 100, p. 101). Counting: 689 human entries match MIR by blastn (redundant), 132 rodent entries (mostly B2), 61 in other mammals; the finer IFind search of six contigs gives 72 MIRs and 26 MIR2s and the extrapolation above (p. 100). MIR copies cluster, as Alu does. Fig. 5 (p. 101) shows that fragments of the central 25-bp stretch match far more database entries than the ends, and the authors prefer better conservation of that core over a modular repeat or incomplete integration (p. 102). Ends: MIRs are "generic looking SINEs" of mammalian-wide amplification, and tRNA-derived SINE success is not an evolutionary novelty (p. 102).
+
+**Quotes.**
+
+- "Next to Alu, MIRs are the most common interspersed repeat in primates with an estimated 300 000 copies still discernible, which account for 1 to 2% of our DNA." (p. 98; Abstract)
+- "Their high divergence and their presence at orthologous sites in different mammals indicate that MIRs, at least in part, amplified before the mammalian radiation." (p. 98; Abstract)
+- "The consensus may be considered an approximation of the original, transpositionally active element." (p. 99; Results and Discussion)
+- "Despite the large number of copies available, we could not group the MIR copies into subfamilies with any confidence" (p. 100; Results and Discussion)
+- "MIRs are generic looking SINEs that amplified in large numbers before this time and probably originated even before the split of eutherians and marsupials" (p. 102; Results and Discussion)
+
+</details>
+
+## 2. Subfamily succession, gene conversion and dating
+
+### Wacholder AC, Cox C, Meyer TJ, Ruggiero RP, Vemulapalli V, Damert A, Carbone L, Pollock DD (2014). Inference of transposable element ancestry. PLoS Genet 10:e1004482.
+
+[doi:10.1371/journal.pgen.1004482](https://doi.org/10.1371/journal.pgen.1004482) · Read: full text (Europe PMC PMC4133154)
+
+The authors argue that dividing a TE family into subfamilies by diagnostic sites assumes a master gene, but real subfamilies contain many source elements. They built a Bayesian MCMC method, AnTE, that gives for each sequence the probability that it replicated, how often, and from which ancestor each extant copy came. They tested it on 986 aligned copies (401 bp) of LAVA, a gibbon-specific composite TE, and on 972 human AluSc copies drawn at random from 34,515. For LAVA, the program CoSeg gave 14 subfamilies, and in 12 of them the observed deviation from the consensus exceeded all 1,000 mutation-only resamples. AnTE found at least 50 replicative LAVA sequences (99 % credible region 50 to 60 at the chosen penalty), and 6 to 11 for AluSc depending on the prior, against 3 CoSeg subfamilies. The authors also propose 9 new LAVA subfamilies and say that analyses should use the whole ancestry network.
+
+**For the master-copy model.**
+
+- Early work on primate Alu was read as supporting a master gene model in which one or a few sources make inert copies, each subfamily being the descendants of one master equal to the subfamily consensus; later studies found several sources per subfamily, and laboratory work showed that up to hundreds of elements can replicate (Introduction).
+- CoSeg subfamily consensus is unreliable as an ancestor: at many sites far more copies differ from it than mutation allows; implied high mutation rates were the first sign that sources already differed from the consensus (Introduction; Identification of CoSeg subfamilies).
+- LAVA: 50 to 60 replicative sequences (2 log-point penalty, selected because mutation-only could not be rejected: p = 0.064); the most successful LAVA source produced only 13 % of extant copies (Support for a large number of replicative LAVA sequences; Discussion).
+- AluSc: 6 to 7 replicative sequences; "most Alu Sc sequences derive from a single ancestor", so AluSc is closer to a "kind A" single-master picture than LAVA, but the two data sets are not comparable (Discussion).
+- 38 to 45 % of the discriminatory sites change more than once among replicative LAVA sequences; only about half of the 330 tested sites seem neutral to replication (constrained sites about 163), so function limits which sources arise (Many discriminatory sites are used multiple times).
+- Consensus-as-ancestor has "led to over-estimation of substitution rates and TE divergence times"; CpG sites were removed from the analysis (Discussion; Sequence processing).
+
+**⚠ Weaknesses and contradictions.** Only two families, one of them a young composite gibbon element, and a random 972 of 34,515 AluSc copies, so the AluSc count (6 to 7) is a sample-based lower bound. The number of sources depends on the prior penalty (LAVA 38 to 72); the authors chose 2 log points because mutation-only was not rejected there (Table 1). Each ancestor has one time point of activity, no mutation-versus-recombination separation, and site independence is assumed; CpG sites were excluded, so CpG decay (and any CpG-driven source differences) is not modelled, and one non-discriminatory CpG site looked discriminatory in the macaque check (Discussion; Validation of AluSc ancestry network). No poly(A) or truncation modelling. Candidate ancestors with variants no longer present are only added by a one-step search. No simulated control with a known answer is described. Relation to the background papers: consistent with Price 2004 (many sources; the paper cites Price for AluCode/CoSeg) and with the view that Shen 1991's single master or sequential masters fits only partly; the authors count 6 to 7 sources in AluSc alone. No CpG ratio is reported, so no conflict with Xing 2004 or Batzer and Deininger 2002 can be tested here.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Data: LAVA found in the gibbon genome with P-clouds, 1,136 3' regions, 986 after removing CpG and gap sites, microsatellites and gaps over 4 nt; AluSc 1,200 random of 34,515 aligned by hand, 972 retained. Method: discriminatory sites are those whose variant frequency exceeds the mean for that consensus base by more than three SD, plus sites associated with them (chi-square, p < 0.01); candidate ancestors are the observed discriminatory-site combinations, with new candidates added during burn-in; MCMC (10 million burn-in, 10 million sampled) estimates replicative frequency, a single time of activity per ancestor and a 10-parameter substitution matrix. A penalty of 0, 2, 4, 6 or 8 log points per ancestor sets the prior; Table 1 gives LAVA 60-72, 50-60, 44-52, 41-47, 38-43 and AluSc 8-11, 8-11, 7-9, 7, 7.
+
+Checks: the 3' root sequence of LAVA has 2 differences from the human homologous segment across 73 discriminatory sites, against 4 to 28 (mean 12.1) for other candidates. 57 LAVA sequences (6.5 %) and 19 Alu sequences (2 %) are assigned to a different subfamily than their most probable ancestor. Recombination across the LAVA VNTR is suggested for 26 of 337 sequences (7.7 %). For AluSc, homologous rhesus macaque copies (at least 80 % identical) were used: 5 of 6 discriminatory sites had a shared-to-unique difference ratio at least 3-fold the mean, and all predicted AluSc branches were validated. Figures: Fig. 1 (deviation per CoSeg subfamily), Fig. 2 (posterior number of replicative sequences), Figs. 3 to 5 (networks).
+
+**Quotes.**
+
+- "many of the subfamilies generated by these methods contain multiple source elements" (Abstract)
+- "In LAVA, 38–43 (99% credible region) replicative sequences were inferred even under the harsh 8 log penalty, many more than the 14 subfamilies identified by the CoSeg program" (Support for a large number of replicative LAVA sequences)
+- "Our analysis suggests that most Alu Sc sequences derive from a single ancestor, while the most successful LAVA source sequence is responsible for only 13% of extant LAVA elements." (Discussion)
+- "recent empirical studies have shown that up to hundreds of elements are capable of replication when placed in a laboratory system" (Introduction)
+- "has led to over-estimation of substitution rates and TE divergence times, and to incorrect inference of substitution patterns" (Discussion)
+- "We excluded CpG sites from our analysis because their elevated mutation rate violates site independence." (Discussion)
+
+</details>
+
+### Kass, Batzer, Deininger (1995). Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution. Mol Cell Biol 15:19-25.
+
+[doi:10.1128/MCB.15.1.19](https://doi.org/10.1128/MCB.15.1.19) · Read: full text (owner's PDF, 150019.pdf)
+
+The authors tested one young human Alu element (subfamily Sb2) in the low-density lipoprotein receptor (LDLR) gene. A PCR assay seemed to show that an Alu was present at this spot in chimpanzee, gorilla, orangutan and green monkey, which would make it much older than expected for Sb2. They cloned and sequenced the PCR products from these primates (owl monkey could not be amplified reliably). The nonhuman primates carry an old primate-specific (PS) Alu at this spot, not an Sb2. The flanking DNA on the 5' side follows the normal primate tree, but the Alu itself in humans does not, so the Alu was changed on its own, inside the element. They call this a gene conversion from one of the oldest to one of the youngest subfamilies. Four other human groups (Asian, Eskimo, African American, Caucasian) all carry the Sb2 sequence at this locus. They call such events clearly very rare and give three possible mechanisms, none tested. Evidence is one locus, so it shows that such conversions can happen but not how often.
+
+**For the master-copy model.**
+
+- Human LDLR Alu is Sb2-type; the other primates have a PS Alu that differs from Sb2 at 16 diagnostic positions (including three duplication-deletion events), so the subfamily shift covers "more than 16" positions spanning most of the element (p. 20, p. 22).
+- Conversion was confined to the Alu: the 5' flank has the expected primate phylogeny, and a truncated 47-nt second Alu in the 3' flank is conserved with no conversion (p. 20).
+- Interpretation of the authors: a younger Sb2 source (master) gene may be able to convert pre-existing older Alus as well as retropose; converting donor proposed as Sb2 cDNA (double- or single-stranded) or stable integration followed by unequal crossover (Fig. 4) (p. 22-24).
+- The first 55 nt of the Alu has no subfamily diagnostics, so the conversion tract may have ended there; Alu-Alu recombination is reported to prefer the left half near the A and B boxes; the BC200 pseudogene is cited as a second left-arm conversion that reached position ~36 (p. 23).
+- The authors conclude gene conversion is much less important than retroposition in SINE evolution; most HS and Sb2 Alus are absent at the orthologous nonhuman primate loci (p. 24).
+- Sample: 6 species of primate DNA; the tree of the Alu sequences has consistency index 0.89 (p. 21). Three or more alleles are said to be kept at this locus in humans (p. 21).
+
+**⚠ Weaknesses and contradictions.** - One locus only, so the rate and generality of such conversions are not measured; the mechanism is "still unclear" and the three models are not tested (p. 22-24). Owl monkey could not be sequenced and green monkey flank data were insufficient (p. 20).
+- Conflict with the batch: Roy-Engel 2002 later finds 3 conversion events in 543 young-Alu loci and argues the impact on Alu evolution may be "grossly underestimated" (p. 1038), while Kass 1995 concludes that conversion does not play a major role (p. 24); the two statements differ in emphasis and are not directly comparable (different screens).
+- Related papers in the coordinator's list (Xing 2004, Price 2004, Wacholder 2014) were not read by me; none found that directly contradicts this paper's claims.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The work started from a PCR screen of young Alu (subfamily Sb2) loci. For the Sb2 element in the 3' untranslated region of the LDLR gene, primers flanking the element gave a product of about 1.0 kb in human, chimpanzee, gorilla and green monkey, and a product about 300 bp smaller in owl monkey, which looks like "no Alu" (p. 20, Fig. 1B). A second Sb2 locus (LCAT) behaved as expected: Alu present in humans, absent in chimpanzee (Fig. 1A). The first LDLR primer set gave clones from green monkey and owl monkey that were not Alu or not LDLR, so a second primer set was used; it confirmed an Alu in green monkey, while owl monkey could not be amplified reliably (p. 20).
+
+Sequencing showed that the apparent old Sb2 was an artefact of presence/absence PCR. The orthologous loci share well-conserved flanks (Fig. 2), but the nonhuman primate Alus carry none of the Sb2 diagnostic nucleotides and instead are PS Alus differing from Sb2 at 16 diagnostic positions, including three separate duplication-deletion events (p. 20). The 5' flank gave a tree (Clustal; PAUP not single-tree) with human, chimpanzee and gorilla as a clade and orangutan outside, as expected from primate systematics, whereas the Alu sequence tree (Fig. 3C, PAUP consistency index 0.89, PS consensus as outgroup) follows primate systematics until the human sequence is added (p. 20-21).
+
+The authors then ask whether it is a human-wide event. Sb2 sequence was found at this locus in Asian, Eskimo, African American and Caucasian individuals with slight variation at nondiagnostic positions, so the conversion is older than the human radiation (p. 21). The Discussion offers three mechanisms (Fig. 4): primer extension with a double-stranded or single-stranded Sb2 cDNA as donor, or stable integration of an Sb2 cDNA into the A-rich 3' end of the old Alu followed by unequal crossover (p. 22-24). The LDLR locus is known for frequent Alu-Alu recombination, which the authors suggest may point to local instability (p. 23).
+
+**Quotes.**
+
+- "The change in the human sequence apparently occurred by a gene conversion event only within the Alu element itself, converting it from one of the oldest to one of the youngest Alu subfamilies." (p. 19; Abstract)
+- "This shift encompasses more than 16 distinct diagnostic positions which span most of the Alu repeat." (p. 22; Discussion)
+- "Since a younger subfamily element converted the older subfamily element, it is possible that a source gene (11, 24) has the ability to not only retropose but also convert preexisting Alu repeats." (p. 24; Discussion)
+- "Therefore, gene conversion likely does not play a major role in SINE evolution compared with retroposition." (p. 24; Discussion)
+- "Most HS and Sb2 Alu elements located in human loci are absent in orthologous nonhuman primate loci" (p. 24; Discussion)
+
+</details>
+
+### Roy-Engel, Carroll, El-Sawy, Salem, Garber, Nguyen, Deininger, Batzer (2002). Non-traditional Alu evolution and primate genomic diversity. J Mol Biol 316:1033-1040.
+
+[doi:10.1006/jmbi.2001.5380](https://doi.org/10.1006/jmbi.2001.5380) · Read: full text (owner's PDF, jmbi.2001.5380.pdf)
+
+The authors started from over 4500 human loci with young Alu subfamilies and tested a subset of 543 by PCR in chimpanzee, pygmy chimpanzee, gorilla, orangutan, green monkey and owl monkey, asking whether the Alu is also present at the same place. Almost all young Alus were human-only, as the master-gene model predicts. A few loci gave unexpected "present" results, and sequencing showed two kinds of events. Two loci (Yb8NBC253, Ya5NBC42) were gene conversions of an older Alu into a younger subfamily type, and three loci in the owl monkey were independent insertions of different Alus at nearly the same place. Conversions covered only part of the element. The owl monkey insertions suggest a higher Alu amplification rate there. The authors think they have only seen the tip of the iceberg for gene conversion because their screen is biased to young subfamilies and to conversions that change diagnostic sites. The numbers of events are small (3 and 3), so the rates are rough.
+
+**For the master-copy model.**
+
+- Screen: 543 human loci (231 Ya5, 14 Ya5a2, 14 Ya8, 244 Yb8, 40 Yb9); successful PCRs per species: chimp 399, pygmy chimp 217, gorilla 268, orangutan 177, green monkey 202, owl monkey 139 (p. 1035, Table 1).
+- Gene conversion at Ya5NBC42: the ancestral element is Y (green monkey, chimps); human sequence converted to carry 3 of 5 Ya5 diagnostics, gorilla converted "backwards" to an Sx-like element; in both only part of the Alu was converted (p. 1035, p. 1038).
+- Yb8NBC253: non-human primates carry an "S"-like Alu, so conversion to Yb8 in humans occurred after the human-African ape split (4-6 Myr) (p. 1035).
+- Parallel insertions: 3 in owl monkey of ~139 loci (2.2%); rate 3 events per 4865 million insert-site-years versus none in 12,125 for the other primates; all three came from the same genome (p. 1036).
+- Conversions probably involve regions of 50 bp or less and often leave diagnostics unchanged, so the effect is probably underestimated; earlier work cited: conversion may explain 10-20% of Ya5 SNP diversity; young Ya5/Yb8 are only ~0.5% of all Alus; Alu average divergence ~15% (p. 1038).
+- Alu amplification rate now ~1 new insertion per 100-200 births, down about two orders of magnitude from the peak (p. 1034).
+
+**⚠ Weaknesses and contradictions.** - Biased screen: only loci that already hold young Alus in humans were tested, and conversions that leave diagnostics unchanged are missed; the authors say the impact may be grossly underestimated (p. 1038). Only 3 events of each type, so rates have wide uncertainty; PCR failures (marked 0) at two cells and insertion site preference add uncertainty (p. 1035-1036).
+- Rate estimates are by arithmetic on assumed species times (Fig. 1) and counts of PCRs; the owl monkey rate is stated as "much more than 2.5 times faster", not as a precise value (p. 1036).
+- Conflict with Kass 1995: that paper calls a conversion "very rare" and secondary; Roy-Engel 2002 says conversion may have a significant influence (p. 1038) and cites 10-20% of Ya5 SNP diversity. This is a change in emphasis, not a data conflict.
+- Xing 2004, Price 2004, Wacholder 2014 not read by me; the text of this paper supports the few-master-genes model ("few mobilization competent elements", p. 1034) and Price 2004's "at least 143 source elements" would differ from "a few", although a number is not given in this paper.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The starting data are over 4500 human loci with young Alu elements gathered earlier by BLAST searches; a subset of 543 loci was tested by PCR in six primate DNAs (chimp, pygmy chimp, gorilla, orangutan, green monkey, owl monkey) using primers designed on the human sequence. Two loci failed in some samples (marked 0 in Table 1), which the authors put down to primer mismatch (p. 1035). Almost all loci were human-only; the exceptions were then sequenced (p. 1035).
+
+The two conversion loci are described in Table 1 and Fig. 3. At Ya5NBC42, green monkey and both chimpanzees have a Y Alu, so the Y element came first; the human copy was converted so that it has three of five Ya5 diagnostics (labelled Ya3), and the gorilla copy was converted to carry an Sx diagnostic (a dinucleotide deleted between S and Y), i.e. "backwards" (p. 1035, p. 1038). At Yb8NBC253 all non-human copies are S-like and the human one is Yb8 (p. 1035). Three further loci (Ya5NBC91, Ya5NBC188, Yb8NBC185) contained different Alus at slightly different positions in human and owl monkey, with different direct repeat lengths; one shifted by a few bases, one shifted and inverted, one shared one end of the site (Fig. 2, p. 1036).
+
+The amplification-rate arithmetic is in the Results: owl monkey 139 loci x 35 Myr = 4865 million insert-site-years with 3 events, against (399 x 5) + (217 x 5) + (268 x 5) + (177 x 15) + (202 x 25) = 12,125 million insert-site-years with none for all other primates; the 3 events over the total 16,990 million insert-site-years are called "relatively unique" (p. 1036, p. 1038). Because ~500 loci x average 25 Myr gives no parallel insertion in old-world primates, the authors say Alu insertion polymorphisms are almost homoplasy free in humans (p. 1038). The Discussion also notes older reports of parallel SINE insertions (rodent B1, Mys family) and discusses a transgenic mouse study that found little conversion for 624 bp, which the authors think is not comparable to millions of Alu copies (p. 1038).
+
+**Quotes.**
+
+- "In previous studies, we utilized basic local alignment search tool (BLAST) searches of the human genome to retrieve over 4500 different loci containing Alu elements belonging to young subfamilies" (p. 1035; Results)
+- "In both cases only a portion of the Alu element was gene converted." (p. 1035; Results)
+- "Out of approximately 500 loci analyzed only three contained parallel independent Alu insertions." (p. 1037-1038; Discussion)
+- "where the authors suggest that it may have contributed to between 10 % and 20 % of the Alu Ya5 SNP (single nucleotide polymorphism) diversity involving extensive levels of short gene conversions" (p. 1038; Discussion)
+- "the majority of gene conversions between Alu elements probably encompass small genomic regions (50 bp or less)" (p. 1038; Discussion)
+
+</details>
+
+### Kapitonov & Jurka (1996). The age of Alu subfamilies. J Mol Evol 42:59-65.
+
+[doi:10.1007/BF00163212](https://doi.org/10.1007/BF00163212) · Read: full text (owner's PDF, bf00163212.pdf)
+
+The authors aligned a large public collection of human Alu sequences (11 to 554 copies per subfamily) to their subfamily consensus and computed the distance with Kimura's two-parameter model, leaving out CpG sites. They converted distance to age with one rate, 0.16% per million years, taken from primate pseudogene and single-copy DNA. This put the oldest dimeric subfamilies (AluJo and AluJb) at about 81 Myr, which is some 26 Myr older than earlier estimates, and the free left arm monomer (FLA) at 112 Myr, back to the start of the mammalian radiation. Young subfamilies come out at 3 to 4 Myr (Sb2, HS/PV). They also show that copies of each subfamily are more variable than a single master gene would give (variance/mean 1.5-2.0, not about 0.85-1), and describe a new minor subfamily (AluSg1, 8 copies). They state that the ages assume one source gene per subfamily. Standard deviations are large (for example 81 +/- 19 Myr).
+
+**For the master-copy model.**
+
+- Method: divergence of each copy from consensus, Kimura distance K, age T = K / 0.0016 per Myr; CpG sites excluded; the same formula is claimed valid when one of the two sequences is the unchanged source gene (p. 60).
+- Table 3 ages (Myr, SD, n): FLA 112 (31, 82); Jo 81 (19, 343); Jb 81 (31, 368); S 48 (24, 496); Sx 37 (19, 554); Sg 31 (12, 220); Sq 44 (19, 345); Sp 37 (19, 273); Sc 35 (16, 183); Sb 19 (12, 449); HS/PV 4 (4, 34); Sb2 3 (3, 11) (p. 63).
+- Subfamilies are not homogeneous: variance/mean of mismatches is 1.5-2.0, AluS shows two maxima at 10 and 15 mismatches; neither locus-dependent mutation rate (flank base composition differs) nor two consensuses explains it (p. 61).
+- AluSg1: 8 copies, 5 diagnostic positions vs AluSg (deletion of G at 188; T57, A79, G96, G151, T195); 93.3% similar to Sg (p. 61-62, Table 2).
+- AluJo vs AluJb: nearly equal average distance and age (81 Myr), AluJo has more indels; the AluJb SD is higher, which may mean inhomogeneity (p. 63).
+- Alu age estimates may be underestimated for old subfamilies because indels were counted as single mismatches while indel rates are lower than point rates (p. 62).
+
+**⚠ Weaknesses and contradictions.** - The age is by one assumed rate, 0.16% per Myr, taken from hominoid data alone, and the authors admit a faster rate in early primate evolution would make FLA younger (p. 64). The same rate is used for rodent-primate split reasoning, so checking the age against the 100 Myr split may be partly circular (digest-writer's note, not stated by the authors) (p. 64).
+- The formula assumes each subfamily came from a single master and the paper itself shows the data are overdispersed (V/E 1.5-2.0) and that subfamilies contain minor subfamilies; ages "may need to be slightly revised in either direction" (p. 61, p. 64). Standard deviations are large (for example 81 +/- 19 Myr) (p. 63).
+- Indels were counted as one mismatch, which the authors say probably underestimates the age of old subfamilies (p. 62); results depend on the alignment (about 1% difference, p. 62).
+- Conflict with Price et al. 2004 (coordinator's note; not read by me): 4 Myr per 1% divergence is a rate of 0.25% per Myr versus 0.16% per Myr here (6.25 Myr per 1%), so the same divergences give ages that differ by a factor of about 1.6; and Wacholder 2014 says the consensus-as-source approach used here overestimates divergence times. Xing 2004's non-CpG rate of 0.0015 per site per Myr is close to the 0.0016 used here (consistent).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Data and method (p. 60): Alu sequences from a public collection (Jurka 1994) were classified by diagnostic positions (Jurka and Milosavljevic 1991; Jurka 1995), pairwise aligned to the subfamily consensus with the Smith-Waterman algorithm (program MALN) and combined into multiple alignments. Divergence d = mismatches/(matches + mismatches), indels as one mismatch each, CpG sites excluded. Because transitions are about twice as frequent as transversions, Kimura's two-parameter distance K = -0.5 ln{(1 - 2P - Q) sqrt(1 - 2Q)} was used. Age T = K/0.0016 uses a rate of 0.16% per Myr from primate single-copy DNA and pseudogene divergence (Britten 1994b) (p. 60).
+
+Results (p. 61-63). Homogeneity test: if a subfamily came from one master by retroposition, mismatches per copy follow one binomial distribution with variance smaller than mean; observed V/E is 1.5-2.0 against 0.85-1 expected, with AluS having two maxima at 10 and 15 mismatches; the two groups of AluS have the same consensus, but the flanking base composition differs more among more diverged copies (Fisher test, p = 0.01) (p. 61). A minor subfamily AluSg1 was defined from 8 AluSg copies (Table 1 lists loci; Table 2 gives diagnostic positions with probabilities between about 10^-4 and below 10^-7) (p. 61-62). Table 3 (p. 63): similarity to consensus falls from 99.38% (Sb2) to 81.70% (FLA); Kimura distance 0.005 to 0.18; ages as listed above. Table 4 (p. 63) shows AluJo and AluJb have very similar similarity (about 86-88%) under different length filters, but the average indel number is higher in AluJo (4.2-5.2 vs 3.1-3.5).
+
+Discussion (p. 63-64): the estimates for AluJ differ from Labuda and Striker 1989 (only about two dozen sequences) and from Britten 1994b (the authors reproduce 13% at CONSBI positions against his 9%, and think he used only full-length AluJ copies). An age of 80 Myr fits the lack of AluJ in rodents (split about 100 Myr), the finding of AluJo in lemurs and AluJo-like dimers in galago; FLA at 112 Myr is similar to the PB1 rodent ancestor and would put FLA-like elements in other mammalian orders (p. 64).
+
+**Quotes.**
+
+- "We conclude that AluJ sequences are some 26 Myr older than previously thought." (p. 59; Abstract)
+- "We define any Alu subfamily as homogeneous if all Alu sequences have been derived from a single master sequence via retroposition." (p. 61; Materials and Methods)
+- "As a result, the divergence distribution of Alu sequences relative to their consensus cannot be satisfactorily described using the binomial distribution." (p. 61; Results)
+- "The rate of change of these sequences has been estimated as 0.16% per million years." (p. 60; Materials and Methods)
+- "Using the same approach, the average age of the FLA gene was estimated in this paper at 112 million years" (p. 63; Results)
+- "However, major Alu subfamilies appear to include minor subfamilies. Pending the number and age of these sub(sub)families, the age estimates may need to be slightly revised in either direction." (p. 64; Discussion)
+
+</details>
+
+## 3. Decay of copies after insertion: rates, CpG, tails, truncation
+
+### Xing, Hedges, Han, Wang, Cordaux, Batzer (2004). Alu element mutation spectra: molecular clocks and the effect of DNA methylation. J Mol Biol 344:675-682.
+
+[doi:10.1016/j.jmb.2004.09.058](https://doi.org/10.1016/j.jmb.2004.09.058) · Read: full text (owner's PDF, j.jmb.2004.09.058.pdf; text read from C:\work\SINE_master_gene\text\j.jmb.2004.09.058.txt). Note: Table 1 and Table 2 are scrambled in the text file (columns shifted by one row), so only numbers given in the running text are used below.
+
+The authors collected 5296 Alu copies from 20 subfamilies (young AluY, middle-aged AluS, old AluJ). For each subfamily they counted changes at CpG sites and at all other sites against the subfamily consensus. In young and middle-aged subfamilies CpG sites changed about six times more than other sites, not the ten times that was normally used. Using six instead of ten gave CpG-based ages that agree with ages from non-CpG sites. In the oldest (AluJ) subfamilies the CpG excess drops to about 3.7, lower than a simple model predicts. They suggest either the general mutation rate slowed in primates, or CpG mutation rate rose around 35 million years ago when retrotransposition burst and methylation increased. They tested both ideas with computer simulations; neither fits perfectly.
+
+**For the master-copy model.**
+
+- Observed ratio R of CpG to non-CpG substitution density: average 6.72 for AluY (AluYa5a2, R = 43.77 from 33 copies and ten mutations, excluded), 6.18 for AluS (range 5.42-7.01), 3.67 for AluJ; linear fit of CpG vs non-CpG density for Y+S gives slope 5.89, r2 = 0.98 (p. 676-677).
+- Age examples: AluYa5 2.33 Myr (non-CpG), 2.63 (CpG, alpha = 6), 1.58 (CpG, alpha = 10); AluSg 34.23, 34.68 and 20.81 Myr. Alpha = 6 agrees with non-CpG ages; alpha = 10 gives systematically younger ages (p. 677).
+- Neutral non-CpG rate used: 0.0015 substitutions/site/Myr (from refs 17, 18 of the paper); CpG rate = non-CpG rate x alpha; simulations with alpha 5, 7.5, 10, best overall fit alpha = 7.5 (p. 679, 681).
+- Models: Jukes-Cantor d(ncg) = 3/4(1 - exp(-4/3 m t)), CpG decay d(cg) = 1 - exp(-m(cg) t); simulation: 100 perfect AluY consensus copies, 50,000-year steps, K2P with a transition:transversion ratio of 4 (the multiplication sign is garbled in the text file), CpG sites revert to non-CpG rate once mutated and can be recreated by back mutation (p. 679, 681).
+- Rate slowdown model: non-CpG rate 0.0035/site/Myr in the older period, falling at about 35 Myr to 0.00117 (Fig. 4a caption, p. 680); alternative: alpha changing from 10.0 to 7.0 at about 35 Myr (p. 680).
+- CpG are about 20% of Alu sequence; CpG in Alu up to 30% of all 5mC sites in the human genome; Alu over 1.1 million copies, about 10% of genome; in human 60-90% of CpG carry 5mC in vertebrates; CpG present at about 20% of expected frequency in human (p. 675).
+- Alu mostly inserted 35-50 Myr ago; AluS about 62% of all Alu (p. 679). Poly(A) tails and insertions removed from alignments, deletions over 50 bp excluded, so tails and indels are not measured (p. 681).
+
+**⚠ Weaknesses and contradictions.** - Neither model fits the old subfamilies: "discrepancies were still apparent, indicating further factors are likely involved" (p. 679). The slowdown/alpha explanations are hypotheses, and the alpha change from 10.0 to 7.0 is described as an increase in CpG methylation effect while the numbers go down; the text does not explain this direction (p. 680).
+- The neutral rate 0.0015/site/Myr is taken from literature, not measured; the Methods give 0.0010 (1-35 Myr) and 0.0035 (36-80 Myr) with 0.00117 "recent", while the Fig. 4a caption says 0.0035 to 0.00117 at about 35 Myr: the recent value differs between caption and Methods (p. 680-681). Small samples for Ya5a2 and Ya8 (n = 33) made R unreliable (p. 676-677). Data are seen "through the lens of the human lineage" only (p. 680). Poly(A), indels and consensus-based counting: counts are against subfamily consensus, so Wacholder et al. 2014 (not read by me) would predict overestimated divergence; the paper does not address this.
+- Conflict with Hwang & Green 2004 (as relayed by the owner: CpG/overall rate about 30 in great apes, under 15 in hedgehog): possibly in tension with R = 6 (alpha 6-7.5), but the quantities may be defined differently (substitution density per CpG site vs rate ratio); I cannot confirm without those papers. Conflict with Kumar & Subramanian 2.2e-9/bp/year: the 0.0015/Myr used here equals 1.5e-9/yr, lower than that average; not a direct contradiction (different lineage and taxa).
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The dataset is 12 AluY subfamilies taken from the authors' earlier papers (Ya5, Ya5a2, Ya8, Yb7, Yb8, Yb9, Yc1, Yd3, Yd6, Ye5, Yg6, Yi6), plus AluYd and a random subset of seven AluS and AluJ subfamilies pulled from the UCSC July 2003 human draft with RepeatMasker. Copies of each subfamily were aligned with Clustal X, manually adjusted, and substitutions were recorded against the subfamily consensus. Only C->T and G->A at CpG sites counted as CpG substitutions. Densities are substitutions divided by the number of CpG (or non-CpG) sites in the consensus (p. 681).
+
+Table 1 (sample sizes 33 to 915 per subfamily, CpG densities rising from under 1% in the youngest to about 45% in the oldest, non-CpG from near 0 to about 13%) shows R falling from about 6-7 in Y and S subfamilies to 3.43-3.90 in the two oldest J subfamilies (AluJo, AluJb). Because CpG sites decay unidirectionally, the dCpG vs dnon-CpG relation is expected to bend, which the authors model analytically (Jukes-Cantor) and by simulation. The oldest subfamilies fall below both curves (Fig. 3a, 3b, p. 678).
+
+Two explanations were simulated. A higher early non-CpG rate with a later slowdown (Fig. 4a) approximates the data better than a constant rate but does not fully fit. An alpha drop from 10 to 7 at about 35 Myr (Fig. 4b) gives an approximate fit. A third idea, that methylation is more efficient in CpG-rich young elements (a proximity effect), is mentioned but not tested (p. 680).
+
+**Quotes.**
+
+- "The AluYa5a2 subfamily was therefore excluded from the subsequent analyses, yielding an average R for AluY subfamilies of 6.72." (p. 677; Results)
+- "For the intermediate AluS subfamilies, R ranged from 5.42 to 7.01 with an average of 6.18, similar to AluY subfamilies. By contrast, the oldest AluJ subfamilies exhibited substantially lower R values, with an average of 3.67 (Table 1)." (p. 677; Results)
+- "This analysis therefore suggests that a relatively constant sixfold higher CpG versus non-CpG substitution rate can generally be used in Alu subfamily age estimation and other applications for the CpG decay in Alu elements less than 50 myrs old." (p. 677-678; Results)
+- "It is generally accepted that CpG mutations in Alu elements occur about ten times faster than non-CpG mutations, and traditionally a ten times faster molecular clock has been applied for CpG mutations." (p. 676; Introduction)
+- "However, we found that the two oldest Alu subfamilies, AluJo and AluJb, showed a substantially sharper decline in R when compared to expectations." (p. 679; Discussion)
+- "Since Alu elements represent 10% of the human genome and are heavily methylated, the pattern we report here may reflect the general CpG decay pattern in humans." (p. 680; Conclusion)
+
+</details>
+
+### Arndt, Petrov, Hwa (2003). Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation. Mol Biol Evol 20:1887-1896.
+
+[doi:10.1093/molbev/msg204](https://doi.org/10.1093/molbev/msg204) · Read: full text (arXiv preprint cond-mat/0301520; journal version not seen). Pages below are arXiv preprint pages 1-27. Table 1 (the list of the 42 subfamilies with counts and lengths) did not extract from the PDF ("Lesefehler") and PDF page rendering is not available here, so Table 1 was not read.
+
+The authors use the huge numbers of repeat copies in the human genome (Alu, MIR, L1, L2, L3) as a fossil record. They built a maximum-likelihood method that corrects for multiple hits and treats the CpG-to-TpG/CpA change as its own process, then estimated seven substitution types for 42 repeat subfamilies from young to about 250 million years old. Ordinary transitions stayed in a fixed proportion to transversions over the whole period. The CpG transition rate did not: it jumped 4 to 8 times at about 90 million years ago, around the mammalian radiation. At the same time the dependence of substitution pattern on regional GC content changed, from a pattern that preserved GC-rich and GC-poor regions to one that erodes them. Tests on artificially aged sequences show the method recovers rates within about 1% (constant) or under 10% (changing rates).
+
+**For the master-copy model.**
+
+- Method: each copy is compared with its RepBase ancestor (the "master"/consensus), counting substitutions with left and right neighbour bases; seven frequencies (4 transversions, 2 transitions A:T<->G:C and G:C<->A:T, CpG transition) estimated with 64 differential equations for multiple and back hits (p. 6-7).
+- Data: about 2,800 Mbp autosomal sequence (Build 28); 42 subfamilies (7 Alu, 32 L1, plus L2, L3, MIR); alignments shorter than 250 bp (Alu) or 100 bp (others) excluded; 410 Mbp used (p. 4-5).
+- Relative to the average transversion rate, A:T->G:C is 2.74 +/- 0.04 and G:C->A:T is 5.5 +/- 0.1, constant over about 250 Myr (p. 11).
+- CpG transition: slope 39.5 +/- 2.6 (young elements) vs 8.4 +/- 2.5 (old), break at t0 = 0.025 average transversion frequency, about 90 MYA, i.e. 4- to 8-fold increase; P = 1e-13 against a single line (p. 11-12).
+- Time scale: 0.01 average transversion frequency is about 35 Myr (calibrated with Kapitonov and Jurka Alu ages); data span about 250 Myr (p. 11).
+- Direct counting of CpG changes saturates at 0.5 once the transversion frequency exceeds 0.02; ML recovers the true ratio within 1% (p. 9). Quoted elevation of CpG rate "as much as 10-fold" (p. 3).
+- ML-reconstructed ancestor differs from the RepBase consensus at under 1% of sites; the star phylogeny is assumed (under 10% of copies from duplication, per personal communication); retrotranscription errors are ignored (p. 5-6, 8).
+
+**⚠ Weaknesses and contradictions.** - This is the arXiv preprint, not the journal version; numbers may differ in the published paper (all pages).
+- Rates are relative to the average transversion rate; the absolute time scale rests on Alu insertion ages from Kapitonov and Jurka (1996) and is applied to all families (p. 11). Rates are assumed time-independent in each segment and fitted by two lines with the break chosen by least squares (p. 12). The authors say "the bigger estimation error is expected in the older, pre-90 MYA patterns" (p. 15). The explanation is "highly speculative" (p. 17). The RepBase ancestor is assumed correct (checked: under 1% differences, p. 8). Star phylogeny assumed (p. 5).
+- Possible conflict with Hwang & Green 2004 (relayed): they give CpG rate / overall rate about 30 in great apes to under 15 in hedgehog, with an elevated CpG rate in all eutherians, while this paper says the rise happened once, around 90 MYA, shared by eutherians; broadly compatible, but the ratios are not defined on the same denominator (here: average transversion). Compared with Xing 2004: Arndt finds the CpG rate lower in older material relative to young; Xing finds the CpG excess (R) lower in older Alu; same direction in the data, different interpretation (see Cross-paper notes). Wacholder 2014 (relayed): consensus-based divergences overestimate; this paper uses ML ancestors that match RepBase within 1%, partly answering it.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Copies were found with RepeatMasker (-gc 43, -a) and aligned to RepBase subfamily ancestors; 46% of the genome was repeat or low complexity. Copies were also split into seven bins (30-60% GC) by the GC content of 2-10 kb flanks, with repeats subsampled in proportion to genome sequence per GC bin (p. 4-5). Performance tests aged 20,000 synthetic MIR copies (5 Mbp) with known rates (transition rates 3x and 5x, CpG 40x the transversion rate): ML slopes reflected true rates within 1%; with a step change in CpG rate from 40x to 8x at t0 = 0.025, the older slope was recovered with under 10% error (Fig. 1-3, p. 8-10).
+
+Main result (Fig. 4, p. 11-12): the two single-nucleotide transitions plot as straight lines against the average transversion frequency (R = 0.99), so the genome-wide pattern is time-independent. The CpG transition needs two lines. L1Pxx (primate) copies fall on the steep part and L1Mxx (all-eutherian) copies on the flat part, an independent confirmation. A speculated cause is higher germline methylation at the radiation.
+
+GC-bin analysis (Fig. 5-7, p. 12-14): for young repeats (transversion frequency below 0.02) the transition rates barely depend on regional GC; for old repeats (above 0.03) GC-enriching transitions are faster in GC-rich regions and AT-enriching ones in GC-poor regions, which keeps isochores (predicted stationary GC matches observed flanks, Fig. 6b). After about 90 MYA the dependence is weak and AT-enriching substitutions exceed GC-enriching ones everywhere, so high-GC isochores are eroding; the eventual stationary GC is 35-40% in about 400 Myr (p. 14). High-GC isochores had at most 5% higher GC 90 MYA (p. 16). The authors link the CpG jump and the loss of GC dependence to a possible transposon invasion and more chromosomal rearrangements, calling this "highly speculative" (p. 16-17).
+
+**Quotes.**
+
+- "At around 90 Myr ago (around the time of the mammalian radiation), we find an abrupt 4- to 8-fold increase of the cytosine transition rate in CpG pairs compared to that of the reptilian ancestor." (p. 2; Abstract)
+- "we find each unit of t=0.01 in the average transversion frequency to correspond to approximately 35 Myr, with the entire dataset spanning nearly 250 Myr." (p. 11; Results)
+- "This leads to the conclusion that a 4- to 8-fold increase in the CpG-based transition rate occurred at t0=0.025." (p. 12; Results)
+- "leading to a sharply elevated (by as much as 10-fold) rate of substitution from CpG to TpG and CpA" (p. 3; introduction)
+- "The Master sequences was not the same for every burst; this way various sub-families of RE have been generated at different times in evolution." (p. 4; introduction)
+
+</details>
+
+### International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. Nature 409:860-921.
+
+[doi:10.1038/35057062](https://doi.org/10.1038/35057062) · Read: repeat and substitution-rate sections only (owner's PDF): "CpG islands" (p. 877), "Repeat content of the human genome" through age distribution, GC distribution of Alu, biases in human mutation and chromosome Y (p. 879-887). Text from C:\work\SINE_master_gene\text\35057062.txt (columns interleave; table 11 labels are partly shifted). Not read: the rest of the paper.
+
+The paper counts the repeats of the draft human genome: 45% is recognisable transposon-derived sequence, including 13% SINEs (1.5 million copies) of which Alu is 10.6%. Each copy was compared with the inferred ancestral consensus; percent divergence was turned into an age, which shows that most repeats are older than the placental mammal radiation and that Alu had a burst around 40 million years ago and activity fell after that. Young Alus lie in AT-rich DNA like LINEs, while older Alus are progressively concentrated in GC-rich DNA, a 13-fold enrichment in under 30 Myr. The paper also notes that CpG decays quickly by methylation and that substitution patterns depend on regional GC content.
+
+**For the master-copy model.**
+
+- SINEs 1,558 thousand copies, 359.6 Mb, 13.14% of the genome; Alu 1,090 thousand copies, 290.1 Mb, 10.60%; Alu is the only active human SINE; MIR and Ther2/MIR3 inactive (Table 11, p. 879-880).
+- Method: each of three million repeats compared to the consensus of its subfamily; divergence converted to Jukes-Cantor substitutions K = -3/4 ln(1 - 4/3 p); CpG sites in the consensus excluded because C->T at CpG is about tenfold higher than other transitions (Fig. 18 legend, p. 881).
+- Calibration: substitution rate in the last 25 Myr from relative rate test (old world monkeys diverged about 25 Myr; new world monkeys outgroup); human-gibbon 20-30 Myr, old world monkey 25-35, prosimian 55-80, eutherian radiation about 100 Myr (p. 881).
+- Alu cohorts in Fig. 23: AluY under 1% divergence (under 1 Myr), AluY 1-4% (1-5 Myr), AluY over 4% (5-30 Myr), AluSc (25-35 Myr), AluS (35-60 Myr), AluJ/FAM (60-100 Myr); divergences include CpG sites (p. 884). Alu lineage at least 80 Myr old, L1 at least 150 Myr (p. 882).
+- Alu burst peaking about 40 Myr ago; transposon activity fell over the past 35-50 Myr (p. 882).
+- Human vs mouse neutral rate: substitution level 1.7-fold higher in mouse (22 families predating the split); ratio about 1.7-fold over the past 100 Myr to 2.6-fold over the past 25 Myr (p. 883).
+- CpG about one-fifth of the expected frequency (4% expected) because methyl-C deaminates to T (p. 877). Regional bias: equilibrium constant K = 2.5, 1.9, 1.2 in 37, 43, 50% GC; expected equilibrium GC 29, 35, 44%; GC expected about 7% lower (p. 886). Male-to-female mutation ratio about 2.1 (mY:mX = 1.57) (p. 887). LINE1 copies average 900 bp (truncation) (p. 879). Small-deletion rate 75-fold higher in flies than mammals; half-life of non-functional DNA 12 Myr (fly) vs 800 Myr (mammal) (p. 882-883).
+
+**⚠ Weaknesses and contradictions.** - Draft sequence with repeat counts "obviously underestimated" and the time calibration "may not be constant over time or between lineages", to be revisited (p. 881). Divergence uses the Jukes-Cantor model, which "tends to underestimate higher substitution levels" (Fig. 18 legend, p. 881). The 1.7-fold mouse/human figure is "not shown" and probably an underestimate (p. 883). Old repeats are lost by deletion and hard to detect (p. 882).
+- Consensus-based divergence and ages: Wacholder et al. 2014 (relayed, not read) argue this overestimates divergence times, which applies to the Alu ages in Fig. 23. The relayed 2.2e-9 per bp per year of Kumar and Subramanian agrees with the Mouse Genome paper's human lineage rate, but this paper gives no per-year rate (none found). Relation to Xing 2004: this paper's tenfold CpG figure compares C->T at CpG with other transitions, Xing's 6 compares CpG with non-CpG substitution density of all types; different quantities, no direct conflict.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The census used RepeatMasker (09092000, sensitive) with RepBase 5.08 on the draft sequence: SINEs, LINEs, LTR and DNA transposons are 13%, 20%, 8% and 3%; total 44.83% (Table 11, p. 880-881). The age profile (Fig. 18, p. 881) is given in 1% divergence bins and in four 25-Myr bins: most repeats predate the eutherian radiation, DNA transposons were inactive in the last 50 Myr, LTR retroposons (ERVL, MaLR) died out about 40 Myr ago. LINE2 extinction 80-100 Myr ago is linked to the end of MIR (p. 882). In the mouse, activity did not decline (p. 882-883).
+
+GC distribution (Fig. 22-25, p. 884-885): LINEs are about fourfold enriched in AT-rich DNA, Alu up to fivefold lower there. Young Alu behave like LINEs; progressively older Alu are more GC-biased, so the remodelling is not an insertion preference. Authors consider deletion bias, negative selection in AT-rich DNA and positive selection in GC-rich DNA, and favour selection (with the proposal that SINE RNAs have a function). Chromosome 19 holds 5% of Alu in 2% of the genome (p. 885).
+
+Substitution bias (Fig. 27-28, p. 886): 80,000 substitutions in five DNA transposons grouped by flanking GC (CpG excluded) show a GC-dependent matrix; repeats shift in GC content with age toward their surroundings. Chromosome Y repeats are younger (p. 887).
+
+**Quotes.**
+
+- "For example, the substitution rate over roughly the last 25 Myr in the human lineage can be calculated by using old world monkeys (which diverged about 25 Myr ago) as a sibling species and new world monkeys as an outgroup." (p. 881; Age distribution)
+- "Indeed, apart from an exceptional burst of activity of Alus peaking around 40 Myr ago, there would appear to have been a fairly steady decline in activity in the hominid lineage since the mammalian radiation." (p. 882; Age distribution)
+- "In an analysis of 22 such families, we found that the substitution level was an average of 1.7-fold higher in mouse than human (not shown)." (p. 883; Age distribution, comparison with mouse)
+- "Strikingly, recent Alus show a preference for AT-rich DNA resembling that of LINEs, whereas progressively older Alus show a progressively stronger bias towards GC-rich DNA." (p. 884; Distribution by GC content)
+- "As a result, methyl-CpG dinucleotides steadily mutate to TpG dinucleotides." (p. 877; CpG islands)
+
+</details>
+
+### Mouse Genome Sequencing Consortium (2002). Initial sequencing and comparative analysis of the mouse genome. Nature 420:520-562.
+
+[doi:10.1038/nature01262](https://doi.org/10.1038/nature01262) · Read: repeat and substitution-rate sections only (owner's PDF): summary (p. 520), CpG islands (p. 529), Repeats (p. 529-534, Tables 5-6, Fig. 10-13), Rate of neutral substitution (p. 549) and the local-GC dependence of rates (p. 553-554). Text from C:\work\SINE_master_gene\text\nature01262.txt (columns interleave; exponents appear as "1029" for 10 to the minus 9). Not read: the remaining sections.
+
+The mouse genome has fewer recognisable repeats than human (37.5% vs 46%) but only because mouse changes faster and loses old repeats. Mouse has more lineage-specific repeats (32.4% vs 24.4%). Comparing 18 repeat subfamilies that already existed before the split, mouse copies are about twice as diverged as human copies. Using ancestral repeats aligned between the genomes, the neutral change since the split is 0.46-0.47 per site, about 0.31 in mouse and 0.16 in human. Mouse has four SINEs (B1, B2, ID, B4) against one in human (Alu). SINE density correlates strongly between human and mouse orthologous regions.
+
+**For the master-copy model.**
+
+- Ancestral repeats: median divergence of 18 pre-split subfamilies shows about 2-fold higher substitution in mouse; human least-diverged ancestral repeats about 16% mismatch, 0.17 per site; mouse at least 26-27%, about 0.34; total 0.51 (p. 530-531).
+- Per year, assuming a 75 Myr split: 2.2 x 10^-9 (human lineage) and 4.5 x 10^-9 (mouse lineage) (p. 531). Alignment-based: 165 Mb ancestral repeats, 66.7% identity, REV model gives 0.46-0.47 substitutions/site, split about 0.31 (about 4 x 10^-9/yr) mouse and 0.16 (about 2 x 10^-9/yr) human (p. 549).
+- Mouse rate "currently" about fivefold higher per year (from mouse-rat and human-gibbon, 20-25 Myr); human rate greater per generation, generation time at least 20-fold longer (p. 532). Table 6 mouse/human ratios per family range 1.57-1.96 (JC), adjusted 1.63-1.98 (p. 531).
+- Small indels (under 50 bp): deletions outnumber insertions by at least 2-3 fold in both species; loss at least twofold higher in mouse (p. 531). Large-deletion rate in mouse about 45%, twice human (p. 549, as read in text).
+- CpG: about fivefold under-represented in human and mouse; mouse has about 15,500 CpG islands vs 27,000 in human (p. 529). Mariner copies: non-CpG substitution 8% (HSMAR1, human) vs 22% (MMAR1, mouse), 97% identical to each other (p. 533).
+- SINE copy numbers (Table 5, p. 531): SINEs 1,498 thousand, 202.9 Mb, 8.22%; B1 564 thousand, 67.3 Mb, 2.66%; B2 348 thousand, 59.6 Mb, 2.39%; B4/RSINE 391 thousand, 57.1 Mb, 2.36%; ID 79 thousand, 5.3 Mb, 0.25%; human Alu 10.74% (the human column). B1 and Alu both derive from 7SL; B2 is tRNA-derived; ID is BC1-related (2-4,000 in mouse, over 130,000 in rat since the mouse-rat split) (p. 533).
+- Ancestral repeats are 5% of mouse vs 22% of human genome; RepeatMasker detection falls off above about 37% divergence; human data reach back 150-200 Myr, mouse 100-120 Myr (p. 530, 532).
+
+**⚠ Weaknesses and contradictions.** - The twofold ratio is an average over the whole period since the split and the factors "likely an underestimate because of an ascertainment bias against the most diverged copies" (Table 6 note and p. 531-532 text); the speciation time of 75 Myr is assumed (p. 531). The authors note that the draft WGS assembly misses young repeats (p. 532-533). Divergence is relative to consensus; Wacholder et al. 2014 (relayed) would predict overestimated divergence.
+- Agreement: the human-lineage 2.2 x 10^-9/yr here (p. 531) matches the Kumar and Subramanian value relayed by the owner (2.2e-9 per bp per year); the 4.5 x 10^-9 mouse figure is higher. This paper's CpG statement is qualitative (fivefold under-representation), so no conflict with Hwang & Green can be tested from it. Conflict with the IHGSC paper: the human paper gives 1.7-fold (2.6-fold in the last 25 Myr) while this gives about 2-fold; the authors present these as consistent.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Repeats were detected with RepeatMasker (July 2002, RepBase 5.3) on the mouse WGS assembly (Table 5, p. 531). Lineage-specific repeats were defined as present in one lineage only; families with 15-19% average divergence in human were checked individually. The transposition rate is "fairly constant in mouse" but peaked at 40 Myr and then plummeted in human (Fig. 10, p. 532). The assembly misses very young repeats, so the first mouse divergence bin is artificially low (p. 532).
+
+Rate estimation (Table 6, p. 531): for 18 subfamilies (L1MA6-10, L1MB, L1MC, MaLR MLT1, DNA MER20, MER33, MER53, Tigger6a, and others) the median mismatch and a JC-corrected level were computed in each genome; the ratio is 1.57-1.96. The authors note this is an average since the split including a period of similar rates. Simulation shows that adjusting human ancestral repeats to mouse rates leaves 6% recognisable, matching the 5% observed in mouse (p. 532).
+
+SINE comparison (p. 533-534): lineage-specific SINE density correlates strongly between orthologous 100-kb (human) windows and mouse; B1 vs Alu r2 = 0.784; SINE density in the other species predicts better than local GC content, so SINE density follows features correlated with but not identical to GC. L1 correlation is weaker (r2 about 0.45). Local rates in ancestral repeats vary with GC content in a quadratic way, and the pattern persists if CpG substitutions are removed (p. 554).
+
+**Quotes.**
+
+- "The neutral substitution rate has been roughly half a nucleotide substitution per site since the divergence of the species, with about twice as many of these substitutions having occurred in the mouse compared with the human lineage." (p. 520; Introduction)
+- "In human, the least-diverged ancestral repeats have about 16% mismatch to their consensus sequences, which corresponds to approximately 0.17 substitutions per site." (p. 530-531; Higher substitution rate in mouse lineage)
+- "we estimate that neutral divergence has led to between 0.46 and 0.47 substitutions per site" (p. 549; Rate of neutral substitution)
+- "indicate that the current substitution rate per year in mouse is probably much higher, perhaps about fivefold higher" (p. 532; Higher substitution rate in mouse lineage)
+- "In mammalian genomes, the palindromic dinucleotide CpG is usually methylated on the cytosine residue. Methyl-CpG is mutated by deamination to TpG" (p. 529; CpG islands)
+- "The mouse B1 and human Alu SINEs are unique among known SINEs in being derived from 7SL RNA" (p. 533; Differences between mouse and human)
+
+</details>
+
+### Giordano J, Ge Y, Gelfand Y, Abrusan G, Benson G, Warburton PE (2007). Evolutionary history of mammalian transposons determined by genome-wide defragmentation. PLoS Comput Biol 3:e137.
+
+[doi:10.1371/journal.pcbi.0030137](https://doi.org/10.1371/journal.pcbi.0030137) · Read: full text (Europe PMC PMC1914374)
+
+The authors date transposable elements (TEs) without using sequence divergence at all. They use the fact that a newer TE inserts into an older one and splits it. Their program TCF takes RepeatMasker fragments in the human genome (hg18), glues fragments of the same TE back together, and counts how often each TE interrupted each other TE. This gave 307,412 clusters with 636,125 interruptions covering 542 Mbp (about 19 % of the genome, over 40 % of all TE base pairs). From the 360 x 360 count matrix for the best-connected TEs, a hill-climbing method (IMA, run 100,000 times from random orders) finds the order that puts the fewest counts where an old TE would have interrupted a newer one. The resulting order matches known L1, Alu and DNA transposon chronologies, and agrees broadly with median divergence from the consensus. Six more mammals (chimp, rhesus, cow, dog, rat, mouse) were treated the same way, and the pairwise agreement of orders gave a species tree.
+
+**For the master-copy model.**
+
+- Divergence-from-consensus ages assume a constant molecular clock; substitution rates also depend on the element's CpG content because CpG mutates faster, and rates differ between species, chromosomes and regions (Introduction).
+- IMA gives an age order independent of sequence: older TEs are heavily interrupted and do not interrupt newer ones; ordering agreed with divergence in general, with the L1PA series in numerical order of age (Interruptional Matrix Analysis; Chronological Order of Human TEs).
+- The youngest and only active L1, L1Hs, was placed slightly before the inactive L1PA2: a case where an insertion-based order and an expected succession disagree (Interruptional Matrix Analysis).
+- Positional distributions of subfamilies overlap, which the authors read as continuous, overlapping evolution of subfamilies rather than sharp bursts (Chronological Order of Human TEs).
+- Non-autonomous DNA transposons (for example MER44a-d with Tigger7, Charlie12 with MER30, MER107) were placed in time next to their autonomous partner without using sequence; MER46c (divergence 24.9 % versus 14-15 % for other Tigger4 members) was placed far from Tigger4 (Analysis of DNA Transposons).
+- Alu: AluSx at position 317 of 360 interrupts many older elements and is interrupted by few; Alu subfamily order is "consistent with published reports" (Interruptional Matrix Analysis; Chronological Order).
+
+**⚠ Weaknesses and contradictions.** The method only gives relative order, not absolute age or copy numbers, and nothing on the master or on CpG decay in copies. It depends on RepeatMasker fragmentation and subfamily labels (the authors say it is "completely dependent on Repeat Masker data") and tends to misplace highly diverged elements (rat MIR/L3 appear "recent" in rat, probably misidentification) (Discussion; Analysis of Additional Mammalian Genomes). IMA is a hill climb with only local minima, so a consensus of 100,000 runs is used and errors in defragmentation preclude a single solution; counts for pairs with contemporary activity sit above the diagonal and are ambiguous (Interruptional Matrix Analysis). Elements with few interactions are excluded. Outliers were removed by hand (e.g. MLT1F1 into L1MC3, 114 times). The paper says nothing on how many source genes there are. Conflicts with Shen 1991, Price 2004, Xing 2004, Batzer and Deininger 2002: none found; it supports "overlapping subfamily activity" (continuous overlap) which is compatible with more than one source active at a time, but the authors do not draw that conclusion.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+TCF joins fragments with the same name, same strand and at most 500 bp of non-masked DNA between them, ordered by the difference in repeat index (overlap allowed up to 50 % of the smaller fragment). It tags 3,101 intact LTR elements and 2,273 L1 5' inversions so these count as single events, removes 40 tandem-repeat clusters, large arrays and segmental duplications. The matrix uses TEs with at least 29 % connectedness: 360 TEs, over 95 % of TEs and over 92 % of interruptions. The penalty is the sum over the upper triangle with a log damping for counts above 3; a random order scores about 45,000 and a converged run about 7,800 after about seven rounds. The state space is 360! (about 10^500 orders), so the final order is the median position over 100,000 runs, and the spread of positions is read as the time span of activity.
+
+DNA transposons: with 45 more elements (405 total), two MER1 and MER2 radiations, with a second MER1 period after MER2. Other genomes: connectedness 30 % for chimp and rhesus, 10 % for cow, dog, rat and mouse; 40,000 runs each. Elements match between species if mean positions fall in the central 90 % of the other's distribution. Tree distance = mismatches / (matches + mismatches), oldest elements excluded (above position 49 in human). Figures: Fig. 2 (matrix before and after), Fig. 3 (order of 360 TEs, L1 subfamilies), Fig. 4 (MER1 and MER2), Fig. 5 (seven genomes).
+
+**Quotes.**
+
+- "Analysis of TEs in the human genome revealed ∼600,000 examples where TEs have transposed into and fragmented other TEs, covering >40% of all TEs or ∼542 Mbp of genomic sequence." (Abstract)
+- "However, these divergence-based classifications are limited by the assumption that the mutation rate, or molecular clock, has been constant both over time and between the different classes of transposable elements" (Introduction)
+- "Substitution rates will depend on the original sequence of the element, especially the CpG frequency, because of its higher mutation rate." (Introduction)
+- "A notable discrepancy is the placement of L1Hs, the newest and only remaining active L1 element in the human genome, slightly before the inactive L1PA2 in the chronological order" (Interruptional Matrix Analysis)
+- "The fact that these positional distributions overlap within each subfamily support the continuous evolution of these elements over time" (Chronological Order of Human TEs)
+
+</details>
+
+### Wagstaff, Hedges, Derbes, Campos Sanchez, Chiaromonte, Makova, Roy-Engel (2012). Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion. PLoS Genet 8:e1002842.
+
+[doi:10.1371/journal.pgen.1002842](https://doi.org/10.1371/journal.pgen.1002842) · Read: full text (owner's PDF, 10.1371_journal.pgen.1002842.pdf; text extracted with pdftotext). Pages are the journal's e1002842 page numbers 1-11; supplementary figures/tables are not in the PDF.
+
+The team built an Alu construct that can be fished out of cells after it jumps, and recovered 226 new Alu insertions in HeLa cells driven by L1 proteins. Nearly all (96%) looked like normal L1-driven insertions; only 3.5% were 5' truncated, less than half the genomic rate. The new copies preferred gene-rich, GC-rich and SINE-rich regions. The main finding: the poly(A) tails of new copies were longer than the tail of the parent, often more than doubled, and this happened during reverse transcription by L1 ORF2, not in the RNA. The authors propose this is how Alu keeps getting fresh active source copies, because tails of old copies shrink and degrade.
+
+**For the master-copy model.**
+
+- 226 recovered inserts (178 driven by ORF2 alone, 48 by full-length L1), no significant difference between drivers; 96% show direct repeats (5-27 bp, mean 14.0 +/- 3.0 bp), A-rich tail and L1 endonuclease site 5'-TTTT/AA-3' (p. 2, Table 1 p. 4).
+- 5' truncation: 8 of 226 (3.5%) vs about 10% of genomic Alu; 96.5% full length (abstract p. 1; p. 2).
+- Parent tails: A30D (three A10 segments with CT and TAC disruptions, 35 bp) and A70D (four A17-18 segments with three disruptions, 82 bp). 14 fully analysed inserts for A30D, 91 for A70D (p. 4).
+- A30D: median terminal polyA segment 41.5 bp, about 4x the internal median (11 bp). A70D: medians 23.0 internal vs 42.0 terminal; 95.9% of terminal and 55.6% of internal segments expanded by 4 A or more (p. 4-5).
+- Contractions only in terminal segments (17 inserts), attributed to internal priming (p. 5). Priming seldom within 20-25 bp of the start of a polyA segment (p. 4).
+- Expansion absent from RNA (3' RACE: 1-3 A gains or losses per segment, more losses than gains) and not a cloning artifact (8 tails, 2444 bp, one A insertion) (p. 5-6). Five inserts carry duplicated non-A disruptions, evidence for slippage (p. 8).
+- Only 6 point mutations in 52,039 bp of inserts (under 0.01%), no RNA-editing signature (p. 4). Rescue construct about 50% as efficient as parental (p. 2). 57.7% genic, 63.8% of genic inserts antisense (p. 3-4). Authors cite that Alu A-tails "mutate rapidly" and shrink, so source copies lose activity without tail re-expansion (p. 8).
+
+**⚠ Weaknesses and contradictions.** - Tissue-culture, transient assay in HeLa with an engineered AluYa5 and artificial tails, 14 inserts for A30D ("much smaller" set, p. 4); the slippage mechanism is a model ("Although speculative", p. 8); PABP is a speculative candidate (p. 8). The claim that natural tails shrink rests on cited earlier work (refs 71, 72), not measured here (p. 8).
+- Expansion here vs the usual SINE model of tail decay does not conflict: the paper says both happen (expansion at insertion, decay afterwards). Conflict with other papers in the batch: none found; the substitution papers excluded or ignored tails. Tail change is not tied to a rate per Myr, so it cannot be put in the same units.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The vector derives from AluYa5-neoTET with a bacterial promoter, a minimal R6K origin (305 bp, T-runs removed to avoid pol III terminators) and a synthetic A-tail with non-A marks, so inserts can be rescued by digest, ligation and transformation (Fig. 1, p. 2-3, 9-10). Cells were transfected with L1 or ORF2 expression vectors and selected with G418 for 14-26 days before rescue. Rodent versions with B2 and BC1 gave 7 inserts (5 B2, 1 BC1 fully characterised) with the same L1 hallmarks (p. 2).
+
+Integration analysis: insertion windows (203 of 1-Mb windows vs 2562 empty) were richer in genes, SINEs, conserved elements, GC and a recombination-hotspot 13-mer (Table 4, p. 6). Six inserts (2.7%) were recombination chimeras with a genomic Alu lacking direct repeats and two (0.8%) lacked endonuclease sites; one (clone 57) had no A-tail and a 99 kb rearrangement (p. 2-3).
+
+A-tail analysis (Fig. 3, p. 7-8): A30D inserts nearly all primed at the 3'-most segment; A70D inserts mostly primed internally. Expansion occurred in all segments with a bias to the 3' end. The model (Fig. 4A, p. 9): the early RT-template duplex is weak, the cDNA dissociates or loops out and re-anneals 3', duplicating A-tail sequence; PABP may bias this. Fig. 4B: without expansion, new source elements would have shorter tails and the lineage could go extinct.
+
+**Quotes.**
+
+- "The A-tails of recovered inserts show significant expansion, with many at least doubling in length." (p. 1; Abstract)
+- "The median terminal segment length (41.5 bp) for the A30D set is about 4 times longer than the median for internal segments (11 bp)" (p. 4; Results, A-tail expansion)
+- "Almost all of the A70D terminal polyA segments (95.9%) show expansion of four adenosines or more, while just over half of the internal segments exceed this level of expansion (55.6%)." (p. 5; Results)
+- "As time progresses, the A-tails of active Alu source elements shrink and degrade, decreasing their ability to support retrotransposition." (p. 8; Discussion)
+- "Thus, the L1 ORF2 protein is not only essential for Alu retrotransposition, but also plays a critical role in Alu perpetuation by expanding the A-tail of new inserts." (p. 9; Discussion)
+
+</details>
+
+### Vassetzky NS, Borodulina OR, Ustyantsev IG, Kosushkin SA, Kramerov DA (2021). Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators. Int J Mol Sci 22:9897.
+
+[doi:10.3390/ijms22189897](https://doi.org/10.3390/ijms22189897) · Read: full text (Europe PMC PMC8466645)
+
+The authors searched whole genomes for three SINE families that carry a polyadenylation signal (AATAAA) and a Pol III terminator at the 3' end ("T+" SINEs): B2 in mouse, rat, hamster, deer mouse and blind mole rat; Dip in the Gobi jerboa; Ves in the little brown bat. They split each family into subfamilies using long indels, and dated copies by mean similarity, by target site duplications (TSDs), by presence in 16 mouse strains, and by absence from a close relative. Young copies have long poly(A) tails, which shorten as copies age. The terminator at the end of a new copy is usually shorter than the one in its parent, but in old copies with tails below about 10 A the terminator often becomes longer again, which would restore the copy's ability to be transcribed. They also ran HeLa transfection tests of terminator and polyadenylation-signal efficiency. Young near-identical groups ("tribes") were found in all three families.
+
+**For the master-copy model.**
+
+- Subfamily succession in B2: B2d oldest, giving B2c (35-bp deletion) and B2b (11- and 28-bp deletions), then B2a by substitution of a 27-bp region (which gained the tau polyadenylation signal); B2a is 64 % of the 92,352 full-length monomeric mouse copies, mean similarity 83 % against 62 % (B2d) and 59 % (B2e) (Overview of B2 SINE Family; Table 1).
+- Poly(A) tail decay with age: mean A-tail 58 bp in six recent mutagenic B2 insertions, 25 bp in copies found in 1 to 2 mouse strains, 10 bp in copies present in all 16 strains; decay is "particularly rapid in recently integrated copies" (Analysis of Transcription Terminators and A-Tails).
+- Terminator decay and recovery: only 63 % of HeLa transcripts end at the last T of TCTTT and 33 % at the last T of TTTT, so terminators shorten per cycle; in old copies with A5-10 tails, efficient terminators (TCT>=4, T>=5) are 38 % against 2-3 % in long-tail copies (B2a); Dip_a 67 % and Ves_a 48 % in short-tail copies (Experimental Analysis; sections 2.2, 2.5, 2.6).
+- Near-identical young tribes work as source evidence: B2 tribes of 19, 14 and 26 copies with 99.4 to 100 % internal similarity around three mutagenic insertions; Dip_a_Y1 1,789 copies at 98 % (about 2.4 Mya); Ves_a1Y 81 tribes, 2,359 copies, 18 to 48 % of copies identical in the four largest tribes (sections 2.3, 2.5, 2.6).
+- The authors say recent Alu copies with very long tails "are inherited from very rare master copies", and that B2 differs in origin (B2 tails arise by polyadenylation of Pol III transcripts) (3.1. B2 Family).
+- Subfamilies by single-nucleotide characters are called unreliable because of recombination or conversion (mm1, mm2 and the intermediate mm1o form a continuum); indels give a coarser but more reliable division (3. Discussion; 2.3).
+
+**⚠ Weaknesses and contradictions.** Dating relies on indirect proxies: mean similarity, TSD fraction, number of mouse strains carrying a copy ("we assumed that copies found in a greater number of strains correspond to older ones") and a fixed 0.8 % per My clock that ignores CpG; samples are small for the key tail-versus-terminator tests (402 random B2a copies, 6 recent copies, 27 cDNA clones per terminator) (2.2; 2.3; 2.4). The terminator-elongation mechanism is unproven (replication slippage is only suggested); the transfection tests use plasmids in HeLa cells, not mouse. Dimeric copies (about 40 % of B2, 49 % of Dip) were excluded, and B2c, B2d, B2e, Dip_b and Ves_c are called T+ although their consensuses lack the terminator, an inference from rare copies (2.1; 3.1). The paper gives no count of source loci for any family, and its model says terminators in descendants derive from parent terminators, so a few parental copies are implied but not tested. The authors state that the older 31-subfamily division of Ves by Ray et al. is problematic because of recombination of diagnostic nucleotides (3.3), a direct disagreement with that earlier work (not in this batch). Relative to the background papers: B2 tails shorten with age as Deininger 2011 describes for Alu A-tails, but here the paper stresses that T+ SINEs make tails by polyadenylation and not by inheriting long tails; the Alu claim "very rare master copies" agrees in spirit with Price 2004 but no number is given. No CpG ratio is measured, so no conflict with Xing 2004 or Batzer and Deininger 2002 can be tested; no conflict with Shen 1991 found.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Searches used Smith-Waterman Perl scripts (at least 65 % identity, 90 % overlap), successive depletion of the genome with consensuses, MAFFT, and subfamilies from indels, patmatch, meshclust (id about 0.65) and the group's SubFam script; only subfamilies of at least 1 % were kept. Tribes came from meshclust at id 0.95 or 0.99. Mean similarity was computed on 100 random copies (alistat), TSDs with an own algorithm, and young copy ages with a rodent clock of about 0.8 % per My. B2: 153,991 hits in mm10, of which 18,757 B2-B2, 6,368 B1-B2 and 17,757 B2-B1 dimers were excluded, leaving 92,352 monomers in five subfamilies a to e. Dip: 1,276,950 hits (8.3 times B2), 655,514 monomers, subfamilies a and b (34-bp insertion in b), each with two variants; only about 20,000 (about 2 %) copies arose after the 20.5 My split from Jaculus jaculus. Ves: 378,564 copies, 11.5 % dimeric, three subfamilies a to c.
+
+Experiments: HeLa cells were transfected with a mouse B2a copy (Mm14) with edited terminators; TCT4, TCT5 and T5 terminate effectively, TCTTT about 50 %, TTTT about 65 %, TATTT 42 %, TGTTT 20 %. Of AATAAA variants, only AATAAA (46 % polyadenylated) and ATTAAA (15 %) worked. Dip variants: T+ copies 48 % (a1), 62 % (a2), 21 % (b1), 30 % (b2) in random samples; all sampled A. bullata-specific Dip_b copies were T-. Conclusions list: minimal terminators TCT3, TAT3, T4; TCT3 and TAT3 survive twice as often as T4; terminators elongate as poly(A) shortens. Figures that matter: Fig. 1 (B2 consensus and similarity), Fig. 4 and 5 (terminator versus tail and age), Fig. 8 (3' ends of transcripts), Fig. 16 (model).
+
+**Quotes.**
+
+- "Young copies have long poly(A) tails; however, they gradually shorten in host generations." (Abstract)
+- "Unexpectedly, the tail shortening below A 10 increases the incidence of terminator elongation by Ts thus restoring its efficiency." (Abstract)
+- "The mean A-tail length was 58 bp in the recent copies; it was significantly lower (25 bp) in the copies limited to 1–2 mouse strains and further decreased to 10 bp in the copies specific for 16 strains" (Analysis of Transcription Terminators and A-Tails in B2a Copies of Different Age)
+- "Apparently, long poly(A) tails in the recent Alu copies are inherited from very rare master copies" (3.1. B2 Family)
+- "most sequences in this continuous series cannot be assigned to the subfamilies due to irregular combinations of the diagnostic characters" (3. Discussion)
+- "The age of young SINE copies was evaluated considering that ~0.8% nucleotides change in 1 My in rodent sequences under no selective pressure" (4.1. Bioinformatics Methods)
+
+</details>
+
+### Arcot, Wang, Weber, Deininger, Batzer (1995). Alu repeats: a source for the genesis of primate microsatellites. Genomics 29:136-144.
+
+[doi:10.1006/geno.1995.1224](https://doi.org/10.1006/geno.1995.1224) · Read: full text (owner's PDF, geno.1995.1224.pdf; no text layer, read from page images)
+
+The authors asked whether microsatellites next to Alus arose because an Alu landed in an existing microsatellite, or because the Alu's own A-rich parts (middle region and 3' poly(A) tail) turned into microsatellites after insertion. They searched 345 human sequences with (AC)n repeats, and found that 17% of them sit in Alus, mostly in the 3' oligo(dA) tail, though Alus are only ~5% of the genome. They then compared three young human-specific Alus (A62, B65, D1) with the empty chimpanzee sites and compared three older Alu-linked (AC)n loci in several primates. In the chimpanzee, the empty sites had no microsatellite, and in two of three young cases the repeat appears to have arisen after insertion from the A-rich tail. In the third (A62), a TAAA dimer was already there and expanded after the Alu came in. Older loci show gradual change: for example a long run of adenines in gibbon and orangutan has become (AC)n in higher primates. The sample is only six loci, so the support is by examples.
+
+**For the master-copy model.**
+
+- Of 345 human sequences with (AC)n, 59 (17%) are in Alus: 44 (75%) in the 3' oligo(dA) tail, 14 (24%) in the middle A-rich region, 1 at the 5' end (p. 137). Table 2 lists 12 (middle) + 30 (tail) older-subfamily elements, which does not add to 59 and is not reconciled in the paper (p. 138).
+- Young elements with perfect tails: A62 (HS-1), B65 (HS-1), D1 (Sb2) are absent from 15 nonhuman primates and have tails with microsatellite repeats; their preintegration sites in chimp have no microsatellite (p. 139).
+- D1: a long run of adenines at the 3' end; the authors support a single A to T transversion in the tail followed by expansion/contraction (p. 142). B65: a shorter allele has the tail of 14 adenines and lacks the microsatellite (p. 140).
+- Old loci: at Mfd 158 gibbon and orangutan have a long adenine run (A)26 / (A)17 in the middle A-rich region, replaced by (AC)n in higher primates; at Mfd 190 the human has only (AC)n while other primates have other repeat units (p. 139, p. 142).
+- The authors note that more than 85% of Alus are of older subfamilies with shorter uninterrupted tails, and that young Alus keep longer tails with few mutations (p. 142).
+- Allele frequency of the B65 Alu is about 70% in US Caucasians (0.68) and African Americans (0.72) (p. 140-141, Table 3).
+
+**⚠ Weaknesses and contradictions.** - Few loci: 3 young and 3 old, so support is by examples; the authors state that the second (mutated tail) and third (random mutation) models are often hard to tell apart (p. 142).
+- Counts do not match: the text says 59 Alus with (AC)n (44 tail, 14 middle, 1 at 5') but Table 2 sums to 42 (12 + 30) (p. 137-138).
+- The age of the "young" Alus is by subfamily label (HS and Sb2) and absence in chimp, not by dated rate; no age or mutation rate is measured.
+- A paper in the batch (Batzer 2002) reports the larger figure of >25% of primate simple sequence repeats linked to Alus, but Arcot 1995 reports 17% of (AC)n only and says 83% of (AC)n are elsewhere, so the numbers are for different repeat sets and do not conflict.
+- Xing 2004, Price 2004, Wacholder 2014 not read by me; none found that contradicts this paper.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Data: 345 human genomic sequences with (AC)n were searched for Alus (PC/GENE), subfamilies assigned with PYTHIA; three young Alus (A62 and B65, subfamily HS-1; D1, Sb2) were cloned or PCR-amplified from HeLa DNA and compared with the empty chimpanzee sites, with presence/absence tested in 15 nonhuman primates. Three older Alu-(AC)n loci (Mfd 47, J; Mfd 158, Sp; Mfd 190, S) were chosen out of 29 because of allele variation, and amplified from chimp, pygmy chimp, gorilla, orangutan and gibbon (p. 137-139). Chromosome assignment was by hybrid cell panels (A62 chr 5, B65 chr 11, D1 chr 3; Mfd 47 chr 6, Mfd 158 chr 7, Mfd 190 chr 14, Table 1, p. 138).
+
+Results for the young Alus (Fig. 1A, Fig. 3, p. 138-140): A62 is truncated by 40 bp at the 5' end, has two other substitutions and the tail A6TA(TAAA)3 plus flanking direct repeats; at the chimpanzee preintegration site the sequence is TAAATTT, while the human direct repeat is TAAATAAATTT, so the TAAA dimer was already there before the Alu and expanded afterwards (p. 138-139, 142). B65 has a 14-A tail followed by (TAAA)3A5TA11, D1 has a long A-run at its 3' end after (AAAAAAAT)3; in all three the flanks at the chimp site are almost identical and no microsatellite was present in the chimpanzee (p. 139). A62 was monomorphic and B65 was polymorphic (423 vs 394 bp alleles; the shorter allele lacks the microsatellite and has a shorter tail), in Hardy-Weinberg equilibrium (Table 3, Fig. 4, p. 140-141).
+
+Results for the old loci (Fig. 2, p. 139): flanks are more conserved than the repeats themselves; at Mfd 47 and Mfd 190 the (AC)n is next to other repeats ((TA)n, (GAAA)n, (GGAA)n); at Mfd 158 gibbon and orangutan lack (AC)n and have an adenine run in the middle A-rich region. Fig. 5 states the three models (Alu integrates into an existing microsatellite; mutations from reverse transcription seed a repeat in the tail; random mutation and expansion of the tail after insertion) and the authors argue the data support the second or third, with A62 the single case of the first (p. 141-142). They add that the 3' tails of the youngest elements are perfect and that two recent de novo insertions have tails of 40 and 78 A, so source genes may have perfect tails (p. 142).
+
+**Quotes.**
+
+(all transcribed from scan)
+- "A total of 59 of the 345 (17%) of the (AC)n sequences were in immediate association with Alu elements." (p. 137; Results, Computer Sequence Analysis; transcribed from scan)
+- "Approximately 75% (44) of these Alu elements had (AC)n repeats as a part of their 3' oligo(dA) tails, while 24% (14) had them as a part of their middle A-rich region" (p. 137; Results, Computer Sequence Analysis; transcribed from scan)
+- "At the Mfd 158 locus in gibbon and orangutan, the middle A-rich region is composed of a long run of adenines that is replaced by the (AC)n repeats among the higher primates." (p. 142; Discussion; transcribed from scan)
+- "B65 was found to be polymorphic with an allele frequency of approximately 70% in both groups" (p. 140; Results, Distribution and Polymorphism in Human Populations; transcribed from scan)
+- "Mutations within the A-rich regions of the recently inserted Alu elements make these sequences ideal substrates for the genesis of new more complex microsatellite repeats as they continue to evolve." (p. 142-143; Discussion; transcribed from scan)
+
+</details>
+
+## 4. Reconstructing the source sequence from decayed copies
+
+### Storer J, Hubley R, Rosen J, Wheeler TJ, Smit AF (2021). The Dfam community resource of transposable element families, sequence models, and genome annotations. Mob DNA 12:2.
+
+[doi:10.1186/s13100-020-00230-y](https://doi.org/10.1186/s13100-020-00230-y) · Read: full text (Europe PMC PMC7805219)
+
+This paper describes releases 3.0 to 3.3 of Dfam, an open database of repeat families, each stored as a seed alignment plus a profile hidden Markov model (HMM) and now also a consensus sequence. Dfam 3.3 holds 273,655 families (112,455 retrotransposons, 101,711 DNA transposons, 59,489 other repeats). Most of the growth, 266,740 families, came from raw RepeatModeler libraries of 336 species supplied by the EBI, imported as "uncurated" families with accession prefix DR. The authors also present a new unranked classification system and HMMs for the termini of 64 categories of DNA transposon. A section explains why a consensus approaches the original TE sequence, and why class I (reverse-transcribed) elements form subfamilies. The last part names open problems: how to define subfamilies, and how to detect redundancy and fragmentation.
+
+**For the master-copy model.**
+
+- DNA transposons act in trans and do not evolve while in the genome, so their copies are star-like around the original; class I elements act in cis on their own RNA, can evolve and spread for hundreds of millions of years, and form subfamilies whose consensuses are "snapshots" of the TE during evolution, though each may still be a mix of divergent active elements (Consensus models; Fig. 1).
+- Consensus from enough aligned copies is expected to reproduce the original active sequence because most TE copies evolve neutrally; support: resurrection of extinct TEs from the consensus, and full-length ORFs in consensuses of coding TEs active over 100 MYA whose copies share less than half the original nucleotides (Consensus models).
+- Copies of one TE are on average separated by twice as many mutations as they are from the consensus, which is why consensus searches find older copies better (Consensus models).
+- The Dfam consensus caller scores bases with a log-odds matrix reflecting neutral substitution including the GC to AT bias in mammals, and infers ancestral CpG sites from neighbouring TG and CA dimer frequencies (Consensus models).
+- Subfamily definition has no standard: rules of 80/80/80 (Wicker), 90/90 or 95/95 (wheat) exist; methods give "wildly different subfamily sets"; the cited Carey et al. 2020 preprint reports subfamily annotation unreliable in biological replicates (Future challenges: Subfamilies).
+
+**⚠ Weaknesses and contradictions.** A resource and infrastructure paper: no test of how well consensus approaches the true master, and no numbers for how accuracy falls with age or copy number. The claim that consensus approximates the original sequence is for neutrally evolving copies; the authors themselves note that a subfamily consensus can still be a composition of divergent active elements, i.e. several sources (Consensus models). The 266,740 EBI families are raw, with fragmentation and redundancy admitted (Dfam growth; Redundancy/fragmentation). Subfamily thresholds are acknowledged as untested ("further testing should be completed"). The paper cites Price 2004 only as an example of automated clustering. Conflicts with Shen 1991, Price 2004, Xing 2004, Batzer and Deininger 2002: none found.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The consensus caller is the one used earlier for many Repbase consensuses and is kept in position correspondence with the profile HMM, so alignments from either can be compared. The Dfam classification system (Fig. 2) is a path-concatenated tree without taxonomic ranks; the authors argue there will never be a satisfying definition of class, order, family or subfamily. In animal annotation, "subfamilies" are subsets of class I copies that share multiple co-segregating differences. SINEs are called modular, organised as 5' small-RNA-derived core and 3' LINE-derived module.
+
+The EBI import: RepeatModeler consensus libraries for 336 assemblies (116 bony fish, 133 bird, 47 mammal species form the bulk); seed alignments rebuilt from RepeatMasker instances and extended iteratively; 894 families removed for more than 80 % tandem repeat content. Bony fish (35 % of the new species) gave 58.4 % of the added models; mammals and birds about 9.3 % each. Fig. 6 shows seed alignments (an ERV1 model with 506 sequences, 503 bp; an L1 model with 1,186 sequences, 7,353 bp) with blocks of different divergence or truncation hinting at subfamilies. Fig. 7 proposes keeping the detailed subfamily tree as Newick data while lumping subfamilies that do not improve search performance. Query speed of the FamDB export: about 1 s for a taxon, 3 to 4 s for the human library.
+
+**Quotes.**
+
+- "Given this random noise, an informed consensus for a sufficient number of properly aligned copies may be expected to reproduce the original active TE sequence." (Consensus models)
+- "More importantly, individual copies of a TE are separated by, on average, twice as many mutations as they are from the original sequence approached by a consensus, improving sensitivity dramatically." (Consensus models)
+- "a series of interrelated consensus sequences that can be interpreted as snapshots of the TE sequence during its evolution, though each may still be a composition of divergent active elements" (Consensus models)
+- "It also infers ancestral CpG sites by accounting for the frequency of TG and CA dimers in neighboring columns" (Consensus models)
+- "Wildly different subfamily sets can be produced by these alternative methods, or even by using slightly different parameterizations within one method." (Future challenges/directions: Subfamilies)
+
+</details>
+
+### Goubert C, Craig RJ, Bilat AF, Peona V, Vogan AA, Protasio AV (2022). A beginner's guide to manual curation of transposable elements. Mob DNA 13:7.
+
+[doi:10.1186/s13100-021-00259-7](https://doi.org/10.1186/s13100-021-00259-7) · Read: full text (Europe PMC PMC8969392)
+
+This is a how-to guide, with no new data set. It starts from the raw family list of an automatic tool (RepeatModeler2) and walks through how to turn each family into a good consensus by hand. The steps are: rank families (protein domains, length 1 to 10 kb, at least 10 genome hits), search the genome with blastn, extend hits by 500 to 1,500 bases each side, align with MAFFT or MUSCLE, inspect in AliView, remove rare insertions, split sub-groups, build the consensus (EMBOSS cons or t-coffee), check ORFs and structure (TE-Aid plots), compare to Repbase or Dfam, and name it. Separate sections cover LTR, LINE, DNA, Penelope-like, DIRS, Helitron, Crypton, Maverick, MITE, SINE, solo-LTR and satellite cases. The conclusion warns that a majority-rule consensus is not an ancestral reconstruction. Detailed protocols and videos are in the supplement, which was not part of the text read.
+
+**For the master-copy model.**
+
+- A consensus is "the average sequence of the TE family"; it is often used as a proxy for the ancestral sequence but should not be confused with an ad-hoc reconstruction, which needs phylogenetic methods and hypotheses about each family's biology (Conclusions).
+- For old, truncated LINE families it may be better to pick the most complete real copy than a consensus (Conclusions).
+- If an alignment shows two or more sub-groups that align better within than between, the curator should split the MSA and make one consensus per group; a single BLAST-based MSA may mix closely related families or subfamilies (Alignment's manual curation).
+- For SINEs: 80 to 500 nt (typically 150 to 200), Pol III promoter about 10 to 15 nt from the 5' end, target site duplications (TSDs) should confirm a real SINE; RepeatModeler "SINE" calls that only match a tRNA or 5S rRNA are probably just the gene (Other TEs).
+- Using a reference library from another species makes divergence look too high (families look "much older") because divergence is measured to the foreign reference (Introduction, citing Platt et al. 2016).
+
+**⚠ Weaknesses and contradictions.** A protocol paper with no benchmark: no test that the curated consensus equals the true master, and no numbers for consensus error versus copy number or age. The consensus method is a majority rule and the authors state it is not an ancestral reconstruction, so the guide gives no way to recover a master from decayed copies (Conclusions). Subfamily splitting is by eye or clustering with no stated threshold (Alignment's manual curation). SINE treatment is short, one paragraph, and says nothing on CpG decay, poly(A) tails or source genes. The key details sit in a supplement not in the text read. Conflicts with the Alu papers: none found.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The paper is organised as: raw RM2 output (Fig. 1, with a family size versus "Final Multiple Alignment Size" limited to 100 sequences), prioritising, the curation loop (Fig. 2, blast, extend, align, curate, consensus, check), structure figures for LTR and DNA TIR (Fig. 3, with Mariner3_CE in C. elegans), LINE 5' truncation and variable TSDs (Fig. 4, Perere-5 in Schistosoma mansoni), and TE-Aid (Fig. 5, coverage plus divergence plot, dot-plot, ORFs; an LTR/Gypsy example of 6,000 nt).
+
+Practical advice relevant to copy sets: remove non-independent copies (tandem duplications, assembly redundancy) because they bias the consensus; the EMBOSS cons default produces many Ns where divergence is high, so parameters should be changed; alignment curation is "highly subjective", so automated trimming (t-coffee, trimAl, CIAlign) is recommended for reproducibility. In the authors' experience, consensus length and domain count tend to increase when going from the RM2 consensus to the curated one. Consensuses can be complemented by profile HMMs (Dfam).
+
+**Quotes.**
+
+- "A consensus sequence derived from the multiple alignment and curation of the many copies found in a genome can be taken as the average sequence of the TE family." (Conclusions)
+- "it is critical to distinguish this consensus (made with a majority rule) from an ad-hoc reconstruction of the ancestral sequence" (Conclusions)
+- "Very often putative TE families in the RM2 output that are called “SINEs” or “Unknown” with hits to tRNA or the 5S-RNA have no additional sequence other than this match and are likely to represent just the tRNA or rRNA." (Other TEs)
+- "Applied with default parameters, this tool is quite conservative and avoids making a decision when divergence at a particular site is high." (The manual curation process)
+- "However, they also found that this approach often results in inaccurate calculations of TE divergence" (Introduction)
+- "Another common issue is the non-independence of retrieved copies." (The manual curation process)
+
+</details>
+
+## 5. Models of copy populations
+
+### Le Rouzic A, Payen T, Hua-Van A (2013). Reconstructing the evolutionary history of transposable elements. Genome Biol Evol 5:77-86.
+
+[doi:10.1093/gbe/evs130](https://doi.org/10.1093/gbe/evs130) · Read: full text (Europe PMC PMC3595040)
+
+The authors treat the tree of copies of one transposable element (TE) family as a birth-death tree, the same kind of tree used for species with speciation and extinction. A branch split is a transposition and a lost branch is a deletion. They simulated four scenarios (constant, increasing and decreasing transposition rate, and birth-death) over 30 time steps with 1,000 runs each, to show that the shape of a lineage-through-time plot reveals the past rate. They then applied the method to four Fot subfamilies (Tc1-mariner-pogo DNA elements) in the fungus Fusarium oxysporum, with 28 to 145 copies each. All four families gave similar transposition rates, and two of them (Fot2, Fot6) showed a rate that fell over time. A model with a limit on copy number fitted better than plain birth-death, but the limit was far above the real copy number. Tree imbalance was intermediate between random models, so a strict single-master model was rejected for most families. This is a DNA-transposon example, not a SINE.
+
+**For the master-copy model.**
+
+- Tree shape separates "master copy" from "all copies can transpose": all duplications on one branch gives the most unbalanced tree, which is the single-master case; equal rates give a Yule tree (Tree Imbalance).
+- In the four Fot families the imbalance was between the Yule and the uniform-random model; the master-copy hypothesis (highly imbalanced) was statistically rejected for most families, and a Yule process was excluded for Fot5 and Fot6 (Phylogenetic Tree Balance).
+- With a master-copy mechanism ("dead on arrival" copies) a falling per-copy rate does not mean falling activity, as long as the rate per genome is constant (Transposition Dynamics, Discussion).
+- Estimated rates were 0.09 to 0.16 events per percent divergence; a nonzero deletion fraction (about 0.065) was found only for Fot5 (Application to Fot; Table 1).
+- Authors criticise the usual "mean distance to the consensus = family age" practice because it cannot show dynamics inside a family (Transposition Dynamics, Discussion).
+
+**⚠ Weaknesses and contradictions.** Only four DNA-transposon families of a fungus, 28 to 145 copies; nothing on SINEs, CpG decay or poly(A). Simulations use exact pedigrees with no mutation noise, so they do not test tree-building error (Simulations). The authors state that extinction (deletion) rates are hard to estimate and that an alternative reading, a recent rise in transposition, is possible; the ultrametric step is critical and fungal repeat-induced mutation distorts branch lengths (Model Limits). Single genome, recent population processes ignored. Conflicts with the Alu papers: none found; the paper does not test Alu, and its Yule-versus-master contrast is consistent with Price 2004 (many sources) only in outline.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The model is the Charlesworth and Charlesworth (1983) mean copy-number equation with a time-varying transposition rate and constant deletion rate. Four models were fitted in R: Yule (ape), birth-death (laser), exponential change of rate (modified fitSPVAR) and diversity-dependent (DDD). Support intervals come from 100 bootstrapped trees. Imbalance was measured with a beta index (apTreeshape), 500 bootstraps. Simulations kept only runs ending with 15 to 25 copies, with no extra mutation noise added to the trees.
+
+Fot data come from Dufresne et al. 2011: Fot2 (28 copies), Fot3 (46), Fot5 (145), Fot6 (38); segmental duplicates removed; ML trees under GTR+G, made ultrametric with pathd8. Genetic distances reach 35 %. Recent near-identical copies in non-homologous positions suggest all are still active. All lineage-through-divergence curves lie above the pure-birth line, meaning the past per-copy rate was higher. The diversity-dependent model beat birth-death by AIC differences of 15 (Fot2) to 87 (Fot5), but the families occupy only 8, 5, 13 and 4 % of their estimated carrying capacity. Figures that matter: Fig. 2 (simulated LTT plots, four scenarios), Fig. 4 (lineage-through-divergence), Fig. 5 (rate through time with intervals); Table 1 holds rate estimates.
+
+**Quotes.**
+
+- "In a TE-related context, balanced trees arise when all copies can duplicate at the same rate, while unbalanced trees correspond to “master copy” models when only one copy in the genome is able to transpose." (Tree Imbalance)
+- "The estimated transposition rates across the TE families are quite similar, between 0.09 and 0.16 per percentage of divergence." (Application to the Dynamics of Fot Elements in F. oxysporum)
+- "Frequently, the age of a TE family is calculated as the average distance between copies and a consensus sequence (supposedly close to the ancestral sequence)." (Transposition Dynamics)
+- "Tree imbalance is intermediate between the two extreme models of random trees" (Phylogenetic Tree Balance)
+- "However, other TEs (such as class I elements) are known to generate a high proportion of “dead on arrival” copies after transposition" (Transposition Dynamics)
+
+</details>
+
+## Still to be added
+
+Full text not yet retrieved (Europe PMC errors on 2026-12-04); quoted in the numbers table where used: [10.1101/gr.2693004](https://doi.org/10.1101/gr.2693004), [10.1101/gr.3492605](https://doi.org/10.1101/gr.3492605), [10.1101/gr.081737.108](https://doi.org/10.1101/gr.081737.108), [10.1038/nrg2640](https://doi.org/10.1038/nrg2640), [10.1016/j.ygeno.2009.04.002](https://doi.org/10.1016/j.ygeno.2009.04.002), [10.1073/pnas.0404142101](https://doi.org/10.1073/pnas.0404142101), [10.1073/pnas.022629899](https://doi.org/10.1073/pnas.022629899), [10.1093/nar/gkg745](https://doi.org/10.1093/nar/gkg745), [10.1101/gr.384802](https://doi.org/10.1101/gr.384802), [10.1101/gr.089789.108](https://doi.org/10.1101/gr.089789.108), [10.1016/j.gene.2006.01.019](https://doi.org/10.1016/j.gene.2006.01.019), [10.1073/pnas.1921046117](https://doi.org/10.1073/pnas.1921046117), [10.1093/nargab/lqac040](https://doi.org/10.1093/nargab/lqac040), [10.1534/genetics.104.027219](https://doi.org/10.1534/genetics.104.027219).
+
+## Gaps (searched, nothing found that answers it)
+
+- 5' truncation frequency of genomic SINE copies (B1, B2, ID, MIR, tRNA SINEs): only the de novo Alu figure (96.5 % full length) was found.
+- A rate for poly(A) shortening per generation or per Myr: sources say "shrink rapidly" (Comeaux 2009, Deininger 2011) and "gradually shorten in host generations" (Vassetzky 2021), with no rate.
+- Mouse/rodent neutral rate per site per Myr and rodent CpG rate: the mouse genome paper (Waterston 2002) and Lander 2001 were not opened (not in PMC); Hwang & Green give rodent branches only as relative rates.
+- Indel rate per site for SINE copies: only the human pseudogene deletion/insertion ratio and a simulator assumption (0.20 per substitution).
+- Number of copies needed for an accurate consensus: no source with numbers found; Hubley 2022 measures consensus loss against divergence for 100-copy sets, not against copy number.
+- Smit "ancient repeats" consensus-reconstruction paper and Kapitonov & Jurka reconstruction methods: not found as opened text. Giordano 2007 is about dating by nesting, not reconstruction.
+- Pólya-urn or explicitly "bursty" amplification models of SINE copies: none found; nearest are Brookfield & Johnson 2006 (equilibrium coalescent), Le Rouzic 2013 (birth-death), Marchani 2009 (master-gene likelihood).
+- B1/B2 master-gene papers, tRNA SINEs outside rodents/primates: not covered beyond Vassetzky 2021 and the ID papers.
+- The name "AluNet" did not appear in Price 2004; the paper builds a minimum spanning tree. Whether a separate "AluNet" publication exists I could not establish.
+- Tools found only by web search, not opened: TEtrimmer, MCHelper, Singh et al. 2010 "algorithm for the reconstruction of consensus sequences of ancient ... transposon copies".

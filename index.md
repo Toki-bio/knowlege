@@ -12,3 +12,4 @@ Program source digests (BLAST, BLAT, BWA, minimap2, ssearch36, HitSV, SINEderell
 Catalogues of published papers, with verbatim quotes, DOIs and a note on whether each paper was read in full or as abstract only.
 
 - [Published tests of PSMC, MSMC and SMC++](population-genetics/psmc-msmc-tests/) — 50 studies that tested how robust single- and few-genome demographic curves are, with the gaps nobody has tested (compiled 2026-11-22, extended 2026-12-04).
+- [SINE master genes, subfamily succession and decay of copies](sines/sine-master-genes/) — 24 sources read in full: master gene versus many sources, how subfamilies follow one another, substitution and CpG rates, poly(A) tails, rebuilding the source sequence from decayed copies; each with weaknesses and contradictions (compiled 2026-12-04).
