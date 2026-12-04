@@ -15,7 +15,7 @@
   --shadow: 0 18px 50px rgba(36, 31, 28, 0.08);
   --radius: 14px;
   --sidebar-width: 288px;
-  --content-width: 46rem;
+  --content-width: none;
   --font-sans: "Source Sans 3", "Segoe UI", sans-serif;
   --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
@@ -329,7 +329,6 @@ a:hover {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1rem;
-  max-width: 56rem;
 }
 
 .topic-card {
@@ -602,4 +601,12 @@ a:hover {
   .sidebar {
     transition: none;
   }
+}
+
+/* Full width on wide screens: boxes use the whole width; running text stays readable (at most 120 characters). */
+.prose p,
+.prose li,
+.prose blockquote,
+.hero-lead p {
+  max-width: 120ch;
 }
