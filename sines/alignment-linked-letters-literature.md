@@ -32,7 +32,7 @@ chance alone gives.
 states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
 not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
 only from other papers or from a search summary). Every quote on this page was matched word for word against the text
-extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Ten entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012); wrong and overstated claims were corrected. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Fifteen entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002); wrong and overstated claims were corrected. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
 `C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
 listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
 
@@ -606,14 +606,21 @@ search.
 
 ### Estabrook GF, Johnson CS, McMorris FR (1976). A mathematical foundation for the analysis of cladistic character compatibility. *Mathematical Biosciences* 29:181-187.
 
-[doi:10.1016/0025-5564(76)90035-3](https://doi.org/10.1016/0025-5564%2876%2990035-3) · Read: in full by an agent, PDF `C:\work\aln_combos\0025-55642990035-3.pdf`
+[doi:10.1016/0025-5564(76)90035-3](https://doi.org/10.1016/0025-5564%2876%2990035-3) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\estabrook1976_notes.md`), PDF `C:\work\aln_combos\0025-55642990035-3.pdf` (old scan; parts of the text layer are garbled)
 
-The mathematics of compatibility. A character with several states is split into binary ones; two binary characters fit
-one tree if not all four combinations occur (the same four-gamete rule). Checking all pairs is enough to decide whether
-a whole set fits one tree. So for the owner's tables: a triple that is not explained by its pairs points away from a
-single tree (repeated mutation, recombination, CpG).
+The mathematics of compatibility for cladistic (rooted) characters. Two characters are compatible if some estimate of
+the history would let both be "divergent", that is, each derived state arising once, with no parallel change or
+reversal. For two binary characters the condition is stated as "the image of K1 x K2 in P1 x P2 is a treeposet"; a
+character with more states is split into binary factors. The paper asks whether pairwise compatibility of a whole
+collection guarantees that all can fit one tree, answers yes for characters whose states form a tree, and cites the
+proof to a paper "to be published"; it notes that Fitch showed this fails for more general character-state graphs.
 
-**⚠ Weaknesses and contradictions.** Read by an agent. Exact compatibility breaks with any homoplasy; decayed SINE copies have plenty, so a tolerant version is needed.
+**⚠ Weaknesses and contradictions.** The test is exact, yes or no, with no count, expectation or null; any parallel
+change or reversal breaks it, and decayed SINE copies have plenty, so a tolerant version would be needed (judgement).
+For the owner's tables this means: for binary rooted characters, a set of letters that fits one tree pair by pair
+fits it as a whole, so larger sets add no compatibility information beyond pairs; what they add is how many copies
+carry them. The rooted rule is not the unrooted four-gamete test of Hudson & Kaplan 1985 (above), although the two are
+closely related. The theorem "may fail when K1 and K2 are not binary".
 
 <details markdown="1">
 <summary>Quote</summary>
@@ -636,13 +643,19 @@ Review of compatibility methods; lead for extensions to triples of characters.
 
 ### Archie JW (1989). A randomization test for phylogenetic information in systematic data. *Systematic Zoology* 38:239-252.
 
-[doi:10.2307/2992285](https://doi.org/10.2307/2992285) · Read: in full by an agent, PDF `C:\work\aln_combos\2992285.pdf`
+[doi:10.2307/2992285](https://doi.org/10.2307/2992285) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\archie1989_notes.md`), PDF `C:\work\aln_combos\2992285.pdf`
 
-The column-shuffle null in systematics: permute the states within each character among taxa. The result has exactly
-the same letter counts per column but no shared history, so structure that survives in real data and not in the
-shuffles is real signal. Warns that choosing subsets to test after seeing the data needs care.
+The column-shuffle null in systematics: the states of each character are permuted among taxa, which keeps exactly
+the same state counts per character but removes shared history. The statistic is a single number for the whole data
+set, the length of the shortest tree (and the consistency index), compared with 100 shuffles; all 28 published data
+sets tested were shorter than their shuffles, that is, not phylogenetically random. Archie warns that testing subsets
+of characters chosen after seeing the data raises "Type I statistical errors".
 
-**⚠ Weaknesses and contradictions.** Keeps column counts but not each taxon's (copy's) total of derived states; Gionis et al. 2006 (doi:10.1145/1150402.1150424) show this makes patterns look more significant than they are when rows differ in load, as old and young SINE copies do.
+**⚠ Weaknesses and contradictions.** One overall statistic: it tests whether the data hold any tree structure, not
+whether a given set of letters is more than chance. Only 100 shuffles, no correction. The shuffle keeps column counts
+but not each taxon's (copy's) total of derived states, which follows from the method though the paper does not
+discuss it; Gionis et al. 2006 (doi:10.1145/1150402.1150424) show that such a null makes patterns look more
+significant when rows differ in load, as old and young SINE copies do.
 
 <details markdown="1">
 <summary>Quote</summary>
@@ -655,15 +668,22 @@ shuffles is real signal. Warns that choosing subsets to test after seeing the da
 
 ### Faith DP, Cranston PS (1991). Could a cladogram this short have arisen by chance alone? On permutation tests for cladistic structure. *Cladistics* 7:1-28.
 
-[doi:10.1111/j.1096-0031.1991.tb00020.x](https://doi.org/10.1111/j.1096-0031.1991.tb00020.x) · Read: in full by an agent (7 quotes of that batch re-checked in the main session), PDF `C:\work\aln_combos\j.1096-0031.1991.tb00020.x.pdf`
+[doi:10.1111/j.1096-0031.1991.tb00020.x](https://doi.org/10.1111/j.1096-0031.1991.tb00020.x) · Read: in full by an agent (7 quotes of that batch re-checked in the main session), re-checked page by page by a second agent against the existing entry (notes `C:\work\aln_combos\reading\faith1991_notes.md`; old scan, many quotes match only up to OCR noise), PDF `C:\work\aln_combos\j.1096-0031.1991.tb00020.x.pdf`
 
-The most useful of the systematics nulls. The permutation-tail probability counts the real data among the
-permutations. Two warnings matter here. Shuffling linked characters independently can create combinations that are
-impossible, which inflates apparent structure; the fix is to permute linked columns as one block (one permutation of
-taxa for the whole suite). And identical or near-identical rows inflate significance. Structure found this way can be
-"fairly fragile".
+The permutation-tail probability (PTP): the states of each character are shuffled among taxa, 99 random data sets are
+made, and the PTP is the share of all data sets, the real one included, whose shortest tree is as short or shorter
+(so the smallest possible value is 0.01). Warnings that matter here: shuffling linked characters independently "can
+create impossible character state combinations" and inflates apparent structure (said of dependent or recoded
+characters), and the fix is to "compute a single permutation of the taxa for the suite of characters"; values should be
+shuffled before any recoding into binary characters; identical taxa inflate significance (one data set went from PTP
+0.01 to 0.47 once identical pairs were merged); and failing to reject does not mean the data are random.
 
-**⚠ Weaknesses and contradictions.** Designed for phylogenetic structure of taxa, not sets of letters; does not keep row totals (see Gionis et al. 2006).
+**⚠ Weaknesses and contradictions.** One statistic for the whole data set, tree length: it tests tree structure among
+taxa, not whether a given set of letters is more than chance, and it assumes tree-like data without recombination.
+Independent shuffling keeps column counts but not each taxon's total of derived states, which follows from the method
+though the paper does not discuss it (see Gionis et al. 2006, doi:10.1145/1150402.1150424). The "fairly fragile"
+remark is about two protein data sets that became non-significant when one taxon was accidentally left out, not a
+general property of the test.
 
 <details markdown="1">
 <summary>Quotes</summary>
@@ -700,13 +720,20 @@ is the network form of "which letters go together".
 
 ### Chow CK, Liu CN (1968). Approximating discrete probability distributions with dependence trees. *IEEE Transactions on Information Theory* 14:462-467.
 
-[doi:10.1109/tit.1968.1054142](https://doi.org/10.1109/tit.1968.1054142) · Read: in full by an agent, PDF `C:\work\aln_combos\tit.1968.1054142.pdf`
+[doi:10.1109/tit.1968.1054142](https://doi.org/10.1109/tit.1968.1054142) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\chow1968_notes.md`), PDF `C:\work\aln_combos\tit.1968.1054142.pdf`
 
-The best way to describe many linked variables using only pairwise links is a tree, found as the maximum-weight
-spanning tree on mutual information. For the owner's tables this gives a richer null than "all positions
-independent": it keeps the strongest pairwise links, so any set that is still too frequent is truly beyond pairs.
+Among all approximations of a joint distribution of many variables by a "dependence tree" (each variable depending on
+one other), the best, in the sense of the smallest information divergence from the true distribution, is the tree of
+largest total mutual information, found with Kruskal's spanning-tree algorithm. Estimated from samples by plugging in
+observed frequencies, it is the maximum-likelihood tree and converges to the true tree when the data really are
+tree-shaped. Tested on hand-printed numerals, one tree per class, against independence (error 0.417 % against
+0.829-0.901 % at the settings shown).
 
-**⚠ Weaknesses and contradictions.** Read by an agent; one tree for all copies assumes one dependency pattern, while a SINE family has several subfamilies with different ones.
+**⚠ Weaknesses and contradictions.** Only n - 1 pairs are kept, and the authors note the tree "may not be the best
+achievable" outside this class; no null, no test, no finite-sample guidance. Using it as a null for the owner's
+tables (keep the strongest pairwise links, then ask whether a larger set is still too frequent) is the page's idea,
+not the paper's. One tree for all copies assumes one dependency pattern, while a SINE family has several subfamilies
+(the paper builds one tree per class).
 
 <details markdown="1">
 <summary>Quote</summary>
@@ -730,11 +757,15 @@ independent positions.
 
 ### Keich U, Pevzner PA (2002). Finding motifs in the twilight zone. *Bioinformatics* 18:1374-1381.
 
-[doi:10.1093/bioinformatics/18.10.1374](https://doi.org/10.1093/bioinformatics/18.10.1374) · Read: in full by an agent, PDF `C:\work\aln_combos\bioinformatics%2F18.10.1374.pdf`
+[doi:10.1093/bioinformatics/18.10.1374](https://doi.org/10.1093/bioinformatics/18.10.1374) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\keich2002_notes.md`), PDF `C:\work\aln_combos\bioinformatics%2F18.10.1374.pdf`
 
-Introduces bipositional and multipositional profiles: counts of letter pairs (or k-tuples) at pairs of positions,
-which separate a weak pattern from noise better than single-position profiles. The source of Price et al.'s
-biprofiles. Counts a k-tuple once per sequence.
+Motif finding with profiles beyond single positions. A bipositional profile of an alignment of words gives, for every
+pair of positions i, j, the frequency of each two-letter combination (16 per pair); a multipositional profile counts
+"k-wordlets", k letters at k given positions of a word (for example -t--aa). In simulations of planted motifs, using
+pairs or quadruples of positions instead of single positions cuts the failure rate of correcting a misspelled motif
+(about 79 % with single positions, against 9 % with four positions in one setting). In the search algorithm a wordlet
+is kept if it occurs in at least β words from different sequences; one variant counts a wordlet once per sequence,
+another counts several occurrences. Price et al. 2004 (above) build their pair statistics on these "biprofiles".
 
 **⚠ Weaknesses and contradictions.** Read by an agent; built for short motifs in random sequence, not for aligned repeat copies.
 
