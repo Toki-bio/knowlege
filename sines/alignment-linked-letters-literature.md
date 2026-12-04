@@ -32,7 +32,7 @@ chance alone gives.
 states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
 not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
 only from other papers or from a search summary). Every quote on this page was matched word for word against the text
-extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 50 of 50 matched. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
 `C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
 listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
 
@@ -94,45 +94,132 @@ together mark a lineage".
 
 ### Britten RJ, Baron WF, Stout DB, Davidson EH (1988). Sources and evolution of human Alu repeated sequences. *PNAS* 85:4770-4774.
 
-[doi:10.1073/pnas.85.13.4770](https://doi.org/10.1073/pnas.85.13.4770) · Read: not read (PDF on disk, `C:\work\ALU_audit\literature\britten_1988_pnas.pdf`)
+[doi:10.1073/pnas.85.13.4770](https://doi.org/10.1073/pnas.85.13.4770) · Read: in full (main session), PDF `C:\work\ALU_audit\literature\britten_1988_pnas.pdf`
 
-Published next to Jurka & Smith 1988 in the same issue; the other early report of Alu subfamilies defined by shared
-diagnostic letters. Listed because the deeper prior-art search named it as print literature to check.
+Published next to Jurka & Smith 1988 in the same issue. Its argument for subfamilies is exactly the linked-letters
+argument: certain changes from the consensus come together in the same copies, so if a copy has one change of such a
+set it almost surely has the others; without this correlation, subfamily boundaries would be arbitrary. Fig. 2 is an
+early display close to the owner's idea: 30 Alu copies, ordered by how far they are from the consensus, shown only at
+the diagnostic positions, with matches as dots, so the blocks of shared changes stand out; a sample of CpG positions is
+drawn below to show that changes there have no pattern. Table 1 lists the 26 diagnostic positions that define four
+classes with the share of the dominant letter in each class. The authors estimate the chance of misclassifying a new
+copy from all 26 positions at under 0.1 % in the worst case. A separate check (Fig. 3) shows that changes at the other,
+non-diagnostic non-CpG positions occur independently of each other (slope 0.52 against an expected 1/2).
 
-**⚠ Weaknesses and contradictions.** Not read; nothing here is taken from the paper itself.
+**Key points.**
+- Subfamily reality is argued from correlated changes, in the owner's terms: from sets of items with many shared carriers.
+- Fig. 2: copies by divergence × diagnostic positions, dots for matches; a display of the carrier matrix restricted to linked positions.
+- CpG positions are set aside because repeated independent changes there break the pattern.
+- Independence of changes at the remaining positions is tested, a simple null for "not linked".
+
+**⚠ Weaknesses and contradictions.** The correlation is shown by display and by the misclassification estimate, not by
+an expected count for each set; the 26 positions were chosen by eye from the data that then classify. The classes are
+treated as successive waves from one source; Cordaux et al. 2004 (doi:10.1016/j.tig.2004.07.012) later showed many
+secondary sources within subfamilies, which a four-class table cannot show.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "Our evidence for subfamily structure is that particular groups of mutations are correlated."
+- "there is a very high probability that the other mutations of that set will be present in that sequence"
+- "but the boundaries would be totally arbitrary" (what would follow without such correlation)
+- "All matches to consensus are shown as periods" (Fig. 2 legend)
+- "to show the lack of pattern in the sharing of mutations at these hot spots" (about CpG positions)
+
+</details>
 
 <hr class="entry-sep" id="src-3">
 
 ### Faulkner DV, Jurka J (1988). Multiple aligned sequence editor (MASE). *Trends in Biochemical Sciences* 13:321-322.
 
-[doi:10.1016/0968-0004(88)90129-6](https://doi.org/10.1016/0968-0004%2888%2990129-6) · Read: not read (PDF on disk, `C:\work\aln_combos\0968-00042990129-6.pdf`)
+[doi:10.1016/0968-0004(88)90129-6](https://doi.org/10.1016/0968-0004%2888%2990129-6) · Read: in full (main session), PDF `C:\work\aln_combos\0968-00042990129-6.pdf` (scanned; the text layer is noisy and mixes the two columns)
 
-The alignment editor whose "column-correlation" function Jurka & Smith 1988 used to find diagnostic positions. Known
-here only through Jurka & Smith's description: a search for columns whose letters change together.
+A two-page note on the alignment editor that Jurka & Smith 1988 used. Its window display lets the user place any two
+alignment columns side by side. Its COLUMN-CORRELATION function counts, for any two positions, how often both differ
+and how often only one differs. The differences are taken either against a reference sequence (the order of the copies
+does not matter) or against each copy's nearest neighbour in the alignment (the order matters), and a probability of
+the observed simultaneous and non-simultaneous changes is given. It was written to find compensatory changes in RNA
+structure and was used for Alu classification.
 
-**⚠ Weaknesses and contradictions.** Not read; how the column correlation is computed is not known from this page.
+**Key points.**
+- The first tool found that tests pairs of positions for changes that go together, with a probability; pairs only.
+- Two reference choices: a fixed reference sequence, or the neighbour copy (a simple way to follow a lineage order).
+
+**⚠ Weaknesses and contradictions.** Pairs only, no sets of three or more; how the probability is computed is not
+stated in the note. Against a single reference, CpG decay at two sites makes false pairs, the problem later handled by
+Price et al. 2004 (doi:10.1101/gr.2693004) and Cordaux et al. 2004 (doi:10.1016/j.tig.2004.07.012).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "the window display permits any two columns of characters be placed next to each other"
+- "sequence (order independent), or to its nearest neighbor (order dependent)"
+- "The probability of simultaneous and non-simultaneous base variations"
+
+</details>
 
 <hr class="entry-sep" id="src-4">
 
 ### Quentin Y (1988). The Alu family developed through successive waves of fixation closely connected with primate lineage history. *Journal of Molecular Evolution* 27:194-202.
 
-[doi:10.1007/bf02100074](https://doi.org/10.1007/bf02100074) · Read: not read (PDF on disk, `C:\work\aln_combos\bf02100074.pdf`)
+[doi:10.1007/bf02100074](https://doi.org/10.1007/bf02100074) · Read: in full (main session), PDF `C:\work\aln_combos\bf02100074.pdf`
 
-An early analysis of Alu subfamilies by the author whose 1992 papers (below) built a formal method on linked
-(position, base) pairs. Listed as print literature that may already contain the method's first form.
+168 human Alu copies aligned to a consensus. For each position the shares of the four letters and of gaps were
+counted; Fig. 2 prints the consensus with the second and third letters underneath wherever they occur in more than
+10 % of copies, a per-position letter-share display like the first layer of the owner's idea. Only "very frequent base
+changes" (present in 10-50 % of copies) were kept, each coded as present or absent in each copy; this copies ×
+changes table was analysed by correspondence analysis and automatic classification, so copies that share the same
+frequent changes fall together. Groups A-F result. Fig. 5 shows the copies of each group at the used positions only,
+with boxes around changes carried by more than 70 % of a group: an early table of which changes travel together in
+which copies. CpG-linked changes add little to separating the groups.
 
-**⚠ Weaknesses and contradictions.** Not read.
+**Key points.**
+- Items = frequent (position, change) pairs; data = binary copies × items table; groups found from shared items.
+- Fig. 2 (letter shares per position) and Fig. 5 (group × position blocks) are two early displays near the 4D idea.
+- The 10-50 % window removes nearly fixed and rare changes before any analysis.
+
+**⚠ Weaknesses and contradictions.** Correspondence analysis finds directions of variation, not explicit sets with
+counts and expected values; no test that a group is more than chance. Group E was later split in two by Jurka &
+Milosavljevic 1991 (doi:10.1007/bf02515383) with a significance test.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "only the very frequent base changes (between 10% and 50%) have been considered"
+- "two sequences will be similar if they have the same very frequent base changes in common"
+- "are shown below the first base when they were present in more than 10% of the Alu sequences" (Fig. 2 legend)
+- "Base changes related to the lability of CpG make little contribution to group discrimination"
+
+</details>
 
 <hr class="entry-sep" id="src-5">
 
 ### Quentin Y (1989). Successive waves of fixation of B1 variants in rodent lineage history. *Journal of Molecular Evolution* 28:299-305.
 
-[doi:10.1007/bf02103425](https://doi.org/10.1007/bf02103425) · Read: not read (PDF on disk, `C:\work\aln_combos\bf02103425.pdf`)
+[doi:10.1007/bf02103425](https://doi.org/10.1007/bf02103425) · Read: in full (main session), PDF `C:\work\aln_combos\bf02103425.pdf`
 
-The same approach applied to the mouse B1 SINE. Named by the main-session reading of Quentin 1992 as a reference
-worth finding.
+The 1988 method applied to 51 mouse B1 copies (the frequent-change threshold here is above 15 %). Using all frequent
+changes separated the copies poorly; using only positions outside CpG gave at least six B1 subfamilies. Six C-group
+copies carry changes typical of the B group, and the author suggests they came from a recombined C+B element. Rat and
+Chinese hamster B1 copies are placed against the mouse groups.
 
-**⚠ Weaknesses and contradictions.** Not read.
+**Key points.**
+- The same binary copies × frequent-changes table, now for a rodent SINE.
+- Removing CpG positions is what made the groups visible: CpG decay hides lineage links.
+- A mixed copy (letters of two groups) is noted and read as recombination.
+
+**⚠ Weaknesses and contradictions.** 51 copies is a small sample; no test that the six groups are more than chance.
+The recombination reading of the mixed copies is the author's guess ("tempting to speculate"); gene conversion or
+parallel change would give the same pattern (compare Styles & Brookfield 2009 on gene conversion in Alu,
+listed below).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "A correspondence analysis on positions that do not occur in a CpG distinguish at least six possible B1 subfamilies"
+- "it is tempting to speculate that these sequences arose from a recombined element of the C and B groups"
+
+</details>
 
 <hr class="entry-sep" id="src-6">
 
@@ -160,12 +247,38 @@ copies by minimum-length encoding; a forerunner of the MDL methods in section 6.
 
 ### Jurka J, Milosavljevic A (1991). Reconstruction and analysis of human Alu genes. *Journal of Molecular Evolution* 32:105-121.
 
-[doi:10.1007/bf02515383](https://doi.org/10.1007/bf02515383) · Read: abstract only (PubMed); PDF now on disk, `C:\work\aln_combos\bf02515383.pdf`, not read
+[doi:10.1007/bf02515383](https://doi.org/10.1007/bf02515383) · Read: in full (main session) up to the section on RNA secondary structure, PDF `C:\work\aln_combos\bf02515383.pdf`
 
-According to the abstract, Alu subfamilies were defined by "diagnostic sequence positions" with a significance test.
-Same goal as the owner's idea; the abstract shows no display of pairs or triples.
+Two separate sets of copies: 259 Alu (preliminary set) to find subfamilies, 369 (testing set) to prove them. The
+program MASC (Milosavljevic et al. 1989, above) split the preliminary set in two, then split each part again. For each
+split, the most diagnostic position is found in the preliminary set. In the testing set that position is hidden, the
+copy's subfamily is predicted from its other positions, and the hidden letter is guessed from the predicted subfamily;
+a binomial test compares the hits with the best guess for one undivided family (example: 50 of 57 right, P = 0.0001;
+the score w = -log10 P). Six subfamilies (J, Sb, Sc, Sp, Sq, Sx) pass at P 0.005; the older Sd (= Quentin's E) is
+split into Sp and Sq. Tables give the letter counts at diagnostic positions per subfamily. The authors warn that any
+position becomes "diagnostic" if the copies are split by that position alone, and that many diagnostic positions
+together are what make a subfamily unlikely to be chance.
 
-**⚠ Weaknesses and contradictions.** Abstract only; what the significance test is and whether combinations are counted is not known.
+**Key points.**
+- The earliest test found of whether linked letters predict each other in new copies: hide one, predict it from the rest, on an independent sample.
+- Separate discovery and test sets, the design the owner's idea needs for "do the combinations come back".
+- Letter counts per subfamily at diagnostic positions; gaps not used.
+
+**⚠ Weaknesses and contradictions.** Each test uses one position per split, not whole sets; the splits are binary and
+in a fixed order that the authors say need not match the evolutionary order. Subfamilies are treated as copies of one
+source gene each; Cordaux et al. 2004 (doi:10.1016/j.tig.2004.07.012) found 10-20 % secondary sources inside young
+subfamilies.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "Any position can be made trivially diagnostic by splitting the set of sequences according to the bases in that position alone"
+- "The larger the number of diagnostic positions, the less likely that they are the result of chance and the more likely they indicate the presence of distinct subfamilies"
+- "the most diagnostic position in the sequences from the testing set was hidden"
+- "The hidden base was then guessed based on the predicted subfamily membership"
+- "MASC was first applied to split the complete preliminary set of Alu sequences into two subfamilies"
+
+</details>
 
 <hr class="entry-sep" id="src-9">
 
@@ -254,12 +367,35 @@ called AluCode; the method uses the "biprofiles" of Keich & Pevzner 2002.
 
 ### Cordaux R, Hedges DJ, Batzer MA (2004). Retrotransposition of Alu elements: how many sources? *Trends in Genetics* 20:464-467.
 
-[doi:10.1016/j.tig.2004.07.012](https://doi.org/10.1016/j.tig.2004.07.012) · Read: not read (PDF on disk, `C:\work\aln_combos\j.tig.2004.07.012.pdf`)
+[doi:10.1016/j.tig.2004.07.012](https://doi.org/10.1016/j.tig.2004.07.012) · Read: in full (main session), PDF `C:\work\aln_combos\j.tig.2004.07.012.pdf`
 
-Cited by Wacholder et al. 2014 for median-joining networks of Alu copies: a network drawing of how copies are related
-by shared variants. Listed for the network representation.
+Median-joining networks (software NETWORK 3.1, which takes at most 310 sequences) of 706 copies from the young
+human-specific Alu subfamilies. A network draws each distinct sequence type as a circle sized by its number of
+copies, joined by substitution steps; unlike a tree it allows ancestors that are still present and nodes with many
+branches. Older subfamilies gave "multidimensional reticulations" (loops: the same change appearing on several
+branches), which the authors put down to CpG sites; with CpG sites excluded most loops disappeared. Young subfamilies
+look star-like around a central type, but secondary types also give rise to copies: 10-20 % of secondary sources make
+20-40 % of the members.
 
-**⚠ Weaknesses and contradictions.** Not read.
+**Key points.**
+- A network is a display of which copies share which changes, with shared changes as edges; the closest published drawing to a lineage view of linked letters.
+- CpG homoplasy is shown directly as loops, and removing CpG positions removes them.
+- Many sources per subfamily, not one master gene.
+
+**⚠ Weaknesses and contradictions.** Limited to 310 sequences per network and to young subfamilies; on older ones the
+loops make the drawing unreadable, which is the case the owner's set table is meant for. The secondary-source shares
+rest on how network nodes are called; Price et al. 2004 (doi:10.1101/gr.2693004) reach a many-source picture by
+pairs of positions instead.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "showed multidimensional reticulations"
+- "When CpG dinucleotides were excluded, most reticulations disappeared from the networks"
+- "they allow for persistent ancestral nodes and multifurcations"
+- "human Alu subfamilies do not follow a single"
+
+</details>
 
 <hr class="entry-sep" id="src-14">
 
@@ -1225,6 +1361,6 @@ It needs both results to come from the same rows.
 - No published work combines per-position letter shares with a table of non-random letter combinations (pairs and larger) and their carrier counts for a repeat alignment. Price et al. 2004 come closest (pairs only); ARMiCoRe and the influenza association-rule papers have larger sets but no expected counts.
 - No display ties an UpSet-like set matrix to the position axis of an alignment.
 - No application of concept lattices or concept stability to DNA, protein or SNP alignments was found.
-- No study tests whether letter combinations come back in independent random samples of copies of one family; Buzmakov et al. 2014 (two disjoint samples of benchmark tables) and Yang et al. 2001 (validation on a second sample) are the nearest.
+- No study tests whether whole letter combinations come back in independent random samples of copies of one family. The nearest is Jurka & Milosavljevic 1991, who found Alu splits in one set of copies and proved them in a second, independent set, but one hidden position at a time; outside biology, Buzmakov et al. 2014 (two disjoint samples of benchmark tables) and Yang et al. 2001 (validation on a second sample).
 - Only Price et al. 2004 correct for copy age; the swap null of Gionis et al. 2006 and the MaxEnt model of De Bie 2011 do it in general form.
-- Older print literature on Alu (Britten 1988, Labuda & Striker 1989, Jurka & Milosavljevic 1991, Quentin 1988 and 1989) was not read, so a claim that the idea is new is not safe yet.
+- The older Alu print literature, now read (except Labuda & Striker 1989, no PDF found), already holds parts of the idea: Britten et al. 1988 argue subfamilies from correlated changes and draw copies × diagnostic positions with dots for matches; Faulkner & Jurka 1988 test pairs of columns with a probability; Quentin 1988 and 1989 show letter shares per position and group copies by shared frequent changes; Jurka & Milosavljevic 1991 test, on an independent set of copies, whether the other letters predict a hidden one. None of them lists sets of three or more letters with carrier counts against an expected count, so that part has no precedent found; the rest does.
