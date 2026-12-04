@@ -1,0 +1,1230 @@
+---
+title: Beyond the consensus - linked letters in repeat alignments, published sources
+type: reference
+---
+
+> Type: reference
+
+# Beyond the consensus: linked letters in repeat alignments, published sources one by one
+
+**The question.** A consensus line, even with lower-case letters and IUPAC codes, shows only what is most common at each
+position. A profile adds the share of every letter at every position. Neither shows how positions are linked across
+copies: "copies with T at position 5 nearly always have C at position 16", or "these three letters travel together in
+12 of 100 copies". The owner's idea (December 2026, first called the "4D consensus"; the name is a placeholder,
+not a claim about dimensions) is a representation of a SINE alignment that keeps the letter shares and adds a table of
+letter combinations: which letters at which positions are carried together by which copies, how often, and whether
+more often than chance. The final aim is to test which combinations come back in every independent random sample of
+about 100 copies of a family. This page lists every published source found while working on that idea, what each says
+in plain words, and where it falls short.
+
+**Abbreviations.** SINE = short interspersed element; Alu = the primate SINE; CpG = a C followed by G, which mutates
+about ten times faster than other sites, mostly to TpG or CpA; MSA = multiple sequence alignment; MI = mutual
+information (how much knowing the letter at one position tells about the letter at another); LD = linkage
+disequilibrium; HMM = hidden Markov model; FCA = formal concept analysis; MDL = minimum description length; MaxEnt =
+maximum entropy; ETI = error-tolerant itemset; AFI = approximate frequent itemset; FDR = false discovery rate.
+Words used throughout: an **item** is one letter at one position (for example "153T"); a **set** or **itemset** is
+several items; the **carriers** of a set are the copies that have all its items; a **closed set** is a set that
+cannot be made larger without losing a carrier; a **null** is a randomised version of the data used to see what
+chance alone gives.
+
+**How each entry was made.** The sources come from the working record `C:\work\SINE_discriminator\consensus_4d_idea.md`
+(3-4 December 2026), where they were found by several literature searches and read to different depths. Each entry
+states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
+not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
+only from other papers or from a search summary). Every quote on this page was matched word for word against the text
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 50 of 50 matched. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+`C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
+listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
+
+---
+
+<!-- lit-index:start -->
+<nav class="lit-index" markdown="0">
+<h2 id="index-of-works">Index of works (78)</h2>
+<p class="lit-index-sec">1. SINE and Alu subfamily studies that looked at linked positions</p>
+<ol><li value="1"><a href="#src-1">Jurka &amp; Smith 1988 - A fundamental division in the Alu family of repeated sequences</a></li><li value="2"><a href="#src-2">Britten et al. 1988 - Sources and evolution of human Alu repeated sequences</a></li><li value="3"><a href="#src-3">Faulkner &amp; Jurka 1988 - Multiple aligned sequence editor (MASE)</a></li><li value="4"><a href="#src-4">Quentin 1988 - The Alu family developed through successive waves of fixation closely connected with primate lineage history</a></li><li value="5"><a href="#src-5">Quentin 1989 - Successive waves of fixation of B1 variants in rodent lineage history</a></li><li value="6"><a href="#src-6">Labuda &amp; Striker 1989 - Sequence conservation in Alu evolution</a></li><li value="7"><a href="#src-7">Milosavljevic et al. 1989 - Informed parsimonious inference of prototypical genetic sequences</a></li><li value="8"><a href="#src-8">Jurka &amp; Milosavljevic 1991 - Reconstruction and analysis of human Alu genes</a></li><li value="9"><a href="#src-9">Jurka &amp; Zuckerkandl 1991 - Free left arms as precursor molecules in the evolution of Alu sequences</a></li><li value="10"><a href="#src-10">Quentin 1992 - Fusion of a free left Alu monomer and a free right Alu monomer at the origin of the Alu family in the primate genomes</a></li><li value="11"><a href="#src-11">Quentin 1992 - Origin of the Alu family: a family of Alu-like monomers gave birth to the left and the right arms of the Alu elements</a></li><li value="12"><a href="#src-12">Price et al. 2004 - Whole-genome analysis of Alu repeat elements reveals complex evolutionary history</a></li><li value="13"><a href="#src-13">Cordaux et al. 2004 - Retrotransposition of Alu elements: how many sources?</a></li><li value="14"><a href="#src-14">Styles &amp; Brookfield 2007 - Analysis of the features and source gene composition of the AluYg6 subfamily of human retrotransposons</a></li><li value="15"><a href="#src-15">Styles &amp; Brookfield 2009 - Source gene composition and gene conversion of the AluYh and AluYi lineages of retrotransposons</a></li><li value="16"><a href="#src-16">Wacholder et al. 2014 - Inference of transposable element ancestry</a></li><li value="17"><a href="#src-17">Hubley R. COSEG: identify repeat subfamilies using co-segregating mutations (software).</a></li><li value="18"><a href="#src-18">Al Khalaf et al. 2022 - Analysis of co-occurring and mutually exclusive amino acid changes and detection of convergent and divergent evolution events in SARS-CoV-2. <em>Computational and Structural Biotechnology Journal</em> 20:4238-4250</a></li><li value="19"><a href="#src-19">Hossain et al. 2013 - Improved multiple sequence alignments using coupled pattern mining (ARMiCoRe)</a></li><li value="20"><a href="#src-20">Chen et al. 2016 - Rules of co-occurring mutations characterize the antigenic evolution of human influenza A/H3N2, A/H1N1 and B viruses</a></li><li value="21"><a href="#src-21">Galeone et al. 2024 - Evolutionary insights from association rule mining of co-occurring mutations in influenza hemagglutinin and neuraminidase</a></li></ol>
+<p class="lit-index-sec">2. Covariation, compatibility and networks in older biology</p>
+<ol><li value="22"><a href="#src-22">Gutell et al. 1986 - Higher order structure in ribosomal RNA</a></li><li value="23"><a href="#src-23">Gutell et al. 1992 - Identifying constraints on the higher-order structure of RNA: continued development and application of comparative sequence analysis methods</a></li><li value="24"><a href="#src-24">Hudson &amp; Kaplan 1985 - Statistical properties of the number of recombination events in the history of a sample of DNA sequences</a></li><li value="25"><a href="#src-25">Le Quesne 1969 - A method of selection of characters in numerical taxonomy</a></li><li value="26"><a href="#src-26">Estabrook et al. 1976 - A mathematical foundation for the analysis of cladistic character compatibility</a></li><li value="27"><a href="#src-27">Meacham &amp; Estabrook 1985 - Compatibility methods in systematics</a></li><li value="28"><a href="#src-28">Archie 1989 - A randomization test for phylogenetic information in systematic data</a></li><li value="29"><a href="#src-29">Faith &amp; Cranston 1991 - Could a cladogram this short have arisen by chance alone?</a></li><li value="30"><a href="#src-30">Bandelt &amp; Dress 1992 - Split decomposition: a new and useful approach to phylogenetic analysis of distance data</a></li><li value="31"><a href="#src-31">Bandelt et al. 1995 - Mitochondrial portraits of human populations using median networks</a></li><li value="32"><a href="#src-32">Chow &amp; Liu 1968 - Approximating discrete probability distributions with dependence trees</a></li><li value="33"><a href="#src-33">Zhang &amp; Marr 1993 - A weight array method for splicing signal analysis</a></li><li value="34"><a href="#src-34">Keich &amp; Pevzner 2002 - Finding motifs in the twilight zone</a></li></ol>
+<p class="lit-index-sec">3. How alignments and linked positions are drawn</p>
+<ol><li value="35"><a href="#src-35">Schneider &amp; Stephens 1990 - Sequence logos: a new way to display consensus sequences</a></li><li value="36"><a href="#src-36">Wheeler et al. 2014 - Skylign: a tool for creating informative, interactive logos representing sequence alignments and profile hidden Markov models</a></li><li value="37"><a href="#src-37">Keilwagen &amp; Grau 2015 - Varying levels of complexity in transcription factor binding motifs</a></li><li value="38"><a href="#src-38">Grau et al. 2019 - DepLogo: visualizing sequence dependencies in R. <em>Bioinformatics</em> 35:4812-4814</a></li><li value="39"><a href="#src-39">Barrett et al. 2005 - Haploview: analysis and visualization of LD and haplotype maps</a></li><li value="40"><a href="#src-40">Marnetto &amp; Huerta-Sánchez 2017 - Haplostrips: revealing population structure through haplotype visualization</a></li><li value="41"><a href="#src-41">Lex et al. 2014 - UpSet: visualization of intersecting sets</a></li><li value="42"><a href="#src-42">Conway et al. 2017 - UpSetR: an R package for the visualization of intersecting sets and their properties</a></li><li value="43"><a href="#src-43">Alsallakh &amp; Ren 2017 - PowerSet: a comprehensive visualization of set intersections</a></li><li value="44"><a href="#src-44">Alsallakh et al. 2016 - The state-of-the-art of set visualization</a></li><li value="45"><a href="#src-45">Alsallakh et al. 2013 - Radial Sets: interactive visual analysis of large overlapping sets</a></li><li value="46"><a href="#src-46">Kosara et al. 2006 - Parallel Sets: interactive exploration and visual analysis of categorical data</a></li><li value="47"><a href="#src-47">Inselberg 1985 - The plane with parallel coordinates</a></li></ol>
+<p class="lit-index-sec">4. Mathematics of sets: frequent itemsets, closed sets and concept lattices</p>
+<ol><li value="48"><a href="#src-48">Agrawal et al. 1993 - Mining association rules between sets of items in large databases</a></li><li value="49"><a href="#src-49">Wille 1982 - Restructuring lattice theory: an approach based on hierarchies of concepts</a></li><li value="50"><a href="#src-50">Pasquier et al. 1999 - Discovering frequent closed itemsets for association rules</a></li><li value="51"><a href="#src-51">Stumme et al. 2002 - Computing iceberg concept lattices with TITANIC</a></li><li value="52"><a href="#src-52">Zaki &amp; Hsiao 2002 - CHARM: an efficient algorithm for closed itemset mining</a></li><li value="53"><a href="#src-53">Calders &amp; Goethals 2002 - Mining all non-derivable frequent itemsets</a></li><li value="54"><a href="#src-54">Prelić 2006 - A systematic comparison and evaluation of biclustering methods for gene expression data</a></li><li value="55"><a href="#src-55">Kuznetsov 2007 - On stability of a formal concept</a></li><li value="56"><a href="#src-56">Rosas et al. 2019 - Quantifying high-order interdependencies via multivariate extensions of the mutual information</a></li><li value="57"><a href="#src-57">Battiston 2020 - Networks beyond pairwise interactions: structure and dynamics</a></li><li value="58"><a href="#src-58">Torres et al. 2021 - The why, how, and when of representations for complex systems</a></li><li value="59"><a href="#src-59">Chan et al. 2013 - Topology of viral evolution</a></li></ol>
+<p class="lit-index-sec">5. Sets that tolerate decay, and how stable a set is</p>
+<ol><li value="60"><a href="#src-60">Yang et al. 2001 - Efficient discovery of error-tolerant frequent itemsets in high dimensions</a></li><li value="61"><a href="#src-61">Liu et al. 2005 - Mining approximate frequent itemsets from noisy data</a></li><li value="62"><a href="#src-62">Gupta et al. 2008 - Quantitative evaluation of approximate frequent pattern mining algorithms</a></li><li value="63"><a href="#src-63">Besson et al. 2006 - Constraint-based mining of fault-tolerant patterns from Boolean data</a></li><li value="64"><a href="#src-64">Pensa &amp; Boulicaut 2005 - From local pattern mining to relevant bi-cluster characterization</a></li><li value="65"><a href="#src-65">Kuznetsov &amp; Ignatov 2009 - Concept stability for constructing taxonomies of web-site users</a></li><li value="66"><a href="#src-66">Klimushkin et al. 2010 - Approaches to the selection of relevant concepts in the case of noisy data</a></li><li value="67"><a href="#src-67">Babin &amp; Kuznetsov 2012 - Approximating concept stability</a></li><li value="68"><a href="#src-68">Buzmakov et al. 2014 - Concept stability as a tool for pattern selection</a></li><li value="69"><a href="#src-69">Buzmakov et al. 2015 - On mining complex sequential data by means of FCA and pattern structures</a></li><li value="70"><a href="#src-70">Houari 2018 - Contributions to biclustering of microarray data using formal concept analysis</a></li></ol>
+<p class="lit-index-sec">6. Is a set more than chance? Nulls, significance and short summaries</p>
+<ol><li value="71"><a href="#src-71">Seppänen &amp; Mannila 2004 - Dense itemsets</a></li><li value="72"><a href="#src-72">Gionis et al. 2006 - Assessing data mining results via swap randomization</a></li><li value="73"><a href="#src-73">Webb 2007 - Discovering significant patterns</a></li><li value="74"><a href="#src-74">Hanhijärvi et al. 2009 - Tell me something I don't know: randomization strategies for iterative data mining</a></li><li value="75"><a href="#src-75">De Bie 2011 - Maximum entropy models and subjective interestingness: an application to tiles in binary databases</a></li><li value="76"><a href="#src-76">Vreeken et al. 2011 - Krimp: mining itemsets that compress</a></li><li value="77"><a href="#src-77">Kirsch et al. 2012 - An efficient rigorous approach for identifying statistically significant frequent itemsets</a></li><li value="78"><a href="#src-78">Tatti &amp; Vreeken 2012 - Comparing apples and oranges: measuring differences between exploratory data mining results</a></li></ol>
+</nav>
+<!-- lit-index:end -->
+
+## 1. SINE and Alu subfamily studies that looked at linked positions
+
+<hr class="entry-sep" id="src-1">
+
+### Jurka J, Smith T (1988). A fundamental division in the Alu family of repeated sequences. *PNAS* 85:4775-4778.
+
+[doi:10.1073/pnas.85.13.4775](https://doi.org/10.1073/pnas.85.13.4775) · Read: in full (main session), PDF `C:\work\ALU_audit\literature\jurka-smith-1988-a-fundamental-division-in-the-alu-family-of-repeated-sequences.pdf`
+
+The first split of Alu into subfamilies by "diagnostic positions": positions where groups of copies share a letter
+that differs from the others. The positions were found with a "column-correlation" function of a sequence editor
+(the MASE editor, Faulkner & Jurka 1988, below), first written to find compensatory mutations in RNA. The paper gives
+one higher-order count: 16 copies carry T at 244 and A at 272 together, and 14 of them also carry an extra A at 264.
+Characteristic letters are written in capitals (major) and lower case (minor) in the consensus figure, and the
+subfamily consensuses differ only inside CpG doublets. This is the oldest source for the exact idea "letters that go
+together mark a lineage".
+
+**Key points.**
+- Diagnostic positions with base counts per subfamily (Table 1); one triple counted by hand; no expected count, no systematic scan of combinations.
+- Case of letters used to show major and minor characteristic bases.
+- The differences between subfamilies sit in CpG doublets, the fastest-mutating sites, so chemistry and lineage are mixed at exactly the diagnostic positions.
+
+**⚠ Weaknesses and contradictions.** One hand-picked triple, no test against chance. That the diagnostic positions are CpG sites means some links could be repeated CpG decay rather than shared ancestry; Price et al. 2004 (doi:10.1101/gr.2693004) later excluded CpG pairs for this reason.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "16 sequences containing simultaneously thymine at position 244 and adenine at position 272" (p. 2)
+- "14 of the above 16 sequences contain an extra adenine in position 264" (p. 2)
+- "originally designed to perform automatic searches for compensatory mutations" (about the column-correlation function)
+- "major and minor characteristic bases"
+- "exclusively within CpG doublets"
+
+</details>
+
+<hr class="entry-sep" id="src-2">
+
+### Britten RJ, Baron WF, Stout DB, Davidson EH (1988). Sources and evolution of human Alu repeated sequences. *PNAS* 85:4770-4774.
+
+[doi:10.1073/pnas.85.13.4770](https://doi.org/10.1073/pnas.85.13.4770) · Read: not read (PDF on disk, `C:\work\ALU_audit\literature\britten_1988_pnas.pdf`)
+
+Published next to Jurka & Smith 1988 in the same issue; the other early report of Alu subfamilies defined by shared
+diagnostic letters. Listed because the deeper prior-art search named it as print literature to check.
+
+**⚠ Weaknesses and contradictions.** Not read; nothing here is taken from the paper itself.
+
+<hr class="entry-sep" id="src-3">
+
+### Faulkner DV, Jurka J (1988). Multiple aligned sequence editor (MASE). *Trends in Biochemical Sciences* 13:321-322.
+
+[doi:10.1016/0968-0004(88)90129-6](https://doi.org/10.1016/0968-0004%2888%2990129-6) · Read: not read (PDF on disk, `C:\work\aln_combos\0968-00042990129-6.pdf`)
+
+The alignment editor whose "column-correlation" function Jurka & Smith 1988 used to find diagnostic positions. Known
+here only through Jurka & Smith's description: a search for columns whose letters change together.
+
+**⚠ Weaknesses and contradictions.** Not read; how the column correlation is computed is not known from this page.
+
+<hr class="entry-sep" id="src-4">
+
+### Quentin Y (1988). The Alu family developed through successive waves of fixation closely connected with primate lineage history. *Journal of Molecular Evolution* 27:194-202.
+
+[doi:10.1007/bf02100074](https://doi.org/10.1007/bf02100074) · Read: not read (PDF on disk, `C:\work\aln_combos\bf02100074.pdf`)
+
+An early analysis of Alu subfamilies by the author whose 1992 papers (below) built a formal method on linked
+(position, base) pairs. Listed as print literature that may already contain the method's first form.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-5">
+
+### Quentin Y (1989). Successive waves of fixation of B1 variants in rodent lineage history. *Journal of Molecular Evolution* 28:299-305.
+
+[doi:10.1007/bf02103425](https://doi.org/10.1007/bf02103425) · Read: not read (PDF on disk, `C:\work\aln_combos\bf02103425.pdf`)
+
+The same approach applied to the mouse B1 SINE. Named by the main-session reading of Quentin 1992 as a reference
+worth finding.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-6">
+
+### Labuda D, Striker G (1989). Sequence conservation in Alu evolution. *Nucleic Acids Research* 17:2477-2491.
+
+[doi:10.1093/nar/17.7.2477](https://doi.org/10.1093/nar/17.7.2477) · Read: not read (no PDF found)
+
+Alu subfamily structure from shared variants; named by the deeper prior-art search as print literature to check before
+any claim that the idea is new.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-7">
+
+### Milosavljevic A, Haussler D, Jurka J (1989). Informed parsimonious inference of prototypical genetic sequences. *Proceedings of the Second Annual Workshop on Computational Learning Theory (COLT)*, pp. 102-117.
+
+[doi:10.1016/b978-0-08-094829-4.50010-6](https://doi.org/10.1016/b978-0-08-094829-4.50010-6) · Read: not read
+
+An early formal method (MASC) for inferring the source sequences ("prototypes") of repeat subfamilies from their
+copies by minimum-length encoding; a forerunner of the MDL methods in section 6.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-8">
+
+### Jurka J, Milosavljevic A (1991). Reconstruction and analysis of human Alu genes. *Journal of Molecular Evolution* 32:105-121.
+
+[doi:10.1007/bf02515383](https://doi.org/10.1007/bf02515383) · Read: abstract only (PubMed); PDF now on disk, `C:\work\aln_combos\bf02515383.pdf`, not read
+
+According to the abstract, Alu subfamilies were defined by "diagnostic sequence positions" with a significance test.
+Same goal as the owner's idea; the abstract shows no display of pairs or triples.
+
+**⚠ Weaknesses and contradictions.** Abstract only; what the significance test is and whether combinations are counted is not known.
+
+<hr class="entry-sep" id="src-9">
+
+### Jurka J, Zuckerkandl E (1991). Free left arms as precursor molecules in the evolution of Alu sequences. *Journal of Molecular Evolution* 33:49-56.
+
+[doi:10.1007/bf02100195](https://doi.org/10.1007/bf02100195) · Read: not read
+
+Named in the record as a further Alu-subfamily reference from the same group.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-10">
+
+### Quentin Y (1992). Fusion of a free left Alu monomer and a free right Alu monomer at the origin of the Alu family in the primate genomes. *Nucleic Acids Research* 20:487-493.
+
+[doi:10.1093/nar/20.3.487](https://doi.org/10.1093/nar/20.3.487) · Read: in full (main session), PDF `C:\work\ALU_audit\literature\quentin_1992_nar_FLAM_FRAM.pdf`
+
+The clearest early method for the owner's question. Each item is one base at one position, present or absent in each
+copy. Quentin scores every pair of items by how much they occur together (Kullback information) and compares the
+score with copies whose columns were shuffled (the bases of each column permuted among copies, which keeps each
+column's letter counts but breaks the links). His reasoning: each diagnostic base of a subfamily is linked with all
+other diagnostic bases of the same subfamily, so only bases linked to other bases carry information about subfamilies.
+Deletions count as items, cut ends are discarded, CpG pairs are set aside. The selected bases form a copies x bases
+table that is then grouped by clustering and correspondence analysis.
+
+**Key points.**
+- Items = (position, base); pairs tested against a column-permutation null; CpG pairs excluded.
+- Output: scores and groups, not counts of copies carrying each combination.
+
+**⚠ Weaknesses and contradictions.** Pairs only, and only scores. The column-permutation null keeps each column but not each copy's number of mutations; Gionis et al. 2006 (doi:10.1145/1150402.1150424) showed that this kind of null makes frequent sets look far more significant than a null that also keeps each row's total, and older copies carry more mutations (Price et al. 2004, doi:10.1101/gr.2693004).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "each diagnostic base of one subfamily will be correlated with all the other diagnostic bases of the same subfamily"
+- "only the bases correlated to other bases can convey some information"
+- "permutes the bases of each column" (the null; Quentin cites the SEQBOOT program and Archie 1989, Faith & Cranston 1991)
+
+</details>
+
+<hr class="entry-sep" id="src-11">
+
+### Quentin Y (1992). Origin of the Alu family: a family of Alu-like monomers gave birth to the left and the right arms of the Alu elements. *Nucleic Acids Research* 20:3397-3401.
+
+[doi:10.1093/nar/20.13.3397](https://doi.org/10.1093/nar/20.13.3397) · Read: in full (main session), PDF `C:\work\ALU_audit\literature\quentin_1992_nar_FAM.pdf`
+
+The companion paper, applying the same linked-base method to the free Alu monomers. Nothing new on the method was
+noted in the record beyond the first 1992 paper.
+
+**⚠ Weaknesses and contradictions.** As for the first 1992 paper.
+
+<hr class="entry-sep" id="src-12">
+
+### Price AL, Eskin E, Pevzner PA (2004). Whole-genome analysis of Alu repeat elements reveals complex evolutionary history. *Genome Research* 14:2245-2252.
+
+[doi:10.1101/gr.2693004](https://doi.org/10.1101/gr.2693004) · Read: in full (main session), PDF `C:\work\ALU_audit\literature\price_2004_genomeres.pdf`
+
+The closest published work. Price and colleagues counted, for every pair of positions, how many Alu copies carry two
+non-consensus letters together (N12), how many carry each alone (N1, N2), and how many pairs would be expected by
+chance; pairs seen far more often than expected (one example: 12 times more) were used to split subfamilies, with a
+hypergeometric P value and Bonferroni correction. They met exactly the problems this idea meets. CpG decay creates
+false links, so TpG/CpA pairs were removed. Indels were removed. The two letters had to be at least 10 nt apart. Pairs
+needed at least 50 co-carriers. And older copies carry more mutations, which inflates all links "by a factor of up to
+4/3", so they corrected for copy age. They mention "triples or even n-tuples" but compute only pairs. Their tool is
+called AluCode; the method uses the "biprofiles" of Keich & Pevzner 2002.
+
+**Key points.**
+- Pairs, observed vs expected, P values: done. Triples: mentioned, not done. Lists of carriers: not given.
+- Copy-age correction: done (the only paper here that did it).
+- Table 1C: an all-pairs ratio matrix over 5 positions.
+
+**⚠ Weaknesses and contradictions.** No triples or larger sets, no carrier lists, no counts tabulated per combination, no test of stability across samples. Excluding CpG and indels also removes real lineage signal at those sites (Jurka & Smith 1988 found subfamily differences only in CpG doublets).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "overrepresented pairs of nonconsensus nucleotide values, at distinct positions"
+- "12 times as many instances as we would expect"
+- "a dinucleotide with frequent occurrences of both TpG and CpA has correct consensus CpG"
+- "by a factor of up to 4/3" (the copy-age effect)
+- "triples or even n-tuples"
+
+</details>
+
+<hr class="entry-sep" id="src-13">
+
+### Cordaux R, Hedges DJ, Batzer MA (2004). Retrotransposition of Alu elements: how many sources? *Trends in Genetics* 20:464-467.
+
+[doi:10.1016/j.tig.2004.07.012](https://doi.org/10.1016/j.tig.2004.07.012) · Read: not read (PDF on disk, `C:\work\aln_combos\j.tig.2004.07.012.pdf`)
+
+Cited by Wacholder et al. 2014 for median-joining networks of Alu copies: a network drawing of how copies are related
+by shared variants. Listed for the network representation.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-14">
+
+### Styles P, Brookfield JFY (2007). Analysis of the features and source gene composition of the AluYg6 subfamily of human retrotransposons. *BMC Evolutionary Biology* 7:102.
+
+[doi:10.1186/1471-2148-7-102](https://doi.org/10.1186/1471-2148-7-102) · Read: text layer read (main session), PDF `C:\work\ALU_audit\literature\styles_2007_bmcevolbiol.pdf`
+
+Tallies of which combinations of pre-chosen diagnostic positions occur among the copies of one young Alu subfamily,
+used to infer how many source genes produced it.
+
+**⚠ Weaknesses and contradictions.** The positions are chosen beforehand; there is no search for new combinations and no expected counts.
+
+<hr class="entry-sep" id="src-15">
+
+### Styles P, Brookfield JFY (2009). Source gene composition and gene conversion of the AluYh and AluYi lineages of retrotransposons. *BMC Evolutionary Biology* 9:102.
+
+[doi:10.1186/1471-2148-9-102](https://doi.org/10.1186/1471-2148-9-102) · Read: text layer read (main session), PDF `C:\work\ALU_audit\literature\styles_2009_bmcevolbiol.pdf`
+
+The same tallies for two more Alu lineages, with a chi-squared test in one case.
+
+**⚠ Weaknesses and contradictions.** As for 2007: fixed positions, one test.
+
+<hr class="entry-sep" id="src-16">
+
+### Wacholder AC, Cox C, Meyer TJ, Ruggiero RP, Vemulapalli V, Damert A, Carbone L, et al. (2014). Inference of transposable element ancestry. *PLoS Genetics* 10:e1004482.
+
+[doi:10.1371/journal.pgen.1004482](https://doi.org/10.1371/journal.pgen.1004482) · Read: pp. 1-4 (main session), PDF `C:\work\ALU_audit\literature\wacholder_2014_plosgenet.pdf`
+
+Uses co-segregating pairs of sites (the CoSeg approach) to find subfamilies, then proposes ancestral elements (AnTE) as
+"discriminatory site sequences": the combination of letters at many diagnostic sites. Subfamily homogeneity is tested
+by resampling: substitutions are redrawn from the consensus 1,000 times. Cites median-joining networks (Cordaux et al.).
+
+**⚠ Weaknesses and contradictions.** Only pages 1-4 read. The resampling redraws mutations onto a consensus; it does not draw new samples of real copies, which is the owner's stability idea.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "discriminatory site sequences"
+
+</details>
+
+<hr class="entry-sep" id="src-17">
+
+### Hubley R. COSEG: identify repeat subfamilies using co-segregating mutations (software).
+
+[github.com/rmhubley/coseg](https://github.com/rmhubley/coseg) · Read: README (web page only)
+
+The tool behind the CoSeg approach. The README: "A program to identify repeat subfamilies using significant
+co-segregating ( 2-3 bp ) mutations." It finds pairs, and triples with an option. It has no display of the
+combinations.
+
+**⚠ Weaknesses and contradictions.** Only the README was read; no paper, so the statistics behind "significant" were not checked.
+
+<hr class="entry-sep" id="src-18">
+
+### Al Khalaf R, Bernasconi A, Pinoli P, Ceri S (2022). Analysis of co-occurring and mutually exclusive amino acid changes and detection of convergent and divergent evolution events in SARS-CoV-2. *Computational and Structural Biotechnology Journal* 20:4238-4250.
+
+[doi:10.1016/j.csbj.2022.07.051](https://doi.org/10.1016/j.csbj.2022.07.051) · Read: search summary only (agent)
+
+Outside repeats: pairs of mutations in SARS-CoV-2 genomes tested for co-occurrence with a hypergeometric test, with
+the sequences carrying each pair stored. The same observed-vs-expected logic as Price et al. 2004.
+
+**⚠ Weaknesses and contradictions.** Not read; content from an agent's search summary.
+
+<hr class="entry-sep" id="src-19">
+
+### Hossain KS, Patnaik D, Laxman S, Jain P, Bailey-Kellogg C, Ramakrishnan N (2013). Improved multiple sequence alignments using coupled pattern mining (ARMiCoRe). *IEEE/ACM Transactions on Computational Biology and Bioinformatics* 10:1098-1112.
+
+[doi:10.1109/tcbb.2013.36](https://doi.org/10.1109/tcbb.2013.36) · Read: in full by an agent
+
+Applies Apriori frequent-itemset mining (Agrawal et al. 1993, section 4) to an alignment: sets of positions with the
+sequences that support them, used to improve the alignment. Sets of three or more positions with carrier lists exist
+here, but with no expected count.
+
+**⚠ Weaknesses and contradictions.** Read by an agent only; aimed at alignment refinement, not at subfamilies; no null.
+
+<hr class="entry-sep" id="src-20">
+
+### Chen H, Zhou X, Zheng J, Kwoh CK (2016). Rules of co-occurring mutations characterize the antigenic evolution of human influenza A/H3N2, A/H1N1 and B viruses. *BMC Medical Genomics* 9.
+
+[doi:10.1186/s12920-016-0230-5](https://doi.org/10.1186/s12920-016-0230-5) · Read: search summary only (agent)
+
+Association rules over co-occurring mutations in influenza, sets of up to 7 mutations. The "transactions" are pairs
+of sampled sequences, not single sequences, and there is no expected count.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-21">
+
+### Galeone V, Lee C, Monaghan MT, Bauer DC, Wilson LOW (2024). Evolutionary insights from association rule mining of co-occurring mutations in influenza hemagglutinin and neuraminidase. *Viruses* 16:1515.
+
+[doi:10.3390/v16101515](https://doi.org/10.3390/v16101515) · Read: search summary only (agent)
+
+FP-growth association rules giving clusters of 2 to 7 co-occurring mutations (64 clusters, including known
+antigenic-drift groups). A true higher-order set method, again with pairs of sequences as transactions and no
+expected count.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+---
+
+## 2. Covariation, compatibility and networks in older biology
+
+<hr class="entry-sep" id="src-22">
+
+### Gutell RR, Noller HF, Woese CR (1986). Higher order structure in ribosomal RNA. *EMBO Journal* 5:1111-1113.
+
+[doi:10.1002/j.1460-2075.1986.tb04330.x](https://doi.org/10.1002/j.1460-2075.1986.tb04330.x) · Read: abstract only (PubMed)
+
+Comparative analysis of rRNA alignments: positions that change together across species reveal base pairs, and some
+sets of positions change together beyond pairs. The same column-covariation idea, used for structure, not lineage.
+
+**⚠ Weaknesses and contradictions.** Abstract only. In rRNA, covariation means structure; in a SINE alignment, linked letters mostly mean shared ancestry or CpG decay, so the reading differs.
+
+<hr class="entry-sep" id="src-23">
+
+### Gutell RR, Power A, Hertz GZ, Putz EJ, Stormo GD (1992). Identifying constraints on the higher-order structure of RNA: continued development and application of comparative sequence analysis methods. *Nucleic Acids Research* 20:5785-5795.
+
+[doi:10.1093/nar/20.21.5785](https://doi.org/10.1093/nar/20.21.5785) · Read: abstract only (PubMed)
+
+The later, formal version, with mutual information between columns. The abstract notes "several positions that
+correlate simultaneously with one another, implying units larger than a basepair": sets beyond pairs.
+
+**⚠ Weaknesses and contradictions.** Abstract only (the quote is from the abstract and was not checked against a PDF).
+
+<hr class="entry-sep" id="src-24">
+
+### Hudson RR, Kaplan NL (1985). Statistical properties of the number of recombination events in the history of a sample of DNA sequences. *Genetics* 111:147-164.
+
+[doi:10.1093/genetics/111.1.147](https://doi.org/10.1093/genetics/111.1.147) · Read: abstract only (PubMed)
+
+The four-gamete test: if two sites with two letters each show all four combinations among the sequences, the
+history cannot be one tree without recombination (or a repeated mutation). For linked letters in SINE copies, four
+combinations at two sites point to CpG recurrence, gene conversion or alignment error rather than simple lineage.
+
+**⚠ Weaknesses and contradictions.** Abstract only; designed for recombination in population samples, not for repeat copies.
+
+<hr class="entry-sep" id="src-25">
+
+### Le Quesne WJ (1969). A method of selection of characters in numerical taxonomy. *Systematic Zoology* 18:201-205.
+
+[doi:10.2307/2412604](https://doi.org/10.2307/2412604) · Read: not read
+
+The origin of character compatibility: keep the characters that can all fit one tree. Lead from the older-literature
+search.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-26">
+
+### Estabrook GF, Johnson CS, McMorris FR (1976). A mathematical foundation for the analysis of cladistic character compatibility. *Mathematical Biosciences* 29:181-187.
+
+[doi:10.1016/0025-5564(76)90035-3](https://doi.org/10.1016/0025-5564%2876%2990035-3) · Read: in full by an agent, PDF `C:\work\aln_combos\0025-55642990035-3.pdf`
+
+The mathematics of compatibility. A character with several states is split into binary ones; two binary characters fit
+one tree if not all four combinations occur (the same four-gamete rule). Checking all pairs is enough to decide whether
+a whole set fits one tree. So for the owner's tables: a triple that is not explained by its pairs points away from a
+single tree (repeated mutation, recombination, CpG).
+
+**⚠ Weaknesses and contradictions.** Read by an agent. Exact compatibility breaks with any homoplasy; decayed SINE copies have plenty, so a tolerant version is needed.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "Two cladistic characters are mutually compatible if there exists an estimate (not necessarily true) of evolutionary history"
+
+</details>
+
+<hr class="entry-sep" id="src-27">
+
+### Meacham CA, Estabrook GF (1985). Compatibility methods in systematics. *Annual Review of Ecology and Systematics* 16:431-446.
+
+[doi:10.1146/annurev.es.16.110185.002243](https://doi.org/10.1146/annurev.es.16.110185.002243) · Read: not read
+
+Review of compatibility methods; lead for extensions to triples of characters.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-28">
+
+### Archie JW (1989). A randomization test for phylogenetic information in systematic data. *Systematic Zoology* 38:239-252.
+
+[doi:10.2307/2992285](https://doi.org/10.2307/2992285) · Read: in full by an agent, PDF `C:\work\aln_combos\2992285.pdf`
+
+The column-shuffle null in systematics: permute the states within each character among taxa. The result has exactly
+the same letter counts per column but no shared history, so structure that survives in real data and not in the
+shuffles is real signal. Warns that choosing subsets to test after seeing the data needs care.
+
+**⚠ Weaknesses and contradictions.** Keeps column counts but not each taxon's (copy's) total of derived states; Gionis et al. 2006 (doi:10.1145/1150402.1150424) show this makes patterns look more significant than they are when rows differ in load, as old and young SINE copies do.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "exactly the same character state distributions"
+
+</details>
+
+<hr class="entry-sep" id="src-29">
+
+### Faith DP, Cranston PS (1991). Could a cladogram this short have arisen by chance alone? On permutation tests for cladistic structure. *Cladistics* 7:1-28.
+
+[doi:10.1111/j.1096-0031.1991.tb00020.x](https://doi.org/10.1111/j.1096-0031.1991.tb00020.x) · Read: in full by an agent (7 quotes of that batch re-checked in the main session), PDF `C:\work\aln_combos\j.1096-0031.1991.tb00020.x.pdf`
+
+The most useful of the systematics nulls. The permutation-tail probability counts the real data among the
+permutations. Two warnings matter here. Shuffling linked characters independently can create combinations that are
+impossible, which inflates apparent structure; the fix is to permute linked columns as one block (one permutation of
+taxa for the whole suite). And identical or near-identical rows inflate significance. Structure found this way can be
+"fairly fragile".
+
+**⚠ Weaknesses and contradictions.** Designed for phylogenetic structure of taxa, not sets of letters; does not keep row totals (see Gionis et al. 2006).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "can create impossible character state combinations"
+- "compute a single permutation of the taxa for the suite of characters"
+- "fairly fragile"
+
+</details>
+
+<hr class="entry-sep" id="src-30">
+
+### Bandelt HJ, Dress AWM (1992). Split decomposition: a new and useful approach to phylogenetic analysis of distance data. *Molecular Phylogenetics and Evolution* 1:242-252.
+
+[doi:10.1016/1055-7903(92)90021-8](https://doi.org/10.1016/1055-7903%2892%2990021-8) · Read: not read
+
+A network method that shows conflicting groupings of sequences at once. Lead from the older-literature search.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-31">
+
+### Bandelt HJ, Forster P, Sykes BC, Richards MB (1995). Mitochondrial portraits of human populations using median networks. *Genetics* 141:743-753.
+
+[doi:10.1093/genetics/141.2.743](https://doi.org/10.1093/genetics/141.2.743) · Read: abstract only (PubMed)
+
+Median networks: a drawing in which sequences are nodes and every variant is an edge, so that conflicting variants
+appear as boxes. The abstract says it "displays graphically the full information content of the sequence data". This
+is the network form of "which letters go together".
+
+**⚠ Weaknesses and contradictions.** Abstract only. With hundreds of decayed SINE copies a median network becomes an unreadable web of boxes (judgement, not tested here).
+
+<hr class="entry-sep" id="src-32">
+
+### Chow CK, Liu CN (1968). Approximating discrete probability distributions with dependence trees. *IEEE Transactions on Information Theory* 14:462-467.
+
+[doi:10.1109/tit.1968.1054142](https://doi.org/10.1109/tit.1968.1054142) · Read: in full by an agent, PDF `C:\work\aln_combos\tit.1968.1054142.pdf`
+
+The best way to describe many linked variables using only pairwise links is a tree, found as the maximum-weight
+spanning tree on mutual information. For the owner's tables this gives a richer null than "all positions
+independent": it keeps the strongest pairwise links, so any set that is still too frequent is truly beyond pairs.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; one tree for all copies assumes one dependency pattern, while a SINE family has several subfamilies with different ones.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "A maximum-weight dependence tree is a dependence tree"
+
+</details>
+
+<hr class="entry-sep" id="src-33">
+
+### Zhang MQ, Marr TG (1993). A weight array method for splicing signal analysis. *CABIOS (Bioinformatics)* 9:499-509.
+
+[doi:10.1093/bioinformatics/9.5.499](https://doi.org/10.1093/bioinformatics/9.5.499) · Read: abstract only (PubMed)
+
+A profile that models each position conditional on its neighbour (adjacent pairs). The simplest step beyond
+independent positions.
+
+**⚠ Weaknesses and contradictions.** Abstract only; adjacent pairs only, while SINE diagnostic links are often far apart.
+
+<hr class="entry-sep" id="src-34">
+
+### Keich U, Pevzner PA (2002). Finding motifs in the twilight zone. *Bioinformatics* 18:1374-1381.
+
+[doi:10.1093/bioinformatics/18.10.1374](https://doi.org/10.1093/bioinformatics/18.10.1374) · Read: in full by an agent, PDF `C:\work\aln_combos\bioinformatics%2F18.10.1374.pdf`
+
+Introduces bipositional and multipositional profiles: counts of letter pairs (or k-tuples) at pairs of positions,
+which separate a weak pattern from noise better than single-position profiles. The source of Price et al.'s
+biprofiles. Counts a k-tuple once per sequence.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; built for short motifs in random sequence, not for aligned repeat copies.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "We enlist bipositional and multi-positional profiles to help us separate the noise from the pattern"
+
+</details>
+
+---
+
+## 3. How alignments and linked positions are drawn
+
+<hr class="entry-sep" id="src-35">
+
+### Schneider TD, Stephens RM (1990). Sequence logos: a new way to display consensus sequences. *Nucleic Acids Research* 18:6097-6100.
+
+[doi:10.1093/nar/18.20.6097](https://doi.org/10.1093/nar/18.20.6097) · Read: abstract only (PubMed)
+
+The standard display: stacked letters sized by their share at each position. It treats positions as independent. The
+owner rejected logos for this work: they look unscientific, depend on the letters' own shapes and cannot connect
+letters across positions.
+
+**⚠ Weaknesses and contradictions.** Abstract only. Positions independent by design (DepLogo 2019 states this as the problem it solves).
+
+<hr class="entry-sep" id="src-36">
+
+### Wheeler TJ, Clements J, Finn RD (2014). Skylign: a tool for creating informative, interactive logos representing sequence alignments and profile hidden Markov models. *BMC Bioinformatics* 15:7.
+
+[doi:10.1186/1471-2105-15-7](https://doi.org/10.1186/1471-2105-15-7) · Read: search summary only (agent)
+
+Interactive logos of alignments and profile HMMs, including insert and gap information. No links between positions.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-37">
+
+### Keilwagen J, Grau J (2015). Varying levels of complexity in transcription factor binding motifs. *Nucleic Acids Research* 43:e119.
+
+[doi:10.1093/nar/gkv577](https://doi.org/10.1093/nar/gkv577) · Read: not read (Crossref match; the page was behind a captcha)
+
+The original dependency logos: arcs connect positions whose letters depend on each other.
+
+**⚠ Weaknesses and contradictions.** Not read; see DepLogo 2019 for the method as read.
+
+<hr class="entry-sep" id="src-38">
+
+### Grau J, Nettling M, Keilwagen J (2019). DepLogo: visualizing sequence dependencies in R. *Bioinformatics* 35:4812-4814.
+
+[doi:10.1093/bioinformatics/btz507](https://doi.org/10.1093/bioinformatics/btz507) · Read: in full (main session), PDF `C:\work\aln_combos\bioinformatics%2Fbtz507.pdf`
+
+States the owner's problem in its own words: logos assume positions are independent, and with them the "exact
+dependency structure" stays invisible. DepLogo splits the sequences by their letters at the most dependent positions
+(by mutual information) and draws each group separately, with arcs or a grid connecting dependent positions. The
+strength of a position is the sum of its largest pairwise MI values. It accepts gapped alignments.
+
+**⚠ Weaknesses and contradictions.** Pairwise MI only; groups are made from the top positions, with no observed-vs-expected per combination and no carrier lists. Built for short motifs; Estabrook et al. 1976 (doi:10.1016/0025-5564(76)90035-3) show why sets beyond pairs can carry information that pairs miss.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "assume that the different positions of a motif are pairwise independent"
+- "the exact dependency structure"
+- "sequences are partitioned based on their symbols at highly dependent positions as measured by mutual information, and each partition obtains its own visual representation"
+
+</details>
+
+<hr class="entry-sep" id="src-39">
+
+### Barrett JC, Fry B, Maller J, Daly MJ (2005). Haploview: analysis and visualization of LD and haplotype maps. *Bioinformatics* 21:263-265.
+
+[doi:10.1093/bioinformatics/bth457](https://doi.org/10.1093/bioinformatics/bth457) · Read: in full (main session), PDF `C:\work\aln_combos\bioinformatics_21_2_263.pdf`
+
+Population genetics' answer to the same display problem. A triangle shows pairwise LD along the marker axis; blocks of
+strong LD are found; each block lists its haplotypes with frequencies, and lines between neighbouring blocks have
+thickness proportional to how often haplotypes are joined.
+
+**⚠ Weaknesses and contradictions.** Pairs plus contiguous blocks; assumes links fade with distance along the chromosome, which is not true of SINE diagnostic letters, which can sit anywhere in the element.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "a two marker EM" (pairwise LD from the four gamete frequencies)
+- "frequency corresponding to the thickness of the line"
+
+</details>
+
+<hr class="entry-sep" id="src-40">
+
+### Marnetto D, Huerta-Sánchez E (2017). Haplostrips: revealing population structure through haplotype visualization. *Methods in Ecology and Evolution* 8:1389-1392.
+
+[doi:10.1111/2041-210x.12747](https://doi.org/10.1111/2041-210x.12747) · Read: not read (Crossref match)
+
+A haplotype picture: sequences as rows, variant sites as columns, rows ordered by similarity so that groups sharing
+variants form visible blocks. The model for the record's design B (copies x minority letters, ordered by set
+membership).
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-41">
+
+### Lex A, Gehlenborg N, Strobelt H, Vuillemot R, Pfister H (2014). UpSet: visualization of intersecting sets. *IEEE Transactions on Visualization and Computer Graphics* 20:1983-1992.
+
+[doi:10.1109/TVCG.2014.2346248](https://doi.org/10.1109/TVCG.2014.2346248) · Read: web page opened by an agent
+
+The display the owner first pictured: a matrix whose rows are sets and whose columns are their intersections, with a
+bar for the size of each intersection. It "visualizes set intersections in a matrix layout" and scales to "between 20
+and 30 sets or more" (quoted from the web text, not checked against a PDF).
+
+**⚠ Weaknesses and contradictions.** Opened by an agent only. 20-30 sets is far below the hundreds of informative letters in one SINE alignment, and UpSet has no position axis; no opened source ties an UpSet matrix to sequence positions.
+
+<hr class="entry-sep" id="src-42">
+
+### Conway JR, Lex A, Gehlenborg N (2017). UpSetR: an R package for the visualization of intersecting sets and their properties. bioRxiv.
+
+[doi:10.1101/120600](https://doi.org/10.1101/120600) · Read: not read (Crossref match)
+
+The R implementation of UpSet.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-43">
+
+### Alsallakh B, Ren L (2017). PowerSet: a comprehensive visualization of set intersections. *IEEE TVCG* 23:361-370.
+
+[doi:10.1109/TVCG.2016.2598496](https://doi.org/10.1109/TVCG.2016.2598496) · Read: web page opened by an agent
+
+Another layout for all intersections of a group of sets.
+
+**⚠ Weaknesses and contradictions.** Opened by an agent; nothing specific recorded.
+
+<hr class="entry-sep" id="src-44">
+
+### Alsallakh B, Micallef L, Aigner W, Hauser H, Miksch S, Rodgers P (2016). The state-of-the-art of set visualization. *Computer Graphics Forum* 35:234-260.
+
+[doi:10.1111/cgf.12722](https://doi.org/10.1111/cgf.12722) · Read: not read (Crossref match)
+
+Survey of ways to draw sets and their overlaps.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-45">
+
+### Alsallakh B, Aigner W, Miksch S, Hauser H (2013). Radial Sets: interactive visual analysis of large overlapping sets. *IEEE TVCG* 19:2496-2505.
+
+[doi:10.1109/TVCG.2013.184](https://doi.org/10.1109/TVCG.2013.184) · Read: not read (Crossref match)
+
+Sets arranged on a circle with overlaps as links between them.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-46">
+
+### Kosara R, Bendix F, Hauser H (2006). Parallel Sets: interactive exploration and visual analysis of categorical data. *IEEE TVCG* 12:558-568.
+
+[doi:10.1109/tvcg.2006.76](https://doi.org/10.1109/tvcg.2006.76) · Read: in full (main session), PDF `C:\work\aln_combos\tvcg.2006.76.pdf`
+
+Each axis is one categorical variable (for us, one position); boxes show how common each category (letter) is, and
+ribbons between axes show how many records (copies) have each combination. It shows observed against expected
+directly: when a ribbon's share equals what independence predicts, the two are independent. Several axes can be
+merged into one new axis ("dimension composition"), which is how a linked set of letters becomes one haplotype axis.
+
+**⚠ Weaknesses and contradictions.** Practical limit about 10-15 axes and 20-30 categories, so it suits a few linked positions at a time, not a whole alignment.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "deviations of conditional probabilities from the a posteriori probabilities"
+- "dimension composition"
+
+</details>
+
+<hr class="entry-sep" id="src-47">
+
+### Inselberg A (1985). The plane with parallel coordinates. *The Visual Computer* 1:69-91.
+
+[doi:10.1007/bf01898350](https://doi.org/10.1007/bf01898350) · Read: not read
+
+The parallel-coordinates idea that Parallel Sets adapts to categories. Lead from the older-literature search.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+---
+
+## 4. Mathematics of sets: frequent itemsets, closed sets and concept lattices
+
+<hr class="entry-sep" id="src-48">
+
+### Agrawal R, Imielinski T, Swami A (1993). Mining association rules between sets of items in large databases. *Proceedings of ACM SIGMOD*, pp. 207-216.
+
+[doi:10.1145/170036.170072](https://doi.org/10.1145/170036.170072) · Read: in full by an agent, PDF `C:\work\aln_combos\170036.170072.pdf`
+
+Frequent itemset mining, as in shopping baskets: each basket (here, each copy) holds items (here, letters at
+positions); find the sets of items that many baskets share. The search grows sets one item at a time and stops
+early, because a set that is rare cannot have a common superset. The expected count of a set if items were
+independent is the product of their frequencies, but the paper has no significance test.
+
+**⚠ Weaknesses and contradictions.** Read by an agent. Produces huge numbers of overlapping sets (every subset of a frequent set is frequent); the closed sets below remove that redundancy.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "no superset of X + Ij has to be measured" (the pruning rule)
+
+</details>
+
+<hr class="entry-sep" id="src-49">
+
+### Wille R (1982). Restructuring lattice theory: an approach based on hierarchies of concepts. In *Ordered Sets*, pp. 445-470.
+
+[doi:10.1007/978-94-009-7798-3_15](https://doi.org/10.1007/978-94-009-7798-3_15) · Read: pp. 1-16 in full, sections 7-8 skimmed (main session), PDF `C:\work\aln_combos\978-94-009-7798-3_15.pdf`
+
+The founding paper of formal concept analysis. A table of objects (copies) by attributes (letters) defines "concepts":
+a group of copies together with exactly the letters they all share, such that no other copy has all those letters
+(the same thing as a closed set with its carriers). Concepts nest in a lattice, from small groups with many shared
+letters to large groups with few. A position with four possible letters becomes four yes/no attributes (the "nominal
+context"), which is exactly a copies x (position, letter) table. Wille also defines strict dependency between
+attributes, the formal version of "if 5 is T then 16 is C".
+
+**⚠ Weaknesses and contradictions.** Exact: one decayed carrier removes a letter from a concept. With about 20 % divergence between copies, an exact lattice will be brittle (main-session judgement). Wille notes that random tables give few clean partitions of objects.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "first experiences with randomly chosen contexts have shown that there are usually few such partitions" (p. 9)
+
+</details>
+
+<hr class="entry-sep" id="src-50">
+
+### Pasquier N, Bastide Y, Taouil R, Lakhal L (1999). Discovering frequent closed itemsets for association rules. *ICDT 1999*, LNCS 1540, pp. 398-416.
+
+[doi:10.1007/3-540-49257-7_25](https://doi.org/10.1007/3-540-49257-7_25) · Read: not read (Crossref match)
+
+Closed itemsets: list each combination once in its largest form; the counts of all smaller combinations follow from
+these. This answers the owner's question "why not one table of all combinations with their frequencies": the closed
+sets are that table without repeats. (The main session counted 44,592 closed sets in one 100-copy SINE alignment.)
+
+**⚠ Weaknesses and contradictions.** Not read; the property used is standard and stated in later papers read here (Krimp, De Bie).
+
+<hr class="entry-sep" id="src-51">
+
+### Stumme G, Taouil R, Bastide Y, Pasquier N, Lakhal L (2002). Computing iceberg concept lattices with TITANIC. *Data & Knowledge Engineering* 42:189-222.
+
+[doi:10.1016/s0169-023x(02)00057-5](https://doi.org/10.1016/s0169-023x%2802%2900057-5) · Read: not read (Crossref match)
+
+"Iceberg" lattices: only the concepts with enough carriers, so the lattice stays small.
+
+**⚠ Weaknesses and contradictions.** Not read. Kuznetsov & Ignatov 2009 report that stable concepts differ from the largest (iceberg) ones.
+
+<hr class="entry-sep" id="src-52">
+
+### Zaki MJ, Hsiao CJ (2002). CHARM: an efficient algorithm for closed itemset mining. *SIAM International Conference on Data Mining*.
+
+[doi:10.1137/1.9781611972726.27](https://doi.org/10.1137/1.9781611972726.27) · Read: not read (Crossref match)
+
+A fast algorithm for closed sets.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-53">
+
+### Calders T, Goethals B (2002). Mining all non-derivable frequent itemsets. *PKDD 2002*, LNCS 2431.
+
+[doi:10.1007/3-540-45681-3_7](https://doi.org/10.1007/3-540-45681-3_7) · Read: not read (Crossref match)
+
+Keeps only sets whose count cannot be worked out from their subsets: another way to drop redundant combinations.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-54">
+
+### Prelić A, et al. (2006). A systematic comparison and evaluation of biclustering methods for gene expression data. *Bioinformatics* 22:1122-1129.
+
+[doi:10.1093/bioinformatics/btl060](https://doi.org/10.1093/bioinformatics/btl060) · Read: web page opened by an agent
+
+Biclusters: groups of rows sharing a pattern over a group of columns. Their Bimax method finds "inclusion-maximal"
+all-one blocks of a binary table, the same objects as closed sets.
+
+**⚠ Weaknesses and contradictions.** Opened by an agent only.
+
+<hr class="entry-sep" id="src-55">
+
+### Kuznetsov SO (2007). On stability of a formal concept. *Annals of Mathematics and Artificial Intelligence* 49:101-115.
+
+[doi:10.1007/s10472-007-9053-6](https://doi.org/10.1007/s10472-007-9053-6) · Read: in full (main session), PDF `C:\work\aln_combos\s10472-007-9053-6.pdf`
+
+How much does a concept depend on its particular carriers? Stability = the share of subgroups of the carriers that
+still share exactly the same letters. A stable concept does not hang on a few copies. Motivated by the jackknife and
+bootstrap. Exact computation is very hard (#P-complete), but bounds give approximations. Tested on polymer defects,
+where expert-accepted hypotheses had above-average stability.
+
+**⚠ Weaknesses and contradictions.** Stability is computed by leaving out the concept's own carriers, not over new independent samples of the family, so it is close to but not the same as the owner's resampling test (main-session judgement). Exact intents remain brittle under decay.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "Stability measures independence of hypotheses on particular pieces of data that can be random"
+
+</details>
+
+<hr class="entry-sep" id="src-56">
+
+### Rosas FE, Mediano PAM, Gastpar M, Jensen HJ (2019). Quantifying high-order interdependencies via multivariate extensions of the mutual information. *Physical Review E* 100:032305.
+
+[doi:10.1103/physreve.100.032305](https://doi.org/10.1103/physreve.100.032305) · Read: web page opened by an agent
+
+O-information: a single number saying whether a group of variables is dominated by shared (redundant) or by
+jointly-only (synergistic) information. A way to ask whether a triple of positions carries more than its pairs.
+
+**⚠ Weaknesses and contradictions.** Opened by an agent; not applied to alignments.
+
+<hr class="entry-sep" id="src-57">
+
+### Battiston F, et al. (2020). Networks beyond pairwise interactions: structure and dynamics. *Physics Reports* 874:1-92.
+
+[doi:10.1016/j.physrep.2020.05.004](https://doi.org/10.1016/j.physrep.2020.05.004) · Read: abstract only
+
+Review of hypergraphs and other ways to represent links among more than two elements.
+
+**⚠ Weaknesses and contradictions.** Abstract only.
+
+<hr class="entry-sep" id="src-58">
+
+### Torres L, Blevins AS, Bassett D, Eliassi-Rad T (2021). The why, how, and when of representations for complex systems. *SIAM Review* 63:435-485.
+
+[doi:10.1137/20m1355896](https://doi.org/10.1137/20m1355896) · Read: not read (Crossref match)
+
+Review of when to use graphs, hypergraphs or simplicial complexes for a system.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+<hr class="entry-sep" id="src-59">
+
+### Chan JM, Carlsson G, Rabadan R (2013). Topology of viral evolution. *PNAS* 110:18566-18571.
+
+[doi:10.1073/pnas.1313480110](https://doi.org/10.1073/pnas.1313480110) · Read: not read (Crossref match)
+
+Persistent homology on viral sequences: loops in the shape of the data reveal recombination and reassortment. A
+"topological" view of relatedness, the word the owner used.
+
+**⚠ Weaknesses and contradictions.** Not read.
+
+---
+
+## 5. Sets that tolerate decay, and how stable a set is
+
+<hr class="entry-sep" id="src-60">
+
+### Yang C, Fayyad U, Bradley PS (2001). Efficient discovery of error-tolerant frequent itemsets in high dimensions. *KDD 2001*, pp. 194-203.
+
+[doi:10.1145/502512.502539](https://doi.org/10.1145/502512.502539) · Read: in full by an agent; Crossref/doi.org-checked, PDF `C:\Temp\lit\yang.pdf`
+
+Error-tolerant itemsets: a set counts as carried by a copy that has most, not all, of its letters (each carrier has at
+least 1 - epsilon of the items). This suits decayed SINE copies, where one mutation should not remove a copy from its
+group. The only noise argument is an analytic bound for a random table; patterns are validated on a second, disjoint
+sample of rows, the closest of these papers to the owner's "new random sample" test.
+
+**⚠ Weaknesses and contradictions.** Read by an agent. A weak version lets some items be carried by nobody (empty columns), which Liu et al. 2006 fixed.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "Error-Tolerant Itemset [ETI]"
+
+</details>
+
+<hr class="entry-sep" id="src-61">
+
+### Liu J, Paulsen S, Wang W, Nobel A, Prins J (2005). Mining approximate frequent itemsets from noisy data. *ICDM 2005*, pp. 721-724; and Liu J, Paulsen S, Sun X, Wang W, Nobel A, Prins J (2006). Mining approximate frequent itemsets in the presence of noise: algorithm and analysis. *SIAM International Conference on Data Mining*.
+
+[doi:10.1109/icdm.2005.93](https://doi.org/10.1109/icdm.2005.93) and [doi:10.1137/1.9781611972764.36](https://doi.org/10.1137/1.9781611972764.36) · Read: in full by an agent (text layer interleaves two columns; definition checked in the main session)
+
+Approximate frequent itemsets (AFI): two tolerances, one per row (each copy has most of the letters) and one per
+column (each letter is carried by most of the copies). The column bound stops a set from including a letter that
+almost none of its carriers have.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; tolerances are user-chosen; no significance or stability test.
+
+<hr class="entry-sep" id="src-62">
+
+### Gupta R, Fang G, Field B, Steinbach M, Kumar V (2008). Quantitative evaluation of approximate frequent pattern mining algorithms. *KDD 2008*, pp. 301-309.
+
+[doi:10.1145/1401890.1401930](https://doi.org/10.1145/1401890.1401930) · Read: in full by an agent, PDF `C:\work\aln_combos\1401890.1401930.pdf`
+
+Compares the error-tolerant miners on planted synthetic patterns with added noise, with measures of how much of a
+planted pattern is recovered and how much spurious material is found. AFI was the most robust.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; synthetic data with uniform noise, unlike copies of different age.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "AFIs enforce constraints on the number of missing items in both rows and columns"
+
+</details>
+
+<hr class="entry-sep" id="src-63">
+
+### Besson J, Pensa RG, Robardet C, Boulicaut JF (2006). Constraint-based mining of fault-tolerant patterns from Boolean data. *KDID 2005*, LNCS 3933.
+
+[doi:10.1007/11733492_4](https://doi.org/10.1007/11733492_4) · Read: in full by an agent, PDF `C:\work\aln_combos\11733492_4.pdf`
+
+Fault-tolerant concepts: at most delta missing letters per carrier and per letter. Its "delta-closure" (letters
+present in all but delta carriers) is the piece the record chose to borrow for decayed copies.
+
+**⚠ Weaknesses and contradictions.** Read by an agent. Delta is an absolute count and does not scale with set size.
+
+<hr class="entry-sep" id="src-64">
+
+### Pensa RG, Boulicaut JF (2005). From local pattern mining to relevant bi-cluster characterization. *IDA 2005*, LNCS 3646; and Pensa RG, Robardet C, Boulicaut JF (2006). Supporting bi-cluster interpretation in 0/1 data by means of local patterns. *Intelligent Data Analysis* 10:457-472.
+
+[doi:10.1007/11552253_27](https://doi.org/10.1007/11552253_27) and [doi:10.3233/ida-2006-10505](https://doi.org/10.3233/ida-2006-10505) · Read: in full by an agent, PDFs `C:\Temp\lit\ida05.pdf`, `C:\Temp\lit\idaj.pdf`
+
+Delta-bi-sets applied to *Plasmodium* gene-expression data, with a symmetric area-overlap score between two
+collections of patterns. That score could compare the combination tables of two 100-copy samples.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; overlap is measured on the same rows, so comparing different samples needs a letters-only version.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "We consider local patterns which are bi-sets, i.e., sets of objects associated to sets of properties"
+
+</details>
+
+<hr class="entry-sep" id="src-65">
+
+### Kuznetsov SO, Ignatov DI (2009). Concept stability for constructing taxonomies of web-site users. arXiv:0905.1424.
+
+[doi:10.48550/arXiv.0905.1424](https://doi.org/10.48550/arXiv.0905.1424) · Read: in full by an agent, `C:\Temp\lit\kor.pdf`
+
+Shows that the most stable concepts are not the largest ones: stable groups can be small.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; web-user data.
+
+<hr class="entry-sep" id="src-66">
+
+### Klimushkin M, Obiedkov S, Roth C (2010). Approaches to the selection of relevant concepts in the case of noisy data. *ICFCA 2010*, LNCS 5986.
+
+[doi:10.1007/978-3-642-11928-6_18](https://doi.org/10.1007/978-3-642-11928-6_18) · Read: in full (main session), PDF `C:\work\aln_combos\978-3-642-11928-6_18.pdf`
+
+Toy tables with planted concepts and random cell flips: stability recovers the true concepts best among the indices
+tried. A combined score (stability plus separation minus probability) is proposed with hand-set weights.
+
+**⚠ Weaknesses and contradictions.** Toy data only; weights chosen by hand.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "The stability index describes the proportion of subsets of objects of a given concept whose closure is equal to the intent of this concept"
+
+</details>
+
+<hr class="entry-sep" id="src-67">
+
+### Babin MA, Kuznetsov SO (2012). Approximating concept stability. *ICFCA 2012*, LNCS 7278.
+
+[doi:10.1007/978-3-642-29892-9_7](https://doi.org/10.1007/978-3-642-29892-9_7) · Read: in full (main session), `C:\Temp\lit\babin.pdf`
+
+Stability equals the chance that a random subgroup of the carriers has the same closure, so it can be estimated by
+Monte Carlo sampling; no guaranteed fast approximation exists.
+
+**⚠ Weaknesses and contradictions.** Leave-carriers-out, not new samples of the family.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "we can use a Monte Carlo method"
+
+</details>
+
+<hr class="entry-sep" id="src-68">
+
+### Buzmakov A, Kuznetsov SO, Napoli A (2014). Concept stability as a tool for pattern selection. *FCA4AI workshop, CEUR Workshop Proceedings* (no DOI).
+
+Read: in full by an agent; 2 quotes re-checked in the main session, `C:\Temp\lit\buz.pdf`
+
+The closest published test of the owner's idea. They drew two disjoint samples from one dataset and compared the
+stability of the same set of attributes in both: a set that is stable in one sample tends to be stable in the other.
+They suggest a threshold (logarithmic stability above 5) for a concept to reflect a property of the whole population.
+
+**⚠ Weaknesses and contradictions.** Tested on UCI benchmark tables, not on sequences; no DOI (workshop proceedings).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "high stability of a concept in one dataset suggests that concepts with the same intent in other dataset drawn from the population have also high stability"
+- "a concept should have logarithmic stability more than 5 in order to reflect any property of the population"
+
+</details>
+
+<hr class="entry-sep" id="src-69">
+
+### Buzmakov A, Egho E, Jay N, Kuznetsov SO, Napoli A, Raïssi C (2015). On mining complex sequential data by means of FCA and pattern structures. *International Journal of General Systems* 45:135-159.
+
+[doi:10.1080/03081079.2015.1072925](https://doi.org/10.1080/03081079.2015.1072925) · Read: in full by an agent (journal PDF and arXiv preprint), PDF `C:\work\aln_combos\03081079.2015.1072925.pdf`
+
+Concept stability used to rank patterns in sequential patient-care data, to avoid being flooded by patterns. The arXiv preprint of this paper ([doi:10.48550/arXiv.1504.02255](https://doi.org/10.48550/arXiv.1504.02255)) gives a fast lower bound of stability from how many carriers a concept loses to its direct children (the Delta measure); stability 0.97 corresponds to Delta of about 5. (The working record lists the preprint as a separate paper; its arXiv page gives the same title.)
+
+**⚠ Weaknesses and contradictions.** Read by an agent; medical event sequences, not aligned DNA.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "such as stability, to rank patterns with respect to their" ("interestingness")
+
+</details>
+
+<hr class="entry-sep" id="src-70">
+
+### Houari A (2018). Contributions to biclustering of microarray data using formal concept analysis. Doctoral thesis, University of Tunis El Manar; arXiv:1811.09562.
+
+[doi:10.48550/arXiv.1811.09562](https://doi.org/10.48550/arXiv.1811.09562) · Read: in full by an agent, `C:\Temp\lit\bio.pdf`
+
+Uses a stability filter (0.8-1) on concepts from microarray gene-expression data.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; no sequence data.
+
+---
+
+## 6. Is a set more than chance? Nulls, significance and short summaries
+
+<hr class="entry-sep" id="src-71">
+
+### Seppänen JK, Mannila H (2004). Dense itemsets. *KDD 2004*, pp. 683-688.
+
+[doi:10.1145/1014052.1014140](https://doi.org/10.1145/1014052.1014140) · Read: in full by an agent, PDF `C:\work\aln_combos\1014052.1014140.pdf`
+
+Dense itemsets: sets that are mostly present in a group of rows, with two thresholds chosen by the user and no null.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; no significance.
+
+<hr class="entry-sep" id="src-72">
+
+### Gionis A, Mannila H, Mielikäinen T, Tsaparas P (2006). Assessing data mining results via swap randomization. *KDD 2006*, pp. 167-176.
+
+[doi:10.1145/1150402.1150424](https://doi.org/10.1145/1150402.1150424) · Read: in full (main session), PDF `C:\work\aln_combos\1150402.1150424.pdf`
+
+The key paper on what null to use. Swap randomization keeps both each row's total and each column's total, by
+repeatedly swapping pairs of 1s between rows and columns. A null that only permutes columns (like Quentin 1992 or
+Archie 1989) makes frequent sets look far more significant, because real data have rows of very different load. For
+SINE copies the row load is the number of minority letters a copy carries, which grows with age. About L swaps (L =
+number of 1s) are enough for the frequent-set count to settle; they used 5L and 100-500 nulls. The alignment version:
+take copies u and v and positions A and B where u has a minority letter at A but not B and v the reverse, and exchange
+their letters at A and B.
+
+**⚠ Weaknesses and contradictions.** Designed for binary tables; an alignment has one letter per position per copy, so swaps must keep that constraint (the alignment version above does). Contradicts the column-permutation nulls of Quentin 1992 (doi:10.1093/nar/20.3.487), Archie 1989 (doi:10.2307/2992285) and Faith & Cranston 1991 as too lenient when rows differ in load.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "The sizes of the frequent set collections were always considerably smaller in the permuted data than in the original data"
+- "already after L steps" (mixing)
+
+</details>
+
+<hr class="entry-sep" id="src-73">
+
+### Webb GI (2007). Discovering significant patterns. *Machine Learning* 68:1-33.
+
+[doi:10.1007/s10994-007-5006-x](https://doi.org/10.1007/s10994-007-5006-x) · Read: in full by an agent, PDF `C:\work\aln_combos\s10994-007-5006-x.pdf`
+
+Two ways to control false patterns: divide the significance level by the size of the whole search space (Bonferroni),
+or split the data, find patterns in one half and test them in the other.
+
+**⚠ Weaknesses and contradictions.** Read by an agent. Assumes rows are independent and identically distributed; SINE copies of different ages are not (Price et al. 2004, doi:10.1101/gr.2693004).
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "The second divides the available data into exploratory and holdout sets"
+
+</details>
+
+<hr class="entry-sep" id="src-74">
+
+### Hanhijärvi S, Ojala M, Vuokko N, Puolamäki K, Tatti N, Mannila H (2009). Tell me something I don't know: randomization strategies for iterative data mining. *KDD 2009*, pp. 379-388.
+
+[doi:10.1145/1557019.1557065](https://doi.org/10.1145/1557019.1557065) · Read: in full by an agent (quotes re-checked in the main session), PDF `C:\work\aln_combos\1557019.1557065.pdf`
+
+The same row-and-column null, with p = (number of nulls at least as extreme + 1)/(number of nulls + 1), 1,000 nulls,
+and Benjamini-Hochberg FDR 0.05. The important idea is iterative: once the most significant set is found, it is kept
+fixed in the next randomizations, so the next set found is significant beyond what is already known. This is the
+formal version of the owner's "peeling" of subfamilies one by one.
+
+**⚠ Weaknesses and contradictions.** Read by an agent; computationally heavy (many nulls per round).
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "the itemset with the smallest p-value is inserted to the set of itemset constraints"
+
+</details>
+
+<hr class="entry-sep" id="src-75">
+
+### De Bie T (2011). Maximum entropy models and subjective interestingness: an application to tiles in binary databases. *Data Mining and Knowledge Discovery* 23:407-446.
+
+[doi:10.1007/s10618-010-0209-3](https://doi.org/10.1007/s10618-010-0209-3) · Read: in full (main session), PDF `C:\work\aln_combos\s10618-010-0209-3.pdf`
+
+The same prior as swap randomization (row and column totals known), but written as an explicit probability for every
+cell, so no randomized copies are needed and there is no resolution limit. A "tile" (a group of rows all having a
+group of columns) is a closed set with its carriers. Its information is how surprising its cells are under the
+model; its cost is roughly the number of rows plus columns. For a set of tiles, the individually best ones overlap,
+so tiles are chosen greedily, each scored only on the cells not yet covered. For SINEs: a nested sub-subfamily set
+scores only for its new carriers and letters, a direct way to turn ~20,000 nested sets into a short, age-corrected
+summary.
+
+**⚠ Weaknesses and contradictions.** Gives a ranking, not a P value; where to stop (the budget) is a choice. The model does not know that one copy has only one letter per position (small effect).
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "their resolution is limited by the inverse of the number of randomized data sets" (p. 409, about swap randomization)
+- "the set of individually most interesting patterns is often not the most interesting set of patterns"
+
+</details>
+
+<hr class="entry-sep" id="src-76">
+
+### Vreeken J, van Leeuwen M, Siebes A (2011). Krimp: mining itemsets that compress. *Data Mining and Knowledge Discovery* 23:169-214.
+
+[doi:10.1007/s10618-010-0202-x](https://doi.org/10.1007/s10618-010-0202-x) · Read: in full by an agent (quotes re-checked in the main session), PDF `C:\work\aln_combos\s10618-010-0202-x.pdf`
+
+Minimum description length: keep the sets that best compress the data. From millions of candidate sets it keeps a few
+hundred; closed sets are good candidates. A code table built on one sample could be used to compress another sample,
+a possible stability test.
+
+**⚠ Weaknesses and contradictions.** Heuristic and order-dependent; on small data the code table's own size dominates and blocks discovery (their 303-row example), which is a risk at 100 copies. The record chose De Bie's method over Krimp for this reason.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "closed frequent itemsets are a good alternative to be used as input for Krimp"
+- "stabilises at around 400"
+- "the size of the code table is dominant, precluding"
+
+</details>
+
+<hr class="entry-sep" id="src-77">
+
+### Kirsch A, Mitzenmacher M, Pietracaprina A, Pucci G, Upfal E, Vandin F (2012). An efficient rigorous approach for identifying statistically significant frequent itemsets. *Journal of the ACM* 59:12.
+
+[doi:10.1145/2220357.2220359](https://doi.org/10.1145/2220357.2220359) · Read: in full by an agent, PDF `C:\work\aln_combos\2220357.2220359.pdf`
+
+Tests the number of sets above a support threshold against a random table, instead of testing each set, which avoids
+millions of separate tests.
+
+**⚠ Weaknesses and contradictions.** Its null has independent items and free row totals, which does not fit copies of different age as written.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "represents a substantial deviation from what would be expected in a random dataset"
+
+</details>
+
+<hr class="entry-sep" id="src-78">
+
+### Tatti N, Vreeken J (2012). Comparing apples and oranges: measuring differences between exploratory data mining results. *Data Mining and Knowledge Discovery* 25:173-207.
+
+[doi:10.1007/s10618-012-0275-9](https://doi.org/10.1007/s10618-012-0275-9) · Read: in full by an agent (quotes re-checked in the main session), PDF `C:\work\aln_combos\s10618-012-0275-9.pdf`
+
+A distance between two sets of results; for exact tiles it equals the Jaccard dissimilarity of the cells they cover.
+It needs both results to come from the same rows.
+
+**⚠ Weaknesses and contradictions.** Cannot compare two different 100-copy samples as written; sets would have to be compared by their letters (positions), not their carriers.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "coincides with Jaccard dissimilarity"
+
+</details>
+
+---
+
+## 7. What was not found
+
+- No published work combines per-position letter shares with a table of non-random letter combinations (pairs and larger) and their carrier counts for a repeat alignment. Price et al. 2004 come closest (pairs only); ARMiCoRe and the influenza association-rule papers have larger sets but no expected counts.
+- No display ties an UpSet-like set matrix to the position axis of an alignment.
+- No application of concept lattices or concept stability to DNA, protein or SNP alignments was found.
+- No study tests whether letter combinations come back in independent random samples of copies of one family; Buzmakov et al. 2014 (two disjoint samples of benchmark tables) and Yang et al. 2001 (validation on a second sample) are the nearest.
+- Only Price et al. 2004 correct for copy age; the swap null of Gionis et al. 2006 and the MaxEnt model of De Bie 2011 do it in general form.
+- Older print literature on Alu (Britten 1988, Labuda & Striker 1989, Jurka & Milosavljevic 1991, Quentin 1988 and 1989) was not read, so a claim that the idea is new is not safe yet.
