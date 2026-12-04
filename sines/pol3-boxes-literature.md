@@ -23,28 +23,28 @@ MIR = mammalian-wide interspersed repeat; nt = nucleotide; bp = base pair; ES ce
 full-text XML (these have no printed pages, so locators are section names); pages without a usable text layer were read from page
 images. Every quote was matched word for word against the text extracted from the same PDF or XML (only whitespace, line
 breaks and line-end hyphens may differ); quotes read from page images are marked "transcribed from scan" and were not
-machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 43 of
+machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 46 of
 278.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (43)</h2>
+<h2 id="index-of-works">Index of works (46)</h2>
 <p class="lit-index-sec">1. Discovery of the split promoter in tRNA and 5S genes (1978-1990)</p>
 <ol><li value="1"><a href="#src-1">Kressmann et al. 1978 - Transcription of cloned tRNA gene fragments and subfragments injected into the oocyte nucleus of <em>Xenopus laevis</em></a></li><li value="2"><a href="#src-2">Schmidt et al. 1978 - Specific transcription of eukaryotic tRNA genes in <em>Xenopus</em> germinal vesicle extracts</a></li><li value="3"><a href="#src-3">Telford et al. 1979 - Delimitation of a promoter for RNA polymerase III by means of a functional test</a></li><li value="4"><a href="#src-4">Kressmann et al. 1979 - A tRNA gene of <em>Xenopus laevis</em> contains at least two sites promoting transcription</a></li><li value="5"><a href="#src-5">Galli et al. 1981 - Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements</a></li><li value="6"><a href="#src-6">Hofstetter et al. 1981 - A split promoter for a eucaryotic tRNA gene</a></li><li value="7"><a href="#src-7">Ciliberto et al. 1983 - Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III</a></li><li value="8"><a href="#src-8">Kassavetis et al. 1990 - <em>S. cerevisiae</em> TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors</a></li></ol>
 <p class="lit-index-sec">2. Reviews, consensus strings and weight matrices</p>
 <ol><li value="9"><a href="#src-9">Ciliberto et al. 1983 - Transcription by RNA polymerase III</a></li><li value="10"><a href="#src-10">Geiduschek &amp; Tocchini-Valentini 1988 - Transcription by RNA polymerase III</a></li><li value="11"><a href="#src-11">Fichant &amp; Burks 1991 - Identifying potential tRNA genes in genomic DNA sequences</a></li><li value="12"><a href="#src-12">Pavesi et al. 1994 - Identification of new eukaryotic tRNA genes in genomic DNA databases by a multistep weight matrix analysis of transcriptional control regions</a></li></ol>
-<p class="lit-index-sec">3. SINEs found, and their tRNA origin (1979-1991)</p>
-<ol><li value="13"><a href="#src-13">Kramerov et al. 1979 - Long double-stranded sequences (dsRNA-B) of nuclear pre-mRNA consist of a few highly abundant classes of sequences: evidence from DNA cloning experiments</a></li><li value="14"><a href="#src-14">Krayev et al. 1980 - The nucleotide sequence of the ubiquitous repetitive DNA sequence B1 complementary to the most abundant class of mouse fold-back RNA</a></li><li value="15"><a href="#src-15">Krayev et al. 1982 - Ubiquitous transposon-like repeats B1 and B2 of the mouse genome: B2 sequencing</a></li><li value="16"><a href="#src-16">Daniels &amp; Deininger 1985 - Repeat sequence families derived from mammalian tRNA genes</a></li><li value="17"><a href="#src-17">Sakamoto &amp; Okada 1985 - Rodent type 2 Alu family, rat identifier sequence, rabbit C family, and bovine or goat 73-bp repeat may have evolved from tRNA genes</a></li><li value="18"><a href="#src-18">Sakamoto &amp; Okada 1985 - 5-Methylcytidylic modification of in vitro transcript from the rat identifier sequence; evidence that the transcript forms a tRNA-like structure</a></li><li value="19"><a href="#src-19">Daniels &amp; Deininger 1991 - Characterization of a third major SINE family of repetitive sequences in the galago genome</a></li></ol>
+<p class="lit-index-sec">3. SINEs found, their tRNA origin, and master genes (1979-1995)</p>
+<ol><li value="13"><a href="#src-13">Kramerov et al. 1979 - Long double-stranded sequences (dsRNA-B) of nuclear pre-mRNA consist of a few highly abundant classes of sequences: evidence from DNA cloning experiments</a></li><li value="14"><a href="#src-14">Krayev et al. 1980 - The nucleotide sequence of the ubiquitous repetitive DNA sequence B1 complementary to the most abundant class of mouse fold-back RNA</a></li><li value="15"><a href="#src-15">Krayev et al. 1982 - Ubiquitous transposon-like repeats B1 and B2 of the mouse genome: B2 sequencing</a></li><li value="16"><a href="#src-16">Daniels &amp; Deininger 1985 - Repeat sequence families derived from mammalian tRNA genes</a></li><li value="17"><a href="#src-17">Sakamoto &amp; Okada 1985 - Rodent type 2 Alu family, rat identifier sequence, rabbit C family, and bovine or goat 73-bp repeat may have evolved from tRNA genes</a></li><li value="18"><a href="#src-18">Sakamoto &amp; Okada 1985 - 5-Methylcytidylic modification of in vitro transcript from the rat identifier sequence; evidence that the transcript forms a tRNA-like structure</a></li><li value="19"><a href="#src-19">Daniels &amp; Deininger 1991 - Characterization of a third major SINE family of repetitive sequences in the galago genome</a></li><li value="20"><a href="#src-20">Shen et al. 1991 - Evolution of the master Alu gene(s)</a></li><li value="21"><a href="#src-21">Deininger et al. 1992 - Master genes in mammalian repetitive DNA amplification</a></li><li value="22"><a href="#src-22">Smit &amp; Riggs 1995 - MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation</a></li></ol>
 <p class="lit-index-sec">4. Transcription of SINEs and box mutations</p>
-<ol><li value="20"><a href="#src-20">Perez-Stable et al. 1984 - Distinctive sequence organization and functional programming of an Alu repeat promoter</a></li><li value="21"><a href="#src-21">Martignetti &amp; Brosius 1995 - BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript</a></li><li value="22"><a href="#src-22">Shaikh et al. 1997 - cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts</a></li><li value="23"><a href="#src-23">Schmid 1998 - Does SINE evolution preclude Alu function?</a></li><li value="24"><a href="#src-24">Dewannieux &amp; Heidmann 2005 - L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells</a></li><li value="25"><a href="#src-25">Koval et al. 2011 - Additional box B of RNA polymerase III promoter in SINE B1 can be functional</a></li></ol>
+<ol><li value="23"><a href="#src-23">Perez-Stable et al. 1984 - Distinctive sequence organization and functional programming of an Alu repeat promoter</a></li><li value="24"><a href="#src-24">Martignetti &amp; Brosius 1995 - BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript</a></li><li value="25"><a href="#src-25">Shaikh et al. 1997 - cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts</a></li><li value="26"><a href="#src-26">Schmid 1998 - Does SINE evolution preclude Alu function?</a></li><li value="27"><a href="#src-27">Dewannieux &amp; Heidmann 2005 - L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells</a></li><li value="28"><a href="#src-28">Koval et al. 2011 - Additional box B of RNA polymerase III promoter in SINE B1 can be functional</a></li></ol>
 <p class="lit-index-sec">5. SINE structure reviews and genome-wide Pol III occupancy</p>
-<ol><li value="26"><a href="#src-26">Kramerov &amp; Vassetzky 2005 - Short retroposons in eukaryotic genomes</a></li><li value="27"><a href="#src-27">Gogolevsky et al. 2009 - 5S rRNA-derived and tRNA-derived SINEs in fruit bats</a></li><li value="28"><a href="#src-28">Akasaki et al. 2010 - Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish</a></li><li value="29"><a href="#src-29">Canella et al. 2010 - Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells</a></li><li value="30"><a href="#src-30">Schnabl-Baumgartner et al. 2026 - ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment</a></li></ol>
+<ol><li value="29"><a href="#src-29">Kramerov &amp; Vassetzky 2005 - Short retroposons in eukaryotic genomes</a></li><li value="30"><a href="#src-30">Gogolevsky et al. 2009 - 5S rRNA-derived and tRNA-derived SINEs in fruit bats</a></li><li value="31"><a href="#src-31">Akasaki et al. 2010 - Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish</a></li><li value="32"><a href="#src-32">Canella et al. 2010 - Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells</a></li><li value="33"><a href="#src-33">Schnabl-Baumgartner et al. 2026 - ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment</a></li></ol>
 <p class="lit-index-sec">6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)</p>
-<ol><li value="31"><a href="#src-31">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="32"><a href="#src-32">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="33"><a href="#src-33">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="34"><a href="#src-34">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li><li value="35"><a href="#src-35">Ferrari et al. 2020 - TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation</a></li><li value="36"><a href="#src-36">Lari et al. 2025 - RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection</a></li></ol>
+<ol><li value="34"><a href="#src-34">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="35"><a href="#src-35">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="36"><a href="#src-36">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="37"><a href="#src-37">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li><li value="38"><a href="#src-38">Ferrari et al. 2020 - TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation</a></li><li value="39"><a href="#src-39">Lari et al. 2025 - RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection</a></li></ol>
 <p class="lit-index-sec">7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)</p>
-<ol><li value="37"><a href="#src-37">Moldovan et al. 2025 - Identification of a minimal Alu domain required for retrotransposition</a></li><li value="38"><a href="#src-38">Ustyantsev et al. 2026 - Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation</a></li></ol>
+<ol><li value="40"><a href="#src-40">Moldovan et al. 2025 - Identification of a minimal Alu domain required for retrotransposition</a></li><li value="41"><a href="#src-41">Ustyantsev et al. 2026 - Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation</a></li></ol>
 <p class="lit-index-sec">8. Pol III machinery at its genes and at SINEs: structure, chromatin, transcriptome (2010-2026)</p>
-<ol><li value="39"><a href="#src-39">Vorländer et al. 2018 - Molecular mechanism of promoter opening by RNA polymerase III</a></li><li value="40"><a href="#src-40">Barski et al. 2010 - Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes</a></li><li value="41"><a href="#src-41">Savina et al. 2024 - Structural features of DNA in tRNA genes and their upstream sequences</a></li><li value="42"><a href="#src-42">Cantarella et al. 2024 - Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler</a></li><li value="43"><a href="#src-43">Verstraten et al. 2026 - Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing</a></li></ol>
+<ol><li value="42"><a href="#src-42">Vorländer et al. 2018 - Molecular mechanism of promoter opening by RNA polymerase III</a></li><li value="43"><a href="#src-43">Barski et al. 2010 - Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes</a></li><li value="44"><a href="#src-44">Savina et al. 2024 - Structural features of DNA in tRNA genes and their upstream sequences</a></li><li value="45"><a href="#src-45">Cantarella et al. 2024 - Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler</a></li><li value="46"><a href="#src-46">Verstraten et al. 2026 - Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -488,7 +488,7 @@ The method follows Staden's weight-matrix procedure. Scores are sums of ln(frequ
 
 </details>
 
-## 3. SINEs found, and their tRNA origin (1979-1991)
+## 3. SINEs found, their tRNA origin, and master genes (1979-1995)
 
 <hr class="entry-sep" id="src-13">
 
@@ -755,9 +755,120 @@ Transcription (Fig. 3, p. 1653-1654): lanes with Alu clone JD7 as internal stand
 
 </details>
 
+<hr class="entry-sep" id="src-20">
+
+### Shen MR, Batzer MA, Deininger PL (1991). Evolution of the master Alu gene(s). J Mol Evol 33:311-320.
+
+[doi:10.1007/BF02102862](https://doi.org/10.1007/BF02102862) · [PubMed 1774786](https://pubmed.ncbi.nlm.nih.gov/1774786/) · Read: full text (Shen_1991_JMolEvol.txt)
+
+The authors compared the sequences of recently amplified Alu subfamilies: 38 Alu elements picked from the EMBL 19 databank with a FASTN search using the catarrhine-specific (CS) subfamily consensus, plus Alus sequenced in their own laboratory. They aligned the subfamily consensus sequences (PS, AS, CS, HS-1, HS-2) and found 18 diagnostic positions, each new subfamily adding changes to those of the one before. To date the changes, they tested by PCR whether individual Alus are present at the same locus in human, chimpanzee, gorilla, orangutan, green monkey, owl monkey and galago DNA (six loci, seven Alus). Divergence of each element from a consensus was used as a second, weaker clock. The data fit a model in which one master gene (or a series of master genes, one replacing the next) made all Alu copies and slowly changed its own sequence. The changes came in two bursts, 40-25 million years (Myr) ago and the last 5 Myr, with none in the 20 Myr between. The paper says nothing about the Alu A and B boxes; promoter and transcription of the master gene are discussed only as possibilities. The dating rests on a handful of loci and a divergence clock of 0.15 percent per Myr.
+
+**Key findings.**
+
+- There are 18 diagnostic positions (Fig. 1): AS = position 1 (a two-base deletion); CS = 2-10; HS-1 = 11-15; HS-2 = 16-18; PS is the reference. Position 6 is an insertion of an A in the middle A-rich region and position 7 a CpG; both fit the sequential model poorly and the authors explain them by parallel or back mutation, leaving 16 positions that fit "quite well" (pp. 314-315; Fig. 1, p. 313).
+- Dating by PCR at orthologous loci: mutation 1 (AS) is older than the owl monkey-human split ("greater than 35 Myr ago", locus HSP45C17; p. 315); the seven CS mutations 2, 3, 4, 5, 8, 9 and 10 arose within at most 10 Myr, after the owl monkey and before the green monkey divergence (locus PPHBBPSE; p. 317); the eight HS mutations arose "within the last 4-6 Myr" (p. 317; the Discussion says 1-5 Myr, p. 318).
+- Mean divergence of the 38 plus lab sequences from a consensus without diagnostic and CpG positions: PS 6.3 percent, AS 5.8, CS 2.7, HS-1 0.4, HS-2 0.5; with 0.15 percent per Myr this gives ages of 42, 39, 18, 2.7 and 3.3 Myr (p. 317).
+- Promoter: the master Alu gene "may have 5' flanking sequences that allow for RNA polymerase III transcription" and may sit near an enhancer, so that it is transcribed while the copies are not; it is also proposed that the master gene sits where it is hypomethylated (p. 318). The initial proposal that the internal Pol III promoter is carried along by every copy (Jagadeeswaran et al. 1981) is listed first, then argued against with the subfamily data (p. 311).
+- Amplification rate: about 2000 copies per Myr over the last 40 Myr (500,000 x 0.15 / 40), over 20,000 per Myr 60-40 Myr ago, and 100-500 per Myr for the HS subfamilies (about 500 copies); the authors read this as a peak early in primate evolution (p. 318).
+
+**⚠ Weaknesses and contradictions.** The paper gives no A box or B box information and never tests whether a master gene has intact boxes; "promoter" appears only as the general idea of an internal Pol III promoter (p. 311) and as the 5' flank hypothesis (p. 318), the latter not tested (reader's note: the 5' flank idea is a suggestion, not a result). The age scale is soft: it rests on PCR at six loci with no galago product (p. 315), on a divergence clock of 0.15 percent per Myr (Miyamoto et al. 1987, p. 317), and on 38 sequences chosen by similarity to the CS consensus, so highly divergent Alus and early subfamilies are not covered (the authors say this, p. 315). The Summary and Introduction give "approximately 18 mutations in 65 Myr" (p. 312) while the Discussion says "18 changes in the master gene in the last 40 Myr" (p. 319). The Summary says 10 changes lie in about 15 Myr, 40-25 million years ago, and 8 within the last 5 Myr; the text places mutation 1 at more than 35 Myr, the seven CS changes within at most 10 Myr, and the HS changes at 4-6 Myr (p. 317) and 1-5 Myr (p. 318). Divergence ages give HS-1 (2.7 Myr) a younger age than HS-2 (3.3 Myr), although HS-2 carries the later diagnostic changes 16-18 (p. 317; reader's note). The model is also pressed against Jurka and Milosavljevic 1991, which found two coexisting master lineages; this paper does not accept that result but says it "cannot rule out" several coexisting masters early on (p. 317) and then names three possible explanations for multiple masters in the human-specific subfamilies (p. 318). Relative to Deininger 1992 below (same authors): the 1992 review treats the possibility of a few independent Alu masters as likelier than here and gives allelic variation as the explanation (TIG p. 309). Relative to P4: Schmid 1998 (P4) says the Alu internal A box-B box promoter is "inherently weak" and that 7SL-flank elements stimulate chimeric constructs, which is the kind of upstream help that Shen 1991 only surmises for the master gene (reader's note: the two agree in direction; Shen 1991 has no data on it). The Shen 1991 reference list gives Jagadeeswaran et al. 1981 (Cell 26:141-142) as source of the "carried-along promoter" proposal; that paper was not read here (source request).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (pp. 312-313): the CS consensus was the query (k-tuple 4); the top 50 hits were taken and 12 dropped as identical or deleted/recombined copies, leaving 38 (p. 312, Methods; p. 314, Results). TPA 25 came from Freizner-Degen et al. 1986. Genomic DNAs from human (HeLa), chimpanzee, gorilla, green monkey (*Cercopithecus aethiops*), owl monkey (*Aotus trivirgatus*), galago (*Galago senegalensis*) and orangutan were used with 500 ng per PCR; primers are in Table 1. Divergence was computed from point mutations against a consensus that leaves out diagnostic positions and CpGs present in any subfamily consensus (p. 314).
+
+Results: of the 38 sequences, 26 carried mutation 1 (the AS deletion) and 7 of the 20 chosen CS sequences were intermediates carrying only part of the CS positions, which the authors use to argue that the CS changes were separate events within a short period (p. 314). One member, HSSNRNP3, looks like an early CS member but has only 2.8 percent divergence, so the diagnostic positions give a better age than divergence (p. 315). The tandem pair at locus HSANFPRE shows the order: HSANFED (4.2 percent divergence; diagnostic 2, 3 of CS and 14 of HS) inserted before the green monkey-human split, HSANFED2 (0.5 percent; all CS positions and mutation 18) after it and before orangutan-human (Fig. 3b; p. 317). *Galago* gave no PCR product, probably because primers were designed on human sequence. Dot blots with oligonucleotides specific for HS (CACCGTTTTAGCCGGGATGG), AS (GATCACGAGGTCAGGAGTTC) and PS (GATCACCTGAGGTCAGGAGT) show the HS probe binding only human DNA (Fig. 4; pp. 315-316).
+
+Discussion (pp. 317-319): the authors favour a single master gene, or less likely a relay of sequential masters, and argue the case from simplicity (no gene conversion to keep only one master active, p. 318). Three explanations are given for the coexisting CS, HS-1 and HS-2 human-specific insertions (CS human-specific members showing 1.4 percent divergence, older than HS; a tandem array of masters in one locus subject to gene conversion; several weak masters), see p. 318. The master gene is rich in CpG whereas copies are depleted by CpG to TpG mutation (about 10 times the normal rate), so the master gene must sit where it is hypomethylated at least in the germ line (p. 318). With about 18 changes in 40 Myr the master gene may mutate at 0.16 percent per Myr, close to the neutral rate, so little selection acts on it (p. 319). Fig. 1 (p. 313) is partly legible in the text layer: the first row of the PS consensus reads GGCCGGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTTGGGAGGCCGA, and the rows below carry the diagnostic changes, but the position numbers and the diagnostic number labels are scattered by OCR so no position-by-position list is taken from it. Fig. 2 (p. 314, with legend) is garbled throughout.
+
+**Quotes.**
+
+- "There are 18 individual diagnostic mutations associated with the different subfamilies." (p. 311; Summary)
+- "An initial proposal was that the internal RNA polymerase III promoter was carried along by the retroposed copies, making any new copies capable of retroposition" (p. 311; Introduction)
+- "One possibility is that the master gene may be capable of transcription while the copies are not." (p. 318; Discussion)
+- "This master Alu gene may have 5' flanking sequences that allow for RNA polymerase III transcription." (p. 318; Discussion)
+- "Our data strongly suggest that at least the majority of Alu evolution over the last 40 Myr has been dominated by a single master gene" (p. 318; Discussion)
+- "Thus, there is a 20Myr gap in Alu family evolution in which the master Alu gene was completely unchanged." (p. 318; Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-21">
+
+### Deininger PL, Batzer MA, Hutchison CA 3rd, Edgell MH (1992). Master genes in mammalian repetitive DNA amplification. Trends Genet 8:307-311.
+
+[doi:10.1016/0168-9525(92)90262-3](https://doi.org/10.1016/0168-9525(92)90262-3) · [PubMed 1365396](https://pubmed.ncbi.nlm.nih.gov/1365396/) · Read: full text (Deininger_1992_TIG.txt; the first page of the file is the last page of an unrelated maize review and was ignored)
+
+This is a short review, not a data paper. It argues that the subfamilies of the SINE family Alu and of the LINE family L1 arose because only a few "master" elements keep amplifying, while the great majority of copies behave as pseudogenes. The evidence is the subfamily pattern itself (diagnostic positions that accumulate in order), the near-identity of the most recent Alu and L1 insertions (for example an Alu insertion into the *NF1* gene and two L1 insertions into the factor VIII gene), and the very limited transcription of Alu copies in cells. The authors list what may make a master special: its own upstream sequence for Pol III transcription, a methylation-free location, the ability to be reverse transcribed, and 3' end processing. No A or B box is discussed. For Alu the master is said to derive from the 7SL RNA gene, whose promoter needs about 37 bp of upstream sequence in vitro. The statements about the Alu promoter are inferences and citations, not new experiments.
+
+**Key findings.**
+
+- Subfamilies arose by amplification from a very small group of masters; "the vast majority of both SINEs and LINEs appear to behave like pseudogenes in their inability to undergo extensive amplification" (Abstract, p. 307).
+- Most Alu copies carry an RNA polymerase III promoter that works in vitro, yet there is "very little transcription of Alu family members in vivo"; a truncated Alu-like element (BC200) and an HS-1 subfamily-specific transcript are the known exceptions, and the BC200 sequence does not correspond to the Alu master gene (p. 310).
+- Promoter: "The 7SL RNA gene, from which the Alu master gene was derived, requires approximately 37 bp of upstream sequence for its promoter to be active in vitro", so the master gene(s) "may have appropriate upstream sequences that are not duplicated in the copies" (p. 310, citing Ullu and Weiner 1985).
+- Methylation: the Alu master gene is thought to lie in a methylation-free island whereas copies are extensively methylated (p. 310). The rodent B2 family has only a small subset of transcriptionally competent members, and in rodent ID a single gene gives most specific transcripts (p. 310).
+- Recent insertions: three of the youngest human Alu insertions are almost identical, against 70-75 percent identity among typical Alus; three more random recent insertions agree, one of which (in *NF1*) "inactivated the gene" and gives direct evidence that current insertions come from a master (p. 309). Copy numbers: both SINEs and LINEs exceed 100,000 copies; SINEs are 90-400 bp and LINEs up to 7000 bp (p. 307).
+
+**⚠ Weaknesses and contradictions.** A review: no new data, and its Alu claims rest on citations not read here (Ullu and Weiner 1985, Nature 318:371-374, for the 37 bp upstream requirement of the 7SL gene; Schmid 1991, Nucleic Acids Res 19:5613-5617, for methylation; Matera et al. 1990 for the HS-1 transcript; source requests). The text says that the majority of copies have a Pol III promoter "functional in vitro" (p. 310) but never defines the promoter by A box or B box, so intactness of the internal boxes in a master gene is neither argued nor excluded; the stated explanation for silence of copies is the missing upstream sequence and methylation (p. 310; reader's note). The text also states that the master was derived from 7SL while the Alu internal promoter is the one "carried along" by every copy (Shen 1991, p. 311), without reconciling the two (reader's note: for Alu the review treats the 7SL upstream sequence as the master-specific element and does not say that the copy A and B boxes differ). The evidence of exactly one master is not shown: the authors accept a few independent masters could exist (p. 309), and subfamily analysis can detect only long-lived masters (p. 310). Same authors as Shen 1991: the dates and the single-master argument are borrowed from it (ref. 8) and carry its limits. The statement in the review that the Alu family-specific transcript "may represent" the master (p. 310) is hedged and the BC200 transcript is explicitly not the master. Relative to P4: Schmid 1998 (P4) puts the master-gene problem down to promoter quality and flanking sequence among nine control levels and says the Ya5 founder is a "grandparent" of present copies, a more detailed form of the same idea; Shaikh 1997 (P4) finds selection for the consensus in the B box (positions 77-86), which is a box-level statement that this review lacks. The page/volume line in the brief (TIG 8:307-311) matches the running pages in the text (307-311).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The review has four parts: subfamilies of Alu (p. 307-308), of L1 (p. 308), of other repeats (rabbit C repeat with at least three subfamilies; rodent repeats; p. 308) and the master gene model with its implications (pp. 308-311). Fig. 1 (p. 308) is a scheme: master A makes copies, a mutation turns it into master B, and so on; copies carry the master's mutations plus random mutations, so the younger subfamilies are the less diverged. Fig. 2 (p. 309) contrasts a "transposon model" in which every copy can amplify (amplification would grow exponentially) with the master gene model (amplification rate set by the master and so roughly linear, with changes if the master mutates). The authors admit that evolutionary analysis detects only masters active over a long period at a high level, so many copies might amplify weakly or briefly (p. 310).
+
+For Alu the review cites a computer analysis suggesting that several subfamilies were propagated at the same time early in Alu history and cases of parallel recent subfamilies; the authors say they can be explained by allelic variation at a single master locus (p. 308-309). The section "Why are there so few master elements?" (pp. 309-310) lists transcription, upstream sequence, methylation, reverse transcription and 3' processing. For L1 the full-length element with open reading frames isolated near factor VIII and a functional reverse transcriptase is "the best candidate for an isolated master gene" (p. 310). The closing section says the vast majority of LINE progeny are replicatively incompetent, that Alu amplification slowed over evolutionary time as expected if the master changed, and asks how a few masters persist over long periods if low-copy sequences normally need a function (p. 311).
+
+**Quotes.**
+
+- "the lineages of both families seem to be dominated by a very small number of 'master' elements." (p. 307; Subfamilies of SINEs and LINEs)
+- "The insertion of this Alu element within the last generation represents direct evidence that current Alu insertions are occurring from this Alu master gene." (p. 309; Subfamily formation)
+- "However, it is clear that the vast majority of Alu sequences are transcriptionally silent in the cultured cells studied and there is preferential expression of the most recent subfamily." (p. 310; Transcription from recent Alu and L1 subfamilies)
+- "The 7SL RNA gene, from which the Alu master gene was derived, requires approximately 37 bp of upstream sequence for its promoter to be active in vitro" (p. 310; same section)
+- "Thus, the master gene(s) may have appropriate upstream sequences that are not duplicated in the copies." (p. 310; same section)
+- "Evolutionary evidence suggests that the Alu master gene is present in a methylation-free island, whereas the copies are extensively methylated" (p. 310; same section)
+
+</details>
+
+<hr class="entry-sep" id="src-22">
+
+### Smit AFA, Riggs AD (1995). MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation. Nucleic Acids Res 23:98-102.
+
+[doi:10.1093/nar/23.1.98](https://doi.org/10.1093/nar/23.1.98) · [PubMed 7870595](https://pubmed.ncbi.nlm.nih.gov/7870595/) · Read: full text (Smit_1995_NAR.txt; Figs. 1, 2, 4 and 5 are partly garbled in the text layer; the Fig. 2 box rows were read from the page image of p. 100 at 400 dpi)
+
+Earlier reports described a 70-bp repeat found in all mammals (called MIR) as an odd repeat without SINE features. The authors collected over 80 GenBank copies, aligned them and built a 260-bp consensus. They say this consensus has the three parts of a typical SINE: a tRNA-related 5' region with the Pol III promoter boxes, an unrelated middle and 3' part, and an A/T-rich 3' end. They compare the 5' end with the human Gln-tRNA(CUG) gene and with the tRNA-like part of rodent B2, fold it into a tRNA cloverleaf, and note the copies are 25-35 percent diverged, so they must be very old. From a thorough search of 670,000 bp of human DNA they extrapolate about 300,000 MIRs, together with about 100,000 copies of a second repeat (MIR2) about 2 percent of the genome. They also find that a central stretch of the consensus is far better conserved in the genome than the ends. The consensus is a reconstruction from highly diverged copies, so the box strings and the tRNA match are approximations.
+
+**Key findings.**
+
+- The 260-bp consensus "has consensus RNA polymerase A and B boxes and an A/T-rich 3' end, characteristics of a typical SINE (Fig. 2)"; the third usual feature, flanking direct repeats, is not recognisable because the fragments are 25-35 percent diverged from the consensus (p. 99).
+- The text says the 5' region of about 80 bp, containing the A and B boxes, is similar to several tRNAs and still more to the tRNA-like region of the rodent B2 SINE (p. 99; the sentence is scrambled in the text layer, so this wording is the reader's reconstruction, not a quote). The tRNA compared in Fig. 2 is human Gln-tRNA-CUG (gene Q995) and the B2 tRNA-like part, "chosen for their high similarity to MIR outside the A and B boxes" (p. 100, Fig. 2 legend). No box coordinates are given in the running text. Fig. 2 (p. 100; transcribed from scan, not machine-checked) boxes an 11-nt A box and an 11-nt B box in three aligned rows, under the printed box consensus TGGCNNAGTGG (A box) and GGTTCGANNCC (B box): MIR consensus A box YAGYATAGTGG and B box GGTTCGAATCC, at positions 7-17 and 51-61 of the MIR consensus (counted by the digest from the first printed MIR base, RCAGYA...; the row ends at the printed number 84); human tRNA-Gln A box TGGTGTAATGG and B box AGTTCAAATCT; mouse B2 A box TGGCTCAGTGG and B box AGTTCAATTCC. The MIR B box matches the printed B box consensus at every defined position; the MIR A box differs from TGGCNNAGTGG at the first three positions (YAG for TGG).
+- The 5' end of the putative transcript folds into a tRNA cloverleaf (Fig. 3); "the only inconsistency with a tRNA structure is the presence of six instead of seven residues in the anticodon loop". The 5' end of the consensus coincides with that of most tRNA genes, and the 3' end is an A/T-rich tail, so the consensus probably covers the whole element (p. 100).
+- MIR2, a second ancient repeat of about 150 bp, shares its 3' end region ("DBR") with MIR but "lacks similarity to a Pol III promoter region"; the authors say a full-length MIR2 might extend upstream to include one (p. 99).
+- Copy numbers: 689 human GenBank entries matched MIR by blastn (October 1994, redundant); a more thorough IFind search found 72 MIRs (only 18 found by blastn) and 26 MIR2s in six human contigs totalling 670,000 bp; extrapolating to 3 x 10^9 bp gives about 300,000 MIRs and 100,000 MIR2s; mean remaining length 170 bp (MIR) and 100 bp (MIR2), about 2 percent of human DNA together (p. 100). A conserved region of about 25 bp (bp 117-141 of the consensus) overlaps the 15-bp core reported by Donehower et al. 1989 (p. 101).
+- Age: copies occur in all mammals including marsupials, at orthologous sites; fragments are found in two opossum genes (OPOHBBB 1210-1332 and OPONAPICO 2218-2325), so MIRs "amplified in large numbers" before the eutherian radiation and probably before the eutherian-marsupial split (pp. 98, 101-102). No subfamilies could be defined with confidence (p. 99).
+
+**⚠ Weaknesses and contradictions.** The consensus is rebuilt from copies that are 25-35 percent diverged, so the A and B boxes are consensus-level and no single genomic copy is shown to have intact boxes; the authors themselves say the exact ancestral tRNA is hard to identify (p. 99) and that the transposition-competent state is "approximated" (p. 99). The box strings and positions above were transcribed from the Fig. 2 image; the paper itself states no box coordinates, and the numbering 7-17 and 51-61 is the digest's count along the printed row. The MIR A box (YAGYATAGTGG) fits the printed A box consensus only from position 4 on, so the MIR head's A box is weaker than its B box at consensus level. The copy-number estimate rests on 72 MIRs in six large contigs, which cluster (p. 100), so extrapolation to 300,000 is rough; the Abstract says 300,000 copies account for "1 to 2%" of DNA while the text says about 2 percent with MIR2 included (p. 100; reader's arithmetic: 300,000 x 170 bp is about 51 Mb, 1.7 percent). The Abstract says MIRs are the most common repeat in primates next to Alu with 300,000 copies "still discernible"; the Introduction and results count blastn entries (689, 132 rodent, 61 other mammals) as well, which is not a copy number (p. 100). The Abstract and Introduction say MIRs "amplified before the mammalian radiation" and the evidence is orthologous sites (Donehower et al. 1989, not read) and marsupial presence (Jurka et al. 1995, the accompanying paper, listed as "Nucleic Acids Res. 00, 000-0" and not read); the text says "at least in part" in the Abstract. The paper treats the Pol III promoter as a requirement for being a SINE (p. 98) but the MIR2 element lacks it, and the authors consider MIR2 a "short interspersed repeat" without making it a SINE (p. 99). Relative to P3 (Daniels and Deininger 1985 on tRNA-derived SINEs, cited here as refs 4-6) and P5 (Kramerov and Vassetzky 2005): both describe tRNA-derived SINEs with box-containing heads, which agrees with the MIR head; the specific MIR box sequences are not available from this paper's legible text (reader's note, based on P3 and P5 summaries). Relative to P8: Verstraten et al. 2026 (P8) report an A and B box analysis and a MIR result as "data not shown", so the MIR head as a Pol III target is not supported by data there either (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (p. 98): GenBank release 82.0 was searched with the published 70-bp MIR consensus (Donehower et al. 1989) using IFind from the IntelliGenetics package (word length 4 for search, 2 for alignment, gap penalty 4, window 40). After excluding younger elements such as Alu, regions were compared in pairs and the consensus extended until copies stopped matching, then used for further searches until the consensus did not change. Blastn through the NCBI e-mail server (default parameters; cutoff such that one match is expected at random) was used for the conservation profile and copy counts. Results (pp. 99-102): Fig. 1 aligns a selection of GenBank loci with large MIR fragments against the 260-bp consensus; Fig. 2 aligns the 5' end to tRNA-Gln and B2 and marks the 70-bp MIR, the 15-bp core, the MER24 and DBR prototypes of Jurka et al. 1992; Fig. 3 draws the tRNA-like 5' end as a cloverleaf; Fig. 4 aligns MIR2 (the last three entries are MIR2 copies at orthologous sites in the pig, horse and human protamine 1 promoter region); Fig. 5 gives numbers of database matches for 30-bp and 40-bp fragments of the consensus, which are highest for the central region.
+
+The central region is over-represented in database searches, which the authors explain as better conservation of about 25 bp (bp 117-141) and not a separate module (no evidence for it was found), nor incomplete integration at both ends, for which there is no precedent in other SINEs (p. 101). They suggest the conserved core "is/was recognized and bound by a protein or has (had) another function in the genome" (p. 101). In the Discussion they note that the abundance of MIR copies shows that tRNA-derived SINE formation and efficient retrotransposition "is not an evolutionary novelty" (p. 102). The Introduction states that SINEs share an internal Pol III promoter in a region derived from a structural RNA, usually a tRNA, which "may be essential for the formation of a SINE" (ref. 3, Quentin 1992; p. 98).
+
+**Quotes.**
+
+- "The internal promoter is in a region apparently derived from a structural RNA and may be essential for the formation of a SINE (3)." (p. 98; Introduction)
+- "It has consensus RNA polymerase A and B boxes and an A/T-rich 3' end, characteristics of a typical SINE (Fig. 2)." (p. 99; Results and Discussion)
+- "The consensus may be considered an approximation of the original, transpositionally active element." (p. 99; Results and Discussion)
+- "The current consensus sequence of MIR2 has an oligo (GAAT) tail, but lacks similarity to a Pol III promoter region." (p. 99; Results and Discussion)
+- "The only inconsistency with a tRNA structure is the presence of six instead of seven residues in the anticodon loop." (p. 100; Fig. 3 legend)
+- "A particularly conserved region of about 25 bp (bp 117-141) could account for part of the pattern shown in Figure 5." (p. 101; Results and Discussion)
+
+</details>
+
 ## 4. Transcription of SINEs and box mutations
 
-<hr class="entry-sep" id="src-20">
+<hr class="entry-sep" id="src-23">
 
 ### Perez-Stable C, Ayres TM, Shen CK (1984). Distinctive sequence organization and functional programming of an Alu repeat promoter. Proc Natl Acad Sci USA 81:5291-5295.
 
@@ -798,7 +909,7 @@ Discussion: the 13-bp directing element contains 7 bp of the 5' part of a box B-
 
 </details>
 
-<hr class="entry-sep" id="src-21">
+<hr class="entry-sep" id="src-24">
 
 ### Martignetti JA, Brosius J (1995). BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript. Mol Cell Biol 15:1642-1650.
 
@@ -838,7 +949,7 @@ Discussion: the BC1 gene is a class III gene where both coding-region and upstre
 
 </details>
 
-<hr class="entry-sep" id="src-22">
+<hr class="entry-sep" id="src-25">
 
 ### Shaikh TH, Roy AM, Kim J, Batzer MA, Deininger PL (1997). cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts. J Mol Biol 271:222-234.
 
@@ -878,7 +989,7 @@ Locus isolation: oligos HS-3C12 and HS-17B7 against the 3' unique ends hit a 600
 
 </details>
 
-<hr class="entry-sep" id="src-23">
+<hr class="entry-sep" id="src-26">
 
 ### Schmid CW (1998). Does SINE evolution preclude Alu function? Nucleic Acids Res 26:4541-4550.
 
@@ -915,7 +1026,7 @@ Sections 6-7 (p. 4544-4546) cover methylation: young Alu CpG content is 9% and A
 
 </details>
 
-<hr class="entry-sep" id="src-24">
+<hr class="entry-sep" id="src-27">
 
 ### Dewannieux M, Heidmann T (2005). L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells. J Mol Biol 349:241-247.
 
@@ -948,7 +1059,7 @@ Method: B1 and B2 copies chosen as recent (polymorphic between mouse strains); e
 
 </details>
 
-<hr class="entry-sep" id="src-25">
+<hr class="entry-sep" id="src-28">
 
 ### Koval AP, Veniaminova NA, Kramerov DA (2011). Additional box B of RNA polymerase III promoter in SINE B1 can be functional. Gene 487:113-117.
 
@@ -992,7 +1103,7 @@ Interpretation (p. 116-117): the 29-bp duplication arose in a pB1 copy in the co
 
 ## 5. SINE structure reviews and genome-wide Pol III occupancy
 
-<hr class="entry-sep" id="src-26">
+<hr class="entry-sep" id="src-29">
 
 ### Kramerov DA, Vassetzky NS (2005). Short retroposons in eukaryotic genomes. Int Rev Cytol 247:165-221.
 
@@ -1033,7 +1144,7 @@ Regulation (Section III.B, p. 186-189): SINE transcription is high in early embr
 
 </details>
 
-<hr class="entry-sep" id="src-27">
+<hr class="entry-sep" id="src-30">
 
 ### Gogolevsky KP, Vassetzky NS, Kramerov DA (2009). 5S rRNA-derived and tRNA-derived SINEs in fruit bats. Genomics 93:494-500.
 
@@ -1075,7 +1186,7 @@ Interpretation (Discussion, p. 497-499): 5S rRNA, like 7SL RNA and tRNA, is an a
 
 </details>
 
-<hr class="entry-sep" id="src-28">
+<hr class="entry-sep" id="src-31">
 
 ### Akasaki T, Nikaido M, Nishihara H, Tsuchiya K, Segawa S, Okada N (2010). Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish. Gene 454:8-19.
 
@@ -1115,7 +1226,7 @@ Results (p. 11-14): average identity among clones of one family is 77.0% (SepiaS
 
 </details>
 
-<hr class="entry-sep" id="src-29">
+<hr class="entry-sep" id="src-32">
 
 ### Canella D, Praz V, Reina JH, Cousin P, Hernandez N (2010). Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells. Genome Res 20:710-721.
 
@@ -1157,7 +1268,7 @@ Other results: SNAPC2 35 peaks near POLR3D, 25 completely overlapping, 2 without
 
 </details>
 
-<hr class="entry-sep" id="src-30">
+<hr class="entry-sep" id="src-33">
 
 ### Schnabl-Baumgartner J, Mohn F, Schwaiger M, Ahel J, Steiner J, Shimada Y, et al. (2026). ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment. Mol Cell 86(14):2765-2776.
 
@@ -1202,7 +1313,7 @@ Results (p. 2766-2772): in the Fig. 1 meta-profiles the loci counted are labelle
 
 ## 6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)
 
-<hr class="entry-sep" id="src-31">
+<hr class="entry-sep" id="src-34">
 
 ### Varshney D, Vavrova-Anderson J, Oler AJ, Cowling VH, Cairns BR, White RJ (2015). SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation. Nat Commun 6:6569.
 
@@ -1249,7 +1360,7 @@ On disagreement with earlier work, the Discussion argues that earlier support fo
 
 </details>
 
-<hr class="entry-sep" id="src-32">
+<hr class="entry-sep" id="src-35">
 
 ### Tatosyan KA, Stasenko DV, Koval AP, Gogolevskaya IK, Kramerov DA (2020). TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences. Int J Mol Sci 21(10):3706.
 
@@ -1295,7 +1406,7 @@ Methods: HeLa cells were transfected, RNA was measured by Northern blot with a s
 
 </details>
 
-<hr class="entry-sep" id="src-33">
+<hr class="entry-sep" id="src-36">
 
 ### Stasenko DV, Tatosyan KA, Borodulina OR, Kramerov DA (2023). Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III. Genes 14(4):802.
 
@@ -1336,7 +1447,7 @@ In competition tests with box swaps, SH3 (box A swapped) halved 4.5SI at about 1
 
 </details>
 
-<hr class="entry-sep" id="src-34">
+<hr class="entry-sep" id="src-37">
 
 ### Borodulina OR, Kosushkin SA, Ustyantsev IG, Vassetzky NS, Kramerov DA (2025). Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells. Non-Coding RNA 11(3):39.
 
@@ -1381,7 +1492,7 @@ The polyadenylation scheme from earlier HeLa work: the signal AAUAAA, a beta sig
 
 </details>
 
-<hr class="entry-sep" id="src-35">
+<hr class="entry-sep" id="src-38">
 
 ### Ferrari R, de Llobet Cucalon LI, Di Vona C, Le Dilly F, Vidal E, Lioutas A, et al. (2020). TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation. Mol Cell 77:475-487.e11.
 
@@ -1425,7 +1536,7 @@ Replicates and controls: knockdown efficiency about 80% (STAR Methods); two biol
 
 </details>
 
-<hr class="entry-sep" id="src-36">
+<hr class="entry-sep" id="src-39">
 
 ### Lari A, Shah SB, Mao X, Sanghrajka P, Karijolich J, Lareau LF, et al. (2025). RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. Proc Natl Acad Sci U S A 122(32):e2507186122.
 
@@ -1472,7 +1583,7 @@ The authors discuss that B3 and B3A lack intact tau motifs, which may explain th
 
 ## 7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)
 
-<hr class="entry-sep" id="src-37">
+<hr class="entry-sep" id="src-40">
 
 ### Moldovan JB, Yin J, Moran JV (2025). Identification of a minimal Alu domain required for retrotransposition. Nucleic Acids Res 53:gkaf526.
 
@@ -1516,7 +1627,7 @@ Methods: HeLa-HA only; 0.5 microgram driver plus 0.5 microgram reporter per six-
 
 </details>
 
-<hr class="entry-sep" id="src-38">
+<hr class="entry-sep" id="src-41">
 
 ### Ustyantsev IG, Kosushkin SA, Kramerov DA, Stasenko DV, Borodulina OR (2026). Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation. Animals 16:765.
 
@@ -1565,7 +1676,7 @@ Terminators: in rabbit C1, TCTTT is the moderately efficient terminator and TCTT
 
 ## 8. Pol III machinery at its genes and at SINEs: structure, chromatin, transcriptome (2010-2026)
 
-<hr class="entry-sep" id="src-39">
+<hr class="entry-sep" id="src-42">
 
 ### Vorländer MK, Khatter H, Wetzel R, Hagen WJH, Müller CW (2018). Molecular mechanism of promoter opening by RNA polymerase III. Nature 553:295-300.
 
@@ -1608,7 +1719,7 @@ TFIIIB forms a compact core on the TATA box with two arms: a short arm (the Bdp1
 
 </details>
 
-<hr class="entry-sep" id="src-40">
+<hr class="entry-sep" id="src-43">
 
 ### Barski A, Chepelev I, Liko D, Cuddapah S, Fleming AB, Birch J, et al. (2010). Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes. Nat Struct Mol Biol 17:629-634.
 
@@ -1653,7 +1764,7 @@ Pol II at Pol III genes was shown with four independent Pol II antibodies, in He
 
 </details>
 
-<hr class="entry-sep" id="src-41">
+<hr class="entry-sep" id="src-44">
 
 ### Savina EA, Shumilina TG, Porolo VA, Lebedev GS, Orlov YL, Anashkina AA, et al. (2024). Structural features of DNA in tRNA genes and their upstream sequences. Int J Mol Sci 25:11758.
 
@@ -1697,7 +1808,7 @@ Shape results: the slide value in the upstream region is below that of random se
 
 </details>
 
-<hr class="entry-sep" id="src-42">
+<hr class="entry-sep" id="src-45">
 
 ### Cantarella S, Vezzoli M, Carnevali D, Morselli M, Zemke NR, Montanini B, et al. (2024). Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. Nucleic Acids Res 52:9481-9500.
 
@@ -1745,7 +1856,7 @@ Mutants: e1a binding mutants for RB, p300 and EP400 (MOI 160, 60, 6). The RB mut
 
 </details>
 
-<hr class="entry-sep" id="src-43">
+<hr class="entry-sep" id="src-46">
 
 ### Verstraten R, Cetraro P, Fitzpatrick AH, Alwie Y, Frommeyer YN, Loliashvili E, et al. (2026). Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. Nat Commun 17:143.
 
@@ -1855,9 +1966,7 @@ wait for a download list.
 | 1 | 1990 | Kramerov DA | The most abundant nascent poly(A) + RNAs are transcribed by RNA polymerase III in murine tumor cells. | PDF needed from the owner (Europe PMC has only a scan) | [10.1093/nar/18.15.4499](https://doi.org/10.1093/nar/18.15.4499) |
 | 1 | 1990 | Bartholomew B | The subunit structure of *Saccharomyces cerevisiae* transcription factor IIIC probed with a novel photocrosslinking reagent. | PDF needed from the owner (Europe PMC has only a scan) | [10.1002/j.1460-2075.1990.tb07389.x](https://doi.org/10.1002/j.1460-2075.1990.tb07389.x) |
 | 1 | 1991 | Okada N | SINEs. | PDF needed from the owner (not in Europe PMC) | [10.1016/s0959-437x(05)80198-4](https://doi.org/10.1016/s0959-437x(05)80198-4) |
-| 1 | 1991 | Shen MR | Evolution of the master Alu gene(s). | PDF needed from the owner (not in Europe PMC) | [10.1007/BF02102862](https://doi.org/10.1007/BF02102862) |
 | 1 | 1991 | Okada N | SINEs: Short interspersed repeated elements of the eukaryotic genome. | PDF needed from the owner (not in Europe PMC) | [10.1016/0169-5347(91)90226-N](https://doi.org/10.1016/0169-5347(91)90226-N) |
-| 1 | 1992 | Deininger PL | Master genes in mammalian repetitive DNA amplification. | PDF needed from the owner (not in Europe PMC) | [10.1016/0168-9525(92)90262-3](https://doi.org/10.1016/0168-9525(92)90262-3) |
 | 1 | 1993 | Martignetti JA | Neural BC1 RNA as an evolutionary marker: guinea pig remains a rodent. | PDF needed from the owner (Europe PMC has only a scan) | [10.1073/pnas.90.20.9698](https://doi.org/10.1073/pnas.90.20.9698) |
 | 1 | 1993 | Leeflang EP | Phylogenetic isolation of a human Alu founder gene: drift to new subfamily identity [corrected]. | PDF needed from the owner (not in Europe PMC) | [10.1007/BF00182741](https://doi.org/10.1007/BF00182741) |
 | 1 | 1993 | Englander EW | Nucleosome interactions with a human Alu element. Transcriptional repression and effects of template methylation. | PDF needed from the owner (not in Europe PMC) | [PubMed 8366099](https://pubmed.ncbi.nlm.nih.gov/8366099/) |
@@ -1867,7 +1976,6 @@ wait for a download list.
 | 1 | 1994 | Sakagami M | A novel tRNA species as an origin of short interspersed repetitive elements (SINEs). Equine SINEs may have originated from tRNA(Ser). | PDF needed from the owner (not in Europe PMC) | [10.1006/jmbi.1994.1410](https://doi.org/10.1006/jmbi.1994.1410) |
 | 1 | 1995 | Chu WM | RNA polymerase III promoter and terminator elements affect Alu RNA expression. | PDF needed from the owner (Europe PMC has only a scan) | [10.1093/nar/23.10.1750](https://doi.org/10.1093/nar/23.10.1750) |
 | 1 | 1995 | Englander EW | Nucleosome positioning by human Alu elements in chromatin. | PDF needed from the owner (not in Europe PMC) | [10.1074/jbc.270.17.10091](https://doi.org/10.1074/jbc.270.17.10091) |
-| 1 | 1995 | Smit AF | MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation. | PDF needed from the owner (Europe PMC has only a scan) | [10.1093/nar/23.1.98](https://doi.org/10.1093/nar/23.1.98) |
 | 1 | 1996 | Chesnokov I | Flanking sequences of an Alu source stimulate transcription in vitro by interacting with sequence-specific transcription factors. | PDF needed from the owner (not in Europe PMC) | [10.1007/BF00163208](https://doi.org/10.1007/BF00163208) |
 | 1 | 1996 | Schmid CW | Alu: structure, origin, evolution, significance and function of one-tenth of human DNA. | PDF needed from the owner (not in Europe PMC) | [10.1016/s0079-6603(08)60148-8](https://doi.org/10.1016/s0079-6603(08)60148-8) |
 | 1 | 1996 | Deininger PL | Evolution, expression, and possible function of a master gene for amplification of an interspersed repeated DNA family in rodents. | PDF needed from the owner (not in Europe PMC) | [10.1016/s0079-6603(08)60964-2](https://doi.org/10.1016/s0079-6603(08)60964-2) |
