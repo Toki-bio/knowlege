@@ -526,7 +526,7 @@ default was read only up to its expected value and prefilter, so its final P val
 
 ### Al Khalaf R, Bernasconi A, Pinoli P, Ceri S (2022). Analysis of co-occurring and mutually exclusive amino acid changes and detection of convergent and divergent evolution events in SARS-CoV-2. *Computational and Structural Biotechnology Journal* 20:4238-4250.
 
-[doi:10.1016/j.csbj.2022.07.051](https://doi.org/10.1016/j.csbj.2022.07.051) · Read: in full by an agent (PMC9352683 text, quotes checked by script); supplement not seen
+[doi:10.1016/j.csbj.2022.07.051](https://doi.org/10.1016/j.csbj.2022.07.051) · Read: in full by an agent (PMC9352683 text, quotes checked by script); supplementary tables `C:\work\library_pdfs\AlKhalaf2022_mmc1-7.csv` checked in the main session
 
 Outside repeats: amino-acid changes in 8.2 million SARS-CoV-2 genomes. The 421 changes seen in at least 20,000
 sequences give 88,410 pairs, each tested with a hypergeometric test against the count expected from the two
@@ -537,7 +537,7 @@ The carrier set is kept per single change; for pairs, tables give counts only. P
 **⚠ Weaknesses and contradictions.** No multiple-testing correction is stated, and the two tails together take 98%
 of all pairs tested (judgement from the paper's counts). No hold-out or resampling of sequences; a 10,000-round
 Monte Carlo tests only the convergent/divergent event counts. The paper does not cite Price et al. 2004; the
-likeness is in method only. The text does not settle which tail function is implemented, and no code link is given.
+likeness is in method only. No code link is given. The supplementary pair table (mmc1, 3,066 co-occurring pairs; checked in the main session) has the joint count above the independence expectation in every row, so the P values are upper-tail; but they cannot be recomputed with one population size (a size fitted on one row misses another by 15 orders of magnitude), so the population used per pair is unknown.
 
 <hr class="entry-sep" id="src-19">
 
