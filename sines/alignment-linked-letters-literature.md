@@ -32,7 +32,7 @@ chance alone gives.
 states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
 not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
 only from other papers or from a search summary). Every quote on this page was matched word for word against the text
-extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Twenty entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002, Agrawal et al. 1993, Hanhijärvi et al. 2009, Vreeken et al. 2011, Tatti & Vreeken 2012, Liu et al. 2006); wrong and overstated claims were corrected. Five sources known before only from search summaries were then read in full from open-access text (Galeone 2024 in the main session; Al Khalaf 2022, Chen 2016, Wheeler 2014 and Keilwagen & Grau 2015 by agents, quotes checked by script), and the COSEG entry was rewritten from its source code. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Twenty entries first read by agents were then re-checked the same way, each by a second agent that marked every claim of the entry as supported, wrong, not found or overstated (Yang 2001, Liu 2005, Gupta 2008, Besson 2006, Pensa & Boulicaut 2005, Kuznetsov & Ignatov 2009, Buzmakov 2015, Seppänen & Mannila 2004, Webb 2007, Kirsch 2012, Estabrook et al. 1976, Archie 1989, Faith & Cranston 1991, Chow & Liu 1968, Keich & Pevzner 2002, Agrawal et al. 1993, Hanhijärvi et al. 2009, Vreeken et al. 2011, Tatti & Vreeken 2012, Liu et al. 2006); wrong and overstated claims were corrected. Five sources known before only from search summaries were then read in full from open-access text (Galeone 2024 in the main session; Al Khalaf 2022, Chen 2016, Wheeler 2014 and Keilwagen & Grau 2015 by agents, quotes checked by script), and the COSEG entry was rewritten from its source code. On 2026-12-04 the owner supplied PDFs of Labuda & Striker 1989 and Jurka & Zuckerkandl 1991, the last two unread papers of section 1; both were read page by page by agents, their quotes checked by script, and the numbers taken from the Labuda scan confirmed on its page images. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
 `C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
 listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
 
@@ -227,23 +227,68 @@ listed below).
 
 ### Labuda D, Striker G (1989). Sequence conservation in Alu evolution. *Nucleic Acids Research* 17:2477-2491.
 
-[doi:10.1093/nar/17.7.2477](https://doi.org/10.1093/nar/17.7.2477) · Read: not read (no PDF found)
+[doi:10.1093/nar/17.7.2477](https://doi.org/10.1093/nar/17.7.2477) · Read: in full by an agent, all 15 pages (owner's PDF `C:\work\library_pdfs\Labuda_1989_src-6.pdf`, a scan with OCR); quotes checked by script, and Table II, the rates and the Figure 1 legend confirmed on the page images in the main session
 
-Alu subfamily structure from shared variants; named by the deeper prior-art search as print literature to check before
-any claim that the idea is new.
+The null model this idea needs, built one position at a time. Labuda and Striker take the 47 Alu copies of the Kariya
+alignment, split them into the families of Jurka and Smith, and ask whether the substitutions left inside a family
+look like independent random decay: Poisson at ordinary positions, binomial at the 18 CpG positions, with the expected
+values drawn as circles over the observed histogram. Their consensus is built with CpG given priority over the plain
+majority letter ("if following a C nucleotide a position had a majority of A's, but some G's, a G was chosen"),
+because a majority TG or CA at a former CpG site is decay, not the ancestral state. The CpG clock is measured, not
+assumed: k/m near 21, "a 10.5-fold greater mutational rate per nucleotide in CG compared to non-CG random positions"
+(Table II; family ages 55, 31, 24 and 18 Myr for J, Sa, Sc, Sb).
 
-**⚠ Weaknesses and contradictions.** Not read.
+What matters for the table here is the logic, not the statistics: positions that stand far above the expected
+distribution are the evidence that the copies are not one family. "This justifies separation of the sequences into
+families" (p. 2479), and the leftover non-random positions turn out to be exactly the variant positions of the Sa
+family, which they therefore suspect is itself composite (p. 2482). An excess over independent decay is subfamily
+structure.
+
+**Key points.**
+- Observed against expected, per position, with CpG on its own clock: the closest thing on this page to a null for a
+  decaying repeat family. Combinations of two or more positions are never counted.
+- Carriers: copies are assigned to families only; the listing was "available from the authors" in 1989.
+- One set of copies, no second sample, no hold-out.
+
+**⚠ Weaknesses and contradictions.** The fit is judged by eye on histograms, with no test statistic anywhere, and the
+rate is estimated from the same data. Worse for this purpose, positions with more than five substitutions are removed
+before the Poisson fit, so the very positions a combination test is about are taken out first. Gaps are dropped. The
+OCR of this scan is unreliable, so every number above was read off the page image.
 
 <hr class="entry-sep" id="src-7">
 
 ### Milosavljevic A, Haussler D, Jurka J (1989). Informed parsimonious inference of prototypical genetic sequences. *Proceedings of the Second Annual Workshop on Computational Learning Theory (COLT)*, pp. 102-117.
 
-[doi:10.1016/b978-0-08-094829-4.50010-6](https://doi.org/10.1016/b978-0-08-094829-4.50010-6) · Read: not read
+[doi:10.1016/b978-0-08-094829-4.50010-6](https://doi.org/10.1016/b978-0-08-094829-4.50010-6) · Read: in full by an agent, all 16 pages (owner's PDF `C:\work\library_pdfs\Milosavljevic_1989_src-7.pdf`); quotes checked by script, and Figure 4 with the Alu sample size confirmed on the page image in the main session
 
-An early formal method (MASC) for inferring the source sequences ("prototypes") of repeat subfamilies from their
-copies by minimum-length encoding; a forerunner of the MDL methods in section 6.
+MASC infers the source sequences ("prototypes") of repeat subfamilies from their copies by minimum-length encoding.
+The code sends the prototypes, then for each copy which prototype it came from, then at each position a flag for
+mutated or not, then the replacement letter; a split into two prototypes is kept only when it makes the whole code
+shorter. There is no P value anywhere: the bits saved against the cost of describing one more prototype is the whole
+criterion, and if the saving does not pay, the answer is "no split". Within a class, positions are assumed to mutate
+independently, so nothing is ever computed for a combination of positions, and copies are assigned to one prototype
+by majority vote rather than listed per combination.
 
-**⚠ Weaknesses and contradictions.** Not read.
+**The one experiment here that this idea needs.** They took the Alu sample of 126 copies, about 400 letters each, and
+halved it repeatedly, taking every second sequence. At half (63 copies) the J/S split was still recovered, with no
+disagreement, in 5 of 10 trials. At a quarter (about 31 copies), and at every smaller size, the answer was "no split"
+(Figure 4, p. 113, confirmed on the page image). The dotted branches of their trees mark splits that local search kept
+finding but that the code length refused, and they write: "With more sequences available, these splits may also be
+inferred." So the question of whether a grouping survives in a subsample was asked here in 1989, and the answer was a
+sample-size threshold, not a stable set of positions — a warning for any plan built on samples of about 100 copies.
+
+**Key points.**
+- Bits saved instead of observed against expected; an over-fitting penalty, not a test of chance.
+- CpG is named as the missing ingredient ("the correct inference depends" on it) but is not modelled; the authors say
+  ad-hoc simulations suggest modelling it would help Alu classification a lot.
+- On Alu the main J/S split of Jurka and Smith came out with one sequence in disagreement; the S/a and S/b,c
+  subfamilies reached only about 10% accuracy even after 100 local-search restarts, and no J subfamilies were found.
+
+**⚠ Weaknesses and contradictions.** The subsampling is nested halving of one sample, not independent draws, so it
+measures how little data the method tolerates, not whether a grouping recurs. Repeated restarts measure search
+stability, not sample stability. There are no carrier lists and no combination counts. The authors state that the
+experiments dropped the cost of encoding the noise distributions, so the criterion actually used is incomplete. Gaps,
+copy age and gene conversion are not addressed.
 
 <hr class="entry-sep" id="src-8">
 
@@ -295,11 +340,31 @@ subfamilies.
 
 ### Jurka J, Zuckerkandl E (1991). Free left arms as precursor molecules in the evolution of Alu sequences. *Journal of Molecular Evolution* 33:49-56.
 
-[doi:10.1007/bf02100195](https://doi.org/10.1007/bf02100195) · Read: not read
+[doi:10.1007/bf02100195](https://doi.org/10.1007/bf02100195) · Read: in full by an agent, all 8 pages (owner's PDF `C:\work\library_pdfs\Jurka_1991_src-9.pdf`); quotes checked by script; figure bodies unreadable in the text layer
 
-Named in the record as a further Alu-subfamily reference from the same group.
+Free left Alu arms, recognised by a set of positions that must hold together: the ACT triplet at 36-38 with a single T
+before and none after, plus G at 28, G at 106, C at 40, T at 48 and a 7SL-like loop apex. The positions were found
+mechanically, not by eye: the copies "have been screened for correlated diagnostic differences from the Alu-J
+consensus using a column-correlation routine" in MASE (src-3) — the same editor Faulkner and Jurka describe, used here
+on real data.
 
-**⚠ Weaknesses and contradictions.** Not read.
+Two warnings for the table matter more than the finding. First, CpG: a letter at a CpG site is a weak item. T at
+position 48 is called a poor diagnostic base because CpG decay makes about half the left-arm copies look alike anyway,
+and the authors read the CpA against TpG decay products to argue which state came first. Second, gene conversion and
+arm swaps can carry a whole set of positions into a copy without common descent, which is exactly the way a
+combination can be real and still mean nothing about ancestry. They also note that position numbers are tied to one
+gapped alignment, so "letter at position i" is not portable between alignments.
+
+**Key points.**
+- A named multi-position signature with its carriers listed (seven independent free arms from eight loci, plus three
+  dimeric Alus that carry the pattern as "apparent exceptions").
+- No expected count for the signature. The only test in the paper is a chi-squared on arm differences at one T-cell
+  receptor locus, used to argue gene conversion.
+- Four further diagnostic positions are mentioned but never listed; the set is read off a figure.
+
+**⚠ Weaknesses and contradictions.** Seven copies, one set, no resampling; the authors themselves say the positions
+need confirmation on a larger set. Independence of the copies is argued from flanking sequence, not tested. Nothing
+here says how the family-defining positions of Jurka and Smith 1988 were found or tested; that paper is only cited.
 
 <hr class="entry-sep" id="src-10">
 
@@ -1683,6 +1748,6 @@ No per-set expected count, P value or test across samples.
 - No published work combines per-position letter shares with a table of non-random letter combinations (pairs and larger) and their carrier counts for a repeat alignment. Price et al. 2004 come closest in print (pairs only). The COSEG code, built from Price's programs, also tests triples against an expected count, but reports subfamilies, not a table of combinations with carriers. ARMiCoRe and Chen et al. 2016 have larger sets with no expected count; Galeone et al. 2024 filter sets of 2 to 7 changes by Zhang's metric (observed against expected), with no P value, and their carriers are pairs of sequences, not copies.
 - No display ties an UpSet-like set matrix to the position axis of an alignment.
 - No application of concept lattices or concept stability to DNA, protein or SNP alignments was found.
-- No study tests whether whole letter combinations come back in independent random samples of copies of one family. The nearest is Jurka & Milosavljevic 1991, who found Alu splits in one set of copies and proved them in a second, independent set, but one hidden position at a time; outside biology, Buzmakov et al. 2014 (two disjoint samples of benchmark tables) and Yang et al. 2001 (validation on a second sample).
+- No study tests whether whole letter combinations come back in independent random samples of copies of one family. The nearest is Jurka & Milosavljevic 1991, who found Alu splits in one set of copies and proved them in a second, independent set, but one hidden position at a time. Closest in spirit to the resampling plan is Milosavljevic et al. 1989, who halved an Alu sample of 126 copies repeatedly: the J/S split survived at 63 copies and vanished at about 31, so a grouping has a sample-size threshold rather than a fixed set of positions (nested halving, not independent draws). Outside biology, Buzmakov et al. 2014 (two disjoint samples of benchmark tables) and Yang et al. 2001 (validation on a second sample).
 - Only Price et al. 2004 correct for copy age; the swap null of Gionis et al. 2006 and the MaxEnt model of De Bie 2011 do it in general form.
-- The older Alu print literature, now read (except Labuda & Striker 1989, no PDF found), already holds parts of the idea: Britten et al. 1988 argue subfamilies from correlated changes and draw copies × diagnostic positions with dots for matches; Faulkner & Jurka 1988 test pairs of columns with a probability; Quentin 1988 and 1989 show letter shares per position and group copies by shared frequent changes; Jurka & Milosavljevic 1991 test, on an independent set of copies, whether the other letters predict a hidden one. None of them lists sets of three or more letters with carrier counts against an expected count. The nearest later precedent is the COSEG code (triples with an exact probability, no carrier table); a published table of such sets with carriers was not found.
+- The older Alu print literature, now read in full, already holds parts of the idea: Britten et al. 1988 argue subfamilies from correlated changes and draw copies × diagnostic positions with dots for matches; Faulkner & Jurka 1988 test pairs of columns with a probability; Quentin 1988 and 1989 show letter shares per position and group copies by shared frequent changes; Jurka & Milosavljevic 1991 test, on an independent set of copies, whether the other letters predict a hidden one; Labuda & Striker 1989 supply the missing null, comparing substitutions per position with Poisson and binomial expectations on separate CpG and non-CpG clocks, and read the excess over it as evidence of subfamily structure; Jurka & Zuckerkandl 1991 find a multi-position signature with a column-correlation routine and warn that CpG sites make weak items and that gene conversion can assemble a set without common descent. None of them lists sets of three or more letters with carrier counts against an expected count. The nearest later precedent is the COSEG code (triples with an exact probability, no carrier table); a published table of such sets with carriers was not found.

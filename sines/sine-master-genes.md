@@ -28,17 +28,17 @@ this page; entries say "none found" when there are none. Sources: 38.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (38)</h2>
+<h2 id="index-of-works">Index of works (40)</h2>
 <p class="lit-index-sec">1. Master genes versus many sources</p>
 <ol><li value="1"><a href="#src-1">Shen et al. 1991 - Evolution of the master Alu gene(s)</a></li><li value="2"><a href="#src-2">Deininger et al. 1992 - Master genes in mammalian repetitive DNA amplification</a></li><li value="3"><a href="#src-3">Kim et al. 1994 - Rodent BC1 RNA gene as a master gene for ID element amplification</a></li><li value="4"><a href="#src-4">Kim &amp; Deininger 1996 - Recent amplification of rat ID sequences</a></li><li value="5"><a href="#src-5">Kass et al. 1996 - Sporadic amplification of ID elements in rodents</a></li><li value="6"><a href="#src-6">Price et al. 2004 - Whole-genome analysis of Alu repeat elements reveals complex evolutionary history</a></li><li value="7"><a href="#src-7">Han et al. 2005 - Under the genomic radar: The Stealth model of Alu amplification</a></li><li value="8"><a href="#src-8">Bennett et al. 2008 - Active Alu retrotransposons in the human genome</a></li><li value="9"><a href="#src-9">Deininger 2011 - Alu elements: know the SINEs</a></li><li value="10"><a href="#src-10">Cordaux &amp; Batzer 2009 - The impact of retrotransposons on human genome evolution</a></li><li value="11"><a href="#src-11">Batzer &amp; Deininger 2002 - Alu repeats and human genomic diversity</a></li><li value="12"><a href="#src-12">Levy et al. 2017 - Integrating networks and comparative genomics reveals retroelement proliferation dynamics in hominid genomes</a></li><li value="13"><a href="#src-13">Smit &amp; Riggs 1995 - MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation</a></li></ol>
 <p class="lit-index-sec">2. Subfamily succession, gene conversion and dating</p>
-<ol><li value="14"><a href="#src-14">Wacholder et al. 2014 - Inference of transposable element ancestry</a></li><li value="15"><a href="#src-15">Kass et al. 1995 - Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution</a></li><li value="16"><a href="#src-16">Roy-Engel et al. 2002 - Non-traditional Alu evolution and primate genomic diversity</a></li><li value="17"><a href="#src-17">Kapitonov &amp; Jurka 1996 - The age of Alu subfamilies</a></li><li value="18"><a href="#src-18">Marchani et al. 2009 - Estimating the age of retrotransposon subfamilies using maximum likelihood</a></li></ol>
+<ol><li value="14"><a href="#src-14">Jurka &amp; Zuckerkandl 1991 - Free left arms as precursor molecules in the evolution of Alu sequences</a></li><li value="15"><a href="#src-15">Wacholder et al. 2014 - Inference of transposable element ancestry</a></li><li value="16"><a href="#src-16">Kass et al. 1995 - Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution</a></li><li value="17"><a href="#src-17">Roy-Engel et al. 2002 - Non-traditional Alu evolution and primate genomic diversity</a></li><li value="18"><a href="#src-18">Kapitonov &amp; Jurka 1996 - The age of Alu subfamilies</a></li><li value="19"><a href="#src-19">Marchani et al. 2009 - Estimating the age of retrotransposon subfamilies using maximum likelihood</a></li></ol>
 <p class="lit-index-sec">3. Decay of copies after insertion: rates, CpG, tails, truncation</p>
-<ol><li value="19"><a href="#src-19">Xing et al. 2004 - Alu element mutation spectra: molecular clocks and the effect of DNA methylation</a></li><li value="20"><a href="#src-20">Arndt et al. 2003 - Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation</a></li><li value="21"><a href="#src-21">Hwang &amp; Green 2004 - Bayesian Markov chain Monte Carlo sequence analysis reveals varying neutral substitution patterns in mammalian evolution</a></li><li value="22"><a href="#src-22">Kumar &amp; Subramanian 2002 - Mutation rates in mammalian genomes</a></li><li value="23"><a href="#src-23">Zhang &amp; Gerstein 2003 - Patterns of nucleotide substitution, insertion and deletion in the human genome inferred from pseudogenes</a></li><li value="24"><a href="#src-24">International Human Genome Sequencing Consortium 2001 - Initial sequencing and analysis of the human genome</a></li><li value="25"><a href="#src-25">Mouse Genome Sequencing Consortium 2002 - Initial sequencing and comparative analysis of the mouse genome</a></li><li value="26"><a href="#src-26">Giordano et al. 2007 - Evolutionary history of mammalian transposons determined by genome-wide defragmentation</a></li><li value="27"><a href="#src-27">Roy-Engel et al. 2002 - Active Alu element "A-tails": size does matter</a></li><li value="28"><a href="#src-28">Comeaux et al. 2009 - Diverse cis factors controlling Alu retrotransposition: What causes Alu elements to die?</a></li><li value="29"><a href="#src-29">Wagstaff et al. 2012 - Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion</a></li><li value="30"><a href="#src-30">Vassetzky et al. 2021 - Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators</a></li><li value="31"><a href="#src-31">Arcot et al. 1995 - Alu repeats: a source for the genesis of primate microsatellites</a></li><li value="32"><a href="#src-32">Cordaux et al. 2006 - Estimating the retrotransposition rate of human Alu elements</a></li></ol>
+<ol><li value="20"><a href="#src-20">Xing et al. 2004 - Alu element mutation spectra: molecular clocks and the effect of DNA methylation</a></li><li value="21"><a href="#src-21">Arndt et al. 2003 - Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation</a></li><li value="22"><a href="#src-22">Hwang &amp; Green 2004 - Bayesian Markov chain Monte Carlo sequence analysis reveals varying neutral substitution patterns in mammalian evolution</a></li><li value="23"><a href="#src-23">Kumar &amp; Subramanian 2002 - Mutation rates in mammalian genomes</a></li><li value="24"><a href="#src-24">Zhang &amp; Gerstein 2003 - Patterns of nucleotide substitution, insertion and deletion in the human genome inferred from pseudogenes</a></li><li value="25"><a href="#src-25">International Human Genome Sequencing Consortium 2001 - Initial sequencing and analysis of the human genome</a></li><li value="26"><a href="#src-26">Mouse Genome Sequencing Consortium 2002 - Initial sequencing and comparative analysis of the mouse genome</a></li><li value="27"><a href="#src-27">Giordano et al. 2007 - Evolutionary history of mammalian transposons determined by genome-wide defragmentation</a></li><li value="28"><a href="#src-28">Roy-Engel et al. 2002 - Active Alu element "A-tails": size does matter</a></li><li value="29"><a href="#src-29">Comeaux et al. 2009 - Diverse cis factors controlling Alu retrotransposition: What causes Alu elements to die?</a></li><li value="30"><a href="#src-30">Wagstaff et al. 2012 - Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion</a></li><li value="31"><a href="#src-31">Vassetzky et al. 2021 - Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators</a></li><li value="32"><a href="#src-32">Arcot et al. 1995 - Alu repeats: a source for the genesis of primate microsatellites</a></li><li value="33"><a href="#src-33">Cordaux et al. 2006 - Estimating the retrotransposition rate of human Alu elements</a></li></ol>
 <p class="lit-index-sec">4. Reconstructing the source sequence from decayed copies</p>
-<ol><li value="33"><a href="#src-33">Storer et al. 2021 - The Dfam community resource of transposable element families, sequence models, and genome annotations</a></li><li value="34"><a href="#src-34">Flynn et al. 2020 - RepeatModeler2 for automated genomic discovery of transposable element families</a></li><li value="35"><a href="#src-35">Hubley et al. 2022 - Accuracy of multiple sequence alignment methods in the reconstruction of transposable element families</a></li><li value="36"><a href="#src-36">Goubert et al. 2022 - A beginner's guide to manual curation of transposable elements</a></li></ol>
+<ol><li value="34"><a href="#src-34">Labuda &amp; Striker 1989 - Sequence conservation in Alu evolution</a></li><li value="35"><a href="#src-35">Storer et al. 2021 - The Dfam community resource of transposable element families, sequence models, and genome annotations</a></li><li value="36"><a href="#src-36">Flynn et al. 2020 - RepeatModeler2 for automated genomic discovery of transposable element families</a></li><li value="37"><a href="#src-37">Hubley et al. 2022 - Accuracy of multiple sequence alignment methods in the reconstruction of transposable element families</a></li><li value="38"><a href="#src-38">Goubert et al. 2022 - A beginner's guide to manual curation of transposable elements</a></li></ol>
 <p class="lit-index-sec">5. Models of copy populations</p>
-<ol><li value="37"><a href="#src-37">Brookfield &amp; Johnson 2006 - The evolution of mobile DNAs: When will transposons create phylogenies that look as if there is a master gene?</a></li><li value="38"><a href="#src-38">Le Rouzic et al. 2013 - Reconstructing the evolutionary history of transposable elements</a></li></ol>
+<ol><li value="39"><a href="#src-39">Brookfield &amp; Johnson 2006 - The evolution of mobile DNAs: When will transposons create phylogenies that look as if there is a master gene?</a></li><li value="40"><a href="#src-40">Le Rouzic et al. 2013 - Reconstructing the evolutionary history of transposable elements</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -638,6 +638,84 @@ Results (p. 99-102, Figs. 1-5). More than 80 sequences give a 260-bp consensus (
 
 <hr class="entry-sep" id="src-14">
 
+### Jurka J, Zuckerkandl E (1991). Free left arms as precursor molecules in the evolution of Alu sequences. J Mol Evol 33:49-56.
+
+[doi:10.1007/bf02100195](https://doi.org/10.1007/bf02100195) · Read: full text, all 8 pages, by an agent (owner's PDF `C:\work\library_pdfs\Jurka_1991_src-9.pdf`); the figure bodies are scrambled in the text layer and were not quoted
+
+A dimeric Alu is a left arm joined to a right arm. This paper looks for left arms that still sit in the genome on
+their own, free left Alu arms (FLAs), and argues that such monomers were the precursors from which the dimer was
+built, rather than pieces broken off later from dimers. The copies were not picked by eye: aligned Alu-J fragments
+were "screened for correlated diagnostic differences from the Alu-J consensus using a column-correlation routine",
+the pair-of-columns function of the editor MASE. That gives a profile of positions that hold together: the bases
+immediately before and after the conserved triplet ACT(36-38), the single T that dimeric Alus carry after that
+triplet and FLAs do not, G at 28 shared with 7SL, G at 106, C at 40, T at 48, a 7SL-like loop apex, and four further
+positions that the paper names but never lists. Eight loci give seven independent free arms, and these are proposed
+as the defining set of the family. FLAs are about 73% similar to each other and about 81% similar to their own
+consensus, close to the figures for Alu-J, and they carry about half the CpG content of an Alu-J left arm, which the
+authors read as meaning their common ancestor "is at least of the same age or older" than the ancestor of most of
+the J family.
+
+**For the master-copy model.**
+
+- A monomeric source before the dimer: the authors propose free left arms as the precursor molecules of the Alu
+  dimer, against the alternative that the dimer came first and monomers are its debris (p. 54).
+- Diagnostic positions were found by a column-correlation routine (MASE), not by inspection: the same machinery that
+  produced the Alu J/S families of Jurka and Smith 1988 (p. 49).
+- CpG decay weakens a diagnostic base. If a base can arise by CpG decay, then it "would make them quite unreliable as
+  diagnostic bases in Alu classification" (p. 50-51). T at 48 is called a poor diagnostic base because CpG decay makes
+  about half the other left arms look the same there; A at 48 is better, because it cannot come from CpG decay.
+- The two decay products are used as a direction test: a CpG site should decay to CpA and TpG about equally, but CpA
+  predominates at positions 40-41 in FLAs, which is why C(40) is treated as possibly diagnostic (p. 51).
+- CpG content per copy as an age proxy: average 1.0 per FLA, about half the average per Alu-J left arm (p. 55).
+- Gene conversion and arm swaps move diagnostic positions between copies. Two arms of one T-cell receptor locus differ
+  on one side only (expected 3.5 and 9.5 differences against 9 and 4 observed, chi-squared 9.77, P < 0.01), which they
+  explain as recent gene conversion between the right sides, possibly with a swap that carried the FLA diagnostic
+  position across (p. 51-52).
+- Three dimeric Alus carry the FLA pattern around ACT(36-38) as "apparent exceptions" (HUMCYCPSG, HUMAPOE4,
+  HUMTCBJC), i.e. copies that hold the diagnostic set without belonging to the family.
+- Position numbers depend on the alignment. Counting gap positions, as they do, means "the numbers are not meaningful
+  in terms of any particular sequence"; numbering per sequence instead gives different numbers for homologous
+  positions (p. 53).
+
+**⚠ Weaknesses and contradictions.** Seven independent copies, one data set, no resampling and no hold-out; the
+authors themselves write that the diagnostic bases "must be tested on a larger set of the sequence data than is
+available at present". Independence of the copies is argued from distinguishable flanking repeats, not tested. Four of
+the defining positions are never listed. The only statistical test in the paper is the chi-squared on one locus, used
+for gene conversion, not for the family definition. Numbers above come from a print-made PDF and were not confirmed on
+page images.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Method and data. Aligned Alu-J fragments were screened with the column-correlation function of MASE against the Alu-J
+consensus; candidate monomers were then read from the alignment of Fig. 1, which shows the Alu-S and Alu-J
+consensuses, 7SL cDNA, eight FLA loci, BC200 and B1, with single arrows on the diagnostic differences and the ACT
+triplet marked. Fig. 2 aligns the two arms of the T-cell receptor locus with asterisks on diagnostic indels. Fig. 3
+draws the Jelinek-Schmid stem-loop for Alu arms, 7SL of four species, B1, BC200, 4.5S, SV40 and the FLAs, with Roman
+numerals for homologous nucleotide pair levels. The mouse and hamster 4.5S sequence is brought in as outside support
+for a monomeric left-arm lineage.
+
+**Quotes.**
+
+- "screened for correlated diagnostic differences from the Alu-J consensus using a column-correlation routine" (p. 49; Materials and Methods)
+- "positions immediately preceding and following the conserved triplet ACT(36-38)" (p. 50; Results)
+- "as well as by four additional characteristic positions" (p. 55; Discussion)
+- "these bases could result from mutations in the so-called" CpG spots "and, if so, this would make them quite unreliable as diagnostic bases in Alu classification" (p. 50-51; Results)
+- "it should be mutated with equal frequency to CpA and TpG" (p. 51; Results)
+- "Contrary to these expectations, CpA predominates over TpG at positions 40-41 in FLA" (p. 51; Results)
+- "T(48) is a poor diagnostic base" (p. 51; Results)
+- "Note that unlike T(48), A(48) could not result from a CpG decay" (p. 51; Results)
+- "This must be tested on a larger set of the sequence data than is available at" present (p. 51; Results)
+- "The expected numbers of differences are 3.5 on the left side and 9.5 on the right side" (p. 51; Results)
+- "The most likely explanation of this significant difference in similarities is a recent gene" conversion (p. 52; Results)
+- "In this case the numbers are not meaningful in terms of any particular sequence" (p. 53; Results)
+- "the average CpG content per FLA, which is 1.0" (p. 55; Discussion)
+- "the common ancestor of FLAs is at least of the same age or older" (p. 55; Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-15">
+
 ### Wacholder AC, Cox C, Meyer TJ, Ruggiero RP, Vemulapalli V, Damert A, Carbone L, Pollock DD (2014). Inference of transposable element ancestry. PLoS Genet 10:e1004482.
 
 [doi:10.1371/journal.pgen.1004482](https://doi.org/10.1371/journal.pgen.1004482) · Read: full text (Europe PMC PMC4133154)
@@ -673,7 +751,7 @@ Checks: the 3' root sequence of LAVA has 2 differences from the human homologous
 
 </details>
 
-<hr class="entry-sep" id="src-15">
+<hr class="entry-sep" id="src-16">
 
 ### Kass, Batzer, Deininger (1995). Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution. Mol Cell Biol 15:19-25.
 
@@ -713,7 +791,7 @@ The authors then ask whether it is a human-wide event. Sb2 sequence was found at
 
 </details>
 
-<hr class="entry-sep" id="src-16">
+<hr class="entry-sep" id="src-17">
 
 ### Roy-Engel, Carroll, El-Sawy, Salem, Garber, Nguyen, Deininger, Batzer (2002). Non-traditional Alu evolution and primate genomic diversity. J Mol Biol 316:1033-1040.
 
@@ -754,7 +832,7 @@ The amplification-rate arithmetic is in the Results: owl monkey 139 loci x 35 My
 
 </details>
 
-<hr class="entry-sep" id="src-17">
+<hr class="entry-sep" id="src-18">
 
 ### Kapitonov & Jurka (1996). The age of Alu subfamilies. J Mol Evol 42:59-65.
 
@@ -796,7 +874,7 @@ Discussion (p. 63-64): the estimates for AluJ differ from Labuda and Striker 198
 
 </details>
 
-<hr class="entry-sep" id="src-18">
+<hr class="entry-sep" id="src-19">
 
 ### Marchani, Xing, Witherspoon, Jorde & Rogers (2009). Estimating the age of retrotransposon subfamilies using maximum likelihood. Genomics 94:78-82.
 
@@ -840,7 +918,7 @@ Application and caveats. Sequences come from published 3' UTR data (Salem et al.
 
 ## 3. Decay of copies after insertion: rates, CpG, tails, truncation
 
-<hr class="entry-sep" id="src-19">
+<hr class="entry-sep" id="src-20">
 
 ### Xing, Hedges, Han, Wang, Cordaux, Batzer (2004). Alu element mutation spectra: molecular clocks and the effect of DNA methylation. J Mol Biol 344:675-682.
 
@@ -882,7 +960,7 @@ Two explanations were simulated. A higher early non-CpG rate with a later slowdo
 
 </details>
 
-<hr class="entry-sep" id="src-20">
+<hr class="entry-sep" id="src-21">
 
 ### Arndt, Petrov, Hwa (2003). Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation. Mol Biol Evol 20:1887-1896.
 
@@ -923,7 +1001,7 @@ GC-bin analysis (Fig. 5-7, p. 12-14): for young repeats (transversion frequency 
 
 </details>
 
-<hr class="entry-sep" id="src-21">
+<hr class="entry-sep" id="src-22">
 
 ### Hwang & Green (2004). Bayesian Markov chain Monte Carlo sequence analysis reveals varying neutral substitution patterns in mammalian evolution. Proc Natl Acad Sci USA 101:13994-14001.
 
@@ -964,7 +1042,7 @@ Results. The first analysis fitted 12 rate matrices (five clades plus three ance
 
 </details>
 
-<hr class="entry-sep" id="src-22">
+<hr class="entry-sep" id="src-23">
 
 ### Kumar & Subramanian (2002). Mutation rates in mammalian genomes. Proc Natl Acad Sci USA 99:803-808.
 
@@ -1005,7 +1083,7 @@ Interpretation. Fig. 6 gives relative rates using an outgroup (marsupials for pr
 
 </details>
 
-<hr class="entry-sep" id="src-23">
+<hr class="entry-sep" id="src-24">
 
 ### Zhang & Gerstein (2003). Patterns of nucleotide substitution, insertion and deletion in the human genome inferred from pseudogenes. Nucleic Acids Res 31:5338-5348.
 
@@ -1047,7 +1125,7 @@ Indels. Indels longer than 60 bp were excluded. Deletion lengths follow a power 
 
 </details>
 
-<hr class="entry-sep" id="src-24">
+<hr class="entry-sep" id="src-25">
 
 ### International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. Nature 409:860-921.
 
@@ -1087,7 +1165,7 @@ Substitution bias (Fig. 27-28, p. 886): 80,000 substitutions in five DNA transpo
 
 </details>
 
-<hr class="entry-sep" id="src-25">
+<hr class="entry-sep" id="src-26">
 
 ### Mouse Genome Sequencing Consortium (2002). Initial sequencing and comparative analysis of the mouse genome. Nature 420:520-562.
 
@@ -1128,7 +1206,7 @@ SINE comparison (p. 533-534): lineage-specific SINE density correlates strongly 
 
 </details>
 
-<hr class="entry-sep" id="src-26">
+<hr class="entry-sep" id="src-27">
 
 ### Giordano J, Ge Y, Gelfand Y, Abrusan G, Benson G, Warburton PE (2007). Evolutionary history of mammalian transposons determined by genome-wide defragmentation. PLoS Comput Biol 3:e137.
 
@@ -1164,7 +1242,7 @@ DNA transposons: with 45 more elements (405 total), two MER1 and MER2 radiations
 
 </details>
 
-<hr class="entry-sep" id="src-27">
+<hr class="entry-sep" id="src-28">
 
 ### Roy-Engel AM, Salem AH, Oyeniran OO, Deininger L, Hedges DJ, Kilroy GE, Batzer MA, Deininger PL (2002). Active Alu element "A-tails": size does matter. Genome Res 12:1333-1344.
 
@@ -1209,7 +1287,7 @@ NF1 source search and polymorphism (pp. 1335-1337). Table 3 lists the genomic ta
 
 </details>
 
-<hr class="entry-sep" id="src-28">
+<hr class="entry-sep" id="src-29">
 
 ### Comeaux, Roy-Engel, Hedges & Deininger (2009). Diverse cis factors controlling Alu retrotransposition: What causes Alu elements to die? Genome Res 19:545-555.
 
@@ -1255,7 +1333,7 @@ Source element. Using the Alu insert in the CFTR gene reported by Chen et al. 20
 
 </details>
 
-<hr class="entry-sep" id="src-29">
+<hr class="entry-sep" id="src-30">
 
 ### Wagstaff, Hedges, Derbes, Campos Sanchez, Chiaromonte, Makova, Roy-Engel (2012). Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion. PLoS Genet 8:e1002842.
 
@@ -1295,7 +1373,7 @@ A-tail analysis (Fig. 3, p. 7-8): A30D inserts nearly all primed at the 3'-most 
 
 </details>
 
-<hr class="entry-sep" id="src-30">
+<hr class="entry-sep" id="src-31">
 
 ### Vassetzky NS, Borodulina OR, Ustyantsev IG, Kosushkin SA, Kramerov DA (2021). Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators. Int J Mol Sci 22:9897.
 
@@ -1332,7 +1410,7 @@ Experiments: HeLa cells were transfected with a mouse B2a copy (Mm14) with edite
 
 </details>
 
-<hr class="entry-sep" id="src-31">
+<hr class="entry-sep" id="src-32">
 
 ### Arcot, Wang, Weber, Deininger, Batzer (1995). Alu repeats: a source for the genesis of primate microsatellites. Genomics 29:136-144.
 
@@ -1375,7 +1453,7 @@ Results for the old loci (Fig. 2, p. 139): flanks are more conserved than the re
 
 </details>
 
-<hr class="entry-sep" id="src-32">
+<hr class="entry-sep" id="src-33">
 
 ### Cordaux, Hedges, Herke & Batzer (2006). Estimating the retrotransposition rate of human Alu elements. Gene 373:134-137.
 
@@ -1423,7 +1501,80 @@ Discussion (p. 136-137). The authors point out that the evolutionary value is an
 
 ## 4. Reconstructing the source sequence from decayed copies
 
-<hr class="entry-sep" id="src-33">
+<hr class="entry-sep" id="src-34">
+
+### Labuda D, Striker G (1989). Sequence conservation in Alu evolution. Nucleic Acids Research 17:2477-2491.
+
+[doi:10.1093/nar/17.7.2477](https://doi.org/10.1093/nar/17.7.2477) · Read: full text, all 15 pages, by an agent (owner's PDF, a scan with OCR; `C:\work\library_pdfs\Labuda_1989_src-6.pdf`). Numbers below were confirmed on the page images, because the OCR is unreliable.
+
+The earliest rule on this page for building a consensus that is not fooled by CpG decay. Alu copies lose their CpG
+sites about ten times faster than they change anywhere else, so at a position that used to be CpG the commonest letter
+in the copies is often already the decay product (TG or CA), and a plain majority consensus therefore writes decay
+into the reconstructed source. Labuda and Striker build the consensus of each Alu family giving CpG priority over the
+majority letter, which they call a weighted consensus, and then keep two clocks apart for everything that follows: an
+ordinary clock at non-CpG positions and a faster CpG clock. With the two clocks separated, the substitutions left
+inside one family fit the distribution expected if each copy decays on its own from one ancestral sequence (Poisson at
+ordinary positions, a binomial at the 18 CpG positions), which is the quantitative form of the master-gene picture.
+Positions that stand far above that expectation are read as a sign that the copies are not one family, and the
+leftover ones turn out to be the variant positions of the Sa family, which they therefore call a probable composite.
+They work from 47 copies of the Kariya alignment, split into the families J, Sa, Sb and Sc of Jurka and Smith. A
+second part of the paper folds the RNA and finds the secondary structure conserved across families, with compensatory
+changes, which is their argument that a small number of conserved master genes, not random copies, gave rise to the
+rest.
+
+**For the master-copy model.**
+
+- Weighted consensus rule: at a position following a C, a G is chosen even against a majority of A, because a majority
+  TG or CA at a former CpG site is decay, not the ancestral state (p. 2478).
+- CpG clock measured, not assumed: k/m is about 21, which "corresponds to a 10.5-fold greater mutational rate per
+  nucleotide in CG compared to non-CG random positions" (p. 2482).
+- Table II (p. 2482), per family, m (non-CpG divergence density), d, k (CpG, corrected for decay kinetics) and
+  k(cg)/k(r): J 0.082, 0.82, 1.71, 20.9; Sa 0.046, 0.70, 1.21, 26.5; Sc 0.036, 0.53, 0.75, 20.9; Sb 0.027, 0.38, 0.49,
+  17.8.
+- Ages from these two clocks, at a non-CpG rate of 1.5 × 10⁻⁹ per position per year: J 55, Sa 31, Sc 24, Sb 18 Myr; by
+  the CpG clock the same, except Sa becomes 38 Myr (p. 2482). So families differ in age, and pooling them mixes ages.
+- Sa is suspected to be a composite of more than one family with more than one local consensus, because its k/m is
+  higher than the rest and its non-random positions are exactly its variant positions (p. 2482).
+- The excess of substitutions over the expected distribution is what "justifies separation of the sequences into
+  families" (p. 2479). After separating them, the set of highly divergent non-CpG positions is much reduced (p. 2480).
+- Their conclusion is a small number of conserved master genes giving rise to pseudogene copies that then diverge by
+  random substitution, with the master genes appearing at different times to found the different families (p. 2477).
+
+**⚠ Weaknesses and contradictions.** The agreement between observed and expected is judged by eye on histograms: there
+is no test statistic, no P value and no correction anywhere in the paper, and the rate is estimated from the same data
+it is tested against. Before fitting, positions with more than five substitutions are removed, so the strongest
+candidates for structure are taken out of the test that is supposed to detect it. Alignment gaps are dropped. Only 47
+copies, one alignment, no second sample. The families are taken from Jurka and Smith 1988 and not re-derived here. The
+RNA-structure argument rests on folding predictions of the day. A recombination explanation for TA at old CpG sites
+(p. 2490) is offered without a test.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Method. The 50 genomic Alu sequences aligned by Kariya et al. were used, 47 of them analysed (three could not be
+classified and were left out). Copies were assigned to families by the diagnostic positions of Jurka and Smith; each
+family then got its own weighted consensus. Substitutions were counted against that consensus, position by position,
+with CpG and non-CpG positions kept apart; gaps were omitted. The expected curve is P(s) multiplied by the number of
+positions, drawn as circles over the histogram: Poisson for non-CpG positions, and for CpG positions the binomial
+P(s) = C(n,s) d^s (1 − d)^(n−s), where P(s) is the probability that exactly s dinucleotides of a given CpG position are
+altered in n sequences (p. 2479). RNA folding used the Zuker and Stiegler program.
+
+**Quotes.**
+
+- "A statistical analysis of a set of genomic human Alu elements is based on a published alignment and a recent classification of these sequences." (p. 2477; Abstract)
+- "the consensus sequences of these families are determined, using the correct weighting of the unidirectional decay of CG-dinucleotides" (p. 2477; Abstract)
+- "if following a C nucleotide a position had a majority of A's, but some G's, a G was chosen" (p. 2478; Methods)
+- "resulting in what can be called a weighted consensus sequence" (p. 2478; Methods)
+- "Poisson statistics no longer describe CG-decay due to the high frequency, the binomial distribution must be used instead" (p. 2479; Methods)
+- "This justifies separation of the sequences into families and determination of weighted consensus sequences for these families" (p. 2479; Results)
+- "there being only 18 dinucleotide positions available" (p. 2479; Fig. 1 legend)
+- "The factor of 21 corresponds to a 10.5-fold greater mutational rate per nucleotide in CG compared to non-CG random positions." (p. 2482; Results)
+- "there is still a possibility of further family subdivision" (p. 2482; Results)
+- "These results are consistent with a model in which a small number of conserved Alu master genes give rise via retroposition to the numerous copies of Alu pseudogenes, that then diversify by random substitution." (p. 2477; Abstract)
+
+</details>
+
+<hr class="entry-sep" id="src-35">
 
 ### Storer J, Hubley R, Rosen J, Wheeler TJ, Smit AF (2021). The Dfam community resource of transposable element families, sequence models, and genome annotations. Mob DNA 12:2.
 
@@ -1458,7 +1609,7 @@ The EBI import: RepeatModeler consensus libraries for 336 assemblies (116 bony f
 
 </details>
 
-<hr class="entry-sep" id="src-34">
+<hr class="entry-sep" id="src-36">
 
 ### Flynn, Hubley, Goubert, Rosen, Clark, Feschotte & Smit (2020). RepeatModeler2 for automated genomic discovery of transposable element families. Proc Natl Acad Sci USA 117:9451-9457.
 
@@ -1500,7 +1651,7 @@ Benchmark. Reference libraries: Repbase (D. melanogaster release 20181026; D. re
 
 </details>
 
-<hr class="entry-sep" id="src-35">
+<hr class="entry-sep" id="src-37">
 
 ### Hubley, Wheeler & Smit (2022). Accuracy of multiple sequence alignment methods in the reconstruction of transposable element families. NAR Genom Bioinform 4:lqac040.
 
@@ -1544,7 +1695,7 @@ Results. Fig. 3 shows SPS against divergence; MAFFT and Refiner significantly be
 
 </details>
 
-<hr class="entry-sep" id="src-36">
+<hr class="entry-sep" id="src-38">
 
 ### Goubert C, Craig RJ, Bilat AF, Peona V, Vogan AA, Protasio AV (2022). A beginner's guide to manual curation of transposable elements. Mob DNA 13:7.
 
@@ -1582,7 +1733,7 @@ Practical advice relevant to copy sets: remove non-independent copies (tandem du
 
 ## 5. Models of copy populations
 
-<hr class="entry-sep" id="src-37">
+<hr class="entry-sep" id="src-39">
 
 ### Brookfield & Johnson (2006). The evolution of mobile DNAs: When will transposons create phylogenies that look as if there is a master gene? Genetics 173:1115-1123.
 
@@ -1626,7 +1777,7 @@ Extensions and discussion. Inactivation at the moment of transposition (as in L1
 
 </details>
 
-<hr class="entry-sep" id="src-38">
+<hr class="entry-sep" id="src-40">
 
 ### Le Rouzic A, Payen T, Hua-Van A (2013). Reconstructing the evolutionary history of transposable elements. Genome Biol Evol 5:77-86.
 
