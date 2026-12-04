@@ -26,7 +26,7 @@ The table runs from the first oocyte-injection assays to the 2026 papers. Coordi
 
 | Year | Discovery | Source |
 |---|---|---|
-| 1978 | First oocyte-injection assay of a cloned tRNA gene (*X. laevis* tRNA1Met); Xenopus germinal-vesicle extract system | [Kressmann et al.](https://pubmed.ncbi.nlm.nih.gov/274710/); [Schmidt et al.](https://pubmed.ncbi.nlm.nih.gov/105357/) |
+| 1978 | Early oocyte-injection assay of a cloned tRNA gene (*X. laevis* tRNA1Met); Xenopus germinal-vesicle extract system | [Kressmann et al.](https://pubmed.ncbi.nlm.nih.gov/274710/); [Schmidt et al.](https://pubmed.ncbi.nlm.nih.gov/105357/) |
 | 1979 | A tRNA gene "contains at least two sites promoting transcription", a 3′ regulatory site and a 5′ initiation site; 22 bp of 5′ flank suffice | [Kressmann et al.](https://pubmed.ncbi.nlm.nih.gov/537910/); [Telford et al.](https://pubmed.ncbi.nlm.nih.gov/288049/) |
 | 1979 | Mouse sequences B1 and B2 named, as the two abundant classes of snap-back double-stranded pre-mRNA ("dsRNA-B"). No promoter is discussed yet; B1 copies are near-identical and B2 copies differ by up to 9 % | [Kramerov et al.](https://doi.org/10.1093/nar/6.2.697) |
 | 1980 | 5S gene control region in the gene centre (5′ border +50/+55, 3′ border +80/+83); "internal control region" in a title (TFIIIA footprint 45–96) | [Sakonju et al.](https://pubmed.ncbi.nlm.nih.gov/7357599/); [Engelke et al.](https://pubmed.ncbi.nlm.nih.gov/6153931/) |
