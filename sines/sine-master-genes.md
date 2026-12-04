@@ -26,6 +26,22 @@ whitespace, line breaks and line-end hyphens may differ); quotes from the one sc
 stated. "⚠ Weaknesses and contradictions" lists limits that matter to a reader and conflicts with other sources on
 this page; entries say "none found" when there are none. Sources: 27.
 
+<!-- lit-index:start -->
+<nav class="lit-index" markdown="0">
+<h2 id="index-of-works">Index of works (27)</h2>
+<p class="lit-index-sec">1. Master genes versus many sources</p>
+<ol><li value="1"><a href="#src-1">Shen et al. 1991 - Evolution of the master Alu gene(s)</a></li><li value="2"><a href="#src-2">Deininger et al. 1992 - Master genes in mammalian repetitive DNA amplification</a></li><li value="3"><a href="#src-3">Kim et al. 1994 - Rodent BC1 RNA gene as a master gene for ID element amplification</a></li><li value="4"><a href="#src-4">Kim &amp; Deininger 1996 - Recent amplification of rat ID sequences</a></li><li value="5"><a href="#src-5">Kass et al. 1996 - Sporadic amplification of ID elements in rodents</a></li><li value="6"><a href="#src-6">Price et al. 2004 - Whole-genome analysis of Alu repeat elements reveals complex evolutionary history</a></li><li value="7"><a href="#src-7">Bennett et al. 2008 - Active Alu retrotransposons in the human genome</a></li><li value="8"><a href="#src-8">Deininger 2011 - Alu elements: know the SINEs</a></li><li value="9"><a href="#src-9">Batzer &amp; Deininger 2002 - Alu repeats and human genomic diversity</a></li><li value="10"><a href="#src-10">Levy et al. 2017 - Integrating networks and comparative genomics reveals retroelement proliferation dynamics in hominid genomes</a></li><li value="11"><a href="#src-11">Smit &amp; Riggs 1995 - MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation</a></li></ol>
+<p class="lit-index-sec">2. Subfamily succession, gene conversion and dating</p>
+<ol><li value="12"><a href="#src-12">Wacholder et al. 2014 - Inference of transposable element ancestry</a></li><li value="13"><a href="#src-13">Kass et al. 1995 - Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution</a></li><li value="14"><a href="#src-14">Roy-Engel et al. 2002 - Non-traditional Alu evolution and primate genomic diversity</a></li><li value="15"><a href="#src-15">Kapitonov &amp; Jurka 1996 - The age of Alu subfamilies</a></li></ol>
+<p class="lit-index-sec">3. Decay of copies after insertion: rates, CpG, tails, truncation</p>
+<ol><li value="16"><a href="#src-16">Xing et al. 2004 - Alu element mutation spectra: molecular clocks and the effect of DNA methylation</a></li><li value="17"><a href="#src-17">Arndt et al. 2003 - Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation</a></li><li value="18"><a href="#src-18">International Human Genome Sequencing Consortium 2001 - Initial sequencing and analysis of the human genome</a></li><li value="19"><a href="#src-19">Mouse Genome Sequencing Consortium 2002 - Initial sequencing and comparative analysis of the mouse genome</a></li><li value="20"><a href="#src-20">Giordano et al. 2007 - Evolutionary history of mammalian transposons determined by genome-wide defragmentation</a></li><li value="21"><a href="#src-21">Roy-Engel et al. 2002 - Active Alu element "A-tails": size does matter</a></li><li value="22"><a href="#src-22">Wagstaff et al. 2012 - Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion</a></li><li value="23"><a href="#src-23">Vassetzky et al. 2021 - Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators</a></li><li value="24"><a href="#src-24">Arcot et al. 1995 - Alu repeats: a source for the genesis of primate microsatellites</a></li></ol>
+<p class="lit-index-sec">4. Reconstructing the source sequence from decayed copies</p>
+<ol><li value="25"><a href="#src-25">Storer et al. 2021 - The Dfam community resource of transposable element families, sequence models, and genome annotations</a></li><li value="26"><a href="#src-26">Goubert et al. 2022 - A beginner's guide to manual curation of transposable elements</a></li></ol>
+<p class="lit-index-sec">5. Models of copy populations</p>
+<ol><li value="27"><a href="#src-27">Le Rouzic et al. 2013 - Reconstructing the evolutionary history of transposable elements</a></li></ol>
+</nav>
+<!-- lit-index:end -->
+
 ## Model-relevant numbers
 
 From the 2026-12-04 survey. Rows marked "abstract only" quote a source that was not read in full.
@@ -72,6 +88,8 @@ From the 2026-12-04 survey. Rows marked "abstract only" quote a source that was 
 
 ## 1. Master genes versus many sources
 
+<hr class="entry-sep" id="src-1">
+
 ### Shen, Batzer & Deininger (1991). Evolution of the master Alu gene(s). J Mol Evol 33:311-320.
 
 [doi:10.1007/BF02102862](https://doi.org/10.1007/BF02102862) · Read: full text (owner's PDF, bf02102862.pdf)
@@ -114,6 +132,8 @@ Main numbers. Average subfamily divergence falls from 6.3% (PS) to 0.4-0.5% (HS)
 
 </details>
 
+<hr class="entry-sep" id="src-2">
+
 ### Deininger, Batzer, Hutchison & Edgell (1992). Master genes in mammalian repetitive DNA amplification. Trends Genet 8:307-311.
 
 [doi:10.1016/0168-9525(92)90262-3](https://doi.org/10.1016/0168-9525(92)90262-3) · Read: full text (owner's PDF, 12af146391a202172c01e2b244ebf38635e517794dd58e619aaf083f7b704b87.pdf; the first page of the file belongs to a previous article and was skipped)
@@ -154,6 +174,8 @@ The second half asks why masters are few (p. 309-311): transcription of most cop
 - "With the master gene model, amplification would be controlled by the state of the master genes, and thus the amplification rate would be very sensitive to changes in these genes." (p. 311; Implications of the master gene model)
 
 </details>
+
+<hr class="entry-sep" id="src-3">
 
 ### Kim, Martignetti, Shen, Brosius & Deininger (1994). Rodent BC1 RNA gene as a master gene for ID element amplification. PNAS 91:3607-3611.
 
@@ -197,6 +219,8 @@ Discussion (p. 3610-3611). The authors argue that BC1 is the original ID, that i
 
 </details>
 
+<hr class="entry-sep" id="src-4">
+
 ### Kim & Deininger (1996). Recent amplification of rat ID sequences. J Mol Biol 261:322-327.
 
 [doi:10.1006/jmbi.1996.0464](https://doi.org/10.1006/jmbi.1996.0464) · Read: full text (owner's PDF, jmbi.1996.0464.pdf)
@@ -239,6 +263,8 @@ PCR dating (p. 325, Table 2). Primers in the unique flanks of five ID loci were 
 
 </details>
 
+<hr class="entry-sep" id="src-5">
+
 ### Kass, Kim & Deininger (1996). Sporadic amplification of ID elements in rodents. J Mol Evol 42:7-14.
 
 [doi:10.1007/BF00163205](https://doi.org/10.1007/BF00163205) · Read: full text (owner's PDF, BF00163205.pdf)
@@ -280,6 +306,8 @@ BC1 and ID sequences (p. 11, Figs. 3-5). Regulatory sites (PSE, TATA, A and B bo
 - "The probability of forming a new SINE master gene, possibly either by gene duplication or retroposition into a new sequence environment that is highly effective at amplifying, seems to be quite low" (p. 12; Discussion)
 
 </details>
+
+<hr class="entry-sep" id="src-6">
 
 ### Price AL, Eskin E, Pevzner PA (2004). Whole-genome analysis of Alu repeat elements reveals complex evolutionary history. Genome Res 14:2245-2252.
 
@@ -325,6 +353,8 @@ Tree (pp. 2247, 2250-2251). Subfamilies can be internal nodes of the tree becaus
 
 </details>
 
+<hr class="entry-sep" id="src-7">
+
 ### Bennett EA, Keller H, Mills RE, Schmidt S, Moran JV, Weichenrieder O, Devine SE (2008). Active Alu retrotransposons in the human genome. Genome Res 18:1875-1883.
 
 [doi:10.1101/gr.081737.108](https://doi.org/10.1101/gr.081737.108) · Read: full text (1875.txt)
@@ -369,6 +399,8 @@ Poly(A) (p. 1880). A constant poly(A) tail length was used in the assays, so tai
 
 </details>
 
+<hr class="entry-sep" id="src-8">
+
 ### Deininger P (2011). Alu elements: know the SINEs. Genome Biol 12:236.
 
 [doi:10.1186/gb-2011-12-12-236](https://doi.org/10.1186/gb-2011-12-12-236) · Read: full text (Europe PMC PMC3334610)
@@ -402,6 +434,8 @@ The author attributes species-specific differences in insertion rate to bottlene
 - "The orangutan has only acquired approximately 250 lineage-specific insertions in the last 12 million years" (Alu elements and genome evolution)
 
 </details>
+
+<hr class="entry-sep" id="src-9">
 
 ### Batzer & Deininger (2002). Alu repeats and human genomic diversity. Nat Rev Genet 3:370-379.
 
@@ -443,6 +477,8 @@ The sections that matter for the master-copy model are "Alu elements and simple 
 - "Although such a process will not influence the copy number of Alu elements, it can alter the copy number of specific subfamilies" (p. 377; Alu elements and SNPs)
 
 </details>
+
+<hr class="entry-sep" id="src-10">
 
 ### Levy, Knisbacher, Levanon & Havlin (2017). Integrating networks and comparative genomics reveals retroelement proliferation dynamics in hominid genomes. Sci Adv 3:e1701256.
 
@@ -486,6 +522,8 @@ Validation (p. 5-6, Fig. 3). Single-cell RNA data from human embryos show SVA ex
 
 </details>
 
+<hr class="entry-sep" id="src-11">
+
 ### Smit & Riggs (1995). MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation. Nucleic Acids Res 23:98-102.
 
 [doi:10.1093/nar/23.1.98](https://doi.org/10.1093/nar/23.1.98) · Read: full text (owner's PDF, nar00001-0119.pdf)
@@ -526,6 +564,8 @@ Results (p. 99-102, Figs. 1-5). More than 80 sequences give a 260-bp consensus (
 
 ## 2. Subfamily succession, gene conversion and dating
 
+<hr class="entry-sep" id="src-12">
+
 ### Wacholder AC, Cox C, Meyer TJ, Ruggiero RP, Vemulapalli V, Damert A, Carbone L, Pollock DD (2014). Inference of transposable element ancestry. PLoS Genet 10:e1004482.
 
 [doi:10.1371/journal.pgen.1004482](https://doi.org/10.1371/journal.pgen.1004482) · Read: full text (Europe PMC PMC4133154)
@@ -560,6 +600,8 @@ Checks: the 3' root sequence of LAVA has 2 differences from the human homologous
 - "We excluded CpG sites from our analysis because their elevated mutation rate violates site independence." (Discussion)
 
 </details>
+
+<hr class="entry-sep" id="src-13">
 
 ### Kass, Batzer, Deininger (1995). Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution. Mol Cell Biol 15:19-25.
 
@@ -599,6 +641,8 @@ The authors then ask whether it is a human-wide event. Sb2 sequence was found at
 
 </details>
 
+<hr class="entry-sep" id="src-14">
+
 ### Roy-Engel, Carroll, El-Sawy, Salem, Garber, Nguyen, Deininger, Batzer (2002). Non-traditional Alu evolution and primate genomic diversity. J Mol Biol 316:1033-1040.
 
 [doi:10.1006/jmbi.2001.5380](https://doi.org/10.1006/jmbi.2001.5380) · Read: full text (owner's PDF, jmbi.2001.5380.pdf)
@@ -637,6 +681,8 @@ The amplification-rate arithmetic is in the Results: owl monkey 139 loci x 35 My
 - "the majority of gene conversions between Alu elements probably encompass small genomic regions (50 bp or less)" (p. 1038; Discussion)
 
 </details>
+
+<hr class="entry-sep" id="src-15">
 
 ### Kapitonov & Jurka (1996). The age of Alu subfamilies. J Mol Evol 42:59-65.
 
@@ -680,6 +726,8 @@ Discussion (p. 63-64): the estimates for AluJ differ from Labuda and Striker 198
 
 ## 3. Decay of copies after insertion: rates, CpG, tails, truncation
 
+<hr class="entry-sep" id="src-16">
+
 ### Xing, Hedges, Han, Wang, Cordaux, Batzer (2004). Alu element mutation spectra: molecular clocks and the effect of DNA methylation. J Mol Biol 344:675-682.
 
 [doi:10.1016/j.jmb.2004.09.058](https://doi.org/10.1016/j.jmb.2004.09.058) · Read: full text (owner's PDF, j.jmb.2004.09.058.pdf; text read from C:\work\SINE_master_gene\text\j.jmb.2004.09.058.txt). Note: Table 1 and Table 2 are scrambled in the text file (columns shifted by one row), so only numbers given in the running text are used below.
@@ -722,6 +770,8 @@ Two explanations were simulated. A higher early non-CpG rate with a later slowdo
 
 </details>
 
+<hr class="entry-sep" id="src-17">
+
 ### Arndt, Petrov, Hwa (2003). Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation. Mol Biol Evol 20:1887-1896.
 
 [doi:10.1093/molbev/msg204](https://doi.org/10.1093/molbev/msg204) · Read: full text (arXiv preprint cond-mat/0301520; journal version not seen). Pages below are arXiv preprint pages 1-27. Table 1 (the list of the 42 subfamilies with counts and lengths) did not extract from the PDF ("Lesefehler") and PDF page rendering is not available here, so Table 1 was not read.
@@ -763,6 +813,8 @@ GC-bin analysis (Fig. 5-7, p. 12-14): for young repeats (transversion frequency 
 
 </details>
 
+<hr class="entry-sep" id="src-18">
+
 ### International Human Genome Sequencing Consortium (2001). Initial sequencing and analysis of the human genome. Nature 409:860-921.
 
 [doi:10.1038/35057062](https://doi.org/10.1038/35057062) · Read: repeat and substitution-rate sections only (owner's PDF): "CpG islands" (p. 877), "Repeat content of the human genome" through age distribution, GC distribution of Alu, biases in human mutation and chromosome Y (p. 879-887). Text from C:\work\SINE_master_gene\text\35057062.txt (columns interleave; table 11 labels are partly shifted). Not read: the rest of the paper.
@@ -802,6 +854,8 @@ Substitution bias (Fig. 27-28, p. 886): 80,000 substitutions in five DNA transpo
 - "As a result, methyl-CpG dinucleotides steadily mutate to TpG dinucleotides." (p. 877; CpG islands)
 
 </details>
+
+<hr class="entry-sep" id="src-19">
 
 ### Mouse Genome Sequencing Consortium (2002). Initial sequencing and comparative analysis of the mouse genome. Nature 420:520-562.
 
@@ -844,6 +898,8 @@ SINE comparison (p. 533-534): lineage-specific SINE density correlates strongly 
 
 </details>
 
+<hr class="entry-sep" id="src-20">
+
 ### Giordano J, Ge Y, Gelfand Y, Abrusan G, Benson G, Warburton PE (2007). Evolutionary history of mammalian transposons determined by genome-wide defragmentation. PLoS Comput Biol 3:e137.
 
 [doi:10.1371/journal.pcbi.0030137](https://doi.org/10.1371/journal.pcbi.0030137) · Read: full text (Europe PMC PMC1914374)
@@ -877,6 +933,8 @@ DNA transposons: with 45 more elements (405 total), two MER1 and MER2 radiations
 - "The fact that these positional distributions overlap within each subfamily support the continuous evolution of these elements over time" (Chronological Order of Human TEs)
 
 </details>
+
+<hr class="entry-sep" id="src-21">
 
 ### Roy-Engel AM, Salem AH, Oyeniran OO, Deininger L, Hedges DJ, Kilroy GE, Batzer MA, Deininger PL (2002). Active Alu element "A-tails": size does matter. Genome Res 12:1333-1344.
 
@@ -921,6 +979,8 @@ NF1 source search and polymorphism (pp. 1335-1337). Table 3 lists the genomic ta
 
 </details>
 
+<hr class="entry-sep" id="src-22">
+
 ### Wagstaff, Hedges, Derbes, Campos Sanchez, Chiaromonte, Makova, Roy-Engel (2012). Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion. PLoS Genet 8:e1002842.
 
 [doi:10.1371/journal.pgen.1002842](https://doi.org/10.1371/journal.pgen.1002842) · Read: full text (owner's PDF, 10.1371_journal.pgen.1002842.pdf; text extracted with pdftotext). Pages are the journal's e1002842 page numbers 1-11; supplementary figures/tables are not in the PDF.
@@ -961,6 +1021,8 @@ A-tail analysis (Fig. 3, p. 7-8): A30D inserts nearly all primed at the 3'-most 
 
 </details>
 
+<hr class="entry-sep" id="src-23">
+
 ### Vassetzky NS, Borodulina OR, Ustyantsev IG, Kosushkin SA, Kramerov DA (2021). Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators. Int J Mol Sci 22:9897.
 
 [doi:10.3390/ijms22189897](https://doi.org/10.3390/ijms22189897) · Read: full text (Europe PMC PMC8466645)
@@ -995,6 +1057,8 @@ Experiments: HeLa cells were transfected with a mouse B2a copy (Mm14) with edite
 - "The age of young SINE copies was evaluated considering that ~0.8% nucleotides change in 1 My in rodent sequences under no selective pressure" (4.1. Bioinformatics Methods)
 
 </details>
+
+<hr class="entry-sep" id="src-24">
 
 ### Arcot, Wang, Weber, Deininger, Batzer (1995). Alu repeats: a source for the genesis of primate microsatellites. Genomics 29:136-144.
 
@@ -1039,6 +1103,8 @@ Results for the old loci (Fig. 2, p. 139): flanks are more conserved than the re
 
 ## 4. Reconstructing the source sequence from decayed copies
 
+<hr class="entry-sep" id="src-25">
+
 ### Storer J, Hubley R, Rosen J, Wheeler TJ, Smit AF (2021). The Dfam community resource of transposable element families, sequence models, and genome annotations. Mob DNA 12:2.
 
 [doi:10.1186/s13100-020-00230-y](https://doi.org/10.1186/s13100-020-00230-y) · Read: full text (Europe PMC PMC7805219)
@@ -1071,6 +1137,8 @@ The EBI import: RepeatModeler consensus libraries for 336 assemblies (116 bony f
 - "Wildly different subfamily sets can be produced by these alternative methods, or even by using slightly different parameterizations within one method." (Future challenges/directions: Subfamilies)
 
 </details>
+
+<hr class="entry-sep" id="src-26">
 
 ### Goubert C, Craig RJ, Bilat AF, Peona V, Vogan AA, Protasio AV (2022). A beginner's guide to manual curation of transposable elements. Mob DNA 13:7.
 
@@ -1107,6 +1175,8 @@ Practical advice relevant to copy sets: remove non-independent copies (tandem du
 </details>
 
 ## 5. Models of copy populations
+
+<hr class="entry-sep" id="src-27">
 
 ### Le Rouzic A, Payen T, Hua-Van A (2013). Reconstructing the evolutionary history of transposable elements. Genome Biol Evol 5:77-86.
 

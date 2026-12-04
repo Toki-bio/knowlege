@@ -40,7 +40,31 @@ studies appear in more than one category, once per test. The 2026-12-04 extensio
 
 ---
 
+<!-- lit-index:start -->
+<nav class="lit-index" markdown="0">
+<h2 id="index-of-works">Index of works (51)</h2>
+<p class="lit-index-sec">0. Start here: the PSMC paper itself (Li and Durbin 2011), told in plain words</p>
+<ol><li value="1"><a href="#src-1">Li and Durbin 2011: the whole paper and its supplement, step by step</a></li></ol>
+<p class="lit-index-sec">1. Runs of homozygosity, inbreeding and identity-by-descent masking</p>
+<ol><li value="2"><a href="#src-2">Gray wolves and dogs: ROH removal in the Chinese wolf</a></li><li value="3"><a href="#src-3">38 bird species: ROH masked in threatened and domestic species</a></li><li value="4"><a href="#src-4">Collared flycatcher: IBD/ROH filtering at 5, 10 and 20 kb</a></li><li value="5"><a href="#src-5">Puma: PSMC on ROH-free regions only</a></li><li value="6"><a href="#src-6">Long-tailed duck and velvet scoter: ROH-masked PSMC in the most inbred individuals</a></li><li value="7"><a href="#src-7">Atlantic cod: SMC++ recent "crash" with default settings versus ROH treated as missing</a></li></ol>
+<p class="lit-index-sec">2. Missing data, coverage, filtering, genotype caller, reference and assembly</p>
+<ol><li value="8"><a href="#src-8">Collared and pied flycatchers: coverage, per-site depth filter, missing data</a></li><li value="9"><a href="#src-9">Human genomes (PSMC original paper): simulated SNP errors, missing heterozygotes, low coverage</a></li><li value="10"><a href="#src-10">Tasmanian devil: assembly quality and genotype caller (PSMC, MSMC, SMC++)</a></li><li value="11"><a href="#src-11">Simulated genomes cut into short scaffolds (PSMC versus MSMC)</a></li><li value="12"><a href="#src-12">Beluga and rowi kiwi: mapping to references of increasing phylogenetic distance</a></li><li value="13"><a href="#src-13">Divergence-time (hPSMC) inference with low-coverage, unphased genomes</a></li><li value="14"><a href="#src-14">MSMC: unphased sites must not leave artificial homozygous blocks</a></li><li value="15"><a href="#src-15">Human, gray wolf and cattle: downsampling and false-negative-rate correction</a></li><li value="16"><a href="#src-16">Repeat masking by class: <em>Populus trichocarpa</em> and human</a></li><li value="17"><a href="#src-17">Simulated false SNPs and missing SNPs (eSMC, MSMC, MSMC2, SMC++)</a></li><li value="18"><a href="#src-18">Simulated removal of transposable-element sequence (eSMC)</a></li><li value="19"><a href="#src-19">Woolly mammoth: false heterozygous calls and strand support of SNPs</a></li></ol>
+<p class="lit-index-sec">3. Population structure, the IICR and gene flow</p>
+<ol><li value="20"><a href="#src-20">Mazet et al.: IICR and PSMC under an n-island model</a></li><li value="21"><a href="#src-21">Rodríguez et al.: structured coalescent reproduces human and Neanderthal PSMC curves</a></li><li value="22"><a href="#src-22">Chikhi et al.: IICR under stepping-stone, island and split models; PSMC interpretation</a></li><li value="23"><a href="#src-23">Li and Durbin: ancient structure as an alternative to the human size peak</a></li><li value="24"><a href="#src-24">Beichman et al.: PSMC/MSMC versus site frequency spectrum, with migration and archaic admixture simulated</a></li><li value="25"><a href="#src-25">Cousins et al.: PSMC finds a false peak under a split-and-rejoin model (cobraa)</a></li><li value="26"><a href="#src-26">Hawks: gene flow from a divergent population makes waves in inferred Ne</a></li></ol>
+<p class="lit-index-sec">4. Time intervals, overfitting, false peaks and bootstrapping</p>
+<ol><li value="27"><a href="#src-27">PSMC false peaks from the default first time window</a></li><li value="28"><a href="#src-28">Li and Durbin 2011: interval choice, resolution limits, bootstrap</a></li><li value="29"><a href="#src-29">Mather, Traves and Ho 2020: overfitting, interval number, peaks, bootstrap</a></li><li value="30"><a href="#src-30">Flycatcher PSMC: coverage, filters, 34 atomic intervals, 100 bootstraps</a></li><li value="31"><a href="#src-31">CHIMP paper: MSMC2 time-segment pattern and overparameterization</a></li><li value="32"><a href="#src-32">Beta-PSMC: beta-shaped Ne inside each time interval</a></li></ol>
+<p class="lit-index-sec">5. Simulation benchmarks between methods</p>
+<ol><li value="33"><a href="#src-33">Adrion et al. 2020: stdpopsim comparison of MSMC, SMC++, stairway plot</a></li><li value="34"><a href="#src-34">Terhorst, Kamm and Song 2017: SMC++ vs MSMC and dadi</a></li><li value="35"><a href="#src-35">Beichman, Phung and Lohmueller 2017: MSMC vs SFS-based models</a></li><li value="36"><a href="#src-36">Patton et al. 2019: PSMC, MSMC, SMC++, stairway plot on fragmented simulated genomes</a></li><li value="37"><a href="#src-37">Boitard et al. 2016: PopSizeABC vs MSMC in simulations</a></li><li value="38"><a href="#src-38">Terhorst 2025: PHLASH vs SMC++, MSMC2, FitCoal</a></li><li value="39"><a href="#src-39">Ishigohoka and Liedvogel 2025: high-recombining regions bias MSMC2 and Relate</a></li><li value="40"><a href="#src-40">Bunnefeld et al. 2015: PSMC versus a block-likelihood method on bottlenecks</a></li></ol>
+<p class="lit-index-sec">6. Mutation rate and generation time scaling</p>
+<ol><li value="41"><a href="#src-41">38 bird genomes: scaling by mutation rate and generation time</a></li><li value="42"><a href="#src-42">Human PSMC: effect of mutation rate and generation time on dates</a></li><li value="43"><a href="#src-43">Human MSMC: rescaling with 2.5e-8 instead of 1.25e-8</a></li><li value="44"><a href="#src-44">Ust'-Ishim ancient genome: PSMC curve offset used to calibrate the mutation rate</a></li></ol>
+<p class="lit-index-sec">7. Selection, recombination, sex chromosomes and phasing</p>
+<ol><li value="45"><a href="#src-45">Schrider et al.: linked selective sweeps and PSMC</a></li><li value="46"><a href="#src-46">Johri et al.: purifying and background selection and MSMC</a></li><li value="47"><a href="#src-47">Cousins et al.: does linked selection look like structure to PSMC and cobraa?</a></li><li value="48"><a href="#src-48">Song et al.: statistical versus physical phasing in MSMC</a></li><li value="49"><a href="#src-49">Schiffels and Durbin: unphased data and switch errors in MSMC</a></li><li value="50"><a href="#src-50">Cousins et al. 2024 (PSMC+): background selection simulated with an exon map</a></li><li value="51"><a href="#src-51">Simulated recombination-rate and mutation-rate heterogeneity</a></li></ol>
+</nav>
+<!-- lit-index:end -->
+
 ## 0. Start here: the PSMC paper itself (Li and Durbin 2011), told in plain words
+
+<hr class="entry-sep" id="src-1">
 
 ### Li and Durbin 2011: the whole paper and its supplement, step by step
 
@@ -234,6 +258,8 @@ studies appear in more than one category, once per test. The 2026-12-04 extensio
 
 ## 1. Runs of homozygosity, inbreeding and identity-by-descent masking
 
+<hr class="entry-sep" id="src-2">
+
 ### Gray wolves and dogs: ROH removal in the Chinese wolf
 
 The authors took six wolf, dog and jackal genomes and asked whether long stretches of identical DNA (runs of homozygosity, ROH), seen mainly in the Chinese wolf, bend the PSMC curve. They reran PSMC with 43 such regions removed and the curves did not change. For one genome run through PSMC this says that mild inbreeding of this kind did not distort the ancient part of the curve.
@@ -253,6 +279,8 @@ The authors took six wolf, dog and jackal genomes and asked whether long stretch
 </details>
 
 **Weaknesses and contradictions:** Authors conclude that the wolf's inbreeding is not large enough to bias PSMC, and the page notes inbreeding was mild in the wolf (page: Found line; closing section), so strongly inbred genomes are not covered. The curves are in a supplementary figure (Figure S8.2.2) that is known here only through its legend (page: Access line). No random mask of equal size was used as control (page: Gaps item 5). Differs from Árnason 2023 (doi:10.7554/eLife.80781), where an ROH-linked recent crash appeared with SMC++; the method differs (PSMC here).
+
+<hr class="entry-sep" id="src-3">
 
 ### 38 bird species: ROH masked in threatened and domestic species
 
@@ -274,6 +302,8 @@ One genome from each of 38 bird species, including endangered and domestic ones,
 
 **Weaknesses and contradictions:** Results are shown in Figure S2, which was not opened (page: Access line). PSMC only, one genome per species (page: Data line). No random-mask control of equal size (page: Gaps item 5).
 
+<hr class="entry-sep" id="src-4">
+
 ### Collared flycatcher: IBD/ROH filtering at 5, 10 and 20 kb
 
 Using the recently founded Baltic island collared flycatcher population, the authors removed stretches of identical-by-descent DNA (IBD, longer than 10 kb, and also 5 kb and 20 kb) and reran PSMC. The curves changed essentially not at all at any threshold. This suggests founder inbreeding in a young population did not distort PSMC here.
@@ -292,6 +322,8 @@ Using the recently founded Baltic island collared flycatcher population, the aut
 </details>
 
 **Weaknesses and contradictions:** Result is in Fig. S12, which was not opened (page: Access line). One island population and PSMC only (page: Data line). No random-mask control (page: Gaps item 5).
+
+<hr class="entry-sep" id="src-5">
 
 ### Puma: PSMC on ROH-free regions only
 
@@ -312,6 +344,8 @@ Ten puma genomes, including inbred North American animals with long ROH, were an
 
 **Weaknesses and contradictions:** Supplementary Methods and Supplementary Fig. 6 were not opened (page: Access line). PSMC only (page: Data line). No random-mask control (page: Gaps item 5).
 
+<hr class="entry-sep" id="src-6">
+
 ### Long-tailed duck and velvet scoter: ROH-masked PSMC in the most inbred individuals
 
 The authors rerun PSMC with ROH masked for the three most inbred individuals of each of two sea duck species. Masked and unmasked results were virtually indistinguishable. Inbreeding was mild (no ROH over 4 Mb), so this does not show what happens with strong inbreeding.
@@ -330,6 +364,8 @@ The authors rerun PSMC with ROH masked for the three most inbred individuals of 
 </details>
 
 **Weaknesses and contradictions:** No ROH longer than 4 Mb in either species, so inbreeding was mild (page: Found line). Figure S3 not opened (page: Access line). The masking test was PSMC only, on fragmented draft assemblies (page: Data line). No random-mask control (page: Gaps item 5).
+
+<hr class="entry-sep" id="src-7">
 
 ### Atlantic cod: SMC++ recent "crash" with default settings versus ROH treated as missing
 
@@ -356,6 +392,8 @@ Atlantic cod genomes were analysed with SMC++ with default settings and with ROH
 
 ## 2. Missing data, coverage, filtering, genotype caller, reference and assembly
 
+<hr class="entry-sep" id="src-8">
+
 ### Collared and pied flycatchers: coverage, per-site depth filter, missing data
 
 The authors varied the per-site read-depth filter, the average coverage and the share of missing data for flycatcher genomes and watched how the PSMC curve moved. Stricter filters raised the population size estimate by about 30 percent, and curves only agreed from about 18x coverage and under 25 percent missing data. For one genome this is the practical rule: low coverage changes the curve, not just its noise.
@@ -377,6 +415,8 @@ The authors varied the per-site read-depth filter, the average coverage and the 
 </details>
 
 **Weaknesses and contradictions:** Filter test used one Baltic collared flycatcher population, n = 19 (page: Data line); real data, so the true history is unknown. Differs from Sellinger 2021 (doi:10.1111/1755-0998.13416): in simulations randomly missing SNPs had no effect in the far past and only a mild effect in recent time, while here missing data and low coverage changed the curve; the design differs (simulation versus real data).
+
+<hr class="entry-sep" id="src-9">
 
 ### Human genomes (PSMC original paper): simulated SNP errors, missing heterozygotes, low coverage
 
@@ -400,6 +440,8 @@ In the original PSMC paper, the authors added errors to simulated data and looke
 
 **Weaknesses and contradictions:** Only one error level (10%) of uniformly scattered errors was tested (supplement 1.2). Differs from Sellinger 2021 (doi:10.1111/1755-0998.13416), where more than 10% spurious SNPs strongly over-estimated recent size, and from Rogers and Slatkin 2017 (doi:10.1371/journal.pgen.1006601), where low-quality genomes with false heterozygotes gave abnormal PSMC; Li and Durbin tested only 10%, the level where Sellinger's effect begins, so the two do not directly conflict. Li and Durbin say variable mutation rate and hotspots left PSMC close to the truth, whereas Sellinger 2021 found a mutation-rate change between scaffolds gave poor estimates (see the heterogeneity entry, section 7).
 
+<hr class="entry-sep" id="src-10">
+
 ### Tasmanian devil: assembly quality and genotype caller (PSMC, MSMC, SMC++)
 
 Twelve Tasmanian devils were mapped to an old fragmented reference and a new one, and simulated genomes were cut into many pieces, then PSMC, MSMC, SMC++ and Stairway Plot were run. Estimates matched at intermediate times but differed strongly toward the present (about 10-fold for PSMC, about 30-fold for MSMC); in simulations PSMC and MSMC became biased upward in recent times from about 5,000 fragments. If your assembly is fragmented, expect the recent end of the curve to be the part that moves.
@@ -422,6 +464,8 @@ Twelve Tasmanian devils were mapped to an old fragmented reference and a new one
 
 **Weaknesses and contradictions:** The page describes this study's simulated genomes differently in the section 5 entry (six 480 Mb chromosomes cut into 100 to 10,000 pieces) than here (six 2.88 Mb chromosomes, 96 to 9,996 pieces); the two descriptions are not reconciled on the page. The abstract calls each method 'robust to assembly quality ... up to 5,000 scaffolds', whereas this entry records PSMC and MSMC upward bias from about 5,000 fragments. The genotype-caller comparison used one sample and the authors did not discuss it further (page: Found line, quote). Differs from Gower 2018 (doi:10.1101/382036), where msmc was unreliable on scaffolds shorter than 1 Mb.
 
+<hr class="entry-sep" id="src-11">
+
 ### Simulated genomes cut into short scaffolds (PSMC versus MSMC)
 
 Simulated genomes were cut into scaffolds from 100 Mb down to 10 kb and run through psmc and msmc. psmc stayed accurate down to 100 kb scaffolds, msmc only down to 1 Mb, because msmc discards homozygous stretches at scaffold ends. If your assembly has short scaffolds this is a size limit for MSMC but a gentler one for PSMC.
@@ -440,6 +484,8 @@ Simulated genomes were cut into scaffolds from 100 Mb down to 10 kb and run thro
 </details>
 
 **Weaknesses and contradictions:** Preprint; abstract only, the bioRxiv full text could not be retrieved (page: Access line). Simulations only (page: Data line). Differs from Patton 2019 (doi:10.1093/molbev/msz191, section 5 entry), which reports all methods robust to fragmentation; the designs differ (scaffold length versus number of pieces).
+
+<hr class="entry-sep" id="src-12">
 
 ### Beluga and rowi kiwi: mapping to references of increasing phylogenetic distance
 
@@ -464,6 +510,8 @@ Short reads of a beluga and a rowi kiwi were mapped to reference genomes of incr
 
 **Weaknesses and contradictions:** Preprint, abstract only; the journal version was not opened (page: Access line), and the 2026-12-04 survey read the preprint text, not the journal version (page: Added line). Only two vertebrate species, short reads, PSMC only; no test for MSMC2 or SMC++ (page: Gaps item 1). The abstract says PSMC is not much affected below 3% divergence, while the kiwi Results quote says PSMC was 'vastly different' with distant references; the page does not give the divergence of those kiwi references.
 
+<hr class="entry-sep" id="src-13">
+
 ### Divergence-time (hPSMC) inference with low-coverage, unphased genomes
 
 Using simulations with known histories and real great ape and bear data, the authors ran PSMC on artificial hybrid genomes (hPSMC) to find when gene flow between two populations ended. They report this works even with low coverage and without phased data. The page holds only the abstract, so details such as coverage limits are not recorded.
@@ -482,6 +530,8 @@ Using simulations with known histories and real great ape and bear data, the aut
 </details>
 
 **Weaknesses and contradictions:** Abstract only; PMC returned no full text (page: Access line). No coverage thresholds in the abstract (page: Found line).
+
+<hr class="entry-sep" id="src-14">
 
 ### MSMC: unphased sites must not leave artificial homozygous blocks
 
@@ -503,6 +553,8 @@ This study tests how MSMC handles unphased sites, switch errors and missing data
 
 **Weaknesses and contradictions:** Supplementary figures were not opened (page: Access line). Same study as the section 7 entry (Schiffels and Durbin: unphased data and switch errors); the page describes two ways of handling unphased sites (setting homozygous blocks missing here; including unphased sites as multiple observations in the section 7 entry quote) and does not say which is recommended.
 
+<hr class="entry-sep" id="src-15">
+
 ### Human, gray wolf and cattle: downsampling and false-negative-rate correction
 
 The authors downsampled 20x genomes of humans, wolves and cattle to 5x-15x and tested a correction for missed heterozygotes in PSMC. The correction worked well at 8x-15x and failed at 5x, and the best correction depended on coverage and was not transferable between populations. For low-coverage single genomes it shows the distortion can be partly repaired, not removed.
@@ -523,6 +575,8 @@ The authors downsampled 20x genomes of humans, wolves and cattle to 5x-15x and t
 
 **Weaknesses and contradictions:** Recent paper, not yet independently replicated (page: Found line). The authors state the method optimizes similarity to the reference curve 'rather than recovering true demography' (page: quote). Differs from Nadachowska-Brzyska 2016 (doi:10.1111/mec.13540), where curves converged only from about 18x; here corrected curves converge at 8x-15x.
 
+<hr class="entry-sep" id="src-16">
+
 ### Repeat masking by class: *Populus trichocarpa* and human
 
 The authors masked repeats found by RepeatMasker, all together and class by class, in poplar and human genomes and compared the PSMC, MSMC, SMC++ and Stairway Plot results. Masked poplar data gave lower Ne in the distant past and higher in recent times; masked human data gave lower Ne at all times. So repeat masking is not neutral for a demographic curve.
@@ -541,6 +595,8 @@ The authors masked repeats found by RepeatMasker, all together and class by clas
 </details>
 
 **Weaknesses and contradictions:** Abstract only; full text not read (page: Access line). Only masked versus unmasked was compared, not random masks of equal size (page: Found line; Gaps item 5). Differs from Sellinger 2021 (doi:10.1111/1755-0998.13416, transposable-element entry), where in simulation removing TE-affected sequence caused no bias; real data versus simulation, and the quoted result there is for eSMC.
+
+<hr class="entry-sep" id="src-17">
 
 ### Simulated false SNPs and missing SNPs (eSMC, MSMC, MSMC2, SMC++)
 
@@ -561,6 +617,8 @@ In simulations, the authors added 10% false SNPs or removed SNPs at random, and 
 
 **Weaknesses and contradictions:** Simulations only (page: Data line). Journal version not read; wording must be checked against it before quoting (page: Access line). Differs from Nadachowska-Brzyska 2016 (doi:10.1111/mec.13540), where real flycatcher data with more missing data and lower coverage shifted or flattened curves.
 
+<hr class="entry-sep" id="src-18">
+
 ### Simulated removal of transposable-element sequence (eSMC)
 
 Simulations with transposable-element (TE) insertions were run with eSMC, comparing TEs left in with TE sequence removed. Removing TE-affected sequence did not bias the inferred history, but the mutation-rate parameter theta was over-estimated, more so the more sequence was removed. This speaks to whether masking TEs is safe for the shape of a curve.
@@ -579,6 +637,8 @@ Simulations with transposable-element (TE) insertions were run with eSMC, compar
 </details>
 
 **Weaknesses and contradictions:** Simulations only; the quoted result is for eSMC alone; journal version not read (page: Data and Access lines). Differs from Patil and Vijay 2021 (doi:10.1038/s41437-021-00443-8), where masking repeats in real genomes changed Ne in PSMC, MSMC, SMC++ and Stairway Plot.
+
+<hr class="entry-sep" id="src-19">
 
 ### Woolly mammoth: false heterozygous calls and strand support of SNPs
 
@@ -603,6 +663,8 @@ This is not a designed test. The authors noticed that two low-quality woolly mam
 
 ## 3. Population structure, the IICR and gene flow
 
+<hr class="entry-sep" id="src-20">
+
 ### Mazet et al.: IICR and PSMC under an n-island model
 
 The authors simulated two-genome samples from an island model where the total population size is constant, and compared PSMC with the inverse instantaneous coalescence rate (IICR). PSMC follows the IICR, which shows false declines or rises depending on whether the two genomes come from the same deme. So a PSMC curve from one genome in a structured population is not a size history.
@@ -625,6 +687,8 @@ The authors simulated two-genome samples from an island model where the total po
 
 **Weaknesses and contradictions:** Simulation plus re-reading of the human PSMC curve (page: Data line).
 
+<hr class="entry-sep" id="src-21">
+
 ### Rodríguez et al.: structured coalescent reproduces human and Neanderthal PSMC curves
 
 Using a model with changing connections between populations but constant population sizes, the authors made PSMC plots like those from real human and Neanderthal genomes. So changes in connectivity alone can explain such PSMC curves. The authors state the scenario was built to explain the PSMC plots, not other data.
@@ -644,6 +708,8 @@ Using a model with changing connections between populations but constant populat
 </details>
 
 **Weaknesses and contradictions:** Authors state the scenario was built to explain the PSMC plots and not other statistics (page: quote). Simulation; author list and DOI taken from the Europe PMC record (page: Access line).
+
+<hr class="entry-sep" id="src-22">
 
 ### Chikhi et al.: IICR under stepping-stone, island and split models; PSMC interpretation
 
@@ -665,6 +731,8 @@ This study works out, by theory and simulation, what the IICR looks like under s
 
 **Weaknesses and contradictions:** Theory and simulation only (page: Data line); the individual-difference advice is worded as 'would thus suggest' (page: quote).
 
+<hr class="entry-sep" id="src-23">
+
 ### Li and Durbin: ancient structure as an alternative to the human size peak
 
 The original PSMC paper notes that the high ancient size seen in humans could instead reflect population structure with separation and admixture. This is the method's own authors warning that a size rise on the curve may not be a real size rise. It was not a dedicated test.
@@ -683,6 +751,8 @@ The original PSMC paper notes that the high ancient size seen in humans could in
 </details>
 
 **Weaknesses and contradictions:** One simulated split scenario (two or three equal halves, 250 to 60 kya); the figure itself was not viewed, only its legend and text. Mazet et al. 2016 (doi:10.1038/hdy.2015.104) and Chikhi et al. 2018 (doi:10.1038/s41437-017-0005-6) later generalised this point: structure alone can produce both rises and declines.
+
+<hr class="entry-sep" id="src-24">
 
 ### Beichman et al.: PSMC/MSMC versus site frequency spectrum, with migration and archaic admixture simulated
 
@@ -704,6 +774,8 @@ The authors checked whether models inferred from whole-genome methods predict th
 
 **Weaknesses and contradictions:** The same study is entered again in section 5, where MSMC turned sharp bottlenecks into long declines, showed a false growth spurt, and 8-haplotype MSMC overestimated recent growth; the authors there argue against a literal reading of humps in MSMC plots. Differs from Hawks 2017 (doi:10.1353/hub.2017.0011), who reports introgression makes waves in inferred Ne (page: abstract only; method not named). Only 'small' gene flow was tested (page: quote).
 
+<hr class="entry-sep" id="src-25">
+
 ### Cousins et al.: PSMC finds a false peak under a split-and-rejoin model (cobraa)
 
 Simulating two ancestral populations that split and later rejoin with constant sizes, the authors found that PSMC inferred a size peak where the true size was flat. Their new structured model cobraa follows the simulated values more closely. For single-genome PSMC this is a concrete case where a structured past produces a false peak.
@@ -723,6 +795,8 @@ Simulating two ancestral populations that split and later rejoin with constant s
 </details>
 
 **Weaknesses and contradictions:** One simulated structured scenario; cobraa is the authors' own new model (page: Data and Tested lines). The page does not say whether PSMC here used the default time-window pattern that Hilgers 2025 (doi:10.1016/j.cub.2024.09.028) links to false peaks.
+
+<hr class="entry-sep" id="src-26">
 
 ### Hawks: gene flow from a divergent population makes waves in inferred Ne
 
@@ -747,6 +821,8 @@ Simulations of gene flow from a divergent population gave waves of larger inferr
 
 ## 4. Time intervals, overfitting, false peaks and bootstrapping
 
+<hr class="entry-sep" id="src-27">
+
 ### PSMC false peaks from the default first time window
 
 The authors studied the large recent peak followed by a collapse seen in many published PSMC curves. They show it comes from the default time-interval setting, which locks the first four intervals into one parameter, and that splitting the first window removed the peak in simulated declines. Population fragmentation can also produce a peak. For any PSMC run, test several -p settings that split the first window.
@@ -768,6 +844,8 @@ The authors studied the large recent peak followed by a collapse seen in many pu
 </details>
 
 **Weaknesses and contradictions:** Quotes are from the bioRxiv preprint; the journal version was not opened (page: Access line). The authors say Beta-PSMC avoids many but not all of these artifacts (page: quote), and that fragmentation without any size increase can also give a peak (page: Found line).
+
+<hr class="entry-sep" id="src-28">
 
 ### Li and Durbin 2011: interval choice, resolution limits, bootstrap
 
@@ -792,6 +870,8 @@ The original PSMC paper describes how the time intervals are chosen, where the e
 
 **Weaknesses and contradictions:** The -p option itself is not named in the text (page: Found line). The supplement appendix gives the rule behind the grouping (Remark 8: a size value backed by fewer than about 20 expected stretches cannot be trusted) and gives 30 Mb bootstrap pieces (Remark 9), against 5 Mb in the Online Methods. Hilgers et al. 2025 (doi:10.1016/j.cub.2024.09.028) show the default grouping of the four youngest intervals can create a false recent peak. Full story in section 0.
 
+<hr class="entry-sep" id="src-29">
+
 ### Mather, Traves and Ho 2020: overfitting, interval number, peaks, bootstrap
 
 This review (no new data) summarises published evidence on PSMC, MSMC and SMC++ practice. It states that poor interval choice over- or under-fits, overfitting is worst at peaks, peaks may reflect structure instead of size, and PSMC does not reliably resolve the last 20,000 years. It is included for the practitioner rules.
@@ -814,6 +894,8 @@ This review (no new data) summarises published evidence on PSMC, MSMC and SMC++ 
 
 **Weaknesses and contradictions:** Review, not a test; no new data (page: Data and Tested lines).
 
+<hr class="entry-sep" id="src-30">
+
 ### Flycatcher PSMC: coverage, filters, 34 atomic intervals, 100 bootstraps
 
 Using flycatcher genomes of varying coverage, with the -p pattern set by hand and 100 bootstraps, the authors saw that curves did not converge below about 18x mean coverage. The most recent intervals varied a lot among bootstrap replicates. PSMC cannot resolve times that are recent compared with the average coalescence time.
@@ -835,6 +917,8 @@ Using flycatcher genomes of varying coverage, with the -p pattern set by hand an
 
 **Weaknesses and contradictions:** Real data, no new simulations, so the true history is unknown (page: Data line).
 
+<hr class="entry-sep" id="src-31">
+
 ### CHIMP paper: MSMC2 time-segment pattern and overparameterization
 
 The authors of the CHIMP method compared it with MSMC2 and Relate on simulated samples of 10 and 200 haplotypes with the same piecewise-constant change points. MSMC2 matched the desired change points closely except in the most recent and most ancient times, and the authors' own many-parameter variant strongly overestimated size around 10,000 generations ago. It is a warning that many free parameters invite false size changes.
@@ -854,6 +938,8 @@ The authors of the CHIMP method compared it with MSMC2 and Relate on simulated s
 </details>
 
 **Weaknesses and contradictions:** The compared method CHIMP is the authors' own (page: Data line); simulations only; the overestimate arises in the authors' own variant (page: Found line).
+
+<hr class="entry-sep" id="src-32">
 
 ### Beta-PSMC: beta-shaped Ne inside each time interval
 
@@ -878,6 +964,8 @@ Beta-PSMC lets population size follow a beta-shaped curve inside each time inter
 
 ## 5. Simulation benchmarks between methods
 
+<hr class="entry-sep" id="src-33">
+
 ### Adrion et al. 2020: stdpopsim comparison of MSMC, SMC++, stairway plot
 
 Genomes simulated with the stdpopsim library (human, fruit fly, Arabidopsis models) were used to compare MSMC, SMC++ and stairway plot. All broadly recover the history, but SMC methods draw sinusoidal waves even for a constant size, and the best method differs between human and non-human models. For one genome it says waves on a curve can be an artefact.
@@ -899,6 +987,8 @@ Genomes simulated with the stdpopsim library (human, fruit fly, Arabidopsis mode
 </details>
 
 **Weaknesses and contradictions:** PSMC was not among the methods compared (page: Data line). Differs from Patton 2019 (doi:10.1093/molbev/msz191, section 5 entry), where PSMC was most accurate and stairway plot reliable only in recent time; here stairway plot did better than the sequence-based methods in the two non-human models.
+
+<hr class="entry-sep" id="src-34">
 
 ### Terhorst, Kamm and Song 2017: SMC++ vs MSMC and dadi
 
@@ -931,6 +1021,8 @@ In the SMC++ paper, simulated genomes with recent expansion and sawtooth histori
 
 **Weaknesses and contradictions:** Simulations only; no comparison with stairway plot or diCal2 (page: Found line); PSMC only as a baseline in a decoding table (page: Data line). The recombination-rate note comes from source code, not from a published statement (page: Note).
 
+<hr class="entry-sep" id="src-35">
+
 ### Beichman, Phung and Lohmueller 2017: MSMC vs SFS-based models
 
 Using human populations and simulations under models inferred from the site frequency spectrum, the authors tested whether MSMC recovers the truth. MSMC does well on simulations but turns sharp bottlenecks into long declines, can show a false growth spurt, and 8-haplotype MSMC overestimates recent growth. The authors argue against a literal reading of humps in MSMC plots.
@@ -953,6 +1045,8 @@ Using human populations and simulations under models inferred from the site freq
 
 **Weaknesses and contradictions:** The same study's section 3 entry reports MSMC robust to small migration and small Neanderthal admixture; the two entries describe different tests and are not reconciled on the page. Simulated sharp bottlenecks only (page: Found line).
 
+<hr class="entry-sep" id="src-36">
+
 ### Patton et al. 2019: PSMC, MSMC, SMC++, stairway plot on fragmented simulated genomes
 
 Twelve simulated genomes cut into 100 to 10,000 pieces were run through PSMC, MSMC, SMC++ and Stairway Plot. All methods were robust to fragmentation, PSMC was most accurate in the simulation, MSMC showed spurious large ancient fluctuations, and the SFS-only stairway plot was reliable only in recent time. This gives a ranking by accuracy in one simulation design.
@@ -974,6 +1068,8 @@ Twelve simulated genomes cut into 100 to 10,000 pieces were run through PSMC, MS
 
 **Weaknesses and contradictions:** The page describes this study's simulated genomes differently in the section 2 entry (six 2.88 Mb chromosomes, 96 to 9,996 pieces) than here (six 480 Mb chromosomes), not reconciled. Differs from Gower 2018 (doi:10.1101/382036), where msmc was unreliable below 1 Mb scaffolds, and from Adrion 2020 (doi:10.7554/eLife.54967), where stairway plot outperformed sequence-based methods in non-human models.
 
+<hr class="entry-sep" id="src-37">
+
 ### Boitard et al. 2016: PopSizeABC vs MSMC in simulations
 
 Six simulated demographic scenarios were used to find in which time window MSMC (with 2, 4 or 8 haplotypes) recovers the true history compared with PopSizeABC. MSMC with two haplotypes was accurate only within a window of a few hundred to a few thousand generations, outside which the trend can be wrong, and sizes more recent than about 100 generations could not be estimated.
@@ -993,6 +1089,8 @@ Six simulated demographic scenarios were used to find in which time window MSMC 
 </details>
 
 **Weaknesses and contradictions:** Simulations only; MSMC only, PSMC not tested (page: Data line).
+
+<hr class="entry-sep" id="src-38">
 
 ### Terhorst 2025: PHLASH vs SMC++, MSMC2, FitCoal
 
@@ -1014,6 +1112,8 @@ The author of PHLASH compared it with SMC++, MSMC2 and FitCoal on 12 stdpopsim m
 
 **Weaknesses and contradictions:** Authored by the paper's own method developer, not independent (page: Access line). No independent PHLASH sensitivity test was found; a preprint, doi:10.1101/2024.03.25.586640, was not opened (page: Gaps item 8).
 
+<hr class="entry-sep" id="src-39">
+
 ### Ishigohoka and Liedvogel 2025: high-recombining regions bias MSMC2 and Relate
 
 Simulations with wide high-recombining regions and population splits were run with MSMC2, Relate and stairway plot 2, plus blackcap data. MSMC2 and Relate were systematically biased, stairway plot 2 was robust, and excluding high-recombining regions reduced the bias. It is a mask by recombination rate, not by ROH.
@@ -1033,6 +1133,8 @@ Simulations with wide high-recombining regions and population splits were run wi
 </details>
 
 **Weaknesses and contradictions:** PSMC and SMC++ were not tested (page: Data line). Masks regions by recombination rate, not ROH (page: Access line). Differs from Sellinger 2021 (doi:10.1111/1755-0998.13416), where recombination-rate heterogeneity gave no strong bias, only more variance and waves.
+
+<hr class="entry-sep" id="src-40">
 
 ### Bunnefeld et al. 2015: PSMC versus a block-likelihood method on bottlenecks
 
@@ -1058,6 +1160,8 @@ Simulations of 100 diploid 10 Mb sequences under bottleneck models, plus pig gen
 
 ## 6. Mutation rate and generation time scaling
 
+<hr class="entry-sep" id="src-41">
+
 ### 38 bird genomes: scaling by mutation rate and generation time
 
 Across 38 bird genomes, the authors state that errors in the mutation rate or generation time only move the PSMC curve along its two axes without changing the shape. For example a halved generation time doubles the Ne estimate. For one genome this means scaling choices shift the curve but do not create features.
@@ -1076,6 +1180,8 @@ Across 38 bird genomes, the authors state that errors in the mutation rate or ge
 </details>
 
 **Weaknesses and contradictions:** The figure showing the effect (Figure S3) was not opened (page: Data and Access lines).
+
+<hr class="entry-sep" id="src-42">
 
 ### Human PSMC: effect of mutation rate and generation time on dates
 
@@ -1096,6 +1202,8 @@ In the original PSMC paper, the human genomes were scaled with 25 years per gene
 
 **Weaknesses and contradictions:** A reasoned argument, not a simulation; no quantitative scaling test (page: Tested and Found lines). Supplement 3.1 (Table S1) supports 1 × 10^-9 per year from human–chimpanzee, –orangutan and –macaque divergence (0.94, 0.91, 1.21 × 10^-9) and notes that pedigree counts gave about half the per-generation rate; the authors keep the long-term average. The scaling here (2.5e-8 per generation) differs from Schiffels and Durbin 2014 (doi:10.1038/ng.3015), who use 1.25e-8 and state the older rate 'would halve the times' (page: quote), so dates in the two papers are on different scales.
 
+<hr class="entry-sep" id="src-43">
+
 ### Human MSMC: rescaling with 2.5e-8 instead of 1.25e-8
 
 Scaling with the older twofold higher mutation rate (2.5e-8 instead of 1.25e-8) would halve all MSMC times and make the Native American separation implausibly young. The authors therefore propose that event as a calibration point. It shows how much date estimates depend on the assumed mutation rate.
@@ -1115,6 +1223,8 @@ Scaling with the older twofold higher mutation rate (2.5e-8 instead of 1.25e-8) 
 </details>
 
 **Weaknesses and contradictions:** The 'implausibly young' judgement is the authors' reasoning on one event; no independent test (page: Found line). Uses a mutation rate half of the one in Li and Durbin 2011 (doi:10.1038/nature10231), see that entry.
+
+<hr class="entry-sep" id="src-44">
 
 ### Ust'-Ishim ancient genome: PSMC curve offset used to calibrate the mutation rate
 
@@ -1139,6 +1249,8 @@ A 42x genome of a radiocarbon-dated 45,000-year-old human was compared with 25 p
 
 ## 7. Selection, recombination, sex chromosomes and phasing
 
+<hr class="entry-sep" id="src-45">
+
 ### Schrider et al.: linked selective sweeps and PSMC
 
 With coalescent and forward simulations of constant, bottleneck and growth populations carrying 0, 1, 3 or 5 sweeps, the authors tested how selective sweeps change inferred size. In a constant-size population recurrent sweeps made PSMC infer apparent growth, and sweeps lengthened and aged an inferred bottleneck. For one genome it warns that selection can mimic a size change.
@@ -1158,6 +1270,8 @@ With coalescent and forward simulations of constant, bottleneck and growth popul
 </details>
 
 **Weaknesses and contradictions:** Simulations only; PSMC run on 15 Mb regions from two haplotypes (page: Data line).
+
+<hr class="entry-sep" id="src-46">
 
 ### Johri et al.: purifying and background selection and MSMC
 
@@ -1180,6 +1294,8 @@ Forward simulations with different fitness effects and fractions of the genome u
 
 **Weaknesses and contradictions:** Simulations only; MSMC and fastsimcoal2, PSMC not tested (page: Data line). Differs from Cousins 2024 (doi:10.1101/2024.01.18.576291), where PSMC under background selection was biased about 15% but 'the general shape is accurate'; the methods and designs differ.
 
+<hr class="entry-sep" id="src-47">
+
 ### Cousins et al.: does linked selection look like structure to PSMC and cobraa?
 
 In a SLiM simulation of an unstructured population with linked selection, the authors asked whether the structured model cobraa would wrongly read the selection as population structure. It did not fit better than PSMC, so linked selection was not read as structure. The paper does not measure the size bias that PSMC itself has under linked selection.
@@ -1200,6 +1316,8 @@ In a SLiM simulation of an unstructured population with linked selection, the au
 
 **Weaknesses and contradictions:** The paper does not quantify the size bias PSMC has under linked selection here (page: Found line). Test of the authors' own model cobraa; the evidence is in Supplementary Fig. 13 (page: quote). Johri 2021 (doi:10.1093/molbev/msab050) finds background selection makes MSMC mis-infer growth; this entry tests only whether structure is falsely inferred.
 
+<hr class="entry-sep" id="src-48">
+
 ### Song et al.: statistical versus physical phasing in MSMC
 
 Physically phased genomes of nine humans were compared with statistically phased versions of the same genomes in MSMC. Statistically phased haplotypes gave more recent split times, and simulated switch errors also shifted split times younger. If you use MSMC for split times, statistical phasing errors bias them toward the present.
@@ -1219,6 +1337,8 @@ Physically phased genomes of nine humans were compared with statistically phased
 </details>
 
 **Weaknesses and contradictions:** none found in the sources read.
+
+<hr class="entry-sep" id="src-49">
 
 ### Schiffels and Durbin: unphased data and switch errors in MSMC
 
@@ -1241,6 +1361,8 @@ In MSMC, population size estimates from unphased data stay fairly accurate, but 
 
 **Weaknesses and contradictions:** Same study as the section 2 entry (Schiffels and Durbin: unphased sites must not leave artificial homozygous blocks); the two entries describe two handlings of unphased sites (remove them with their blocks versus include them as multiple observations) and the page does not say which is preferable. Simulated and human data; supplementary figures not opened (page: Access line of the other entry).
 
+<hr class="entry-sep" id="src-50">
+
 ### Cousins et al. 2024 (PSMC+): background selection simulated with an exon map
 
 With SLiM simulations that include an exon map and a distribution of fitness effects, the authors measured how background selection biases PSMC and tested a correction (PSMC+) using a map of background selection or distance to exons. PSMC underestimated Ne by about 15% at all times but the general shape of the curve was accurate.
@@ -1260,6 +1382,8 @@ With SLiM simulations that include an exon map and a distribution of fitness eff
 </details>
 
 **Weaknesses and contradictions:** Preprint; a peer-reviewed version was not found (page: Access line). PSMC+ is the authors' own corrected method and needs a B-map or distance-to-exon information; no peer-reviewed test on non-model rodents (page: Gaps item 6). Differs from Johri 2021 (doi:10.1093/molbev/msab050), where background selection led MSMC to mis-infer growth after masking.
+
+<hr class="entry-sep" id="src-51">
 
 ### Simulated recombination-rate and mutation-rate heterogeneity
 
