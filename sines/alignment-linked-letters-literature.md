@@ -1087,19 +1087,32 @@ Persistent homology on viral sequences: loops in the shape of the data reveal re
 
 ### Yang C, Fayyad U, Bradley PS (2001). Efficient discovery of error-tolerant frequent itemsets in high dimensions. *KDD 2001*, pp. 194-203.
 
-[doi:10.1145/502512.502539](https://doi.org/10.1145/502512.502539) · Read: in full by an agent; Crossref/doi.org-checked, PDF `C:\Temp\lit\yang.pdf`
+[doi:10.1145/502512.502539](https://doi.org/10.1145/502512.502539) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\yang2001_notes.md`); citation Crossref/doi.org-checked. The PDF read, `C:\Temp\lit\yang.pdf`, is the earlier technical report (Microsoft Research MSR-TR-2000-20, February 2000, 25 pages), not the KDD text.
 
-Error-tolerant itemsets: a set counts as carried by a copy that has most, not all, of its letters (each carrier has at
-least 1 - epsilon of the items). This suits decayed SINE copies, where one mutation should not remove a copy from its
-group. The only noise argument is an analytic bound for a random table; patterns are validated on a second, disjoint
-sample of rows, the closest of these papers to the owner's "new random sample" test.
+Error-tolerant itemsets (ETI). In the strong form a row carries a set if it has at least a fraction 1 - ε of its
+items, so a copy that has lost one letter by mutation still counts; the weak form bounds only the share of missing
+items over the whole block of carrying rows. Sets of any size are grown greedily and only maximal sets are kept; the
+search can miss some. For data with several values per column (as letters at a position), each non-default value is
+made a separate 0/1 item. Chance is handled three ways: an analytic upper bound on the probability of an ETI in a random
+table with independent cells; synthetic tables with planted ETIs and random columns, counting false ETIs found; and a
+check on a second, disjoint random sample of rows: "If the ETI truly exists in the database, then given another random
+sample VS, one would expect to observe approximately the same proportion of points belonging to the ETI in VS", and
+sets that fall too low (by a one-standard-deviation rule) are trimmed.
 
-**⚠ Weaknesses and contradictions.** Read by an agent. A weak version lets some items be carried by nobody (empty columns), which Liu et al. 2006 fixed.
+**⚠ Weaknesses and contradictions.** The second-sample check is one validation sample inside one run, with an
+informal rule (no P value, no correction), and failing sets are trimmed rather than dropped; it does not test
+recurrence across many independent samples, although it is the nearest published step towards the owner's test. The
+authors note that repeated runs on different samples keep "generating a few more new ETIs". Rows covered by a found set
+are removed before the next round, so carrier lists are incomplete. Under the weak form one item may be missing from
+most carriers; the authors' own search adds a per-item limit, and Liu et al. 2005 (below) make it part of the
+definition.
 
 <details markdown="1">
 <summary>Quote</summary>
 
-- "Error-Tolerant Itemset [ETI]"
+- "Error-Tolerant Itemset [ETI]" (p. 3, heading of the general definition)
+- "If the ETI truly exists in the database, then given another random sample VS, one would expect to observe approximately the same proportion of points belonging to the ETI in VS" (p. 11, technical report)
+- "each iteration generating a few more new ETIs based on different samples of the data" (p. 25, technical report)
 
 </details>
 
@@ -1119,12 +1132,30 @@ almost none of its carriers have.
 
 ### Gupta R, Fang G, Field B, Steinbach M, Kumar V (2008). Quantitative evaluation of approximate frequent pattern mining algorithms. *KDD 2008*, pp. 301-309.
 
-[doi:10.1145/1401890.1401930](https://doi.org/10.1145/1401890.1401930) · Read: in full by an agent, PDF `C:\work\aln_combos\1401890.1401930.pdf`
+[doi:10.1145/1401890.1401930](https://doi.org/10.1145/1401890.1401930) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\gupta2008_notes.md`), PDF `C:\work\aln_combos\1401890.1401930.pdf`
 
-Compares the error-tolerant miners on planted synthetic patterns with added noise, with measures of how much of a
-planted pattern is recovered and how much spurious material is found. AFI was the most robust.
+Compares the error-tolerant miners (AFI, AC-CLOSE, GETI, RW, with and without post-processing, against plain
+APRIORI) on 8 synthetic 0/1 tables (1000 rows x 50 items) with planted patterns of 3-10 items. Noise flips each cell
+with the same probability, up to 8-16 %, five draws per level. Found patterns are scored against the planted truth:
+recoverability (how much of each planted pattern is found), spuriousness (how much found material is not planted),
+redundancy, and significance (their combination), each algorithm at its own best parameters. There is no single
+winner: plain APRIORI degrades fastest, the methods that limit missing items per column pick fewer spurious items,
+and "generally 'AFI', 'GETI-PP', and 'RW-PP' have similar performance". AC-CLOSE varies most across parameters, and
+GETI and GETI-PP become less robust as noise grows.
 
-**⚠ Weaknesses and contradictions.** Read by an agent; synthetic data with uniform noise, unlike copies of different age.
+**⚠ Weaknesses and contradictions.** Synthetic data with uniform, independent noise per cell, unlike copies of
+different age whose decay is uneven and concentrated at CpG sites (judgement, not in the paper). No null and no
+expected counts: patterns are judged only against planted truth, which a real alignment does not have. It is,
+however, the design of a known-answer control: plant letter sets in simulated copies, add decay, and score recovery.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "AFIs enforce constraints on the number of missing items in both rows and columns"
+- "generally ‘AFI’, ‘GETI-PP’, and ‘RW-PP’ have similar performance"
+- "‘AC-CLOSE’ shows relatively high variance (hence less robustness) than others"
+
+</details>
 
 <details markdown="1">
 <summary>Quote</summary>
@@ -1263,11 +1294,24 @@ Uses a stability filter (0.8-1) on concepts from microarray gene-expression data
 
 ### Seppänen JK, Mannila H (2004). Dense itemsets. *KDD 2004*, pp. 683-688.
 
-[doi:10.1145/1014052.1014140](https://doi.org/10.1145/1014052.1014140) · Read: in full by an agent, PDF `C:\work\aln_combos\1014052.1014140.pdf`
+[doi:10.1145/1014052.1014140](https://doi.org/10.1145/1014052.1014140) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\seppanen2004_notes.md`), PDF `C:\work\aln_combos\1014052.1014140.pdf`
 
-Dense itemsets: sets that are mostly present in a group of rows, with two thresholds chosen by the user and no null.
+A set of items is dense if, for each of its subsets, some σ rows (σ a fixed number of rows) have on average at least
+a fraction δ of that subset's items. The σ rows are chosen for each subset separately, "not necessarily all on the
+same rows". Taking the minimum over all subsets (strong density) keeps out items that only ride along on a dense core
+("free-riders") and allows level-by-level search. σ and δ are set by the user (top-k variants choose one of them);
+a dense set can have frequency 0, that is, no row carrying all its items.
 
-**⚠ Weaknesses and contradictions.** Read by an agent; no significance.
+**⚠ Weaknesses and contradictions.** No null, no significance and no test across samples. Because the best rows are
+chosen for each subset separately, a dense set has no fixed list of carriers, which the owner's table needs. Its
+strength for this question is tolerance: a copy may lack some letters of a set, as decayed SINE copies do.
+
+<details markdown="1">
+<summary>Quote</summary>
+
+- "not necessarily all on the same rows" (p. 3)
+
+</details>
 
 <hr class="entry-sep" id="src-72">
 
@@ -1297,17 +1341,27 @@ their letters at A and B.
 
 ### Webb GI (2007). Discovering significant patterns. *Machine Learning* 68:1-33.
 
-[doi:10.1007/s10994-007-5006-x](https://doi.org/10.1007/s10994-007-5006-x) · Read: in full by an agent, PDF `C:\work\aln_combos\s10994-007-5006-x.pdf`
+[doi:10.1007/s10994-007-5006-x](https://doi.org/10.1007/s10994-007-5006-x) · Read: in full by an agent, re-checked by a second agent against the existing entry (pp. 1-28 and 33 in full, pp. 29-32 tables and references skimmed; key claims checked in the main session, notes `C:\work\aln_combos\reading\webb2007_notes.md`), PDF `C:\work\aln_combos\s10994-007-5006-x.pdf`
 
-Two ways to control false patterns: divide the significance level by the size of the whole search space (Bonferroni),
-or split the data, find patterns in one half and test them in the other.
+Patterns are rules of the form X → y (items X go with item y), with 1 to 4-6 items on the left. Two ways to control false patterns:
+divide the significance level by the size of the whole search space (Bonferroni, search-space size given as a
+formula), or divide the data into an exploratory and a holdout set, find candidates in the first and test each in the
+second with a one-sided Fisher exact test, Bonferroni- or Holm-corrected only for the number of candidates. The
+experiments split 50:50, and Webb notes that "There is no reason to suppose that this split should be optimal".
+Random-data runs serve as controls. Webb says that a Monte Carlo randomisation test, used by a competing method,
+cannot be built for rules with three or more conditions.
 
-**⚠ Weaknesses and contradictions.** Read by an agent. Assumes rows are independent and identically distributed; SINE copies of different ages are not (Price et al. 2004, doi:10.1101/gr.2693004).
+**⚠ Weaknesses and contradictions.** One split, no repeated resampling, so it tests whether a pattern comes back in
+one other half, not in every sample; halving the data costs power. The tests assume the records are an
+independent, identically distributed sample. Whether SINE copies of different age meet that is the page's
+judgement, not Webb's: older copies carry more mutations (Price et al. 2004, doi:10.1101/gr.2693004). Counts only, no
+carrier lists.
 
 <details markdown="1">
 <summary>Quote</summary>
 
 - "The second divides the available data into exploratory and holdout sets"
+- "There is no reason to suppose that this split should be optimal" (p. 24)
 
 </details>
 
@@ -1380,17 +1434,28 @@ a possible stability test.
 
 ### Kirsch A, Mitzenmacher M, Pietracaprina A, Pucci G, Upfal E, Vandin F (2012). An efficient rigorous approach for identifying statistically significant frequent itemsets. *Journal of the ACM* 59:12.
 
-[doi:10.1145/2220357.2220359](https://doi.org/10.1145/2220357.2220359) · Read: in full by an agent, PDF `C:\work\aln_combos\2220357.2220359.pdf`
+[doi:10.1145/2220357.2220359](https://doi.org/10.1145/2220357.2220359) · Read: in full by an agent, re-checked page by page by a second agent against the existing entry (key claims checked in the main session, notes `C:\work\aln_combos\reading\kirsch2012_notes.md`), PDF `C:\work\aln_combos\2220357.2220359.pdf`
 
-Tests the number of sets above a support threshold against a random table, instead of testing each set, which avoids
-millions of separate tests.
+Sets of one fixed size k per run (k = 2, 3, 4 in the experiments). The null is a random table with the same number of
+rows in which each item is placed in each row independently with its observed frequency: item frequencies are kept,
+row lengths are not. Instead of testing every set, it tests the number of sets with support above a threshold, at a
+few thresholds, and returns the smallest threshold s* above which the whole family of sets is significant, with a
+bound on the false discovery rate of that family (not of single sets). A simpler procedure that tests each set with a
+binomial P value and a Benjamini-Yekutieli correction is given for comparison. On real data s* can be infinite (no
+threshold passes).
 
-**⚠ Weaknesses and contradictions.** Its null has independent items and free row totals, which does not fit copies of different age as written.
+**⚠ Weaknesses and contradictions.** Only high-support sets are reachable, and the guarantee is for the family, not
+per set. The authors note "our method is most powerful when all items have similar frequencies", which letter
+frequencies in an alignment are not. Free row lengths are the page's concern: older copies carry more mutations
+(judgement, not in the paper). Its null also lets one copy carry two letters at one position (judgement). Counts only,
+no carrier lists.
 
 <details markdown="1">
 <summary>Quote</summary>
 
 - "represents a substantial deviation from what would be expected in a random dataset"
+- "in which individual items are placed in transactions independently" (p. 2)
+- "We note that our method is most powerful when all items have similar frequencies." (p. 21)
 
 </details>
 
