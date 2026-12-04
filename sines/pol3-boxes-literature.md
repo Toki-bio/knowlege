@@ -1,0 +1,1219 @@
+---
+title: Pol III A and B boxes - published sources
+type: reference
+---
+
+> Type: reference
+
+# Pol III A and B boxes in tRNA genes and SINEs: published sources, one by one
+
+The source-by-source companion to [B box anchors, A box steers: SINE promoters](../pol3-a-b-boxes/). Every paper
+of that research (2026-10-25) gets an entry here: what it did and found, in simple words; the box strings,
+coordinates and effects exactly as printed, with their reference point; a fold-out with broader coverage and
+verbatim quotes; and a marked note on weaknesses, on conflicts with other papers, and on statements of the 2026-10-25
+survey notes that the paper itself does not support. Compiled from 2026-12-04, in batches, most important first.
+
+**Abbreviations.** Pol III = RNA polymerase III; TFIIIA, TFIIIB, TFIIIC = Pol III transcription factors (TFIIIC has
+the tauA and tauB parts that bind the A and B box); ICR = internal control region; SINE = short interspersed element;
+B1, B2 = mouse SINEs; ID = identifier SINE of rodents; BC1, BC200 = brain cytoplasmic RNA genes; Alu = primate SINE;
+MIR = mammalian-wide interspersed repeat; nt = nucleotide; bp = base pair; ES cells = embryonic stem cells.
+
+**How each entry was made.** Each paper was read in full by a reader agent from the owner's library PDF
+(`research_notes/Pol III A and B boxes in SINEs/library_pdfs/`); pages without a usable text layer were read from page
+images. Every quote was matched word for word against the text extracted from the same PDF (only whitespace, line
+breaks and line-end hyphens may differ); quotes read from page images are marked "transcribed from scan" and were not
+machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 25 of
+278.
+
+## 1. Discovery of the split promoter in tRNA and 5S genes (1981-1990)
+
+### Galli G, Hofstetter H, Birnstiel ML (1981). Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements. Nature 294:626-631.
+
+[doi:10.1038/294626a0](https://doi.org/10.1038/294626a0) · [PubMed 7312050](https://pubmed.ncbi.nlm.nih.gov/7312050/) · PMID: 7312050 · Read: full text (Galli_1981_Nature.pdf; 6 pages read as page images)
+
+The authors cut away pieces of a cloned *Xenopus laevis* tRNA-Leu(CUG) gene, injected the shortened genes into frog oocyte nuclei and measured how much tRNA was made (5S DNA co-injected as internal control). The gene needs only two short stretches, near nucleotides 13-20 and 51-64 of the tRNA coding sequence. Most of what lies between them can be replaced by unrelated linker DNA if the length is kept. These stretches coincide with two sequence blocks conserved in all eukaryotic tRNAs, which they call the A block and the B block. The blocks are exchangeable: chimaeric tRNA-Met/tRNA-Leu genes are active. From 80 tRNAs they abstract a consensus for each block and point out similar blocks in adenovirus VAI and VAII, hamster 4.5S, human Alu, mouse B1 and some U-RNA genes. Evidence is in-vivo oocyte injection and deletion/substitution mapping of one gene (plus the earlier tRNA-Met gene); the link to the conserved blocks rests on coincident positions, not on point mutations in the blocks.
+
+**Key findings.**
+
+- Promoter mapped on the tRNA-Leu gene: "nucleotides 13-20 and 51-64 of the tRNALeu coding sequences". Resection to nt 13 still gives very poor transcription (about 20-fold down), to nt 16 none; at the 3' end, deletion to position 65 is still active (fourfold lower), deleting the next 8 nt abolishes it; essential sequences lie "somewhere between positions 13 and 64" (pp. 626, 628-629).
+- Consensus as printed, from all bases occurring at 60 % or more within block A (positions 8-19) and block B (positions 52-62) of over 80 eukaryotic tRNAs: A block TGGCNNAGTGG, B block GGTTCGANNCC. Reference point: standard tRNA numbering of the yeast tRNA-Phe system. Nucleotides 20 and 21 are separated by a variable number of nucleotides, and some tRNAs have 1-2 extra nucleotides at A-block position 17, so the last two Gs of the A block need not be co-linear (p. 630; Fig. 4b, p. 629).
+- The middle is dispensable but length matters: 21-37 replaced by 30 bp gave about 40 % of wild type; 47.3-50 replaced by a 10-bp linker was nearly wild type; 21-50 replaced by one linker was inactive, by three weak, by four (length restored) moderate (pp. 628-630).
+- Blocks are exchangeable: chimaeras with the 5' half of one and the 3' half of the other of the tRNA-Met and tRNA-Leu genes were both transcribed; *E. coli* tRNA-Asp and tRNA-Trp genes, with strong A and B homology, gave specific transcripts in oocytes, whereas *E. coli* tRNA-Tyr, with poor A homology, is not transcribed (p. 630; Fig. 5).
+- Initiation lies 10-13 bp 5' of the A block for most genes in Fig. 4b and within 7-16 bp 5' of the A block boundary in all but the 5S genes; the minimal A-to-B distance is about 29 bp (tRNA-Met), 41 bp in *Xenopus* tRNA-Leu and 68 bp in yeast tRNA-Leu (pp. 630-631).
+- In Fig. 4b (p. 629, numbers read from the figure image) human Alu family A 36-gamma has 8 nt to the start and 45 omitted nt between blocks, mouse B1 family 1b 3 nt and 38 nt. The 5S ICR (nt 50-83) has B-block homology but its A-block homology is "doubtful" to be significant (p. 630).
+
+**⚠ Weaknesses and contradictions.** One tRNA gene (plus the earlier tRNA-Met gene) was mapped; the blocks are identified by coincidence of position with the mapped region, not by point mutations in them (pp. 629-630). Oocyte-injection system only; the Alu, B1, VAI, 4.5S and U-RNA genes are matched by homology alone (p. 630). The mapped element (13-20, 51-64) and the conserved block span (8-19, 52-62) are not the same coordinates. Ciliberto 1983 judged Galli's 5S GGTTAG similarity to the B block "probably without biological meaning" (p. 730), and Ciliberto's reference list gives Galli's title wrongly ("The conserved blocks ..."). Survey notes (survey note disagrees) in two places: 01_discovery line 172 says the strings as printed by Galli were not seen; they are printed on p. 630 and Fig. 4b as TGGCNNAGTGG and GGTTCGANNCC. Line 197 says it is unverified whether Galli wrote "block A" or "A block": the paper uses both forms ("sequence blocks A ... and B", "(A block)", "(B block)") and gives the coordinates 8-19 and 52-62 itself, so line 220's tracing of these coordinates to Hall et al. 1982 is not the earliest source (reader's note). The survey's abstract quotation and nt 13-20/51-64 are supported.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Fig. 1 (p. 627) gives the sequence of the subcloned fragment (BamHI at -78, EcoRI at +51) with the conserved elements marked. Mature tRNA-Leu is 85 nt; the primary transcripts p1 and p2 are 98 and 95 nt; S1 mapping places the 5' end of p1 at position -3 or -2 and the 3' end 11-12 nt past the gene in the TTCTTT terminator region (p. 627). Removal of the 5' flank is neutral (clone a, Fig. 3, p. 628). Fig. 3 (p. 628) shows clones a-l; clone b (to nt 4) is active at a slightly reduced rate, c (to nt 13) very poor, d (to nt 16) inactive; at the 3' end e (terminator removed) is fully active, f (9 bp of the gene removed) reduced, g (17 bp) inactive.
+
+Fig. 4a (p. 629) is a frequency profile of the most common nucleotide at each position in 80 eukaryotic tRNAs (compilation of Gauss and Sprinzl), with peaks at 8-19 and 52-62 reaching 100 % at several positions; arrows alpha, beta, gamma mark the mutant boundaries. The discussion (p. 630) states that nearly all nucleotides outside the two blocks can be removed without abolishing transcription, while deleting the blocks abolishes it; conservation had been explained only by tRNA structure (yeast tRNA-Phe positions 8, 9, 14, 15, 18, 19 and 54-56 stabilise the tertiary structure), so these nucleotides have a second function. They distinguish flexible split tRNA-type promoters from the fixed 5S type and note that unpublished work shows a minimal gene of linkers plus the blocks is inactive (pp. 630-631).
+
+**Quotes.**
+
+- "The split promoter sequences of a tRNALeuCUG gene of *Xenopus laevis* have been mapped to nucleotides 13-20 and 51-64 of the tRNALeu coding sequences." (p. 626; abstract; transcribed from scan)
+- "If we consider all bases occurring at a frequency of at least 60% within sequence blocks A (positions 8-19) and B (positions 52-62) in over 80 different eukaryotic tRNAs, a 'consensus sequence' TGGCNNAGTGG (A block) and GGTTCGANNCC (B block) can be abstracted." (p. 630; Diversity of promoters for polymerase III; transcribed from scan)
+- "Note that for most of the genes listed transcription initiation occurs 10-13 bp 5' to the A block" (p. 630; transcribed from scan; the sentence continues "and in all cases (except for the 5S RNA genes) within 7-16 bp 5' to the A block boundary")
+- "are located somewhere between positions 13 and 64 of the structural gene." (p. 629; The intragenic promoter; transcribed from scan; the sentence begins "the essential promoter sequences of the tRNALeu gene, detectable by oocyte injection experiments,")
+- "Hence, nucleotides in the A and B block have not only a function in tRNA structure but also in tRNA gene transcription." (p. 630; transcribed from scan)
+
+</details>
+
+### Hofstetter H, Kressmann A, Birnstiel ML (1981). A split promoter for a eucaryotic tRNA gene. Cell 24:573-585.
+
+[doi:10.1016/0092-8674(81)90348-2](https://doi.org/10.1016/0092-8674(81)90348-2) · [PubMed 7237560](https://pubmed.ncbi.nlm.nih.gov/7237560/) · PMID: 7237560 (from survey note; not printed in the PDF) · Read: full text (Hofstetter_1981_Cell.pdf)
+
+The authors took the *Xenopus laevis* tRNA-Met-1 gene (75 nt mature tRNA) and made 5' resections, 3' deletions, 8-10 bp linker insertions and deletion-substitutions. They injected the mutants into oocyte nuclei with cloned 5S DNA as control and also tested them in oocyte and cell extracts. The 5' flank is dispensable; the control elements lie inside the gene near both ends. The front element is at positions 8-13 (an insertion at position 11 cuts transcription tenfold, loss of 11 nt abolishes it) and the back element at 51-72. The middle (about 33-50) can be replaced by unrelated linkers if the length is not shortened. Initiation points do not move when the gene is stretched. They print frequency motifs for conserved positions 7-19 and 52-62 of eukaryotic tRNAs and propose that essential promoter elements are in them. Mapping is coarse (linker scanning, not point mutations) and in one gene.
+
+**Key findings.**
+
+- Front element: removing 8 nt of the gene still leaves weak transcription, removing 11 nt abolishes it; the 5' flank itself is not needed (p. 575). A linker inserted at the Hha I site (position 11) lowers transcription tenfold (p. 576). Abstract: "sequence position 8-13" (p. 573).
+- Back element: deleting the last 17 bp of the gene abolishes transcription (p. 576); a mutant lacking 56-72 but keeping C55 is inactive, so "the essential posterior control sequences map between position 51 and 72" (p. 582). The two elements are summarised as positions 8-30 and 51-72 (p. 573).
+- Spacing: deletions of 12-28 or 33-46 are inactive, but linker substitutions that keep the length restore activity (two linkers for 33-46 give near wild type, one linker leaving the gene 2 bp shorter gives very low rates); an insertion of up to 30 bp at the Hae III site (position 30/31) does not change activity or initiation sites (pp. 576-578, 582). Controls can be "distended (but not contracted)" (p. 583).
+- Motifs printed (subscripts = percent occurrence in over 50 eukaryotic tRNAs, R. Portmann unpublished) for positions 7-19: G66-T100-Pu100-G100-C76-G51-Py88-A100-G81-T81-N-G100-G100, and for positions 52-62: G68-G100-T82-T100-C100-G90-A100-(A over T)92-Py76-C94-C68; the putative 3' control sequence is written GTTCGA(A over T)PyCC (p. 583; transcribed from scan). Initiation of this gene is at G -7 and A -4 (p. 574).
+- The first Ts of the conserved anterior and posterior sequences are "usually" 45-53 nt apart in tRNAs and in Alu, mouse B1, U2 RNA; none of the 5S RNA sequences shows the anterior motif; the VAI promoter had been mapped at 9-72 by others (pp. 582-583).
+
+**⚠ Weaknesses and contradictions.** Linker mapping on one gene (tRNA-Met-1), no point mutants, so boundaries are coarse (8-13 versus 8-30 for the front element) (pp. 573, 582); the authors say "The exact boundaries ... are currently being determined" (p. 583) and the motif frequencies are from an unpublished compilation. The text layer of p. 583 garbles the subscripts (G69-T69 where the image shows G81-T81); the image values are used here. The paper calls the elements anterior and posterior control elements, not A and B blocks (names from Galli 1981). The posterior boundary 51-72 differs from 51-64 in Galli 1981 (p. 626), a different gene. Heterologous in-vitro extracts gave different results (p. 580). Its 45-53 nt "first T to first T" spacing differs from Ciliberto's 30-40 bp edge-to-edge (p. 725); different measures (reader's note). Survey notes: 01_discovery lines 40, 168 and 205 for this paper are supported; no disagreement found.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Fig. 1 (p. 574) is the 3.18-kb repeat with eight tRNA genes; the "G fragment" carries 22 bp of 5' and 90 bp of 3' flank. Fig. 2 (p. 575) shows gels of wild type and linker insertions at the Hae III site; precursors p1 are 87-88 nt and p2 83-85 nt. Fig. 3 (p. 575) gives 5' resection clones a-k: clones keeping 1-4 nt of flank stay active with altered precursor patterns, 8 nt removed weak, 11 nt removed none. Fig. 4 (p. 576) shows 3' deletions: spacer removal up to +14 is neutral, deleting +2 to +12 shifts termination, losing the last 17 bp kills activity. Fig. 5 (p. 577) shows insertion mutants a-f; only the Hha I site (position 11) insertion lowers the rate (to a tenth). Fig. 6 (p. 578) shows deletion-substitution mutants.
+
+Insertion mutants have the same 5' ends as wild type by RNase T1 fingerprints (Fig. 7, p. 578) and S1 mapping (Fig. 8, p. 579). In vitro (Fig. 9, p. 580) oocyte homogenates reproduce the in-vivo results while *Xenopus* tissue-culture and HeLa extracts transcribed altered genes poorly; the authors caution against heterologous extracts. Efficient processing requires intact regions 1-28 and 36-72 (p. 582). They conclude that the gene has at least four control elements (8-30, 51-72, initiation region, oligo(dT) terminator) (p. 582) and compare the posterior sequence with the prokaryotic -35 model GTTGACAPyPyPy (p. 583).
+
+**Quotes.**
+
+- "A first such control sequence, having profound effects on the rate of tRNA production, has been mapped to sequence position 8-13 within the structural gene." (p. 573; Summary)
+- "A second regulatory sequence occurs within the region 51 to 72, that is, in or near the sequence coding for the pseudouridine loop of the tRNA." (p. 573; Summary)
+- "a distance that can be enlarged but not shortened without obliterating the activity of the gene." (p. 573; Summary)
+- "Thus, the essential posterior control sequences map between position 51 and 72." (p. 582; Discussion)
+- "Usually, the first Ts of the conserved anterior and posterior sequences are separated by 45-53 nucleotides" (p. 583; Discussion)
+
+</details>
+
+### Ciliberto G, Raugei G, Costanzo F, Dente L, Cortese R (1983). Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III. Cell 32:725-733.
+
+[doi:10.1016/0092-8674(83)90058-2](https://doi.org/10.1016/0092-8674(83)90058-2) · [PubMed 6299574](https://pubmed.ncbi.nlm.nih.gov/6299574/) · PMID: 6299574 (from survey note) · Read: full text (Ciliberto_1983_Cell.pdf)
+
+The paper asks whether the 34-bp internal control region (ICR) of the *Xenopus borealis* somatic 5S RNA gene has two parts like a tRNA promoter. A 5S "maxigene" (MG2) with 17 foreign nucleotides between nt 71 and 74 is transcribed at 90 % of wild type with normal start and end. The first 11 bases of the ICR fit the tRNA box A consensus. Hybrids of a *C. elegans* tRNA-Pro gene and the 5S gene (tRNA box A + 5S 3' half, and 5S first 71 bp + tRNA-Pro 3' part) are both transcribed in oocytes; a box A with a 2-bp deletion cannot replace the 5S first half, and an inverted box B is inactive. The authors conclude that Pol III promoters are made of exchangeable parts (box A, box B, box C); box A is a common element and box B or C chooses the start. They split Pol III genes into class 1 (tRNA, VA, EBER, Alu; boxes A and B) and class 2 (5S). All evidence is from oocyte injection and S1 mapping.
+
+**Key findings.**
+
+- Consensus as printed: "RRYNNARY-GG for box A and G(T over A)TCRANNC for box B" (T stacked over A after the G; image of p. 725), derived from all eukaryotic tRNAs (Gauss and Sprinzl 1982; Traboni et al. 1982). R purine, Y pyrimidine, N any; the dash in box A is a position held by one or two unspecified nucleotides or none. No numbering given for the consensus (p. 725).
+- tRNA promoter: two regions of about 10 nt separated by 30-40 bp; class 1 genes have boxes separated by 30-60 nt; initiation 11-18 bp upstream of box A in tRNA genes, 12 or 15 nt in VAI, 6-13 nt in Alu (p. 725). Fig. 1 (p. 726; read from the figure) shows spacers N33-43 (tDNA), N35 (VAI), N33 (VAII), N34 (hamster Alu-type), N61 (human Alu consensus).
+- *C. elegans* tRNA-Pro: "from nucleotides 9 to 18 (box A) and from nucleotides 50 to 60 (box B)" (p. 727); Fig. 2 labels +9/+18 and +53/+61.
+- 5S: the first 11 bases of the ICR "perfectly fits" box A; the ICR is nt 50-83 (34 bp); the "box A equivalent" is nt +50 to +61 in the text (+50/+60 in Fig. 2); the second half, "box C", is proposed to bind the 5S-specific cofactor (p. 726). MG2 is transcribed at 90 % of wild type with identical start and end (pp. 726-728).
+- Hybrids: tRNA-Pro box A + 5S 3' part starts 48 nt upstream of box A (class 2-type start); 5S first part + tRNA-Pro box B gives two primary transcripts (165 nt and 130 nt) starting 50 and about 10 nt upstream of the ICR; mutant DN1 (T16G17 deleted in box A) is inactive; inverted box B inactive (pp. 727-730). "the distance is measured from box A, but the other box ... is the choice-determining element" (p. 730).
+
+**⚠ Weaknesses and contradictions.** Oocyte injection and S1 mapping only; no binding data; Alu and VA assignments by sequence comparison (Fig. 1). Coordinates differ between text and figure: tRNA-Pro box B "50 to 60" (p. 727) versus +53/+61 in Fig. 2; 5S box A equivalent +50 to +61 (p. 726) versus +50/+60 in Fig. 2 (reader's note). The 30-40 bp spacing differs from Hofstetter's 45-53 nt first-T spacing (p. 583), which measures something else (reader's note). The rejection of Galli's 5S GGTTAG resemblance rests on one maxigene (p. 730). The box A string RRYNNARY-GG is a purine/pyrimidine consensus with a variable-length dash and differs in form from Galli's TGGCNNAGTGG (p. 630). The reference list gives Galli's title incorrectly and the Curr Top Dev Biol review as pp. 59-87 (checked: the paper's list indeed prints those). Survey notes: (survey note disagrees) 01_discovery line 72 calls RRYNNARY-GG the "earliest verbatim printing" of the boxes; Galli 1981 (p. 630) and Hofstetter 1981 (p. 583) print consensus motifs earlier. Line 77 gives the 5S box A equivalent as +50..+60, whereas the text (p. 726) says +50 to +61. The other points in that note (30-60 nt, 11-18 bp, 6-13 nt, N spacers, 48 nt, 165/130 nt, DN1, "choice-determining element", reference list) are supported.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Plasmids came from D. D. Brown (X. borealis 5S gene Xbs1; 3'delta+71 and 5'delta+74); constructs were made in pUC8/9 and M13mp8/9, injected into X. laevis oocyte nuclei, products run on 10 % gels and mapped by S1 with probes copied from M13 single strands (pp. 727-731). MG2 gave protected fragments of 80-78 (start) and 65-62 bases (end). The tRNA-Pro-5S hybrid probe gives a 70-nt band while the tRNA part of the probe is 32 nt, so the start is 48 nt upstream of box A at a GC pair at pBR322 position 412. The 5S-tRNA-Pro RNAs of 165 and 130 nt end at the first T run downstream of the tRNA coding region (pp. 728-730).
+
+The discussion (p. 730) states that in the maxigene the start keeps a fixed distance from the first half of the ICR and a variable one to the 3' half, as in tRNA genes (box A versus box B). The 5S region 71-74 (GGTTAG) similarity to the tRNA B box found by Galli et al. is "probably without biological meaning". They suggest box A in 5S arose recently in eukaryotes, note that an *S. pombe* 5S gene lacking a box A is not transcribed in *Xenopus* extracts, and that the internal-promoter model may hold only in higher eukaryotes, with 5' flanking elements important in yeast (pp. 730-731). Box B binds at least one transcription factor (Klementz et al. 1982; personal communication) (p. 728). SINEs are touched only through Alu as a class 1 gene in Fig. 1.
+
+**Quotes.**
+
+- "From a comparison of the homologous regions of all eucaryotic tRNAs (Gauss and Sprinzl, 1982) a consensus sequence can be derived-RRYNNARY-GG for box A" (p. 725; Introduction; the box B string with T over A is read from the page image)
+- "This class is characterized by an internal split promoter consisting of two components (box A and box B) separated by 30-60 nucleotides." (p. 725; Introduction)
+- "We found (Figure 2) that the first 11 bases of the 5s RNA ICR perfectly fits the box A consensus sequence." (p. 726; Results)
+- "from nucleotides 9 to 18 (box A) and from nucleotides 50 to 60 (box B)." (p. 727; Results; the sentence begins "the promoter of this gene is composed of two separated regions")
+- "the distance is measured from box A, but the other box (B for tRNA genes or C in the 5s RNA genes) is the choice-determining element." (p. 730; Discussion)
+
+</details>
+
+### Kassavetis GA, Braun BR, Nguyen LH, Geiduschek EP (1990). *S. cerevisiae* TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors. Cell 60:235-245.
+
+[doi:10.1016/0092-8674(90)90739-2](https://doi.org/10.1016/0092-8674(90)90739-2) · PMID: not verified · Read: full text (Kassavetis_1990_Cell.pdf)
+
+With purified yeast factors the authors assemble transcription complexes on the SUP4 tRNA-Tyr gene and on a 5S rRNA gene, then strip TFIIIC (and TFIIIA) off with heparin or high salt. Templates that keep only TFIIIB bound upstream of the start still direct Pol III to transcribe, as well in one round as in many rounds. TFIIIC and TFIIIA behave as assembly factors and can be recycled to a second template. Pol III binding is mapped by DNase I footprinting and permanganate probing; Pol III opens at least 14 bp of DNA (-7 to +7) at the SUP4 start. The paper concerns yeast and the mechanism after assembly; it does not discuss SINEs, Alu, or box consensus strings.
+
+**Key findings.**
+
+- Factor-box assignment: "box A and box B+ are two separated binding sites of TFIIIC; box C, an intermediate element, and box A are binding sites for amphibian and mammalian TFIIIA"; yeast box C is the principal TFIIIA site (p. 236). The names tauA and tauB do not occur in the paper.
+- On SUP4, TFIIIC alone protects box B and partly box A; TFIIIB extends protection 42 bp upstream of the start (+1); Pol III then changes the box A footprint (p. 236; Fig. 1). On the 5S gene TFIIIB protection reaches 45 bp upstream (p. 236).
+- Stripped complexes (TFIIIB only, upstream) are as active as intact ones in single-round and multiple-round transcription; Fig. 3 values: tRNA gene 10.1 intact versus 10.0 stripped (single round), 5S 3.9 versus 5.1, arbitrary units (pp. 237-238). TFIIIC dissociates from box A and box B in the absence of TFIIIB with a half-life of 17 min (p. 238).
+- Pol III open complex on SUP4 extends over at least 14 bp (-7 to +7), temperature dependent (midpoint printed in the text layer as "13%", read as a temperature); arrested at nucleotide 17 it unwinds at least 13 bp (+4 to +16) (p. 242).
+- "The interaction of TFIIIC with box A must determine, or help to determine, the upstream placement of TFIIIB"; certain box A mutations change start sites, but removing TFIIIC after TFIIIB assembly does not (p. 242).
+
+**⚠ Weaknesses and contradictions.** Yeast factors and templates (SUP4 tRNA-Tyr, a 5S gene), in vitro; the authors say upstream binding should be re-examined for amphibian and mammalian complexes (p. 241). No box consensus strings, numeric box positions, or Alu/SINE data, and no tauA/tauB names; the notation "box B+" is not explained in the text read. "Nothing is currently known about the protein-protein contacts between TFIIIB and TFIIIC" (p. 242). Survey notes: 01_discovery line 162 (TFIIIB initiation factor proper; TFIIIC and TFIIIA assembly factors) is supported; the note cites the paper from memory, and its DOI and PMID remain unverified here.
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+TFIIIC was purified last on oligo(box B+)-Sepharose; the preparation has five polypeptides of 145, 138, 95, 62 and 55 kd (Experimental Procedures, p. 244). Fig. 1 (p. 236) shows DNase I protection during the ordered assembly on SUP4 and the 5S gene; Fig. 2 (p. 237) native gels of TFIIIC and TFIIIC+TFIIIB complexes with and without heparin; Fig. 3 (p. 237) transcription on stripped complexes; Fig. 4 (p. 238) Pol III footprints on salt-stripped complexes; Fig. 5 (p. 240) KMnO4 probing; Fig. 6 (p. 241) recycling of stripped TFIIIC to a tRNA-Leu gene (13.3-fold excess of the second template) and of stripped TFIIIA to a 5S maxigene; Fig. 7 (p. 243) the summary of protected zones.
+
+The discussion calls TFIIIB the central factor of yeast Pol III and a functional homologue of the Pol I factor SL1/TIF-IB (p. 242) and expects the finding to apply to other TFIIIBs; it adds that TFIIIC and TFIIIA matter for nucleosome positioning on Pol III genes (p. 242). Pol III binding covers -3 to +21 on SUP4 without TFIIIC, and the start-site motifs YCAACAA (tRNA) and YCRRY (tRNA and 5S) are discussed (p. 242).
+
+**Quotes.**
+
+- "box A and box B+ are two separated binding sites of TFIIIC" (p. 236; Introduction)
+- "Thus, TFIIIB is the sole transcription initiation factor of *S. cerevisiae* pol Ill; TFIIIC and TFIIIA are assembly factors for TFIIIB." (p. 236; Summary)
+- "addition of affinitypurified TFIIIC protects box 13and partially protects box A of the internal promoter from cleavage by DNAase I" (p. 236; Results; the OCR "13" stands for B)
+- "The interaction of TFIIIC with box A must determine, or help to determine, the upstream placement of TFIIIB." (p. 242; Discussion)
+- "Certain box A mutations change transcription initiation sites" (p. 242; Discussion)
+
+</details>
+
+## 2. Reviews, consensus strings and weight matrices
+
+### Ciliberto G, Castagnoli L, Cortese R (1983). Transcription by RNA polymerase III. Curr Top Dev Biol 18:59-88.
+
+[doi:10.1016/s0070-2153(08)60579-7](https://doi.org/10.1016/s0070-2153(08)60579-7) · [PubMed 6340979](https://pubmed.ncbi.nlm.nih.gov/6340979/) · PMID: 6340979 · Read: full text (Ciliberto_1983_CurrTopDevBiol.pdf)
+
+This is a review chapter (book chapter 3, pp. 59-88), not a primary paper. It collects what was known in 1982 about how RNA polymerase III finds its genes: 5S RNA genes, tRNA genes, adenovirus VA I/II, Epstein-Barr EBER I/II and the Alu family. For tRNA genes it summarises deletion, insertion and base-substitution work on *C. elegans* tRNA-Pro and *Xenopus* tRNA-Leu and tRNA-Met (the authors' own and Hofstetter, Galli). The promoter is inside the gene and is split into two essential regions, box A and box B, with a non-essential stretch between them. The review gives the boxes as degenerate consensus strings, the spacing as 30-40 nt, and the start of transcription 11-18 bp upstream of box A. VA, EBER and Alu are described as having the same two-box design, and the 5S promoter's first 22 bp are read as a duplicated box A. It is a secondary synthesis, so the numbers come from the cited primary work. The consensus strings are read from OCR text and are partly garbled (see Weaknesses).
+
+**Key findings.**
+
+- tRNA internal promoter = two essential regions in the *C. elegans* tRNA-Pro gene: "from base +9 to base +18" (box A) and "from base +50 to base +60" (box B); central +19 to +49 is not essential (gene coordinates, +1 = first nucleotide of the coding sequence; the "unimportant" ends are +1 to +8 and +61 to +71). Identical positions were found in *Xenopus* tRNA-Met and tRNA-Leu (p. 72).
+- Consensus strings as printed in the Conclusions: box A "RGYNNARY-GG" (the dash marks a variable 0, 1 or 2 extra nucleotides) and box B "GT/ATCRANNC" (reference: homologous regions of all eukaryotic tRNAs; R = purine, Y = pyrimidine, N = any) (p. 82; Fig. 4 legend, p. 79).
+- Spacing: the two essential regions are "30-40 nucleotides" apart depending on the extra arm, larger with an intervening sequence (p. 73; p. 81). Class I genes (tRNA, VA, EBER, Alu) have two components "separated by 30 to 60 nucleotides" (p. 82). Insertions of 10-200 bp in tRNA-Pro: transcription falls with length; up to 100 bp insert still detectable, longer inserts abolish it (p. 73).
+- Start of transcription: "11-18 bp upstream from box A" in tRNA genes (p. 81); VA I/II 12 or 15 nt upstream of the 5' end of the internal promoter (p. 82); Alu: 6 to 13 nt upstream of the region homologous to tRNA box A (p. 82).
+- Mutation effects named: a C to G change at the fourth nucleotide of box B (the invariant nucleotide 56) in yeast tDNA-Tyr SUP4 abolishes in vitro transcription; a G to T change at the seventh nucleotide of box A gives a fivefold increase (Koski et al. 1980) (pp. 72, 82). Alu: only subclones with both box A and box B transcribe efficiently (Paolella and Baralle, personal communication) (p. 82). VA I: promoter spans +11 to +72, and nt 55-70 compete for a limiting factor without directing transcription (p. 78).
+
+**⚠ Weaknesses and contradictions.** - Secondary review of 1982 data; consensus strings and Fig. 4 come from OCR text. The box B string in the Conclusions reads "GT/ATCRANNC", which is not a clean string (probably GTTCRANNC with a slash artefact; Fig. 4 OCR shows "GTTCRAmrC" and "$TCRANNC"). Not verified against a page image (the PDF page could not be rendered here). (reader's note)
+- Internal inconsistency in spacing: "30-40" for tRNA (pp. 73, 81) but "30 to 60" for the whole class including VA, EBER, Alu (p. 82). Not a conflict with Geiduschek 1988, whose range for natural tRNA genes is wider (31-93 bp).
+- Box coordinates here (A +9 to +18, B +50 to +60) differ from Geiduschek 1988 (A 8-19, B 52-62) and Pavesi 1994 (A 7-25 matrix, B 52-62). They use different gene numbering and boundaries (Ciliberto: +1 = first coding nucleotide of the *C. elegans* tRNA-Pro gene; Geiduschek: bp 1 = 5' end of mature tRNA, extra-arm and some D-loop positions omitted). (reader's note)
+- Survey note 01 (line 82) lists this review as "PAYWALL; not reached" and line 174 as "abstract only": now read in full. Survey note 01 (line 207) says Hall et al. 1982 quote Ciliberto 1982 as "30-40 bp" while the primary paper says "40-50"; this review also says 30-40 (p. 73), so the 30-40 figure is the natural-gene spacing, the 40-50 figure was the optimum in the 1982 spacing mutants (reader's note; the 1982 paper is not in this batch).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Chapter structure: tRNA genes, 5S genes, other Pol III genes, conclusions. For tRNA genes the authors rule out the potential D, T and aa stems as promoter elements (each can be deleted without effect), and show with a hybrid tRNA gene made from two different genes that the two regions are independent signals (p. 73). They propose the invariant nucleotides of the tRNA were recruited as a promoter (p. 73). The spacing data come from tRNA-Pro mutants carrying 10-200 bp insertions in the gene middle; the authors offer a flexible-polymerase or nucleosome-wrapping explanation for the 100 bp threshold (pp. 73-75).
+
+Fig. 4 (p. 79) draws all Pol III gene types on one scale: tDNA box A and box B are the average consensus, other genes (VA I/II, EBER, mouse and human Alu consensus, 5S) are shown with percent homology to the tDNA boxes, N followed by numbers = intervening nucleotides (OCR shows e.g. "N 33- 43", "N 61", "N 50"; the text-extraction of this figure is garbled, so assignment of each N to a gene was not possible). The legend says the two dashes in box A mark variable presence of none, one or two nucleotides (Gauss and Sprinzl 1981). The 5S internal promoter is 34 bp; its first 22 bp (nt 50-71) look like a tandem duplication of tRNA box A, followed by 12 bp ("box C") (p. 83). Initiation in 5S occurs about 50 bp upstream of the control region (p. 81). Two separate fractions suffice for tRNA and VA transcription, a third is added for 5S (p. 83). A note added in proof cites the Cell 1983 paper showing the 5S control region splits into two signals, one equal to box A (p. 88). The Alu section describes about 300,000 copies in human and a ca. 130 nt monomer in rodents, in vitro transcription from the start of the Alu consensus, and an Alu-family member without box A that is not transcribed (pp. 80-82).
+
+**Quotes.**
+
+- "one from base +9 to base +18,the other from base +50 to base +60." (p. 72; tRNA genes, internal control region)
+- "The promoter of tRNA genes is composed of two essential regions (boxes A and B) separated by 30-40 bp and highly conserved in all tRNA genes (Fig. 4)." (p. 81; Conclusions)
+- "Initiation of transcription occurs 11-18 bp upstream from box A." (p. 81; Conclusions)
+- "This class would be characterized by an internal split promoter consisting of two components (box A and box B) separated by 30 to 60 nucleotides." (p. 82; Conclusions)
+- "initiation of transcription occurs 6 to 13 nucleotides upstream from a region showing high homology with tRNA genes's box A" (p. 82; Conclusions, Alu)
+
+</details>
+
+### Geiduschek EP, Tocchini-Valentini GP (1988). Transcription by RNA polymerase III. Annu Rev Biochem 57:873-914.
+
+[doi:10.1146/annurev.bi.57.070188.004301](https://doi.org/10.1146/annurev.bi.57.070188.004301) · [PubMed 3052292](https://pubmed.ncbi.nlm.nih.gov/3052292/) · PMID: 3052292 · Read: full text (Geiduschek_1988_AnnuRevBiochem.pdf)
+
+This is a 42-page review of Pol III transcription: the polymerase, the promoters of 5S, tRNA and other genes, flanking sequences, termination, and the factors TFIIIA, TFIIIB and TFIIIC with how the complexes assemble. Only the promoter and TFIIIC parts bear on this topic. It defines type 1 (5S: box A, intermediate element, box C) and type 2 (tRNA and similar: box A and box B) internal control regions. It gives approximate box coordinates in the standard tRNA numbering, a general consensus for each box in a table supplied by B. D. Hall, the observed range of box A to box B distances in natural yeast tRNA genes, and what is known of the allowed range from engineered genes. It also reports the binding of the yeast TFIIIC-like factor "T" to box B much more than box A, with equilibrium and mutation data. VA and Alu genes are assigned to type 2. It is a review; the data are from the cited primary papers and a personal communication.
+
+**Key findings.**
+
+- Coordinates: for tRNA genes box A and box B have "approximate coordinates 8-19 and 52-62", where bp 1 = 5' end of the mature tRNA and the base pairs coding for the extra arm and some D-loop nucleotides are omitted from the count (p. 881 with p. 880 footnote on numbering). Box B is extended to "B+" (bp 45-62) because of mutations at bp 45-49 and protein contacts at bp 47-51 (B. D. Hall, personal communication) (p. 881).
+- Conserved bases: invariant U8, A14, G18 and G19 are in box A; G53, T55, C56, A58 and C61 are in box B (p. 881; the OCR prints "Us" and "Tss/A5S" for U8, T55, A58; the digits are read from the pattern of positions, reader's note).
+- Consensus (Table 2, p. 882, from Hall, written on the non-transcribed strand): box A printed as "TR CNNAGY" then, after a gap, "GG" (the page layout puts nucleotide 10 under the A string); box B "GGTTCGANTCC" with nucleotide 60 marked. The OCR of the box A consensus drops letters; the clean string could not be confirmed from a page image (reader's note). R = purine, Y = pyrimidine, N = any (p. 880 footnote).
+- Spacing: "In natural yeast tRNA genes, distances between boxes A and B vary from 31 to 93 bp, due to the varying lengths of extra arms and the presence of intervening sequences" (p. 881). This is the observed range in natural yeast genes. It is not given as a functional limit. For engineered genes: "A wide range of box A-B separations is allowed", separation varies 21 to 365 bp (*S. cerevisiae* tRNA-Leu3, 365 bp utilised both elements but less active), "approximately 30-60 bp are optimal", separations of 19 bp or less favour a nearby upstream pseudo-A box (pp. 881, 883).
+- Start site: for tRNA genes the start-to-box A distance stays constant for a given gene; box A dictates the start; deleting box A gives a new start via pseudo-A boxes (pp. 881-884). Alu: transcription starts 6-13 nt upstream of the region highly homologous to tRNA box A (p. 884). VA I: box A about bp 12/14 to 22, box B about 59/63 to 66/68, outer ICR bp 10-69, start site = bp 1 (pp. 880, 883).
+- Mutation effects: single changes at the yeast SUP4 box B bp 54, 56, 57 lower TFIIIC-like factor affinity 40- to 270-fold and promoter strength; C56 to G (noncoding strand) almost abolishes function and the footprint. G62 to C improves fit to the B consensus and raises affinity almost 4-fold. G10 to T in box A greatly depresses promoter strength but lowers affinity less than 2-fold; replacing the whole SUP4 box A reduces binding only 3-fold (pp. 896-897). Point mutants at 3 positions 5' of box A, 13 between the boxes and 5 beyond box B have no effect in the *S. cerevisiae* tRNA-Tyr gene (p. 881).
+- TFIIIC binding: "the interaction is much more strongly with box B than with box A"; a truncated gene with only B+ footprints, one with only A+ does not; DMS contacts are seen in both boxes (p. 895). SUP4 equilibrium binding constant 1.0 x 10^10 per M at 23 C in 150 mM KCl, selectivity ratio ca. 1.6 x 10^5 over a nonspecific site (p. 896). Affinity versus A-B spacing in tRNA-Leu3: flat for 43-54 bp, under 2-fold lower at 34 and 62 bp, 12-fold lower at 14 bp, 7-fold lower at the natural 74 bp (p. 897). 5S: box A (bp 50-64) directly involved in TFIIIC binding; intermediate element 67-72 and box C 80-97 determine TFIIIA affinity (p. 880).
+
+**⚠ Weaknesses and contradictions.** - Review; box consensus comes from an unpublished compilation by B. D. Hall (Table 2 footnote, p. 882). Mutation effects are almost all from yeast (SUP4, tRNA-Leu3, tRNA-Glu3) and *Xenopus* oocyte or cell-free assays. (p. 881, 896)
+- The box A consensus in the OCR text of Table 2 is incomplete; the layout text shows "TR CNNAGY" and "GG" separately. Compare Ciliberto 1983 "RGYNNARY-GG": the third-to-last letters differ in OCR ("AGY" versus "ARY"), probably an OCR artefact, not confirmed. (reader's note)
+- Survey note 04 (line 255) says the "31-93 bp" range "could not be verified". It is verified: p. 881 prints it exactly, but as the observed distance in natural *S. cerevisiae* tRNA genes, not as an allowed or tested functional range. Quoting it as an "A-B spacing range allowed by the promoter" would be wrong; the functional data on p. 883 and 897 give 21-365 bp tolerated in constructs and about 30-60 bp optimal. The sentence also does not say the measure is from the end of box A to the start of box B or from some other reference. (survey note disagrees, in part)
+- Survey note 01 (lines 153, 174, 250) says Geiduschek and Tocchini-Valentini 1988 was "not reached" or "abstract only"; now read in full.
+- The 5S promoter's box A (bp 50-64) is numbered from the 5S transcription start (bp 1), different from the tRNA numbering; they cannot be compared directly. (p. 880)
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Sections cover the intragenic 5S promoter (pp. 879-880: bp 50-97 of *Xenopus* 5S, the three elements, spacing between box A and intermediate element tolerates -3 to +10 bp only poorly), the tRNA promoter (pp. 881-883, with Table 2), other type 2 ICRs (VA, Alu, p. 883-884), 5' and 3' flanking sequences (pp. 884-887), 5S flanks, termination, and the factors. Table 2 lists, per gene (*S. cerevisiae* tRNA-Tyr, *S. pombe* tRNA-Ser, *C. elegans* tRNA-Pro, *Xenopus* tRNA-Met, with the consensus line and two DMS contact lines for *S. cerevisiae* tRNA-Glu and tRNA-Leu), the box A and box B sequences, the promoter-up and -down mutations, and for the two last genes the G contacts of factor "C/T" in the major groove. The text states that promoter-down mutations at positions where the consensus is N show the consensus was derived from genes of varying strength, and neutral mutations at conserved positions suggest conservation for other functions (p. 881). In B-less genes box B is "the major quantitative determinant of promoter strength, yet it is qualitatively dispensable", while box A deletion is replaced by pseudo-A boxes that give a new start (p. 883).
+
+In the TFIIIC section (pp. 895-898) the authors conclude the yeast C-like factor T is tightly anchored on B+, with a flexible link to box A over three helical turns; the incremental affinity from box A is only about 14-20 fold above nonspecific binding, so the specificity at box A is thought to arise from TFIIIC plus TFIIIB together (p. 897). The summary (p. 907) calls box B and box C strong binding sites for TFIIIC and TFIIIA, box A a weak site that anchors the start-site "ruler", and states the box A/B separations of natural genes "cluster around characteristic values" while the TFIIIC connector is flexible in sequence and helical orientation.
+
+**Quotes.**
+
+- "Internal deletions and substitutions in these genes define two domains, box A and box B, having approximate coordinates 8-19 and 52-62, respectively" (p. 881; The Intragenic tRNA Promoter)
+- "In natural yeast tRNA genes, distances between boxes A and B vary from 31 to 93 bp, due to the varying lengths of extra arms and the presence of intervening sequences within certain tRNA genes." (p. 881)
+- "separations of approximately 30-60 bp are optimal" (p. 883; The Intragenic tRNA Promoter)
+- "Genes with box A-B separations between 43 and 54 bp have the same affinity to the C-like factor within experimental error" (p. 897; TFIIIC)
+- "A variety of lines of evidence indicates that the interaction is much more strongly with box B than with box A" (p. 895; TFIIIC)
+- "initiation of in vitro transcription occurs 6-1 3 nucleotides upstream of the region showing high homology with the tRNA gene box A" (p. 884; Other Type 2 ICRs)
+
+</details>
+
+### Fichant GA, Burks C (1991). Identifying potential tRNA genes in genomic DNA sequences. J Mol Biol 220:659-671.
+
+[doi:10.1016/0022-2836(91)90108-i](https://doi.org/10.1016/0022-2836(91)90108-i) · PMID: not verified · Read: full text (Fichant_1991_JMB.pdf; Tables 4A and 4B read from the page image)
+
+The authors wrote the program later called tRNAscan, which finds nuclear tRNA genes in long DNA. It runs seven tests: a T-psi-C signal and a D signal each scored against a consensus matrix, base-pairing of the T-psi-C, D, aminoacyl and anticodon arms (an intron up to 60 nt is allowed), and the T 5' of the anticodon. The matrices come from 242 nuclear tRNA sequences in GenBank (Rel. 61). Scanning GenBank Rel. 66 found 97.5 % of 744 known tRNA genes and flagged 42 new candidates, 16 of which resemble real tRNA genes, giving a false-positive rate of about 0.003 % (abstract text garbled; Table 1 total reads 0.005 (0.003)). The paper prints no A box or B box string; it uses the D region (positions 8-15) and the T-psi-C region (positions 48-62) as the two conserved regions that correspond to the intragenic promoter blocks.
+
+**Key findings.**
+
+- The promoters of eukaryotic tRNA genes "are intragenic and split into two sequence blocks: A and B (Geiduscheck & Tocchini-Valentini, 1988)", corresponding to the two conserved regions "located in the T-Y-C and D regions"; exact positions are hard to predict because of occasional insertions between fixed positions (p. 660).
+- T-psi-C signal: positions 48-62 (standard numbering), invariant G53, T55, C56, C61 (Table 4A, p. 668: each 1.000; also A58 0.988, G52 0.777, C62 0.769, C48 0.810). D signal: positions 8-15, invariant T8, G10, A14 (Table 4B, p. 668: each 1.000; also C11 0.640, G15 0.750, T12 0.400, C13 0.490, A9 0.510 / G9 0.420). Both from 242 nuclear tRNAs.
+- Search geometry: scan starts at position 44; the D signal is searched 120 to 37 nt upstream of the T-psi-C signal (37 = minimum without insertions; 120 allows an intron of up to 60 nt) (pp. 661-662).
+- Accuracy: 97.5 % of 744 known genes found (19 missed); 42 new predictions, 16 very similar to known tRNA genes; false-negative rates by division from 0 % (rodents) to 13 % (vertebrates, 3 of 23); Marvel (1986) had 4.2 % false negatives (pp. 659, 662-666).
+- The invariant bases are a subset of those of Staden (1980), who also treated positions 55 and 58 as invariant; Bertling (1989) found G10 not invariant and A or G at position 14 (p. 668).
+
+**⚠ Weaknesses and contradictions.** The program scores tRNA structural signals (D region 8-15, T-psi-C region 48-62), not promoter function; it equates them with the A and B blocks only by citing a review (p. 660) and gives no A/B strings, spacing in bp, or mutation data. Organellar and degenerate tRNAs are excluded (p. 667); bacterial sets have the most false negatives (p. 666). Thresholds were tuned on the training set although only 25 % of test sequences were identical to a training sequence (p. 666). The OCR of the false-positive figure in the abstract is garbled ("0903~0"); the 0.003 % reading is the reader's (consistent with Table 1). Survey notes: 04_box_definitions line 95 says "abstract only" and that the consensus strings used by tRNAscan 1.3 were not reached: the paper uses matrices (Tables 4A, 4B) rather than strings, so there are no strings in it to find (survey note disagrees, partly); the 97.5 %, 744 and 0.003 % figures agree with the paper.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The algorithm (Fig. 2, p. 661; Table 5, p. 669): (1) T-psi-C matrix match with 3 to 4 invariant bases (full score) or 2 (threshold); (2) T-psi-C arm with a 7-base loop and 4-5 bp stem; (3) D signal with 3 invariant bases or 2; (4) D arm with 3 or 2 bp; (5) aminoacyl arm 7 or 6 bp; (6) anticodon arm 5 or 4 bp with an intron search; (7) T before the anticodon. A tRNA gene is called when the general score SG is at least 5 (maximum 6); on the training set this gave no false positives and five false negatives (98 %, p. 669). The score S compares a window to the matrix and varies between 0 and 1 (Equation 2, p. 668).
+
+Test sets (Table 1, p. 662): primates 41 genes (1 missed), rodents 50 (0), vertebrates 23 (3), invertebrates 141 (3), plants 177 (4), bacteria 312 (8). Missed genes were the opal suppressor serine tRNAs (bulge in the T-psi-C arm and two extra nucleotides between U8 and A14), tRNAs with an 8-nt T-psi-C loop, a gene with a 113-nt intron, or genes with more than two degenerate patterns (pp. 663-664). The authors say the program is built for automatic scanning and would need relaxed thresholds for small regions, and that it cannot handle organellar tRNA genes or highly degenerate tRNA-like sequences (p. 667). SINEs and Alu are not treated.
+
+**Quotes.**
+
+- "In eukaryotes, tRNA genes are transcribed by RNA polymerase III. The corresponding promoters are intragenic and split into two sequence blocks: A and B" (p. 660; Results and Discussion)
+- "The T-Y-C signal region extends from positions 48 to 62 (Fig. l), according to the standard tRNA numbering system" (p. 668; Appendix (b); the text layer shows psi as Y)
+- "Four invariant positions are found within positions 48 to 62: G at position 53, T at position 55, C at position 56, and C at position 61." (p. 668; Appendix (b))
+- "Among the eight possible positions, three were found to be invariant: T at position 8, G at position 10, and A at position 14." (p. 668; Appendix (b))
+- "Rather than using a simple consensus sequence to identify potential signals associated with tRNA genes, we have used a consensus matrix and a corresponding score value." (p. 666; Results and Discussion (d))
+
+</details>
+
+### Pavesi A, Conterio F, Bolchi A, Dieci G, Ottonello S (1994). Identification of new eukaryotic tRNA genes in genomic DNA databases by a multistep weight matrix analysis of transcriptional control regions. Nucleic Acids Res 22:1247-1256.
+
+[doi:10.1093/nar/22.7.1247](https://doi.org/10.1093/nar/22.7.1247) · [PubMed 8165140](https://pubmed.ncbi.nlm.nih.gov/8165140/) · PMID: 8165140 · Read: full text (Pavesi_1994_NAR.pdf)
+
+The authors built a search program for nuclear tRNA genes that uses only the A box, the B box, a Pol III terminator (4 or more T) and the distances between them. They trained it on 231 distinct tRNA genes aligned from EMBL and GenBank, and made weight matrices (natural logarithm of relative base frequency per position, with gaps allowed in the A box) and two weight vectors for the distances. The search has four steps, each with a cut-off. It found 933 of 940 known nuclear tRNA genes (0.74 % false negatives) and 30 new candidates; two of them transcribed in a yeast nuclear extract. False positives were 0.0137 %, mostly tRNA-derived repeats and pseudogenes, especially in rodents. A special rule set finds selenocysteine tRNA genes, and a subroutine finds B boxes outside the gene. The matrices themselves are "data not shown"; only the frequency tables and cut-offs are printed.
+
+**Key findings.**
+
+- A box and B box defined by weight matrices over aligned positions in standard tRNA numbering: A box columns 7 to 25 (with gap columns 17, 17a, 20a, 20b), B box 52 to 62 (11 nt) (Table 1, p. 1248). Training set: 231 distinct genes after removing redundant sequences and pseudogenes (starting from 115 aligned ICRs of Sharp et al. 1985) (p. 1248).
+- Consensus strings printed in the Introduction: A box "GTGGCNNAGT-- GGT-AGNGC" (OCR text; dashes mark empty positions) and B box "GGTTCGANTCC", plus a terminator of 4 to 6 T downstream of B (p. 1247). The worked example (ATPATY1 tRNA-Tyr) has B box GGTTCGAATCC with score -1.92 (Fig. 1 legend, p. 1249).
+- Spacing: A box found "at a distance comprised between 24 and 139 nucleotides upstream of the B box"; reference points: D is the distance "between the last base of the A box and the first base of the B box" (Table 2 footnote). The 139 limit allows an intron up to 113 nt, the maximum seen (DMTGYC) (p. 1248). Distribution (Table 2, p. 1248): 24-30 bp 146 genes, 30-36 37, 36-42 22, 42-48 9, 48-54 4, 54-60 5, 60-66 2, 66-72 1, 72-78 1, 78-84 1, 138-144 1 (extracted counts add up to 229 of 231; see Weaknesses).
+- Cut-offs: B box first score at least -14.14 (includes all training B boxes); intermediate score (B + A + spacing) at least -31.25, which keeps 98.7 % of training genes except three selenocysteine genes; total score (adds terminator distance) at least -31.80, keeping 97.4 % except all six selenocysteine genes (pp. 1248-1249). Terminator: 4 or more T, up to 133 nt after the B box; mean distance 20 nt (SD 13.5, n=231) (pp. 1248, 1252).
+- Gene boundaries are inferred by moving 6 nt upstream of the A box 5' end and 11 nt downstream of the B box 3' end; the anticodon is 8 nt downstream of the A box 3' end (p. 1249).
+- Selenocysteine tRNA genes: B box score between -2.2 and -3.6, a decanucleotide matching "GGTCYGG/TGGT" located 36 nt upstream of the B box, plus a terminator (p. 1251). Extragenic B boxes: cut-off -9.30, up to 100 nt after the intragenic B box; five new ones in four groups; in D. discoideum known ones lie 37-50 nt (single) and up to 94 nt (double) after the intragenic B box (p. 1253; Table 5, p. 1254).
+- SINE relevance: of 149 false positives in rodent DNA, 76 were rat ID, 49 mouse B2, 1 B1 and 9 Alu-type sequences; false positives per random-permutation ratio 37 in rodents versus 1 in fungi, linked to tRNA-derived interspersed repeats (pp. 1254-1255).
+
+**⚠ Weaknesses and contradictions.** - The weight matrices are "data not shown"; only the raw counts of Table 1 are printed, and the extracted text of Table 1 is garbled, so no matrix could be rebuilt from this PDF text. Compilation available "on request" (p. 1255). Table 2 class counts add up to 229, not 231 in the extracted text (OCR or table error, not resolved; reader's note).
+- Spacing is the distance between the end of the A matrix (position 25) and the start of the B box (52), so it is not the same quantity as the A-to-B distances of Ciliberto or Geiduschek; the spacing score is also a distribution of 6-nt classes from natural genes, so it encodes the natural spread, not a functional limit. (reader's note)
+- Tested only on nuclear tRNA genes; high false-positive rate from tRNA-derived SINEs is acknowledged (p. 1254). Only 2 of 30 candidates tested in vitro (p. 1253). Training set is natural genes, so atypical A boxes (gaps at 17/17a/20a/20b, D. discoideum, T. brucei) are missed (p. 1252).
+- Survey note 04 (lines 10, 82, 242) quotes the tRNAscan-SE C code: search window 24-140 (`MAX 140`), A-B distance scored only 24-66 with a flat penalty outside, "-32.1 in relaxed mode", selenocysteine A box 26 nt from the B box. The paper prints 24 to 139 (not 140), distance classes up to 144 in Table 2, no -32.1 value, and a selenocysteine A box "36 nucleotides upstream of the B box" (pp. 1248, 1251, Fig. 1 legend). The differences come from the later re-implementation and could concern the reference point; they are not paper claims (survey note disagrees, in part). The survey statement (04, line 93) that the paper's tables were "not reached" is now out of date: Table 1 and 2 are in the PDF (Table 1 garbled).
+- Survey note 04 (line 88) reads the box A matrix as T8 R9 G10 Y11 ... A21 (positions 8-19 plus tail). The paper does not print a box A string with position numbers, only the garbled "GTGGCNNAGT--GGT-AGNGC" in the Introduction; the paper cannot confirm the survey's reading. (reader's note)
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The method follows Staden's weight-matrix procedure. Scores are sums of ln(frequency / number of aligned sequences) per position; absent bases get 1/231 (Table 1 footnote, p. 1248). The four steps of Fig. 1 (p. 1249) are B box, A box plus spacing, then terminator plus distance, and the final gene call. Table 3 (p. 1251) gives results per taxonomic group; extracted values: total 70,513,345 nt scanned, 72,760 known gene entries listed, 0.74 % false negatives, 30 new genes, 241 false positives (0.0137 %), 17 in random permutations. False negatives per group: primates 0, rodents 0, vertebrates 1.30 %, invertebrates 1.04 %, plants 0.93 %, fungi 0.65 % (pp. 1250-1252). The seven missed genes lack a terminator (two dimeric tRNA genes, one plant gene, one bovine gene), have an unusual A box with all of 17, 17a, 20a and 20b occupied (two D. discoideum tRNA-Leu genes) or a non-canonical A box (T. brucei tRNA-Arg), as discussed on p. 1252. The older algorithm of Fichant and Burks (1991) had 2.5 % false negatives on 432 genes and a 4-fold lower false-positive rate (0.0033 %); the two programs are nearly complementary (p. 1254). Two new genes (SPCEN114, ATENGE) gave alpha-amanitin-insensitive transcripts in a *S. cerevisiae* nuclear extract from PCR fragments (Fig. 3, p. 1253). Upstream base composition of candidates (A 37 %, T 32 %) matches 576 known genes (p. 1255). Table 4 (pp. 1252-1253) lists the 30 new genes and Table 5 the extragenic B boxes with sequences such as "GGTTCAAAGCC" (OCR shows O for G).
+
+**Quotes.**
+
+- "the identification and position analysis of the A box at a distance comprised between 24 and 139 nucleotides upstream of the B box" (p. 1248; Description of the algorithm)
+- "Boxes of eleven nucleotides having a score value greater than, or equal to, -14.14 (a cut-off value which includes all of the B boxes in our sample set) are accepted." (p. 1248)
+- "D is the distance between the last base of the A box and the first base of the B box." (p. 1248; Table 2 footnote)
+- "The cut-off for the intermediate score was set at a value of --31.25" (p. 1248; Description of the algorithm)
+- "moving 6 nucleotides upstream of the 5' end of the A box and 11 nucleotides downstream of the 3' end of the B box" (p. 1249)
+- "76 rat ID sequences, 49 mouse B2" (p. 1254; Discussion)
+
+</details>
+
+## 3. SINEs found, and their tRNA origin (1979-1991)
+
+### Kramerov DA, Grigoryan AA, Ryskov AP, Georgiev GP (1979). Long double-stranded sequences (dsRNA-B) of nuclear pre-mRNA consist of a few highly abundant classes of sequences: evidence from DNA cloning experiments. Nucleic Acids Res 6:697-713.
+
+[doi:10.1093/nar/6.2.697](https://doi.org/10.1093/nar/6.2.697) · PMID: not known · Read: full text (Kramerov_1979_NAR.pdf)
+
+The authors wanted pure copies of the short hairpin-forming RNA pieces (dsRNA-B) found in mouse nuclear pre-mRNA. They cut mouse DNA with HindIII and EcoRI, put it into pBR322, and picked about 110 random clones. They tested which clones bind labeled dsRNA-B. About half of the 30 clones they checked individually did. Cross-hybridization showed that two sequence classes make up about three quarters of dsRNA-B. They called them B1 and B2. Melting of hybrids showed that B1 copies differ by at most about 3% and B2 copies by up to about 9%. The sequences are repeated tens of thousands of times in the mouse genome. This is a hybridization paper only: it has no sequence, no polymerase III and no tRNA. It is the discovery of the B1 and B2 repeat families as clones. The authors call their copy-number calculations "very approximate".
+
+**Key findings.**
+
+- Two abundant classes of dsRNA-B sequence were defined by hybridization and named B1 (about 50% of purified dsRNA-B after correction for 60% hybridization efficiency) and B2 (about 20-25%); together about three quarters of dsRNA-B (p. 705).
+- Sequence size: B1 was estimated at about 400 bp by hybridization (a 2.5 kb clone insert, 16% homologous to other B1 clones) (p. 707). The 1980 sequencing paper showed B1 is only about 130 bp and says this paper overestimated the length (Krayev 1980, p. 1212).
+- Divergence from melting temperature: B1 copies differ by at most 3% of bases; B2 copies by up to 9% (p. 708-709).
+- Copy number (read from the page image, p. 709; the text layer is garbled): B1+B2 together "2x10^5 to 3x10^5 copies per genome"; B1 alone (4-8) x 10^4 copies, calculated from 0.5% of total DNA and a size of 200-400 bp. About a quarter of B1 copies are in inverted-repeat (palindrome) pairs; three quarters are single (p. 709-710).
+- No Pol III promoter, A or B box, or tRNA is mentioned anywhere in the paper (the words "polymerase", "promoter", "tRNA" were searched: only *E. coli* core polymerase in the Tm experiment, and yeast tRNA as carrier). Pre-mRNA is 2-3 times enriched in B1/B2, which the authors read as preferential transcription of these sequences, without naming the polymerase (p. 710).
+
+**⚠ Weaknesses and contradictions.** - Hybridization only; no sequences were determined, so no box positions can come from this paper.
+- The B1 length of about 400 bp is an overestimate; the same group corrected it to about 130 bp in the next paper (Krayev 1980, p. 1212). Copy numbers rest on that size and are called "very approximate" (p. 710).
+- Size, divergence and copy numbers come from Tm and filter binding with 60% efficiency assumed (p. 705).
+- (survey note disagrees) The survey notes, section "Gaps" under Q4, say Kramerov et al. 1979 "could not be located". The paper exists in the library (NAR 6:697-713) and is cited as ref. 6 by Krayev 1980 and ref. 1 by Krayev 1982. It is the cloning paper for B1/B2 and contains nothing on Pol III.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Mouse DNA (embryos for cloning, Ehrlich ascites cells for other work) was cut with HindIII + EcoRI and ligated into pBR322 cut the same way. The host was *E. coli* chi1776, in P3 containment (p. 700-701). Clones were pooled in fives on nitrocellulose in 5% formaldehyde (to stop palindromes from snapping back) and hybridized with 3H-dsRNA-B, 125I-total dsRNA and 32P palindromic DNA. Six pools with the highest binding were split. Fifteen of 30 individual clones bound dsRNA; the authors say at least 20% and at most 50% of random clones carry such sequences (p. 702).
+
+In saturation experiments (Fig. 1, p. 703) clones fell into four groups binding 39-45%, about 30%, about 23% and 11-16% of dsRNA-B. Because these sum to more than 100%, many clones share a sequence. Re-hybridization of dsRNA-B pre-selected on clone 35 or clone 14 (Table 1, p. 704) showed that clones 4, 31 and 35 carry the same sequence (B1), while clones 14, 61 and 63 carry a different one (B2) that does not cross-hybridize with B1. Group I clones carry both, group II B1, group III part of B1, group IV B2 (p. 705-706).
+
+Tm of cRNA hybrids (Fig. 2, p. 708): cRNA-B1 hybrids on other B1 clones are only 1-2 degrees C below the homologous hybrid (at most 3% mismatch); cRNA-B2 hybrids are 4-5 degrees C lower (up to 6-9%). Total dsRNA-B hybrids melt at 83 degrees C (B1) and 79 degrees C (B2). Table 3 (p. 710): clones with B1 bind 0.4-0.52% of total mouse DNA, the clone with B1 and B2 about 1%; palindromic DNA is 4-6 times enriched in B1 (2.5-3% binding) and about 0.13% of total DNA is B1 in inverted repeats. Pre-mRNA binds 1.5% (B1 clones) and about 0.6% (B2 clones).
+
+**Quotes.**
+
+- "The upper limit for mismatching is 3% of bases but in fact it may be even lower." (p. 711; Discussion)
+- "Family B2 of sequences is more heterogeneous." (p. 711; Discussion)
+- "Considering the fact that they are mostly represented by a few types of very abundant sequences, one may conclude that the number of these individual sequences should be equal to or higher than several tens of thousands of copies." (p. 709; Results)
+
+</details>
+
+### Krayev AS, Kramerov DA, Skryabin KG, Ryskov AP, Bayev AA, Georgiev GP (1980). The nucleotide sequence of the ubiquitous repetitive DNA sequence B1 complementary to the most abundant class of mouse fold-back RNA. Nucleic Acids Res 8:1201-1215.
+
+[doi:10.1093/nar/8.6.1201](https://doi.org/10.1093/nar/8.6.1201) · [PubMed 7433120](https://pubmed.ncbi.nlm.nih.gov/7433120/) · PMID: 7433120 (from the survey notes) · Read: full text (Krayev_1980_NAR_B1.pdf)
+
+The group sequenced three copies of the mouse B1 repeat from two clones (Mm31 with one copy, Mm35 with two copies in the same direction) with the Maxam-Gilbert method. Each copy is about 130 bp. They built a majority-rule consensus. Each copy differs from it by 4% and any two copies by about 8%. The substitutions are spread evenly. Each B1 has, on one side only, a block of A(m)C(n) repeats (m = 2-8, n = 1-2, 31-69 bp long) and in one case a 74-nt polypurine block built mostly from AAAAG. The only function they propose is in splicing, because two stretches of B1 look like exon-intron junctions. Pol III, tRNA and promoter boxes are not mentioned. Three copies is a very small sample.
+
+**Key findings.**
+
+- Length and divergence: B1 is 129-130 bp; the consensus differs from each copy by 5-6 substitutions (4%); any two copies differ by 8%; GC content of the consensus is 59% (read from the page image; the text layer says 53) (p. 1206-1207).
+- B1 consensus as printed in Fig. 3 (transcribed from scan, p. 1207), numbered from the first base C, no coordinates printed: "CCGGGCA TG GTGGTGCATG CCTTTAATCC CAGCACTCGG GAGGCAGAGG", then "CAGGCGGATT TCTGAGTTCG AGGCCAGCCT GGTCTTCAGA GTGAGTTCCA", then "GGACACCAGG GCTACAGAGA AACCCTGTCT". The A-rich tail varies and is not part of the unit.
+- Copy number (taken from the 1979 paper, not measured here): "40,000-80,000 copies" of B1 per genome (p. 1202).
+- The flank on one side of every B1 is a strand-asymmetric A-rich block (A(m)C(n), poly-A); the flank on the other side is unrelated in the three copies. The authors treat the A-rich block as a similar motif and not as part of B1 (p. 1208-1212).
+- No A or B box, no Pol III transcription and no tRNA similarity is stated. The only homology reported is to splicing junctions: 12 of 13 bases at the first junction and 8 of 10 at the second match the mouse beta-globin large intron (p. 1213). The Pol III promoter-like reading of B1 first appears in the 1982 paper (Krayev 1982, p. 7468).
+
+**⚠ Weaknesses and contradictions.** - Three copies only, from two cloned fragments (p. 1201).
+- The OCR text layer disagrees with the page image on GC content (53 vs 59%); the image value is used (p. 1207).
+- The only function discussed is splicing; no Pol III link is made (p. 1212-1214). The survey statement that B1 box strings were "not reached" is correct as far as this paper goes: it holds only the sequence.
+- (survey note disagrees) none: the survey statements on this paper (about 130 bp, three copies, 4%, A(m)C(n) blocks) are supported.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Mm31 (1.0 kb insert) and Mm35 (2.3 kb insert) were mapped with BspI, TaqI and HpaII, and B1-containing fragments were located by Southern blots with 125I-dsRNA-B (Fig. 1-2, p. 1204-1206). Three homologous regions were sequenced and the consensus is the base found in two of three copies (p. 1206). Differences from the consensus in Fig. 3 are single bases, with one extra base in B1c. The sequence has no long palindromes. The tetranucleotide AGGC appears four times on one strand and twice on the other (p. 1207).
+
+The 3' flank of each B1 (Fig. 4A, p. 1208) is a run of A with some C, and in B1b a run of 12 A; the other flanks (Fig. 4B) are unrelated. The A(m)C(n) blocks are 31 to 69 bp long and sit a few non-homologous bp from the end of the 130 bp unit (p. 1210). Fig. 6 (p. 1213) aligns two parts of B1 (separated by 46 nt) with the exon-intron and intron-exon junction consensus of Lerner et al. A 10-nt stretch of B1 (UAAUCCCAGC) equals a large T1 oligonucleotide in human dsRNA seen by Jelinek (p. 1214).
+
+**Quotes.**
+
+- "All the three have a length of about 130 base pairs and are very similar in their base sequence." (p. 1201; Abstract)
+- "The deviation from the average sequence is equal to 4% and the overall mismatch between each two is not higher than 8%," (p. 1201; Abstract)
+- "The sequencing has revealed the existence of very peculiar A-rich sequences in close proximity to each of the B1 units." (p. 1212; Discussion)
+- "CCGGGCA TG GTGGTGCATG CCTTTAATCC CAGCACTCGG GAGGCAGAGG" (p. 1207; Fig. 3; transcribed from scan)
+
+</details>
+
+### Krayev AS, Markusheva TV, Kramerov DA, Ryskov AP, Skryabin KG, Bayev AA, Georgiev GP (1982). Ubiquitous transposon-like repeats B1 and B2 of the mouse genome: B2 sequencing. Nucleic Acids Res 10:7461-7475.
+
+[doi:10.1093/nar/10.23.7461](https://doi.org/10.1093/nar/10.23.7461) · [PubMed 6296779](https://pubmed.ncbi.nlm.nih.gov/6296779/) · PMID: 6296779 (from the survey notes) · Read: full text (Krayev_1982_NAR_B2.pdf)
+
+They sequenced two copies of B2 (clones Mm14, 1.6 kb insert, and Mm61, 2.5 kb insert) and combined them with five published rodent copies (mouse next to a U6 pseudogene, two rat, two hamster) into a consensus. B2 is about 190 bp, individual copies differ by 3-5% from the consensus, and the unit ends in an AT-rich stretch about 30 bp long and an oligo(dA) run of 10-15 nt. The copies are flanked by 15-16 bp direct repeats which differ between copies. The key result for this topic: B2 contains two short stretches matching the putative Pol III split promoter, taken from Fowlkes and Shenk (1980) and Galli et al. (1981), and B1 has the same two-part promoter-like structure at the same distance from the 5' end. B2 also resembles 4.5S RNA I. The authors propose B1 and B2 are a new class of transposon-like elements. They did not test transcription: the support is the published Alu and hamster in vitro work. They are cautious that small B-RNAs might be pre-mRNA processing pieces and not Pol III products.
+
+**Key findings.**
+
+- Boxed Pol III consensus strings printed in Figs. 4A and 5C (transcribed from scan, p. 7467-7468): first (A-box-like) segment "TGGCNNAGTGG"; second (B-box-like) segment "GGGTTCGANNCC" (Fig. 4A shows it split at the line break as "GGGTT" and "CGANNCC"). The paper does not use the words "A box" and "B box" here, only "split promoter" and "two segments" (p. 7466-7468).
+- Where they sit (reference point: base 1 of the B2 consensus, numbering printed in Fig. 4A, which starts "1-GGGGCTGGAGAGATGG..."): in the homology scheme of Fig. 5A the first segment lies within B2 3-23 and the second within B2 39-74; in Fig. 5B the second B2 filled box is drawn between positions labelled 61 and 69 (p. 7468). Reader's note: by counting the printed consensus, the first boxed stretch aligns with TGGCTCAGTGG at about B2 14-24, and the second with GAGTT|CAATTCC at about 58-69. For B1 (numbered from the 5' end of the B1 consensus) the two segments are at B1 46-66 and B1 78-102 in Fig. 5A (further homologies B1 22-34 and 61-74). "The two parts of the split ENA polymerase III promoter are located at the same distance from the 5'-end in both repeats" (p. 7469; "ENA" is an OCR error for RNA).
+- Size and copies: B2 about 190 bp (the two copies are 190 and 19? bp; the last digit is unreadable in the text); the two copies differ by about 7% from each other and individual copies by 4% from the consensus; "Each of them is present In 50 to 100 thousand copies" for B1 and B2 each, "more than 10^5 copies" together (abstract) (p. 7461-7462).
+- Pol III status: shown only by reference to in vitro transcription of cloned human Alu and hamster B2-like DNA (start at the repeat 5' end, 3' end outside the repeat, terminated at oligo(T), products up to 600-800 nt); in vivo "it is not clear". A TTCTTT stretch in the B2 A-rich region resembles the tRNA gene terminator (p. 7470).
+- Small-RNA link: about 83% homology to 4.5S snRNA I in B2 nt 3-32 and 58-79; the authors say B-type repeats are unlikely to be truncated 4.5S pseudogenes since they are longer than the RNAs (p. 7466, 7472). The 5' 55 bases of B1 are 82% homologous to human Alu (p. 7469). No tRNA assignment is made.
+
+**⚠ Weaknesses and contradictions.** - The Pol III promoter is a sequence resemblance to a consensus taken from other genes (Fowlkes and Shenk 1980; Galli et al. 1981); no B2 transcription was done (p. 7466, 7470).
+- Positions are given only as figure labels; the text states no box numbers. The B2 numbers marked "reader's note" above are the reader's count from the printed consensus.
+- Copy number "50 to 100 thousand" per family is carried over from the 1979 paper (4-8 x 10^4 for B1; 2-3 x 10^5 together), not measured here (p. 7462).
+- (survey note disagrees) The survey says verbatim box strings for B1/B2 "were not reached"; this paper prints TGGCNNAGTGG and GGGTTCGANNCC. The survey's B2 "ca. 190 bp ... 3-5%" and "regions of homology to the RNA polymerase III split promoter" are supported.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The two clones from the earlier work were sequenced (Figs. 1-2, p. 7463-7464). Their B2 units are marked by the disappearance of homology and by flanking direct repeats of 15 and 16 bp (p. 7463). The unit ends in a variable AT-rich sequence of about 30 bp and an oligo(dA) stretch of 10-15 nt, the most variable part. The consensus in Fig. 3 uses seven copies: Mm14, Mm61, mouse Mm34 (flanking the U6 pseudogene, from Oshima et al.), rat RGH1 and RGH2, and hamster CHO49 and CHO250. Mouse copies are 4% from the consensus, rat 7%, hamster 16% and 4% (p. 7465-7466). The CCT insertion in B2 is variable (one nucleotide in some copies).
+
+Fig. 4A aligns the B2 consensus with mouse 4.5S RNA I, with the two boxed promoter segments and a histogram of conservation over the seven copies; Fig. 4B gives the exon-intron junction homologies (positions labelled 50-61 and 62-73). Fig. 5 compares B1 and B2 with each other and with 4.5S RNA, human Alu and papova virus origins. Three further short segments (20, 31 and 13 bp) of B2 are 70-84% homologous to B1 but sit at different positions (p. 7467-7469). The authors list features shared by B1 and B2: promoter-like segments, an A-rich region on the same flank, and 10-20 nt direct repeats flanking copies (p. 7469). They argue for a transposon-like nature in which the Pol III transcript is reverse-transcribed (after Jagadeeswaran et al. 1981) and ask how many copies are functional genes and how many pseudogenes (p. 7470-7471).
+
+**Quotes.**
+
+- "Each of them is present In 50 to 100 thousand copies in the mouse genome" (p. 7462; Introduction)
+- "The 5'-end of an in vitro transcript exactly coincided with the beginning of the repeat while the 3'-end was located usually outside of the latter." (p. 7470; Discussion)
+- "Regions corresponding to the second promoter segment in B1 and B2 are homologous." (p. 7467; Comparison of B1 and B2)
+- "The repetitive unit is flanked with short perfect direct, repeats." (p. 7463; Results)
+- "TGGCNNAGTGG" and "GGGTTCGANNCC" (p. 7467-7468; Figs. 4A and 5C, boxed; transcribed from scan)
+
+</details>
+
+### Daniels GR, Deininger PL (1985). Repeat sequence families derived from mammalian tRNA genes. Nature 317:819-822.
+
+[doi:10.1038/317819a0](https://doi.org/10.1038/317819a0) · [PubMed 3851163](https://pubmed.ncbi.nlm.nih.gov/3851163/) · PMID: 3851163 (from the survey notes) · Read: full text (Daniels_1985_Nature.pdf; scan, all 4 pages read as images)
+
+The galago Monomer and Type II SINE families have Pol III promoters of the tRNA kind, and the authors show that these families were made from a tRNA gene. They sequenced 17 Monomer copies, built a consensus and compared it with all mammalian tRNA genes in GenBank and the literature. The Monomer consensus is about 68% identical along its whole length to a human methionine tRNA gene, and Type II is 62% identical. They then looked at two other families: rat ID, which fits an alanine tRNA gene of *Bombyx mori* at 73% (an earlier comparison with human phenylalanine tRNA gave 64%), and mouse B2, which fits a rat serine tRNA gene at 64% over the first 100 bases. They conclude many SINEs are amplified tRNA pseudogenes. The evidence is sequence comparison only; no new transcription was done. They state the ID and B2 progenitors are the best match found, not proven.
+
+**Key findings.**
+
+- Promoter boxes: the Pol III promoter (block A and B) of the Type II family, and so of the Monomer, is "closely homologous with the tRNA promoter consensus sequence" (p. 820). Exact box strings and positions are not printed in this paper; boxes A and B are only drawn in Fig. 1 (p. 820). They are printed in the 1991 paper (below).
+- tRNA assignments: Monomer consensus about 68% to human Met tRNA (Fig. 2a, first 100 bases shown; homology along the entire length; anticodon CAT); Type II 62%; rat ID 73% to *Bombyx mori* Ala tRNA (anticodon AGC against ID AGG; earlier 64% to human Phe tRNA); mouse B2 64% to rat Ser tRNA (anticodon GCT), with several bases missing around B2 position 60, which matches the loop between the anticodon stem and the T stem (p. 819-821).
+- Structure (Fig. 1, p. 820): human Alu dimer 1-294 with the left unit ending at 133 and a 31 bp insert; galago Type I 1-290 (132; 28); Type II 1-270 (117; 28); Monomer 1-98. All carry an A box and B box drawn in the left half, a 3' oligo-dA and flanking direct repeats.
+- Copy number: human Alu "in excess of 500,000 copies in the haploid human genome" (p. 819). No amplification of the Monomer was seen outside galago (hybridization to cow, mouse, tree shrew, lemur, owl monkey, rhesus monkey and human; data not shown, p. 821).
+- Pol III: "Most SINEs contain an intragenic RNA polymerase III promoter that initiates transcription at the 5' end of the repeated DNA sequence" (abstract, p. 819), citing earlier Alu and hamster work; no new experiment here. The authors also say B1 and primate Alu appear to derive from the 7SL RNA gene (p. 821).
+
+**⚠ Weaknesses and contradictions.** - Sequence comparison only, in a short Letter; key data (the 17 Monomer sequences, the species hybridization) are "data not shown" (p. 820-821). The 68% and 62% figures are for one tRNA gene each; the Type II comparison covers only its first 100 bases (Fig. 2a).
+- The best Ala match for rat ID is a silkworm (*Bombyx mori*) gene, not a mammalian one, and the authors admit they cannot exclude another tRNA gene (p. 821). Sakamoto and Okada (1985, p. 136) found ID most similar to Phe tRNA (45 of 57 tRNA-like nucleotides identical): this conflicts with Daniels and Deininger on ID, and on B2 (lysine tRNA5 there, serine tRNA here). Both are from 1985 and independent.
+- No A/B box strings, only drawn boxes (p. 820).
+- (survey note disagrees) The survey gives "rat identifier -> alanine tRNA" without saying the matching gene is from *Bombyx mori*, and "mouse B2 -> serine tRNA" without saying it is a rat gene and over the first 100 bases only; the paper itself hedges on both (p. 821). The survey's other points (Monomer 68%, Type II 62%, Met tRNA, "amplified tRNA pseudogenes") are supported.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The text compares the Monomer consensus (built from 17 sequenced copies; data not shown) with every mammalian tRNA gene in GenBank and the literature (Fig. 2). Most tRNA genes had homology to blocks A and B, but a series of Met tRNA genes matched along the whole length. Fig. 3 draws the human Met tRNA cloverleaf next to the folded Monomer consensus (b), a part of B2 (c) and the ID consensus (d). The D stem, anticodon stem and T stem pair almost perfectly, the amino-acyl stem pairs less well, with an insertion of two bases in the D loop, and extra bases at both ends are said to resemble the unprocessed ends of tRNA transcripts (p. 820-821). Individual Monomer copies fit the tRNA structure less well than the consensus and "there is no evidence for compensating changes", so the structure is "a vestigial remnant" and not conserved (p. 820).
+
+For ID the first comparison gave 64% with human Phe tRNA, then a better match, 73% and evenly distributed, with the *Bombyx mori* Ala tRNA gene (p. 821). They say "we cannot exclude a similar tRNA gene as the actual progenitor". The discussion lists four features needed for SINE amplification (a Pol III promoter, a 3' oligo-dA for self-priming, no strong secondary structure that blocks reverse transcription, and no harm to the cell) and argues that tRNA-derived repeats fit (p. 821). It notes that other groups found the goat family, B2 and ID tRNA homologies independently (refs 6, 31; ref. 31 = Lawrence et al. 1985) (p. 821). Sakamoto and Okada 1985 is not cited.
+
+**Quotes** (all transcribed from page images).
+- "Most SINEs contain an intragenic RNA polymerase III promoter that initiates transcription at the 5' end of the repeated DNA sequence" (p. 819; abstract)
+- "Here, we demonstrate that the *Galago* monomer and type II SINE families are 68 and 62% homologous, respectively, with a human methionine tRNA gene" (p. 819; abstract)
+- "For these reasons we propose that the rat identifier family is derived from an Ala tRNA gene." (p. 821; text)
+- "Thus, we do not believe that the tRNA-like structure is under a strong evolutionary constraint in the monomer family, but is probably a vestigial remnant of its tRNA progenitor." (p. 820)
+
+**Quotes.**
+
+
+
+</details>
+
+### Sakamoto K, Okada N (1985). Rodent type 2 Alu family, rat identifier sequence, rabbit C family, and bovine or goat 73-bp repeat may have evolved from tRNA genes. J Mol Evol 22:134-140.
+
+[doi:10.1007/BF02101691](https://doi.org/10.1007/BF02101691) · [PubMed 3934392](https://pubmed.ncbi.nlm.nih.gov/3934392/) · PMID: 3934392 (from the survey notes) · Read: full text (Sakamoto_1985_JMolEvol.pdf)
+
+The authors compared published consensus sequences of four repeat families with all eukaryotic tRNAs, using dot-matrix plots and then alignment. The rodent type 2 Alu family (= B2, using the Krayev 1982 consensus) matched rat lysine tRNA5 best; rat ID matched phenylalanine tRNA; the rabbit C family and the bovine or goat 73-bp repeat matched glycine tRNA. In each case the similarity covers the promoter region and also the anticodon stem and loop, with matching bases on the same secondary structure. All four repeats lack the amino-acyl stem of the tRNA. They propose that each arose by joining a tRNA gene to a tRNA-unrelated block through nonhomologous recombination. The work is computer sequence comparison only: no transcription was done in this paper. In the authors' words it is the first report suggesting that specific tRNA genes are ancestors of repeats.
+
+**Key findings.**
+
+- Assignments (p. 134, Summary): type 2 Alu (B2) with lysine tRNAs (best rat tRNA-Lys5; tyrosine, cysteine and lysine tRNA2 less well); rat ID with phenylalanine tRNA (mammalian), less with isoleucine tRNA (mouse); rabbit C family with glycine tRNA (human); bovine or goat 73-bp repeat with glycine tRNA (human) (p. 136-138).
+- Strings as printed (transcribed from scan, p. 136, written as RNA): the type 2 Alu consensus in Fig. 1a begins "GAUGGCUCAGUGGUUAAGAGCACCUGACUGCUCUUCCGAAGGUCC-GAGUUCAAUUCCCAG" (ruler labels 12 to 70); the ID core line in Fig. 1b is "UAGCUCAGUGGUAGAGCGCUUACCUAGGAAGCGCAAGGCCCUGGGUUCGGUCCCC" (ruler labels 14 to 70). The paper does not name A or B boxes and gives no box positions; it says the matches are not confined to the promoter regions: "homologies are not confined to the promoter regions" (p. 136).
+- Extent: of the 75 core nucleotides of ID, 57 correspond to a tRNA and 45 are identical to Phe tRNA; of the 73 nt of the bovine or goat repeat, 56 correspond to a tRNA-related sequence (p. 137-138).
+- Pol III: "Alu family members can be transcribed by RNA polymerase III in vitro (Duncan et al. 1979) or in vivo (Allan and Paul 1984)" (p. 134). The 6S RNA made from rodent total DNA in vitro is identical with the transcript from the type 2 Alu family (Sakamoto et al. 1984, cited, p. 135); the ID core of 75 nt is expressed as a 6S RNA in rat brain (p. 135). The rabbit C family is "repeated about 170,000 times per haploid genome" (p. 134-135, quoting Cheng et al. 1984).
+- Common organisation (Fig. 7, p. 139-140): 5' leader block, tRNA-related block, tRNA-unrelated block, and an AT-rich (type 2 Alu, C family) or poly-A (ID) block. The GCUC D-stem motif (tRNA positions 10-13) is found in only 6 of the tRNAs for the 20 amino acids (Ala, Ile, Lys, Thr, Tyr, Phe) (p. 139-140).
+
+**⚠ Weaknesses and contradictions.** - Sequence comparison only; the tRNA progenitor for type 2 Alu is uncertain (cysteine tRNA unknown in vertebrates; four similar tRNAs) (p. 136).
+- Conflict with Daniels and Deininger 1985: ID is Phe tRNA here and Ala tRNA (a *Bombyx mori* gene) there; B2 is lysine tRNA5 here and serine tRNA there (Daniels 1985, p. 821). The two papers do not cite each other for these assignments.
+- No A or B box strings or positions are given; the paper speaks of "promoter regions" in general (p. 136-138). The statement about Pol III transcription of Alu cites other work.
+- Fig. 7 coordinates (numbers of nucleotides from the 5' end) could not be read from the text layer and were not read from the image (reader's note).
+- (survey note disagrees) none on the assignments (lysine, phenylalanine, glycine are correct). The survey's remark that this paper was "submitted/in press earlier" than Daniels 1985 could not be checked here: the PDF text carries no received date.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The comparisons used the program Genias on a PC-9800 computer; tRNA sequences came from Sprinzl and Gauss (1984), which covers the literature to about the end of 1983. The authors say about 50 vertebrate tRNAs are enough to survey, since isoacceptors are nearly identical across vertebrates (p. 135-136). For the type 2 Alu family they cannot name the progenitor with certainty, because the vertebrate cysteine tRNA sequence is unknown and four tRNAs are similar to each other (p. 136). For ID they speculate that brain-specific Pol III factors recognize the tRNA-like structure and that these could be tRNA-modifying enzymes or a synthetase (p. 136-137, after Sutcliffe et al. 1984). For the rabbit C and bovine or goat repeats the 5' region looks like a tRNA gene (Figs. 4-6).
+
+In the further discussion they note that in all four the tRNA-like part lacks the amino-acyl stem, and propose a model (Fig. 8, p. 140), after Jagadeeswaran et al. (1981): recombination of a tRNA gene with a tRNA-unrelated block, Pol III transcription, 3' processing, A-tail addition, reverse transcription and integration. They also report that a 6S RNA transcribed from salmon total DNA in vitro resembles lysine tRNA, with the work to be published (Matsumoto et al., in preparation) (p. 135).
+
+**Quotes.**
+
+- "The rodent type 2 Alu family, rat identifier (ID) sequences, rabbit C family, and bovine or goat 73bp repeat are most homologous with lysine tRNAs, phenylalanine tRNA, glycine tRNA, and glycine tRNA, respectively." (p. 134; Summary)
+- "The repetitive families mentioned have a common structural organization, with a tRNA-like sequence devoid of an aminoacyl stem region." (p. 134; Summary)
+- "Alu family members can be transcribed by RNA polymerase III in vitro (Duncan et al. 1979) or in vivo (Allan and Paul 1984)." (p. 134; Introduction)
+- "This is the first report to provide evidence suggesting that specific tRNA genes may be the evolutionary ancestors of repetitive sequences." (p. 138; Further Discussion)
+
+</details>
+
+### Daniels GR, Deininger PL (1991). Characterization of a third major SINE family of repetitive sequences in the galago genome. Nucleic Acids Res 19:1649-1656.
+
+[doi:10.1093/nar/19.7.1649](https://doi.org/10.1093/nar/19.7.1649) · [PubMed 1840654](https://pubmed.ncbi.nlm.nih.gov/1840654/) · PMID: 1840654 (from the survey notes) · Read: full text (Daniels_1991_NAR.pdf; Figures 2, 5 and Table 1 also read from page images)
+
+The paper describes the galago Monomer family in detail (17 copies, 100-base consensus) and measures whether the three galago SINE families (Monomer, Type II, Type I = Alu) are transcribed by Pol III in a HeLa S100 extract. All three families are present at about 200,000-320,000 copies. Transcription was assayed with cloned copies on M13mp8 replicative DNA, with a human Alu clone (JD7, the strongest of 20 human Alu clones tested) as internal standard. Type II copies were about 5-fold stronger than JD7; Monomer copies slightly stronger than JD7; so Type II > Monomer > Alu. Transcription started at the first base of each SINE (S1 mapping) and ended at T-runs in the vector. The paper prints the A and B box of each consensus with the distance between them. The authors link the fit of the promoter to the consensus with strength and with recent amplification. The data are from one in vitro system and cloned copies, and some clones do not match the consensus.
+
+**Key findings.**
+
+- Boxes as printed in Fig. 5 (transcribed from scan, p. 1655; R = purine, Y = pyrimidine, N = any; small letters are deviations from the tRNA consensus): tRNA Pol III consensus A box RRYNNARYGG, then 33-43 bp, then B box GTTCRANNC. Human Met tRNA GGCGCAGCGG, 33 bp, GATCGAAAC. Type II consensus AGCACAGTGG, 34 bp, GTTCGAACC. Monomer consensus GGCTCAAaGG, 35 bp, GTTCAAACC. Type I (Alu) consensus GGCATgGTGG, 61 bp, GTTtGAGAC.
+- Position: Fig. 2 (p. 1652) outlines the Monomer A box and B box on the 100-base consensus, numbered from the first base of the consensus (the transcription start). Reader's note: counting the printed consensus puts the A box at about nt 14-23 and the B box at about nt 59-67, which agrees with the 35 bp spacing; the paper gives no numbers. Positions of the Type I and Type II boxes are not printed.
+- Distance: "the distance between the A and B promoter blocks is 61 bp for the Type I versus about 34 bp for the tRNA-like promoters" (p. 1656). The Type II consensus promoter matches the Pol III consensus perfectly; the Monomer has one mismatch; the Alu A and B blocks contain several mismatches (p. 1656).
+- Transcription: Type II copies about 5-fold above the human Alu JD7 (Fig. 3A); the best Monomer clones slightly above JD7; "2 to 5 fold" over the best human Alu overall (p. 1653-1655). The Monomer copies whose promoter equals the consensus (GAL 32, GSE 9, 18, 40, 41) and the Type II clone GAL 25 were among the best transcribed. Transcripts start at the first base of the consensus; the SINE has no terminator and transcription stops at runs of 4 or more T in the flank (p. 1654).
+- Copy numbers (Table 1, p. 1654; from 602 random clones of an M13mp8 library with about 500 bp inserts, genome 3 x 10^9 bp): Monomer 20 clones = 199,000; Type II 32 = 319,000; Type I (Alu) 26 = 259,000. Human Alu about 500,000 (p. 1655). Monomer copies differ from the consensus by 12% on average (range 5.1-33.6%); Type II 6% and 9% for its two subfamilies. Four CpG at positions 4, 31, 47 and 74 of the Monomer consensus account for much of the divergence (p. 1651).
+
+**⚠ Weaknesses and contradictions.** - In vitro HeLa extract with cloned copies carrying their own flank; flanking sequences are known to affect Pol III promoters and are not controlled (p. 1650, 1656). The reference human Alu (JD7) is a single clone, picked as the strongest of 20 in unpublished work.
+- Copy-number method: 602 clones, 500 bp average insert, each positive clone counted as one element, and Type II hybridizes to both Alu and Monomer probes (p. 1651, 1654). Counts of 20-32 clones carry a wide error that the paper does not quantify.
+- The link "stronger promoter = higher copy number" is only partly supported by the paper's own table: the Monomer (stronger than Alu) has the lowest count (199,000 against 259,000 for Alu); only Type II is both strongest and most numerous (319,000) (Table 1; p. 1654-1655). The authors themselves call the three counts "similar".
+- Box positions on the 100 bases come from outlines in Fig. 2 and a counted reading; no numeric coordinates are printed.
+- (survey note disagrees) The survey says the box sequences "could not be read" and that promoter strength "correlates with copy number"; Fig. 5 prints the box strings (above), and the abstract says strength correlates with the "copy number and sequence divergence analyses", with the strongest promoters amplified most recently, which is a weaker claim than the table shows. The survey's other claims (Monomer and Type II promoters closer to the consensus than Alu) match the abstract.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Sequences of 17 Monomer copies (4 from *Galago* crassicaudatus and 12 from G. senegalensis, with GSE 32a and 32b in one tandem dimer) gave a 100-base consensus (Fig. 2, p. 1652). Monomer features listed: a precisely defined 5' end, a variable oligo(dA) 3' end near position 100, flanking direct repeats, and a split intragenic Pol III promoter (p. 1652). Monomer and the left half of Type II share 75% identity over 80 bases. By dot blots the Monomer and Type II families were found only in galago (cow, mouse, tree shrew, lemur, galago, owl monkey, rhesus, human), whereas the Type II right half (Alu) was in all primates (Fig. 4, p. 1654-1655). The authors argue that Monomer and Type II arose after the galago and lemur split (about 45 million years ago) and that Type II arose when a Monomer inserted into the middle of a Type I Alu (Fig. 1, p. 1650).
+
+Transcription (Fig. 3, p. 1653-1654): lanes with Alu clone JD7 as internal standard (350-base transcript), a *Xenopus borealis* 5S gene as size marker (125 bases), and GAL 25 (Type II, 465 bases, the strongest promoter of all clones). Transcript lengths vary because there is no terminator in the SINE. The discussion links transcriptional strength to consensus fit: only copies whose promoter equals the consensus should show the true promoter strength of the master gene, and they are among the best transcribed (p. 1656). The Monomer promoter has one mismatch and is still weaker than Type II; the Alu promoter derives from 7SL and not from a tRNA (p. 1653, 1656).
+
+**Quotes.**
+
+- "Transcriptional analysis of numerous SINE family members indicates that the Monomer and Type II family clones are transcribed 2 to 5 fold more effectively than is our most efficiently transcribed human Alu family clone, JD 7 (Figure 3)." (p. 1655; Discussion)
+- "the distance between the A and B promoter blocks is 61 bp for the Type I versus about 34 bp for the tRNA-like promoters" (p. 1656; Discussion)
+- "we estimate from these data that the three major galago SINE families are present in the range of approximately 200,000 to 320,000 copies per family in the galago genome." (p. 1654; Results)
+- "A significant amount of the sequence divergence from the Monomer consensus sequence can be attributed to 4 CpG dinucleotides located at positions 4, 31, 47, and 74 in the consensus sequence (Figure 2)." (p. 1651; Results)
+- "However, the Type II consensus promoter is perfectly matched to the RNA polymerase III promoter consensus sequence" (p. 1656; Discussion)
+
+</details>
+
+## 4. Transcription of SINEs and box mutations
+
+### Perez-Stable C, Ayres TM, Shen CK (1984). Distinctive sequence organization and functional programming of an Alu repeat promoter. Proc Natl Acad Sci USA 81:5291-5295.
+
+[doi:10.1073/pnas.81.17.5291](https://doi.org/10.1073/pnas.81.17.5291) · [PubMed 6089189](https://pubmed.ncbi.nlm.nih.gov/6089189/) · PMID: 6089189 (from survey notes) · Read: full text (PerezStable_1984_PNAS.pdf)
+
+The authors took one human Alu copy that lies 3' of the alpha-1 globin gene (called 3'-a1 Alu; plasmid pRBal) and transcribed it in a HeLa cell extract (S-100). It gives three RNAs that all start at the first base (+1) of the repeat. They cut the plasmid with BAL-31 nuclease from either side, made subclones, and tested which pieces still gave RNA; start sites were checked by S1 nuclease mapping. Supercoiled DNA worked 3-5 times better than linear DNA. The 5' flank from -30 to -85 had to be one continuous DNA helix, but its sequence did not matter. The promoter sits inside the Alu in two parts: an "enhancing element" (+4 to +37, containing a box A-like string) and a "directing element" (+70 to +82, overlapping a box B-like string). The directing element alone gives correct starts; the enhancing element alone gives nothing but raises output 10-20 fold. This is one Alu copy in a cell-free extract, so it shows what is possible, not what happens in cells.
+
+**Key findings.**
+
+- The 3'-a1 Alu promoter is internal and split: anterior "enhancing" element +4 to +37, posterior "directing" element +70 to +82 (numbering from the first base of the repeat = start site, +1). (p. 5291, abstract; p. 5293)
+- The posterior element alone is sufficient and necessary for accurate initiation; the anterior element alone cannot initiate but raises transcription 10- to 20-fold. This differs from tRNA genes, where both boxes are needed. (p. 5291; p. 5294)
+- Box strings as printed: box A-like string inside the enhancing element G-G-C-G-C-G-G-T-G-G; directing element G-T-C-A-G-G-G-G-T-T-C-G-A, which "overlaps for 6 bp" with the box B-like sequence. The tRNA consensus boxes they use are box A 5' T-G-G-C-N-N-A-G-T-N-G-G 3' and box B 5' G-G-T-T-C-G-A-N-N-C-C 3'. (p. 5291; p. 5294)
+- 3' deletions: a deletion reaching +140 or beyond (clones p3d (+63/+551), (+47/+483), (+18/+558)) abolishes transcription; subclone pBS-Alu (-85/+62) is not transcribed while pBT-Alu (-85/+82) is, so the 3' border lies between +63 and +82. 5' deletions into +37, +50 and +69 leave weak but accurate transcription; deletion to +79 abolishes it. (p. 5293)
+- Supercoiled templates give 3-5 fold more RNA than linear or nicked ones (linear pRBal: 20-30% of the band intensity). A contiguous helix over -30 to -85 is needed for initiation, with no sequence-specific recognition (HincII-cut template: no initiation; a different sequence upstream of -30 still works). (p. 5291; p. 5292)
+
+**⚠ Weaknesses and contradictions.** - One Alu copy (3'-a1 Alu) in one cell-free extract (HeLa S-100); no in vivo test and no point mutations of the boxes, only deletions and subclones (pp. 5292-5293). Box A and box B are named only by homology; the paper never mutates A-box or B-box bases.
+- Several weak deletion clones (about 5-10% of wild type) were judged by S1 mapping on new vector sequence; the primer-extension confirmation is "unpublished" (p. 5293).
+- The tRNA comparison relies on literature of 1979-1983; the authors say it is "not obvious" why Alu and tRNA promoters work differently (p. 5295).
+- Survey 02_sine_promoters_1979_2000.md lines 182-184: "in Alu the B box, not the A box, sets the start site" and "Alu's A box is the weaker of its two boxes". The paper says the 13-bp directing element (+70 to +82) sets the start and only 6 bp of it overlap a box B-like string; it calls +4 to +37 the "enhancing element" with 10-20 fold enhancement, and says nothing about the A box being weak. (survey note disagrees, partly: a simplification plus an inference)
+- Survey line 208 labels +4 to +37 as the "anterior/A-box element": the element is larger than box A, which is the 10-mer G-G-C-G-C-G-G-T-G-G inside it. (survey note disagrees, minor)
+- Survey lines 187-189 say the verbatim strings could not be read; they are printed on p. 5294 (quoted above).
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Material: pRBal holds a 4-kb Bgl II-EcoRI human fragment with the a1-globin gene and the 3'-a1 Alu (+1 = first base of the repeat; Bcl I site at -85, EcoRI at +373). Deletion clones were made by BAL-31 digestion from Bcl I-cut pRBal (p5d series, 5' deletions) or EcoRI-cut pRBal (p3d series, 3' deletions); subclones were pBS-Alu (-85/+62), pBT-Alu (-85/+82) and pHR-Alu (-30/+373). Transcription was in HeLa S-100 extract (Wu 1978 method), products on 7 M urea/6% polyacrylamide, start sites by S1 mapping (p. 5292). In vitro this Alu is "at least 20-fold" more active than most other Alu copies (their ref. 41) (p. 5292).
+
+Results: three RNAs (a, b, c; about 404-408, 252-255 and 173-174 nt) from one start and several stops (Fig. 1A). Linearizing with Bcl I or nicking gave 20-30% of the band intensity. HincII cutting at -30 abolished initiation, yet the 403-bp HincII-EcoRI fragment cloned into pBR322 (new sequence upstream of -30) was transcribed accurately and efficiently (Fig. 1B; p. 5292-5293). 5' deletions: removal of all flank plus 3 nt past the start has no effect; p5d (-248/+37), p5d (-334/+50) and p5d (-219/+69) give weak transcription, which the text puts at about 5-10% of wild type (the OCR reads "aas5-10%"); p5d (-296/+79) gives none. S1 mapping (Fig. 4) shows the three weak clones and pBT-Alu (-85/+82) start at about the same place as the wild type even though new sequence was brought upstream, so the start is set by distance from the posterior element (about 70 bases upstream of its 5' border) and does not follow the anterior element (p. 5293-5294).
+
+Discussion: the 13-bp directing element contains 7 bp of the 5' part of a box B-like sequence plus 6 bp upstream that are homologous but not identical to the tRNA consensus just before box B; the authors suggest this difference explains why Alu's posterior element can direct initiation alone (p. 5295). They cite Allison et al. for six of seven tRNA point mutants with altered activity clustering in the 5' part of box B and its upstream neighbours (p. 5295). Single-point mutations in the first half of box B in tRNA and Alu promoters are said to eliminate transcription (their refs 32, 42; not tested here) (p. 5294). Figures that matter: Fig. 2 (map of all clones and activity), Fig. 3 (gels), Fig. 4 (S1 mapping), Fig. 5 (sequence map of the two elements with start sites; its sequence rows are garbled in the text).
+
+**Quotes.**
+
+- "The presence of the anterior promoter element, which by itself does not initiate transcription, enhances the transcriptional efficiency by a factor of 10- to 20-fold." (p. 5291; Abstract)
+- "These results demonstrate that the presence of supercoil turns enhances the transcriptional efficiencies in vitro of the Alu repeat by a factor of 3-5." (p. 5292; Results)
+- "contains within it a sequence (G-G-C-G-C-G-G-T-G-G) homologous to the conserved box A region of tRNA gene promoter." (p. 5294; Discussion)
+- "This element, G-T-C-A-G-G-G-G-T-T-C-G-A, overlaps for 6 bp with a sequence homologous to the conserved box B of tRNA promoter (see Fig. 5)." (p. 5294; Discussion)
+
+</details>
+
+### Martignetti JA, Brosius J (1995). BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript. Mol Cell Biol 15:1642-1650.
+
+[doi:10.1128/MCB.15.3.1642](https://doi.org/10.1128/MCB.15.3.1642) · [PubMed 7862155](https://pubmed.ncbi.nlm.nih.gov/7862155/) · PMID: 7862155 (from survey notes) · Read: full text (Martignetti_1995_MCB.pdf)
+
+BC1 RNA is a small neuron-specific rodent RNA made by Pol III from a single-copy gene that arose from a tRNA-Ala; the ID SINEs are its retroposed copies. The authors made a transcription extract from rat brain cortex and tested the rat BC1 gene with deletions and replacements of its A box, its variant B box ("b box"), and its upstream region (TATA box, proximal sequence element PSE, two octamer sites). In the cortex extract the A box, the b box and at least the first 53 nt upstream are all needed. HeLa extract is much more relaxed: either box suffices and upstream sequence is not needed. The BC1 b box lacks the invariant A of tRNA B boxes; putting the tRNA consensus B box in works less well, but only when the BC1 upstream region is present. All results are in vitro, repeated at least three times, shown as gels without quantified numbers.
+
+**Key findings.**
+
+- In rat cortex extract, deleting the A box, the B box, or both, or replacing either with unrelated sequence of the same length, gives complete loss of transcription. In HeLa extract neither is absolutely required, but the B box matters most. (p. 1644)
+- The BC1 B box lacks the invariant A residue of the tRNA consensus B box (consensus printed gGtTCgAnnCc). Inserting the A (construct BC1:con B, tRNA consensus B box) lowers transcription below wild type, though it is still above the replaced or deleted b box. (p. 1644-1645)
+- Upstream sequence: wild-type level is kept with the first 53 nt of 5' flank; shorter flanks lower it stepwise to none when all flank is removed (BC1:0). TATA box replacement strongly reduces transcription; the upstream region alone cannot drive transcription in either extract. HeLa extract is indifferent to flank deletions and to TATA/PSE changes. (p. 1645-1646; p. 1648-1649)
+- A tRNA consensus B box works in BC1 only if the BC1 flank is removed (BC1:con B:del 0); in a chimeric tRNA-Leu gene the BC1 flank gives a strong increase only when its TATA box is spaced from the tRNA A box as in BC1 (6 nt, half a helical turn, changes the result). (p. 1646; p. 1648)
+- The ID elements, retroposed copies of BC1, lack the native BC1 upstream sequence and are said to be transcriptionally silent (their ref. 22). (p. 1649)
+
+**⚠ Weaknesses and contradictions.** - All data are autoradiographs of in vitro reactions with no numbers; effects are described as "decreased", "greatly increased" (pp. 1644-1648). The tissue extract is a mixture of cell types (p. 1648).
+- The text file lost minus signs and primes, and Table 1 and Fig. 7 sequences are garbled; positions and box strings should be checked in the PDF before use. The BC1 A-box and b-box sequences themselves are only in Fig. 1 (underlined) and are not readable in the text.
+- No in vivo test; the transgenic mouse data are "preliminary" and not shown (p. 1648-1649).
+- Survey 02_sine_promoters_1979_2000.md line 202 says the variant B box is "rescued by the upstream region", and line 308 says "the internal boxes alone are not enough". This holds only for the cortex extract: HeLa extract needs only either box, and the upstream sequence alone is insufficient in both extracts (p. 1644-1645; p. 1648-1649). "Rescued" is also not the paper's word; the b box activity is "greatly increased" by the flank. (survey note disagrees, partly)
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Material: rat BC1 gene on a SacI-BamHI fragment (BC1:KS), start numbered 1; upstream sequence shown to position -423 (the text file lost the minus signs). Elements in the flank: TATA box, PSE, and two octamer sites; the text gives positions 28, 60, 387 and 178 upstream (minus signs lost). Mutants were made by Bal 31 deletion or Kunkel mutagenesis; oligonucleotides are printed in the Methods, for example the tRNA consensus B box oligo BC1:con B 5'-GGAGCTGAGGACTCGAACCCAG-3' and the B-box deletion oligo BC1:(B) 5'-TTTTTTCGGAGCTGACAGGGCCTTGCGCTT-3' (primes partly lost in the text). Extract: whole-cell rat cortex extract from young male rats; HeLa S3 extract by Dignam. Cortex versus isolated-nuclei extract gave the same relative efficiencies (data not shown) (p. 1644). Reactions at 30 C for 1 h with 1 ug/ml alpha-amanitin, 25 ul, 10-25 ug/ml template; products on 6% acrylamide/7 M urea. Cerebellar extract (BC1 is low there) also transcribed the BC1 template and needed the boxes, TATA box, at least 57 nt upstream and the left half of the PSE (data not shown) (p. 1648).
+
+Results by figure: Fig. 2 deletion/replacement of the boxes (cortex 12 h exposure, HeLa 2 h); the B-box deletion product is shorter in HeLa by the 9 nt removed. Fig. 3: adding the invariant A to the BC1 b box gives reduced expression, still above replace/delete, so the b box and the tRNA B box are "not interconvertible". Fig. 4: 5' deletions, wild type kept down to 53 nt; two constructs holding only the most proximal octamer site (BC1:-186 and BC1:-273 in the text) are lower than constructs with 53-173 nt and no octamer; the -17 deletion still shows some activity. Fig. 5 and Table 2: TATA replacement lowers output a lot; PSE left-half replacement (BC1:L) lowers it; right-half replacement (BC1:R) raises it slightly. Fig. 6: tRNA-Leu gene gives low RNA versus BC1:KS; removing its invariant A (tRNA b) changes nothing; putting the BC1 flank upstream of tRNA-Leu lowers output; BC1/tRNA with the TATA box re-spaced from the tRNA A box as in BC1 raises transcription "greatly". Fig. 7 prints all 14 construct sequences (garbled in the text; not used here).
+
+Discussion: the BC1 gene is a class III gene where both coding-region and upstream sequence are needed; the b box mediates a positive interplay with a correctly spaced upstream region, unlike the consensus B box. They suggest a modified TFIIIC binding the b box and talking to upstream factors (p. 1649). The A box, b box and TATA are conserved in rat, mouse, Chinese hamster and guinea pig; PSE and octamers are not evident in guinea pig (p. 1649).
+
+**Quotes.**
+
+- "deletion of either the A box (lane 2), B box (lane 3), or both A and B (lane 4) boxes concomitantly leads to complete loss of transcriptional activity." (p. 1644; Results)
+- "In direct contrast to the rat cortex extracts, the HeLa cell extracts do not absolutely require either sequence for transcription. They are, however, most dependent on the presence of the BC1 B-box sequence." (p. 1644; Results)
+- "Surprisingly, as shown in Fig. 3, insertion of an A residue into the BC1 B-box sequence results in reduced expression levels (compare lanes 1 and 3)." (p. 1645; Results)
+- "Deletions beyond this point decrease transcription levels until no transcription is achieved when all the upstream sequences have been removed (construct BC1:0)." (p. 1645; Results)
+- "As shown for the tRNALeu constructions, the spacing of the elements is also important for transcriptional activation: altering the periodicity by about half a helical turn (6 nucleotides) decreases transcriptional efficiency." (p. 1648; Discussion)
+
+</details>
+
+### Shaikh TH, Roy AM, Kim J, Batzer MA, Deininger PL (1997). cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts. J Mol Biol 271:222-234.
+
+[doi:10.1006/jmbi.1997.1161](https://doi.org/10.1006/jmbi.1997.1161) · [PubMed 9268654](https://pubmed.ncbi.nlm.nih.gov/9268654/) · PMID: 9268654 (from survey notes) · Read: full text (Shaikh_1997_JMB.pdf)
+
+The group asked which Alu copies are really transcribed by Pol III in a human cell line (NTera2D1 embryonal carcinoma). They size-selected RNA of 300-500 nt, added a C tail, made cDNA and PCR-amplified it so that the true 3' end of each transcript (with its unique flanking sequence and the TTTT terminator) was kept. They sequenced 22 random full-length clones plus Ya5 clones from a screen, and 7 clones from small cytoplasmic Alu RNA (scAlu, 50-200 nt). Transcribed Alus come from many loci and are strongly biased to younger subfamilies and to copies close to their consensus. They then found one active Ya5 copy in the genome (clone B33) and showed in vitro that its flanks raise its transcription about 10-fold. The cDNAs are steady-state RNA, so they mix transcription and RNA stability.
+
+**Key findings.**
+
+- 22 of 26 cDNAs end in several T residues (a Pol III stop), and sequence variation in the 3' unique parts shows that many different loci are active. (p. 223-224)
+- Subfamily bias (Table 1): the PS subfamily is about 85% of genomic Alus but 36% (8/22) of cDNAs; AS (4% genomic) 32% (7/22); Y (11% genomic) 32% (7/22). Library screening of 506 clones gave 32.6%, 33.2%, 33.4% for PS, AS, Y. Average divergence from the subfamily consensus: transcripts 9.4%, 9.1%, 3.8% (PS, AS, Y) against 14%, 12%, 9% for random genomic copies. (p. 226-227)
+- Ya5: 4/506 cDNAs (0.8%) against 0.1% of genomic Alus (eightfold); no Yb8 clones. Two independent transcripts came from each of two Ya5 loci and none from the other 500-1000 Ya5 loci. (p. 228; p. 230)
+- The abstract states a strong selection for the consensus sequence in the first 42 bases and in the promoter B box (positions 77 to 86 in Fig. 1). The Discussion adds that mutations in the B box region are mostly at CpG, and that the conserved region 20-42 has no known promoter role but binds SRP14/19 and may set RNA stability. (p. 222; p. 225; p. 230)
+- Active Ya5 copy B33 (93 bp 5' flank, 78 bp 3' flank, GenBank U67801): it matches the Ya5 consensus except for a 7-bp 5' truncation (it lacks the first four nucleotides of the A box); with its flanks it transcribes strongly in HeLa nuclear extract, while a subclone with 78 bp downstream and only 2 or -20 bp upstream is about an order of magnitude weaker (313 nt transcript). (p. 228-229)
+
+**⚠ Weaknesses and contradictions.** - Steady-state cDNAs cannot separate high transcription from high RNA stability (the authors say so, p. 226 and p. 230). Only 22 random full-length clones from one cell line (NTera2D1), and 7 scAlu clones (p. 227).
+- The 5' end of transcripts is lost in C-RACE, so the transcription start was not verified (p. 223).
+- The A box is not tested; the B33 truncation removes four A-box bases yet the copy transcribes. Only one flank series (2 and -20 upstream) was made, and the 7SL-flank homology idea was not tested (p. 229; p. 231). The text says "up to 20 bp of upstream sequence"; the legend gives positions 2 and -20 (the minus sign is garbled in the text).
+- The abstract says 26 cDNAs; the Results give 22 random clones plus Ya5 clones from the screen (4 Ya5 clones, of which 38F7 and 52D3 duplicate 3C12 and 17B7) (p. 224; p. 228).
+- Survey 02_sine_promoters_1979_2000.md lines 459-461 lists Shaikh 1997 as evidence that the A box's fidelity marks transcribed copies. The paper reports selection for the consensus in the first 42 bases and in the B box (positions 77-86); it states no A-box result. (survey note disagrees)
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Method C-RACE: total RNA from NTera2D1 cells, 6% urea PAGE, 300-500 nt band (full-length primary) and 50-200 nt band (scAlu); C-tailing with poly(A) polymerase, oligo(dG)-primed cDNA, PCR with THAT-2 and THAT-3 (5'-GCCTGTAATCCCCAGCACT-3'), designed to avoid 7SL. About 6000 clones were arrayed; 506 (8.4%) hybridised to the Alu probe pPD39 (p. 228). Subfamily probes (Table 2): PS and AS at consensus positions 59-78, Y and Ya5 at 83-102, Yb8 at 239-259 (p. 228). Of 22 sequenced cDNAs, 18 had 2-5 T at the 3' end and 21 had 3' unique sequence; PCR/RT error is at most 1% (6/600 changes between TS 90 and TS 103) (p. 224).
+
+scAlu: 7 of 10 clones were Alu-derived; 5/7 are AS or Y; 4/7 (sc-3, 5, 6, 7) end in three T after a GC-rich stretch, which looks like a cryptic Pol III terminator (about 50 GenBank Alus carry that change); the other three (sc-1, 2, 4) end at position 118 of the PS consensus, next to the middle A-rich region, so they are processing products (p. 227-228; p. 230-231).
+
+Locus isolation: oligos HS-3C12 and HS-17B7 against the 3' unique ends hit a 600-clone Ya5 library; HS-3C12 gave clone B33, HS-17B7 hit many sequences. B33 flanks contain no exact transcription-factor consensus except a TTTAAA TATA-like site; nine bases of its flanking direct repeat match positions -41 to -33 of the 7SL gene 5' flank. The authors suggest this as a possible cause of activity but do not test it (p. 229; p. 231). In vitro: HeLa nuclear extract, 1 ug plasmid, 30 C for 90 min, quantified by PhosphorImager (p. 232). Discussion: four T should occur in the template about every 250 bp on average, so the short 3' ends found suggest longer transcripts are rarer or less stable (p. 230); Ya5 and Yb8 make up about 80% of new insertions but under 1% of transcripts, so post-transcriptional steps must matter (p. 230).
+
+**Quotes.**
+
+- "The Ya5 subfamily accounted for 4/506 (0.8%) of the Alu cDNAs, whereas only 0.1% of the genomic Alu elements belong to this subfamily, an apparent eightfold enrichment of Ya5 Alu cDNAs." (p. 228; Results)
+- "The RNA polymerase III promoter B box (pos 77 to 86) is underlined." (p. 225; Figure 1 legend)
+- "Subcloning the Alu element with only 78 bp of downstream sequence and up to 20 bp of upstream sequence (including the TATA-like element) resulted in roughly an order of magnitude decrease in transcription." (p. 229; Results)
+- "suggests that either those two loci are transcriptionally more active than other members of this subfamily or that their transcripts are more stable." (p. 230; Discussion)
+
+</details>
+
+### Schmid CW (1998). Does SINE evolution preclude Alu function? Nucleic Acids Res 26:4541-4550.
+
+[doi:10.1093/nar/26.20.4541](https://doi.org/10.1093/nar/26.20.4541) · [PubMed 9753719](https://pubmed.ncbi.nlm.nih.gov/9753719/) · PMID: 9753719 (from survey notes) · Read: full text (Schmid_1998_NAR.pdf)
+
+This is a Survey and Summary review, not an experiment. It asks why Alus have flourished while earlier tRNA-derived SINEs died out in the primate lineage, and whether Alu DNA or RNA has a host function. For this topic the useful part is Section 8, "Alu transcription is controlled at many levels", which lists nine control levels (Fig. 5), among them the quality of the A box and B box, chromatin, methylation, flanking sequences and the terminator. The author says the internal promoter is weak and forgiving, so most Alus are transcribed in vitro but little in cells. His two function proposals (sperm demethylation; Alu RNA inhibiting the kinase PKR) are speculation and are given as such.
+
+**Key findings.**
+
+- Alus are a "multigene family" of about 1 000 000 members with internal A box and B box promoters; the promoter is forgiving enough that most Alus seem to be transcribed in vitro, but full-length Alu RNA is scarce in cultured cells. (p. 4546)
+- Nine control levels (Fig. 5): fidelity of the A box-B box elements, chromatin, chromosome context, methylation, upstream sequence elements, downstream elements including the terminator, limiting factors, RNA folding and processing, binding proteins. Several single levels change expression 10-fold or more; six or more 10-fold effects would span a range above 1 000 000. (p. 4547)
+- Even in young Alus the "inherently weak" internal A box-B box promoter is not sufficient for efficient Pol III transcription in vivo; the 7SL gene's 5' flank elements stimulate chimeric Alu constructs in vivo and in vitro. (p. 4547)
+- Chromatin inhibits Alu transcription nearly 100-fold; methylation inhibits Pol III Alu transcription in vitro and in vivo; accumulated promoter mutations cripple old Alus as source genes. (p. 4546-4547)
+- Which copies are active: young subfamilies (Ya5, about 1000 members, plus at least two others) remain retrotranspositionally active; the Ya5 founder is flanked by sequence that stimulates its transcription; four or more T in the 3' flank end the transcript, so primary RNA runs about 200 nt into the 3' flank on average. Heat shock raises mouse B1 RNA nearly 100-fold. (p. 4543; p. 4547-4548)
+
+**⚠ Weaknesses and contradictions.** - A review: its numbers (10-fold, 100-fold, a combined range of 1 000 000) come from other papers or are illustrative; no experiment is shown (pp. 4546-4547). The 1 000 000 range is an arithmetic combination of independent effects, not a measurement (reader's note).
+- The paper says "most Alus seem to be transcribed in vitro" but also that in vivo the internal promoter is not sufficient (p. 4546-4547); these concern different assays, not a contradiction.
+- The function proposals (PKR, sperm chromatin) are labelled speculation by the author (p. 4548-4549). It dates from 1998, before genome-wide Pol III occupancy data.
+- Survey 02_sine_promoters_1979_2000.md line 752 says volume and pages were unverified: they are Nucleic Acids Res 26(20):4541-4550. The survey calls it "the obvious pre-2000 statement of the 'most Alus are dead' position"; the paper says most Alus are transcribable in vitro and repressed in cells by several layers, and only old copies are "crippled" by promoter mutations. (survey note disagrees, partly)
+
+---
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Sections 1-4 (p. 4541-4543) summarise SINE evolution: Alu is a 282-nt dimer of two 7SL-related monomers; rodent B1 resembles the left Alu monomer; B2 and most other SINEs are tRNA-related; tRNA SINEs are "extinct or severely reduced" in human DNA. About 80% of Alus still have flanking direct repeats, and the divergence of average Alus is about 20% (p. 4543). Ya5 differs from Y by five concerted mutations; 100 Ya5 Alus in chimpanzee and 2 in gorilla locate a founder that is "a grandparent" not a parent of present copies (p. 4543). Section 5 (p. 4543-4544): retrotransposition needs germline transcription, RNA availability and reverse transcriptase; full-length Alu RNA is short-lived (20 min), some is processed to scAlu RNA, and the La protein and the terminator shape this; SRP9/14 binding depends on subfamily.
+
+Sections 6-7 (p. 4544-4546) cover methylation: young Alu CpG content is 9% and Alus carry 33% of the genome's potential methylation sites; most young Alus are unmethylated in sperm and mostly methylated in oocytes; CpG to TpG changes in the internal promoter lower Alu transcription (his ref. 57). Section 8 (p. 4546-4547) is summarised above; the Ya5 founder's flanks and SRP RNA flanks overcome p53-mediated repression of a basal A box-B box Alu promoter (his ref. 69), and the terminator effect on RNA accumulation comes mainly from transcription, not stability (his ref. 30). Sections 9-11 (p. 4547-4549): stress (heat shock, viral infection, cycloheximide) raises SINE RNA within 20 min; overexpressed full-length Alu RNA binds PKR and inhibits its activation; this is the author's proposed function, and he admits that a function in primates only raises the question of how Alu RNA assumed a role so recently. The paper contains no A box or B box point-mutation data and no box strings.
+
+**Quotes.**
+
+- "While not systematically investigated, this internal promoter is sufficiently forgiving that most Alus seem to be transcribed in vitro." (p. 4546; Section 8)
+- "Chromatin structure inhibits Alu transcription nearly 100-fold, providing another level of global repression (64,65; Fig. 5)." (p. 4546; Section 8)
+- "Compounding six or more 10-fold effects would collectively control Alu expression over a range exceeding 1 000 000 (Fig. 5)." (p. 4547; Section 8)
+- "Since four adjacent T residues in the coding strand suffice for termination, primary flAlu transcripts will on average extend 200 nt into the 3 flanking sequence." (p. 4547; Section 8)
+
+</details>
+
+### Dewannieux M, Heidmann T (2005). L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells. J Mol Biol 349:241-247.
+
+[doi:10.1016/j.jmb.2005.03.068](https://doi.org/10.1016/j.jmb.2005.03.068) · [PubMed 15890192](https://pubmed.ncbi.nlm.nih.gov/15890192/) · PMID: 15890192 (from survey notes) · Read: full text (Dewannieux_2005_JMB.pdf)
+
+The authors cloned one recent B1 and one recent B2 mouse copy, put each behind the 7SL RNA gene enhancer (to raise transcript levels), and marked each with the neoTet reporter, which turns on only after transcription, reverse transcription and insertion. In HeLa cells with a mouse L1 expression vector, the B2 jumped about as often as a human Alu, whereas B1 jumped about 80-fold less. Sequencing of new insertions showed target-site duplications and L1-type target sites. Changing one base in B1 (T to G at position 24, the SRP9/14-binding site of 7SL) raised B1 jumping 5- to 20-fold. The paper does not alter the A or B box; it concerns mobilisation after transcription, with the promoter strength held up by the enhancer.
+
+**Key findings.**
+
+- Both elements were placed downstream of the 7SL RNA gene enhancer, which raises transcript levels; the A and B boxes are drawn in Fig. 1a but never mutated. (p. 241; p. 243)
+- B2 (element from the beta-glucuronidase gene) retrotransposed at a frequency close to marked Alu; B1 (element MMWHNGENE) was 80-fold lower. Four B1 copies gave 9.1, 45.9, 8.7 and 9.8 x 10^-6 (B1-1 to B1-4; "K6" in the text is 10^-6). L1-Gf21 alone transposes at 8.5 x 10^-3. (p. 243-244)
+- B2 insertions: target-site duplications of 6-16 bp, near the TT/AAAA L1 cleavage site, poly(A) tail grown from 44 to 51-68 dA; B1 insertions have 14-15 bp duplications. (p. 244)
+- B1 carries a T at position 24 where Alus and 7SL carry a conserved G; replacing it by G raised B1 transposition 5-20 fold. (p. 245)
+
+**⚠ Weaknesses and contradictions.** - Ex vivo, in human HeLa cells, with a transfected L1 and a 7SL enhancer upstream of the SINE; this does not test the internal promoter or the genomic flank at all (pp. 241-243). One B1 and one B2 copy were used for the main comparison (p. 243); four B1 copies for the G24 test.
+- Only the position-24 difference between B1 and Alu was tested; other B1 versus Alu differences were not (p. 245).
+- No conflict with other sources in this batch; relevant to the topic only in that high Pol III output is not enough for retrotransposition (reader's note).
+- Survey 03_mechanism_genomewide_2000_2026.md lines 10 and 83 say the full text could not be reached; the abstract-level figures in its line 217 (20-100 fold, G24 substitution, "not optimal") agree with the paper. The survey does not give the 80-fold figure or the four B1 values (p. 244). No survey statement is contradicted. (none disagreeing)
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Method: B1 and B2 copies chosen as recent (polymorphic between mouse strains); each carries neoTet just upstream of the poly(A) tail; HeLa cells were co-transfected with 1.5 ug each of the marked SINE and a murine L1 (L1-Gf21 under CMV) or a control vector; G418 selection after a week; mean of 3-4 experiments each with at least 4 x 10^6 cells (p. 242-243). Inverse PCR on G418-resistant clones recovered the insertions and flanks (p. 244). Alu was run as reference. Figure 2 gives the frequencies (not readable in the text; only the legend and the four B1 values in the body are). Figure 4 aligns the 7SL-related 5' parts of four B1 copies with 7SL and Alu and marks the G24 site. The Conclusion argues that B1 is now tuned down for the host, and notes that primates raised SRP9/14 about 20-fold (p. 245-246).
+
+**Quotes.**
+
+- "Both elements were placed downstream of the 7SL RNA gene enhancer to increase transcript levels, and were marked with the previously devised neoTet retrotransposition indicator gene," (p. 241; Rationale of the assay)
+- "Under identical experimental conditions, the transposition rate of the B1 element was unexpectedly low, with an observed frequency 80-fold less than that of the B2 and Alu elements (Figure 2)." (p. 244; Low efficiency B1 retrotransposition)
+- "Close examination of the B1 nucleotidic sequences, as compared with the homologous domain of the 7SL RNA genes and Alu elements, revealed a mutation at position 24, with a T in B1s instead of the highly conserved G in Alus" (p. 245; Enhancement of B1 transposition)
+
+</details>
+
+### Koval AP, Veniaminova NA, Kramerov DA (2011). Additional box B of RNA polymerase III promoter in SINE B1 can be functional. Gene 487:113-117.
+
+[doi:10.1016/j.gene.2011.08.001](https://doi.org/10.1016/j.gene.2011.08.001) · PMID: not printed in the PDF · Read: full text (Koval_2011.pdf)
+
+Rodent SINE B1 comes from 7SL RNA and carries a 29-bp tandem duplication that created a second B box (B') 79-82 bp downstream of box A. The authors tested whether this far box can work. They mutated box B and box B' in a mouse B1 copy (from the alpha-fetoprotein gene intron) and tested three chinchilla B1 copies, in vitro in an Ehrlich ascites carcinoma cell extract with a T5 terminator. In mouse B1, box B' is inactive because of two substitutions common to rodent clade III, but making B' canonical rescues transcription when box B is dead. In chinchilla (clade II), B' works as a substitute for a damaged box B. In 132 guinea pig B1 copies, about 36% have a damaged box B and a potentially active B'. The result is in vitro and for a handful of copies.
+
+**Key findings.**
+
+- B' lies 79-82 bp from box A; boxes A and B are normally spaced 30-45 bp in tRNA genes and tRNA-derived SINEs; the distance is about 60 bp in 7SL RNA and Alu and 50-53 bp in B1 (p. 113, 116).
+- Mouse AFP-B1: box B' carries G98C and C102A (common to all clade III rodents) plus a copy-specific T95C (p. 114). Changing box B (TTC to CCT) cut transcription to 5%; the short variant lacking box B' gave no detectable transcript. Three substitutions making B' canonical doubled transcription, and with box B also dead the construct was "comparable" to the original, with the boxes 82 bp apart (p. 114).
+- Chinchilla copies: natCla13 (box B mutated) was transcribed best; natCla12 12.5-fold lower; natCla14 not at all; after removing genomic 5' flanks, Rev-PL-Cla13 fell to 19% of natCla13 and Rev-PL-Cla14 rose to the level of the others (p. 115). Short variants lacking box B' cut Cla13 transcription 12-fold (to 4% of shortCla12), showing box B' substitutes for the dead box B (p. 116).
+- Guinea pig: of 131 B1 plus 463 pB1 copies in a 1.8-Mb region of scaffold 4, B1 is about 22% (p. 116). Of 132 B1 copies similar to the Ctenohystrica consensus, 21.2% have both B and B' potentially active, 25.7% both damaged, 17.4% only B' damaged, 35.6% box B damaged with B' potentially active (p. 116).
+- Adding a gap between A and B boxes to about 80 bp lowered transcription 3-fold (VA1) and 10-fold (tRNA) in earlier work, so a similar far box in B1 working well suggests 7SL-derived SINEs tolerate larger spacing (p. 116).
+
+**⚠ Weaknesses and contradictions.** - In-vitro transcription in one extract (EAC), a few constructs (one mouse copy, three chinchilla copies); no in-vivo transcription or occupancy data (p. 114-116).
+- The guinea pig fractions (21.2, 25.7, 17.4, 35.6%) are predictions from box sequences in 132 copies of one 1.8-Mb region, not measurements of transcription (p. 116).
+- Flank effects are large (19% and from zero to normal), so copy-to-copy comparisons in the chinchilla set mix flank and box effects; the authors handle this with Rev-PL constructs (p. 115).
+- The statement that B' inactivation helped B1 in clade III is speculation without a test (p. 116-117).
+- Survey note 03_mechanism_genomewide_2000_2026.md (line 273) says positional mutagenesis of box A or box B within B1/B2/4.5S genes "was not located": (survey note disagrees) in part. This paper mutates box B (TTC to CCT) and box B' (three substitutions) in mouse and chinchilla B1 and measures transcription (p. 114-116), though not as a position scan. Survey note 04_box_definitions_tools_surveys.md (line 219) says the paper could not be located; it is now read.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Plasmids: B1 copy with 50-63 bp of genomic 5' flank cloned in pGEM-T; T5 added at the 3' end; mutants by the megaprimer method (Table S1 primers). Transcription: EAC extract, 1 h at 30 C, products on 6% polyacrylamide gels with 8 M urea and 50% formamide (without formamide the full-length B1 transcripts smear because of strong secondary structure) (p. 114). Results (p. 114-116): the AFP-B1 experiments (BmutAFP-B1, B'mutAFP-B1, BB'mutAFP-B1, Fig. 2) and the chinchilla constructs (Cla12 with unmutated A and B; Cla13 with several box B mutations; Cla14 with one box B substitution; Figs. 3, 4); genomic 5' flank changed transcription strongly (19% for Cla13; Cla14 from none to normal).
+
+Interpretation (p. 116-117): the 29-bp duplication arose in a pB1 copy in the common ancestor of rodent clades II and III; clade III (about 1500 species, 11 families, including mice, rats, hamsters) has the two substitutions that inactivate B', clade II (17 families, e.g. guinea pigs, chinchillas, porcupines) does not. The authors suggest B' inactivation could help B1 spread in mouse-related rodents by removing a conflict between B and B', or that the difference was fixed by chance or by host defences; no test is given. The finding that B1 copies with an active B' and damaged B are twice as frequent as copies with only B active is read as such copies being "even more successful" (p. 116).
+
+**Quotes.**
+
+- "Here we have shown that despite the unusually large distance between boxes A and B', they can form an active promoter." (p. 113; Abstract)
+- "Like other murine B1s, this copy contains two single nucleotide substitutions in the box B' (G98C; C102A), which are common to B1 of all rodents from clade III." (p. 114; 3.1)
+- "Thus, if the box B is inactive, box B' is able to provide effective transcription in vitro, despite of the unusual large distance (82 bp) between the boxes A and B'." (p. 114; 3.1)
+- "On the other hand, the effective transcription of the full-size Cla13 sequence clearly demonstrated that box B' can functionally substitute box B during B1 SINE transcription." (p. 116; 4)
+- "Thus, one might expect that about more than a third of all B1 SINE copies in the guinea pig genome can be transcribed due to box B', but not box B activity." (p. 116; 3.2)
+- "Among them, 131 copies contained 29-bp duplication and therefore were graded as B1 SINEs." (p. 116; 3.3)
+
+</details>
+
+## 5. SINE structure reviews and genome-wide Pol III occupancy
+
+### Kramerov DA, Vassetzky NS (2005). Short retroposons in eukaryotic genomes. Int Rev Cytol 247:165-221.
+
+[doi:10.1016/S0074-7696(05)47004-7](https://doi.org/10.1016/S0074-7696(05)47004-7) · PMID: not printed in the PDF · Read: full text (Kramerov_2005_IntRevCytol.pdf)
+
+This is a long review of SINEs (short retroposons) in eukaryotes, written from the Moscow group's own work and the literature up to 2005. It describes the typical SINE as a 5' head (tRNA-related, carrying the Pol III promoter), a body and an A- or AT-rich tail, and explains how the head's two promoter boxes work with TFIIIC, TFIIIB and Pol III. It states a consensus for the SINE promoter in plain text and says how far apart the boxes usually are. It then covers what controls whether a copy is active: promoter integrity, flanking sequence, chromatin, DNA methylation, RNA stability. It also covers transcription termination, polyadenylation, replication through LINE machinery, genomic distribution, evolution (dimers, internal duplications) and host functions. It is a review, so the numbers are quoted from earlier papers and none is a new measurement. Its box description is for tRNA- and 7SL-derived SINEs; it knew only one 5S-derived SINE (zebrafish SINE3).
+
+**Key findings.**
+
+- All SINE heads share a Pol III promoter. The type 2 promoter (tRNA and SINEs) is internal and has two short (about 11 bp) sequences, the A and B boxes, "typically spaced by 30-35 bp" (p. 174-175).
+- Stated SINE promoter consensus: TGGCNNAGTGGN30-35GGTTCGANNCC, which "usually starts 10-15 nucleotides from the 5' end". The spacer is printed as a subscript, so the text layer shows "N30-35" (reader's note). A-B distance can be longer, about 45 bp in CAN and ERE-1 (p. 175).
+- The highest similarity of a SINE head with its tRNA covers the A box, the B box and the region between them (p. 176).
+- SINE copy numbers are 10^4-10^6 per genome (Abstract, p. 165); copies differ by 5-35% from each other (p. 174); SINEs are 80-500 bp, typically 150-200 bp (p. 174); 13.6% of the human genome and 0.02% of Arabidopsis is SINE (p. 192).
+- Only sequences with an intact promoter are transcribed in vivo; Alu subfamilies making about 80% of de novo inserts give under 1% of Alu transcripts, so transcription alone does not select the active copies (p. 187). Chromatin (nucleosome positioning on the Alu promoter; B2 transcription activated in H1-free cells) and DNA methylation are listed as repressors (p. 188).
+
+**⚠ Weaknesses and contradictions.** - Review from 2005: no genome-wide ChIP data, no TFIIIC/TFIIIB structures; the chromatin and methylation statements rest on single-locus or in-vitro work (p. 188). Superseded by Canella 2010 and ChAHP 2026 for occupancy and silencing mechanism (reader's note).
+- The consensus is a single string with no source figure or count of SINEs behind it in the text (p. 175); the text gives only "typically 30-35 bp" and the review does not say how many SINE families fit it.
+- Survey note 04_box_definitions_tools_surveys.md (lines 27, 96, 1414) says the 2005 paper was reached by abstract only, "contains no box strings", and that box strings exist only as figure images: (survey note disagrees). The full text prints the consensus TGGCNNAGTGGN30-35GGTTCGANNCC in running text on p. 175.
+- Koval 2011 (this batch) shows the 29-bp B1 duplication that this review only calls a quasi-dimer carries a second B box; the review does not mention it (not a conflict, a later finding).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Structure (Section II, p. 174-178): the head is the tRNA-related region and its main job is to start and regulate transcription; it can also help cytoplasmic transport and RNA stability. SINEs derived from 7SL RNA (Alu, B1) have a head of about 100-160 bp depending on the internal deletion; Alu is a dimer, and rodent B1 has an internal 29-nt duplication ("quasi-dimer") that the review does not link to a box. Heads from 5S rRNA are known only from zebrafish SINE3 (Kapitonov and Jurka 2003), which uses the type 1 promoter (A box, intermediate element, C box). The tail often ends in a run of T that terminates Pol III; some SINEs (rodent B2, equine ERE-1) have their own terminator, others use a downstream genomic one (p. 177, 180-181).
+
+Transcription (Section III.A.1, p. 178-181): three promoter types are described (Fig. 3). Type 1 (5S) has A box, intermediate element and C box and is bound by TFIIIA, then TFIIIC, TFIIIB, Pol III. Type 2 (tRNA, SINEs) has A and B boxes that TFIIIC binds directly, then TFIIIB and Pol III. Type 3 (U6, 7SK) is external (TATA, PSE, DSE). "All known SINEs have internal promoters, most use the type 2 promoter" (p. 180). Upstream flanks (TATA box, PSE, CAA motif, E box) modulate SINE transcription, and a non-optimal context can reduce or block it, which may explain the silence of most copies (p. 180). A preceding palindrome improves the terminator (p. 181).
+
+Regulation (Section III.B, p. 186-189): SINE transcription is high in early embryos and tumour cells and low in differentiated tissue (p. 189); Alu hypomethylation raises Alu transcription (p. 188); stress (heat shock, virus) raises SINE RNA (p. 189). Evolution (Section IV, p. 193-198): SINEs are built from modules (tRNA/7SL/5S head, core, LINE-derived 3' end); two core regions are known (CORE-SINE and V-SINE); the B1 quasi-dimerization gave a 29-bp duplication in myomorph and a 19-bp duplication in sciuromorph rodents, and SINEs with such duplications "can be much more successful" (p. 195-196). Table I (p. 167-173) lists SINE families with ancestral RNA, structure, length, partner LINE and tail; no box strings are in the table text.
+
+**Quotes.**
+
+- "The distance between the A and B boxes can be longer (e.g., ~45 bp in CAN and ERE-1)." (p. 175; II.A Head)
+- "In any case, the highest similarity with tRNA covers the A and B boxes and the region between them." (p. 176; II.A Head)
+- "and only sequences with an intact promoter are transcribed in vivo (Shaikh et al., 1997)." (p. 187; III.B.1.a SINE Sequence)
+- "The Alu subfamilies representing ~80% of de novo inserted elements constitute less than 1% of the Alu transcripts (Shaikh et al., 1997)" (p. 187; III.B.1.a)
+- "Although the presence of A and B boxes of the Pol III promoter suffices to provide for their transcription in vitro, upstream sequences can contribute to transcription control in vivo" (p. 187; III.B.1.b Flanking Sequences)
+- "For instance, positioning of histone octamers on the promoter and transcriptional repression in Alu (Englander et al., 1993) and considerable activation of B2 transcription in H1 histone-free cells (Russanova et al., 1995) were shown." (p. 188; III.B.1.c Chromatin Context)
+
+</details>
+
+### Gogolevsky KP, Vassetzky NS, Kramerov DA (2009). 5S rRNA-derived and tRNA-derived SINEs in fruit bats. Genomics 93:494-500.
+
+[doi:10.1016/j.ygeno.2009.02.001](https://doi.org/10.1016/j.ygeno.2009.02.001) · PMID: not printed in the PDF · Read: full text (Gogolevsky_2009_Genomics.pdf)
+
+The authors looked for new SINEs in fruit bats (megabats) by screening genomic libraries of Egyptian fruit bat (Rousettus aegyptiacus) and cave nectar bat (Eonycteris spelaea) with a 5S rRNA probe and by searching the large flying fox (Pteropus vampyrus) shotgun sequences. They found four families: MEG-RL and MEG-RS (5S rRNA-derived), MEG-TR (tRNA 5' part plus 5S rRNA 3' part) and MEG-T2 (tRNA-derived). PCR and dot blots showed all four only in megabats. They estimated copy numbers from the sequence bank and from library clone counts. They aligned all known 5S rRNA-derived SINEs and found the internal control region (the Pol III promoter, with boxes A, IE and C) is the most invariant part. The work is sequence comparison and copy counting; promoter activity was not tested. Copy numbers are rough estimates.
+
+**Key findings.**
+
+- MEG-RL consensus is 213 bp: a 120-bp 5S rRNA-related region (90% identity to mouse 5S rRNA), a spacer rich in A (9-31 bp), a 60-bp 3' region of unknown origin and an A-rich tail; MEG-RS is 135 bp (5S region plus tail, 90% identity), differing from MEG-RL by two mismatches apart from the tail; median copy similarity is 81% for both (p. 496).
+- MEG-TR is 220 bp: a 6-bp G-rich tag, a tRNA-Val-related region (96% identity to mouse tRNA-Val UAC over 73 nt), a 9-bp spacer, then a 5S-derived region (88% identity to mouse 5S; 95% and 93% to the MEG-RL and MEG-RS 5S regions); median similarity 85% (p. 496-497). MEG-T2 has a tRNA-Val-like head (92% identity over 73 nt), four to twelve CNCCRGG repeats and median similarity 74% (p. 497).
+- Copies in the large flying fox genome were estimated at about 10^4 MEG-RL, 7 x 10^3 MEG-RS, 5 x 10^3 MEG-TR and 4 x 10^3 MEG-T2; library clone counts in Egyptian fruit bat gave 3 x 10^3 MEG-RL and 5 x 10^3 MEG-RS (p. 497; the exponent of the first figure is flattened in the text layer, reader's note). 28-74 copies of each were found among the flying-fox bank sequences (p. 497).
+- In the alignment of 5S-derived SINEs, "the internal control region (ICR) that constitutes the RNA polymerase III promoter is the most invariant" and the three promoter elements (boxes A, IE, C) are the most similar sites inside it; box strings are in Fig. 2 only (p. 497-498).
+- Of 23 integration sites found in flying fox sequences, the SINE was missing in only one (a MEG-RS present in cave nectar bat); 22 of 23 shared, so the SINEs were active in the megabat ancestor (p. 497).
+- Identity to 5S rRNA falls from MEG SINEs and Ped-1 to SINE3, AmnSINE and OS-SINE1 (60, 57 and 49%); mFold structure is 5S-like only in MEG SINEs and Ped-1 (p. 497-498).
+
+**⚠ Weaknesses and contradictions.** - The 5S promoter is type 1 (A, IE, C boxes), not the A/B (type 2) promoter; only MEG-T2 and the tRNA part of MEG-TR are expected to carry A/B boxes, and the paper gives no A/B box sequences in text (p. 497-498).
+- Boxes are identified only by sequence similarity in an alignment (Fig. 2); no transcription assay of any MEG SINE is reported (reader's note).
+- Copy numbers come from a few dozen bank hits and clone counts and are called "rough" (p. 495, 497). The secondary structure rests on mFold alone (p. 497).
+- Survey note 06_documents_to_fetch.md (line 41) says that in 5S-derived SINEs "the type-1 promoter is the most invariant region": this agrees with the paper (p. 497-498). No disagreement found.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (p. 494-495): DNA from four megabat genera and eight microbat species from five families, plus elephant shrew, human, cat and rat; EcoRI/HindIII fragments of 0.5-1.2 kb cloned in pGEM3Z; colony hybridization with a 5S rRNA probe; positive clones counted to estimate MEG-RL and MEG-RS copies; sequences deposited as EU853261-EU853287. Copy number in P. vampyrus was estimated as N = n x 3 x 10^9 / L from the number n of SINE hits in whole-genome shotgun reads of total length L. Consensus sequences were corrected for CpG, CpA and TpG hypervariable sites. PCR with primer sets specific for MEG-RL, MEG-TR and MEG-T2 gave bands (about 200 bp for MEG-RL) in four megabats and none in eight microbats or other mammals (Fig. 3); dot blots agree (Fig. 4), apart from weaker 5S pseudogene signals in other mammals (p. 497).
+
+Interpretation (Discussion, p. 497-499): 5S rRNA, like 7SL RNA and tRNA, is an abundant Pol III transcript with an internal promoter, and Weiner predicted 5S-derived SINEs; the first, SINE3, was found in zebrafish; the structure of the fish SINE3/AmnSINE/OS-SINE1 is 5S region, tRNA-derived region, Deu-domain, LINE-derived region, tail. MEG-RS is called the first simple SINE derived from 5S rRNA, and MEG-TR has a tRNA at the 5' end (where transcription starts) and 5S at the 3' end. Dimerization of 7SL- and tRNA-derived SINEs is reviewed (ID-B1, B1-ID, SINE type II, Tu types I and II; Alu is the only 7SL-7SL homodimer). An evolutionary order is proposed: MEG-T2 first (highest variation), then MEG-RS from a modified 5S pseudogene, then MEG-RL and MEG-TR. L1 is the likely partner LINE; L1 is reported inactive in megabats. The authors argue that conservation of the 5S secondary structure is not required, because the helices serve ribosomal protein binding, while the ICR stays invariant because SINE transcription needs it (p. 498).
+
+**Quotes.**
+
+- "One can see that the most invariant region in these SINEs is the central region precisely corresponding to the internal RNA polymerase III promoter" (p. 497; Results, 5S rRNA-derived SINEs)
+- "Alignment of consensus sequences of all 5S rRNA-derived SINE families (Fig. 2) shows that the internal control region (ICR) that constitutes the RNA polymerase III promoter is the most invariant." (p. 498; Discussion)
+- "Moreover, the three elements of the promoter (boxes A, IE, and C) can also be recognized as the most similar sites within the ICR." (p. 498; Discussion)
+- "At the same time, SINE transcription requires the RNA polymerase III promoter, and ICR remains invariant in all 5S rRNA-derived SINEs." (p. 498; Discussion)
+- "MEG-RS is the first instance of a simple SINE [15] derived from 5S rRNA rather than from tRNA (thus, not a t-SINE; see [21,22])." (p. 498; Discussion)
+- "The SINE (namely, MEG-RS) was missing in only one of these 22 sites (MEG-RS was present in cave nectar bat and absent in large flying fox)" (p. 497; Results)
+
+</details>
+
+### Akasaki T, Nikaido M, Nishihara H, Tsuchiya K, Segawa S, Okada N (2010). Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish. Gene 454:8-19.
+
+[doi:10.1016/j.gene.2009.11.005](https://doi.org/10.1016/j.gene.2009.11.005) · PMID: not printed in the PDF · Read: full text (Akasaki_2010_Gene.pdf)
+
+The authors sequenced about 10^5 nt of random clones from genomic libraries of cuttlefish and squids (Sepia officinalis, Sepiotheuthis lessoniana) and screened with probes, plus a database search of EST data for Idiosepius paradoxus. They found seven tRNA-derived SINEs that all share a central 149-bp conserved block, the Ceph-domain, and called them the fourth SINE superfamily after CORE-SINEs, V-SINEs and DeuSINEs. They estimated what share of each genome each SINE takes, mapped the SINEs across cephalopods by PCR, and showed the Ceph-domain by dot blot in 23 species. One SINE (Sepioth-SINE2A) looks like a chimera made by template switching in the Ceph-domain. For the topic, the paper is thin: Pol III box content is shown in figures only, and the text gives no box strings. Its useful point is that SINE detection by a promoter-pattern program fails with a single indel in box B.
+
+**Key findings.**
+
+- Seven SINEs (SepiaSINE, Sepioth-SINE1, -2A, -2B, OegopSINE, IdioSINE1, IdioSINE2) have a tRNA-related 5' region with "highly conserved Pol III promoters" and a shared 149-bp Ceph-domain; Sepioth-SINE2B and the IdioSINEs lack a continuous 73-bp stretch of it (p. 11). Lengths (Fig. 1 legend): 312, 374, 292, 294, 242, 267 and 431 bp respectively (p. 11).
+- tRNA origin is argued from conserved tRNA positions (8T, 14A, 15R, 37R) as well as the promoters; the exact source tRNAs could not be deduced (p. 11). Identity among Ceph-domains is 76.0-93.3% against 55.8-73.0% for the tRNA-related regions (p. 11).
+- Genome share estimated from random sequence: SepiaSINE about 2.2% (10 copies in about 1.4 x 10^5 bp), Sepioth-SINE1 about 1.8% (13 copies in about 2.1 x 10^5 bp), Sepioth-SINE2A 0.90% and 2B 0.75%, OegopSINE 0.12%; IdioSINEs could not be estimated (p. 12).
+- The SINE-finding program of Nishihara et al. (2006) fails when there is a single insertion or deletion in box B; the authors then searched by hand for "Box B- or Box C-like sequences" with potential secondary structures, with 100 bp 5' and 500 bp 3' flank (p. 10).
+- The Ceph-domain was found by dot blot in all 23 cephalopod species examined except one enoploteuthid (Watasenia scintillans), with weak signals in a few others and in Octopus and Nautilus, and is dated to about 505 million years ago (p. 12-14).
+
+**⚠ Weaknesses and contradictions.** - No box A or box B sequence, position or spacing is given in the text; boxes are marked only in Fig. 1 (p. 11), so no box number can be taken from this paper (reader's note).
+- Genome share estimates rest on very few hits (10 and 13 sequences in about 1.4 and 2.1 x 10^5 bp) and, for OegopSINE, on a clone-screening calculation with a 75% cloning efficiency assumption (p. 12).
+- Promoter activity of the cephalopod SINEs was not tested; "Box C" in a tRNA-derived SINE search (p. 10) is not explained and may be a slip for box A (reader's note).
+- Survey note 06_documents_to_fetch.md (line 41) summarizes the paper as "one indel in box B breaks pattern-based SINE detection": the paper says this about one program (the Nishihara et al. 2006 algorithm), not about SINE detection in general (p. 10); (survey note disagrees) on scope only.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (p. 9-10): EcoRI or HindIII libraries (1.5-2.5 kb inserts, sucrose gradient size-selected) in pUC18/19; colony-PCR products over 1.8 kb sequenced; random sequencing to at least 1 x 10^5 nt per library; consensus built by screening with 32P-labelled PCR probes; distribution by PCR with SINE-specific primers (Table 2) verified by sequencing; dot-blot probe from the central conserved region (primers SqCentre-F/R). Accessions AB520774-AB520820. The IdioSINE1 and IdioSINE2 consensus came from 14 and 13 GenBank EST entries (p. 11).
+
+Results (p. 11-14): average identity among clones of one family is 77.0% (SepiaSINE), 86.3% (Sepioth-SINE1), 95.3% (2A), 88.1% (2B), 79.6% (OegopSINE), 74.6% (IdioSINE1) and 88.5% (IdioSINE2) (p. 11). SepiaSINE is in all sepiids and absent from sepiolids and idiosepiids; a "long" variant with a 77-nt duplication inside the Ceph-domain splits sepiids into two groups; Sepioth-SINE1 and 2B are in all Loliginidae, 2A only in Sepiotheuthinae; OegopSINE is in most oegopsids; IdioSINEs are specific to Idiosepius (p. 12-14). Discussion (p. 14-18): the central domain may have functions like those proposed for CORE and V-SINE cores; Sepioth-SINE2A may have arisen by template switching from Sepioth-SINE1 RNA to Sepioth-SINE2B RNA at the Ceph-domain (diagnostic positions 38, 41, 42 and 47-50, p. 17). The authors suggest that in-vitro HeLa-extract transcription may have missed invertebrate SINEs with a few promoter mutations, and that Sepioth-SINE1 and 2B in Loligo bleekeri may have lost transcriptional activity because in-vitro transcription did not detect them (p. 9, 14).
+
+**Quotes.**
+
+- "All the isolated SINEs had a common and unique highly conserved 149-bp sequence in their central structures" (p. 8; Abstract)
+- "However, because only a single insertion or deletion in the Box B sequence of the SINEs caused a detection failure in this program" (p. 10; 2.3)
+- "Finally, sequences that contained Box B- or Box C-like sequences and that showed certain potential secondary structures were selected and extracted with the 5 (100 bp) and 3 (500 bp) flanking sequences of the detected promoter sequence." (p. 10; 2.3)
+- "because each consensus sequence retains several conserved or semi-conserved nucleotides specific to tRNA molecule (i.e., 8T, 14A, 15R and 37R) as well as highly conserved Pol III promoters." (p. 11; 3.1)
+- "Another reason why SINEs have not been so well characterized from invertebrate genomes is that in vitro transcription analysis using HeLa cell extracts, which was used to detect a new SINE family, may have failed to detect SINEs when they have a few mutations in the internal promoter sequences." (p. 9; Introduction)
+
+</details>
+
+### Canella D, Praz V, Reina JH, Cousin P, Hernandez N (2010). Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells. Genome Res 20:710-721.
+
+[doi:10.1101/gr.101337.109](https://doi.org/10.1101/gr.101337.109) · [PubMed 20413673](https://pubmed.ncbi.nlm.nih.gov/20413673/) · PMID: 20413673 (from survey notes, not printed in the PDF) · Read: full text (Canella_2010_GenomeRes.pdf)
+
+The authors did ChIP-seq in dividing human IMR90hTert fibroblasts for a Pol III subunit (POLR3D, RPC4), two TFIIIB subunits (BDP1, BRF1) and one SNAPc subunit (SNAPC2, by affinity purification). They built a mapping method that keeps repeated tags (perfect-match tags only, partly unmasked hg18) so that repeated genes can be counted. They asked which known Pol III genes are occupied and how large the Pol III transcriptome is. About 500 genes turned out to be actively transcribed (about 350 tRNA genes plus about 130 others). Nine novel Pol III units were confirmed by in-vitro transcription and Northern blot, including the microRNA gene MIR886. For SINEs the paper is mostly a negative control: peaks on Alus and other repeats are put in one category and largely judged artifacts. The TFIIIC factor that binds A and B boxes was not mapped.
+
+**Key findings.**
+
+- Peak calls: 2169 POLR3D, 1843 BDP1 and 6353 BRF1 peaks (p. 711). POLR3D peaks lay close to both BDP1 and BRF1 peaks in 362 cases, to BRF1 only in 173 and to BDP1 only in 174 (p. 712).
+- Table 1 (p. 713) assigns the groups to four categories (I tRNA, II 5S, III other RNA genes and microRNAs, IV protein-coding genes, Alus and other repeats); read from the text layer, the triple-peak row is 248 tRNA, 20 5S, 11 category III, 83 category IV (total 362). The Alu-containing category IV is 83, 89 and 159 groups in the three rows; the text layer is garbled so the row-to-column mapping is by sums that match 362, 173 and 174 (reader's note).
+- Category IV peaks were judged "probably artifacts" because BDP1 and BRF1 scores were often much higher than POLR3D scores and peaks were broad; a few exceptions (rows 44-50) included AluJb-SINE-Alu, MIRb-SINE-MIR and MIR-SINE-MIR units, which gave RNA of the expected size in vitro (tagetin sensitive); AluJb-SINE-Alu was also seen by Northern blot (p. 717, 719).
+- tRNA genes: 622 of 631 predicted genes and pseudogenes mapped. Groups by POLR3D score: more than 269, 121 genes (19.5%), 0 pseudogenes, 113 (93.4%) with BDP1 and 118 (97.5%) with BRF1; 165-269, 108 (17.4%), 83 (76.9%) BDP1, 98 (90.7%) BRF1; 0-165, 176 (28.3%), 43 (24.4%) BDP1, 87 (49.4%) BRF1; no peak, 217 (34.9%), of which 99 predicted pseudogenes (Table 3, p. 715).
+- A/B box scores (MEME) "do not correlate well" with POLR3D peak scores (data not shown); logos differ slightly: in highly occupied tRNA genes box A positions T1, G3, A7, G11 become fixed and box B positions G6, T8, C9, A11, C14 (p. 713-714). Mean peak maxima for tRNA genes: BDP1 about 27 and BRF1 about 14 upstream of the start site (signs lost in the text layer, reader's note) (p. 712).
+- Of 982 RN5S or related sequences, only 20 carried POLR3D, BDP1 and BRF1 peaks (p. 714). Overall, about 350 tRNA genes and about 130 other genes are active, with a few dozen candidate new genes, nine confirmed (p. 720).
+
+**⚠ Weaknesses and contradictions.** - One cell line in dividing state, on hg18; weakly transcribed genes may be missed (p. 720). Perfect-match tags only; quantification of repeated genes is approximate (p. 712).
+- TFIIIC (the A and B box binding factor) was not mapped, so the paper cannot say how many SINE copies carry TFIIIC; it uses BDP1, BRF1 and POLR3D (p. 711). SINE-specific counts are not given: Alus sit inside category IV together with protein-coding genes and L1 and are treated as noise (p. 713, 717) (reader's note).
+- The box-score versus occupancy result is "data not shown" (p. 713); the MEME scores and positions are in Supplemental Table S3 (not read here).
+- Partial conflict with ChAHP 2026 (this batch): Canella dismisses most Alu/repeat peaks as artifacts (p. 717), whereas Schnabl-Baumgartner report 2,400 Pol III peaks over SINEs in mouse ES cells (p. 2766); species, cell type, peak caller and repeat handling differ (reader's note).
+- Survey note 03_mechanism_genomewide_2000_2026.md (lines 82, 839, 951) records only the abstract; its figures (about 500 genes, no previously claimed Pol III microRNA genes, MIR886 and MIR1975) agree with the paper. The statement in 06_documents_to_fetch.md (line 42) that MEME box scores "do not correlate" across 622 tRNA genes is the paper's statement but the paper shows no data for it (p. 713). The survey line "no previously claimed Pol III microRNA genes" needs the paper's own exception: four of the proposed loci are occupied because they are tRNA genes (p. 715).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Cells: IMR90hTert lung fibroblasts, exponentially growing; tags 35 nt (75 nt for SNAPC2); fetchGWI alignment of perfect matches to a partly unmasked hg18, with unique and repeated tags both used for peaks (p. 711-712). Peak groups were assigned to a gene if the POLR3D peak edge was within 100 nt of the coding sequence, but within 0 nt for Alus and other repeats (Table 1 footnote, p. 713). Qualified quantification: "the procedure only allows for approximate quantification, as repeated tags cannot be allocated with absolute certainty to the correct location" (p. 712). RT-qPCR of three precursor-tRNA pairs showed more precursor from high-POLR3D genes (Table 2, p. 715).
+
+Other results: SNAPC2 35 peaks near POLR3D, 25 completely overlapping, 2 without a T-run, 8 left (type 3 genes: tRNA-SeC TRNAU1, RNU6 genes, RNU6ATAC, RN7SK, RMRP, RPPH1, RNY1, RNY3) (p. 717-718). MIR886 and RNY5/MIR1975 are true Pol III microRNA units; none of the microRNA genes proposed as Pol III-transcribed earlier was occupied, apart from loci that turned out to be tRNA genes (p. 715-716, 719-720). VTRNA1-1 to -3, RN7SL1 and RN7SL2 are occupied, SNAR-A genes weakly (p. 715-716). Three novel units (RP3TR2, AluJb-SINE-Alu, MIR-SINE-MIR) lie in introns of Pol II genes on the opposite strand (p. 720).
+
+**Quotes.**
+
+- "As shown in Supplemental Table S2, the above analysis produced 2169 POLR3D peaks, 1843 BDP1 peaks, and 6353 BRF1 peaks." (p. 711; Results)
+- "We consider, therefore, that these peaks are probably artifacts and do not correspond to actively transcribed, bona fide Pol III transcription units." (p. 717; Other genes with POLR3D, BDP1, BRF1 peaks)
+- "Although the highly POLR3D-occupied tRNA genes have slightly different A and B boxes than tRNA genes with no POLR3D, there is no good correlation between A and B box scores and POLR3D occupancy, suggesting that other factors regulate these genes." (p. 720; Discussion)
+- "In all cases, the sequence covered by the POLR3D peak contains A and B boxes as well as a run of T residues" (p. 717; Results)
+- "This last group includes a few dozen candidate new Pol III genes, of which we have confirmed nine, notably a microRNA gene, as well as eight genes of unknown function, as novel Pol III transcription units." (p. 720; Discussion)
+
+</details>
+
+### Schnabl-Baumgartner J, Mohn F, Schwaiger M, Ahel J, Steiner J, Shimada Y, et al. (2026). ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment. Mol Cell 86(14):2765-2776.
+
+[doi:10.1016/j.molcel.2026.06.024](https://doi.org/10.1016/j.molcel.2026.06.024) · [PubMed 42413492](https://pubmed.ncbi.nlm.nih.gov/42413492/) · PMID: 42413492 (from survey notes, not printed in the PDF) · Read: full text (ChAHP_2026_MolCell.pdf; main text and STAR Methods; the supplement was not read)
+
+The authors work in mouse embryonic stem cells (mESCs). They first mapped which genomic SINE copies carry Pol III (POLR3A ChIP-seq) and found over 80% of Pol III peaks sit on SINEs, mostly young B1 and B2 subfamilies with intact A and B boxes. Using fast protein degradation (dTAG) they showed that the B2 RNA depends on TFIIIC (GTF3C1) and is made by Pol III. They then showed that published knockouts of DNA methylation or H3K9 methylation do not raise SINE RNA, whereas depleting ADNP (the DNA-binding part of the ChAHP complex) raises young B2 RNA within 1 hour. ChIP-seq of TFIIIC, TFIIIB (BRF1) and Pol III showed that after ADNP loss, TFIIIB and Pol III arrive at B2 copies while TFIIIC was already there. Co-depleting BRF1 removes the effect. The data are from one cell type; the mechanism of ChAHP action (steric block or CHD4 nucleosome remodelling) is left open.
+
+**Key findings.**
+
+- Pol III ChIP-seq in mESCs: "most POL III peaks (n = 2,400, >80% of total peaks)" lie over SINE insertions; the bound copies are young, with intact A and B boxes, from B1_Mm, B1_Mus1, B1_Mus2 and B2_Mm1a, B2_Mm1t, B2_Mm2 (p. 2766). Mouse SINEs have over 1.4 million insertions (p. 2766). SINEs within 200 bp of another SINE or Pol III unit were excluded (p. 2766, e7).
+- Only 0.36% of young B1/Alu-type copies (Mm, Mus_1, Mus_2) are Pol III-bound and make no GTF3C1-dependent RNA; young B2 copies (Mm1a, Mm1t, Mm2) are bound 3.5-fold more often (1.28%) and make detectable RNA (p. 2768). Old families B4, ID and MIR are not Pol III-bound (p. 2767).
+- SINEsFind (single-locus calls) found about 2,000 expressed B2 and no B1 in control cells (p. 2767); 5,999 B2 copies after ADNP depletion, more than a 2-fold rise (p. 2768).
+- DNA methylation (triple Dnmt knockout) and H3K9 methylation (Suv39h double knockout, SETDB1 depletion) did not change SINE RNA, while ADNP loss raised B2 RNA by 1 h, before changes in Pol II genes (p. 2768).
+- ChAHP and TFIIIC co-purify (IP-MS, in-vitro pull-down) yet bind SINEs independently; ADNP loss raised GTF3C1 slightly at lowly divergent B2 copies (p. 2768-2769). After ADNP loss BRF1 and Pol III rise at B2 copies (B1 only marginally), TFIIIC was already present, and the rise in BRF1 correlates with Pol III and nascent RNA; BRF1 co-depletion removes it (p. 2770-2772).
+- The B2 copies that go up after ADNP loss are the least diverged and have the highest scores for A-box and B-box motifs (p. 2770, Figures S4G-H).
+
+**⚠ Weaknesses and contradictions.** - mESCs only; the authors say that extension to other cell types and stages is unknown, and that locus assignment of RNA is hard so some RNA-seq signal may be Pol II-derived (p. 2773).
+- The A-box and B-box motif scores are shown only in Figures S4G-H, which were not read; no box mutants of B2 were tested in the main text, and the 2,400 and 0.36%/1.28% figures concern boxes only by correlation (p. 2770) (reader's note). Survey note 06_documents_to_fetch.md (line 77) lists "which B2 box mutants were tested" as the data wanted from this paper: (survey note disagrees) in that the main text reports no B2 box-mutant experiment.
+- The mechanism of the TFIIIB block (steric hindrance versus CHD4 remodelling) is not decided in this paper (p. 2772).
+- Survey notes 03_mechanism_genomewide_2000_2026.md (lines 186, 300, 334) say ChAHP acts "without affecting TFIIIC binding": this is the paper's own summary, but the results show a small rise in GTF3C1 at lowly divergent B2 copies after ADNP loss, explained by the authors as an effect of more transcription (p. 2769-2770). Survey line 904 and line 189 put Pol III occupancy on SINEs at about 10-250 loci per genome and Pol III transcription at "tens to ~1,300 loci": (survey note disagrees) for mouse ES cells, where this paper reports about 2,400 Pol III peaks over SINE insertions (p. 2766), about 2,000 expressed B2 copies in control and 5,999 after ADNP loss (p. 2767-2768); different species and cell type from the human data the survey relies on (reader's note).
+- Survey note 03 line 341 says the full text of ChAHP 2026 was not read and its numbers are abstract-level; the figures above are from the main text.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Methods (p. 2766-2767, e7-e8): mESCs; POLR3A, GTF3C1, BRF1, ADNP ChIP-seq with endogenous tags; dTAG13 (500 nM for GTF3C1; 250 nM for ADNP) degradation, GTF3C1 reduced within 1 h; mm39 genome with STAR set for repeats (--winAnchorMultimapNmax 5000); MACS3 peaks resized to 300 bp around summits and kept if ChIP/input over 1.2-fold and CPM over 1; TT-seq for nascent RNA; Northern blots with B1- and B2-specific probes; RNA-seq with multi-mapping reads counted against a sensitive RepeatMasker annotation. Pol III binding was lost almost completely at TFIIIC-dependent loci 24 h after GTF3C1 depletion while U6 and 7SK promoters stayed (p. 2766).
+
+Results (p. 2766-2772): in the Fig. 1 meta-profiles the loci counted are labelled n=205, 351, 605, 4 and 2 in the text layer (tRNA, B1, B2, 5S, 7SL; mapping to panels not verified, reader's note). B2 RNA fell after GTF3C1 depletion, B1 RNA did not. CTCF loss had no effect on B2 RNA, and the effect of ADNP is independent of CTCF (p. 2768). GTF3A, SNAPC and BRF2 (type 1 and 3 factors) do not appear at the upregulated B2 copies; tRNA gene occupancy is unchanged by ADNP loss, although ADNP weakly binds them (p. 2770). Discussion (p. 2772-2773): ChAHP acts on TFIIIB, which also blocks the reinitiation route; Zfp266 is proposed as a B1-specific repressor; two models (steric hindrance; CHD4 ATPase repositioning nucleosomes), with an accompanying paper (Ahel et al., this issue) showing CHD4 activity is needed. MAF1 and ChAHP both converge on TFIIIB.
+
+**Quotes.**
+
+- "most POL III peaks (n = 2,400, >80% of total peaks) are located over SINE insertions" (p. 2766; Results)
+- "However, copies belonging to elements of the young SINE B2 subfamilies Mm1a, Mm1t, and Mm2 are bound by RNA POL III 3.5-fold more often (1.28%) and produce detectable RNA." (p. 2768; Results)
+- "SINEsFind detected 5,999 SINE B2 insertions to be expressed after ADNP depletion (Table S1), which represents a more than 2-fold increase compared with the control." (p. 2768; Results)
+- "Upon ADNP depletion, B1 elements, although weakly bound by ChAHP, showed only marginal increases in BRF1 and POL III occupancy" (p. 2770; Results)
+- "This is indeed the case; additionally, the upregulated copies exhibit the highest scores for A-box and B-box motifs (Figures S4G and S4H)." (p. 2770; Results)
+- "Collectively, our results demonstrate that ChAHP specifically interferes with TFIIIB recruitment at evolutionarily young SINE B2 elements" (p. 2772; Results)
+
+</details>
+
+## Queue: papers still to be digested
+
+Tier 1 = cited on the A/B box page; 2 = other SINE papers of the research; 3 = the rest. Processed a few at a time.
+
+| Tier | Year | First author | Title | Link |
+|---|---|---|---|---|
+| 1 | 1985 | Sakamoto K | 5-Methylcytidylic modification of in vitro transcript from the rat identifier sequence; evidence that the transcript forms a tRNA-like structure. | [10.1093/nar/13.20.7195](https://doi.org/10.1093/nar/13.20.7195) |
+| 1 | 1978 | Schmidt O | Specific transcription of eukaryotic tRNA genes in *Xenopus* germinal vesicle extracts. | [10.1073/pnas.75.10.4819](https://doi.org/10.1073/pnas.75.10.4819) |
+| 1 | 1978 | Kressmann A | Transcription of cloned tRNA gene fragments and subfragments injected into the oocyte nucleus of *Xenopus laevis*. | [10.1073/pnas.75.3.1176](https://doi.org/10.1073/pnas.75.3.1176) |
+| 1 | 1979 | Telford JL | Delimitation of a promoter for RNA polymerase III by means of a functional test. | [10.1073/pnas.76.6.2590](https://doi.org/10.1073/pnas.76.6.2590) |
+| 1 | 1979 | Kressmann A | A tRNA gene of *Xenopus laevis* contains at least two sites promoting transcription. | [10.1093/nar/7.7.1749](https://doi.org/10.1093/nar/7.7.1749) |
+| 1 | 1980 | Engelke DR | Specific interaction of a purified transcription factor with an internal control region of 5S RNA genes. | [10.1016/s0092-8674(80)80048-1](https://doi.org/10.1016/s0092-8674(80)80048-1) |
+| 1 | 1980 | DeFranco D | Two control regions for eukaryotic tRNA gene transcription. | [10.1073/pnas.77.6.3365](https://doi.org/10.1073/pnas.77.6.3365) |
+| 1 | 1980 | Koski RA | Mutations of the yeast SUP4 tRNATyr locus: transcription of the mutant genes in vitro. | [10.1016/0092-8674(80)90352-9](https://doi.org/10.1016/0092-8674(80)90352-9) |
+| 1 | 1980 | Sakonju S | A control region in the center of the 5S RNA gene directs specific initiation of transcription: I. The 5' border of the region. | [10.1016/0092-8674(80)90384-0](https://doi.org/10.1016/0092-8674(80)90384-0) |
+| 1 | 1980 | Fowlkes DM | Transcriptional control regions of the adenovirus VAI RNA gene. | [10.1016/0092-8674(80)90351-7](https://doi.org/10.1016/0092-8674(80)90351-7) |
+| 1 | 1981 | Fuhrman SA | Analysis of transcription of the human Alu family ubiquitous repeating element by eukaryotic RNA polymerase III. | [10.1093/nar/9.23.6439](https://doi.org/10.1093/nar/9.23.6439) |
+| 1 | 1981 | Guilfoyle R | Control region for adenovirus VA RNA transcription. | [10.1073/pnas.78.6.3378](https://doi.org/10.1073/pnas.78.6.3378) |
+| 1 | 1981 | Sharp S | Internal control regions for transcription of eukaryotic tRNA genes. | [10.1073/pnas.78.11.6657](https://doi.org/10.1073/pnas.78.11.6657) |
+| 1 | 1981 | Elder JT | Transcriptional analysis of interspersed repetitive polymerase III transcription units in human DNA. | [10.1093/nar/9.5.1171](https://doi.org/10.1093/nar/9.5.1171) |
+| 1 | 1981 | Di Segni G | Selective in vitro transcription of one of the two Alu family repeats present in the 5' flanking region of the human epsilon-globin gene. | [10.1093/nar/9.24.6709](https://doi.org/10.1093/nar/9.24.6709) |
+| 1 | 1981 | Rosa MD | Striking similarities are exhibited by two small Epstein-Barr virus-encoded ribonucleic acids and the adenovirus-associated ribonucleic acids VAI and VAII. | [10.1128/mcb.1.9.785-796.1981](https://doi.org/10.1128/mcb.1.9.785-796.1981) |
+| 1 | 1982 | Dente L | A prokaryotic tRNATyr gene, inactive in *Xenopus laevis* oocytes, is activated by recombination with an eukaryotic tRNAPro gene. | [10.1002/j.1460-2075.1982.tb01253.x](https://doi.org/10.1002/j.1460-2075.1982.tb01253.x) |
+| 1 | 1982 | Klemenz R | Specific interactions of *Saccharomyces cerevisiae* proteins with a promoter region of eukaryotic tRNA genes. | [10.1073/pnas.79.20.6191](https://doi.org/10.1073/pnas.79.20.6191) |
+| 1 | 1982 | Sharp S | The minimum intragenic sequences required for promotion of eukaryotic tRNA gene transcription. | [10.1093/nar/10.18.5393](https://doi.org/10.1093/nar/10.18.5393) |
+| 1 | 1982 | Ciliberto G | Promoter of a eukaryotic tRNAPro gene is composed of three noncontiguous regions. | [10.1073/pnas.79.4.1195](https://doi.org/10.1073/pnas.79.4.1195) |
+| 1 | 1982 | Ciliberto G | Relationship between the two components of the split promoter of eukaryotic tRNA genes. | [10.1073/pnas.79.6.1921](https://doi.org/10.1073/pnas.79.6.1921) |
+| 1 | 1983 | Paolella G | The Alu family repeat promoter has a tRNA-like bipartite structure. | [10.1002/j.1460-2075.1983.tb01486.x](https://doi.org/10.1002/j.1460-2075.1983.tb01486.x) |
+| 1 | 1983 | Tocchini-Valentini GP | Role of tRNA gene structure in transcription and processing. | [10.1101/sqb.1983.047.01.102](https://doi.org/10.1101/sqb.1983.047.01.102) |
+| 1 | 1983 | Dingermann T | Stable transcription complex formation of eukaryotic tRNA genes is dependent on a limited separation of the two intragenic control regions. | [PubMed 6309803](https://pubmed.ncbi.nlm.nih.gov/6309803/) |
+| 1 | 1983 | Lassar AB | Transcription of class III genes: formation of preinitiation complexes. | [10.1126/science.6356356](https://doi.org/10.1126/science.6356356) |
+| 1 | 1983 | Murphy MH | Directed semisynthetic point mutational analysis of an RNA polymerase III promoter. | [10.1093/nar/11.22.7695](https://doi.org/10.1093/nar/11.22.7695) |
+| 1 | 1984 | Murphy MH | Construction and functional analysis of a series of synthetic RNA polymerase III promoters. | [PubMed 6088488](https://pubmed.ncbi.nlm.nih.gov/6088488/) |
+| 1 | 1984 | Murphy MH | Construction and functional analysis of a series of synthetic RNA polymerase III promoters. | [10.1098/rstb.1984.0128](https://doi.org/10.1098/rstb.1984.0128) |
+| 1 | 1984 | Sutcliffe JG | Identifier sequences are transcribed specifically in brain. | [10.1038/308237a0](https://doi.org/10.1038/308237a0) |
+| 1 | 1984 | Stillman DJ | Differential binding of a *S. cerevisiae* RNA polymerase III transcription factor to two promoter segments of a tRNA gene. | [10.1002/j.1460-2075.1984.tb01895.x](https://doi.org/10.1002/j.1460-2075.1984.tb01895.x) |
+| 1 | 1984 | Ruet A | Isolation of a class C transcription factor which forms a stable complex with tRNA genes. | [10.1002/j.1460-2075.1984.tb01809.x](https://doi.org/10.1002/j.1460-2075.1984.tb01809.x) |
+| 1 | 1984 | Johnson JD | Transcription of tRNA gene fragments by HeLa cell extracts. | [10.1007/BF00327922](https://doi.org/10.1007/BF00327922) |
+| 1 | 1984 | Baker RE | Structural features of yeast tRNA genes which affect transcription factor binding. | [10.1002/j.1460-2075.1984.tb02211.x](https://doi.org/10.1002/j.1460-2075.1984.tb02211.x) |
+| 1 | 1984 | Sutcliffe JG | Control of neuronal gene expression. | [10.1126/science.6474179](https://doi.org/10.1126/science.6474179) |
+| 1 | 1985 | Rogers JH | The origin and evolution of retroposons. | [10.1016/s0074-7696(08)61375-3](https://doi.org/10.1016/s0074-7696(08)61375-3) |
+| 1 | 1985 | Hess J | End-to-end transcription of an Alu family repeat. A new type of polymerase-III-dependent terminator and its evolutionary implication. | [10.1016/0022-2836(85)90039-7](https://doi.org/10.1016/0022-2836(85)90039-7) |
+| 1 | 1985 | Ullu E | Upstream sequences modulate the internal promoter of the human 7SL RNA gene. | [10.1038/318371a0](https://doi.org/10.1038/318371a0) |
+| 1 | 1985 | Kramerov DA | Biosynthesis and cytoplasmic distribution of small poly(A)-containing B2 RNA. | [10.1016/0167-4781(85)90084-3](https://doi.org/10.1016/0167-4781(85)90084-3) |
+| 1 | 1985 | Camier S | A split binding site for transcription factor tau on the tRNA3Glu gene. | [10.1002/j.1460-2075.1985.tb03655.x](https://doi.org/10.1002/j.1460-2075.1985.tb03655.x) |
+| 1 | 1985 | Lawrence CB | Analysis of repetitive sequence elements containing tRNA-like sequences. | [10.1093/nar/13.12.4239](https://doi.org/10.1093/nar/13.12.4239) |
+| 1 | 1985 | Wilson ET | A large region controls tRNA gene transcription. | [10.1016/0022-2836(85)90209-8](https://doi.org/10.1016/0022-2836(85)90209-8) |
+| 1 | 1985 | Stillman DJ | Electron-microscopic examination of the binding of a large RNA polymerase III transcription factor to a tRNA gene. | [10.1016/0022-2836(85)90417-6](https://doi.org/10.1016/0022-2836(85)90417-6) |
+| 1 | 1985 | Sharp SJ | Structure and transcription of eukaryotic tRNA genes. | [10.3109/10409238509082541](https://doi.org/10.3109/10409238509082541) |
+| 1 | 1986 | Weiner AM | Nonviral retroposons: genes, pseudogenes, and transposable elements generated by the reverse flow of genetic information. | [10.1146/annurev.bi.55.070186.003215](https://doi.org/10.1146/annurev.bi.55.070186.003215) |
+| 1 | 1986 | Perez-Stable C | Competitive and cooperative functioning of the anterior and posterior promoter elements of an Alu family repeat. | [10.1128/mcb.6.6.2041-2052.1986](https://doi.org/10.1128/mcb.6.6.2041-2052.1986) |
+| 1 | 1986 | Endoh H | Total DNA transcription in vitro: a procedure to detect highly repetitive and transcribable sequences with tRNA-like structures. | [10.1073/pnas.83.2.251](https://doi.org/10.1073/pnas.83.2.251) |
+| 1 | 1986 | Matsumoto K | Gene for lysine tRNA1 may be a progenitor of the highly repetitive and transcribable sequences present in the salmon genome. | [10.1073/pnas.83.10.3156](https://doi.org/10.1073/pnas.83.10.3156) |
+| 1 | 1986 | Marzouki N | Selective proteolysis defines two DNA binding domains in yeast transcription factor tau. | [10.1038/323176a0](https://doi.org/10.1038/323176a0) |
+| 1 | 1986 | Baker RE | Effects of tRNATyr point mutations on the binding of yeast RNA polymerase III transcription factor C. | [PubMed 3633923](https://pubmed.ncbi.nlm.nih.gov/3633923/) |
+| 1 | 1987 | Baker RE | Gene size differentially affects the binding of yeast transcription factor tau to two intragenic regions. | [10.1073/pnas.84.24.8768](https://doi.org/10.1073/pnas.84.24.8768) |
+| 1 | 1987 | Fabrizio P | Comparative mutational analysis of wild-type and stretched tRNA3(Leu) gene promoters. | [10.1073/pnas.84.24.8763](https://doi.org/10.1073/pnas.84.24.8763) |
+| 1 | 1987 | Yoshinaga SK | Resolution of human transcription factor TFIIIC into two functional components. | [10.1073/pnas.84.11.3585](https://doi.org/10.1073/pnas.84.11.3585) |
+| 1 | 1987 | Wu GJ | Defining the functional domains in the control region of the adenovirus type 2 specific VARNA1 gene. | [10.1016/0022-2836(87)90672-3](https://doi.org/10.1016/0022-2836(87)90672-3) |
+| 1 | 1987 | Boulanger PA | DNA-binding properties and characterization of human transcription factor TFIIIC2. | [PubMed 3667626](https://pubmed.ncbi.nlm.nih.gov/3667626/) |
+| 1 | 1987 | Pieler T | The 5S gene internal control region is composed of three distinct sequence elements, organized as two functional domains with variable spacing. | [10.1016/0092-8674(87)90359-x](https://doi.org/10.1016/0092-8674(87)90359-x) |
+| 1 | 1988 | Okada N | Several aspects of total genomic DNA transcription in a HeLa cell extract. | [PubMed 3226915](https://pubmed.ncbi.nlm.nih.gov/3226915/) |
+| 1 | 1989 | Labuda D | Sequence conservation in Alu evolution. | [10.1093/nar/17.7.2477](https://doi.org/10.1093/nar/17.7.2477) |
+| 1 | 1989 | Kassavetis GA | Transcription factor IIIB generates extended DNA interactions in RNA polymerase III transcription complexes on tRNA genes. | [10.1128/mcb.9.6.2551-2566.1989](https://doi.org/10.1128/mcb.9.6.2551-2566.1989) |
+| 1 | 1989 | Schultz P | The two DNA-binding domains of yeast transcription factor tau as observed by scanning transmission electron microscopy. | [10.1002/j.1460-2075.1989.tb08559.x](https://doi.org/10.1002/j.1460-2075.1989.tb08559.x) |
+| 1 | 1990 | Kramerov DA | The most abundant nascent poly(A) + RNAs are transcribed by RNA polymerase III in murine tumor cells. | [10.1093/nar/18.15.4499](https://doi.org/10.1093/nar/18.15.4499) |
+| 1 | 1990 | Bartholomew B | The subunit structure of *Saccharomyces cerevisiae* transcription factor IIIC probed with a novel photocrosslinking reagent. | [10.1002/j.1460-2075.1990.tb07389.x](https://doi.org/10.1002/j.1460-2075.1990.tb07389.x) |
+| 1 | 1991 | Okada N | SINEs. | [10.1016/s0959-437x(05)80198-4](https://doi.org/10.1016/s0959-437x(05)80198-4) |
+| 1 | 1991 | Shen MR | Evolution of the master Alu gene(s). | [10.1007/BF02102862](https://doi.org/10.1007/BF02102862) |
+| 1 | 1991 | Okada N | SINEs: Short interspersed repeated elements of the eukaryotic genome. | [10.1016/0169-5347(91)90226-N](https://doi.org/10.1016/0169-5347(91)90226-N) |
+| 1 | 1992 | Deininger PL | Master genes in mammalian repetitive DNA amplification. | [10.1016/0168-9525(92)90262-3](https://doi.org/10.1016/0168-9525(92)90262-3) |
+| 1 | 1993 | Martignetti JA | Neural BC1 RNA as an evolutionary marker: guinea pig remains a rodent. | [10.1073/pnas.90.20.9698](https://doi.org/10.1073/pnas.90.20.9698) |
+| 1 | 1993 | Leeflang EP | Phylogenetic isolation of a human Alu founder gene: drift to new subfamily identity [corrected]. | [10.1007/BF00182741](https://doi.org/10.1007/BF00182741) |
+| 1 | 1993 | Englander EW | Nucleosome interactions with a human Alu element. Transcriptional repression and effects of template methylation. | [PubMed 8366099](https://pubmed.ncbi.nlm.nih.gov/8366099/) |
+| 1 | 1993 | Willis IM | RNA polymerase III. Genes, factors and transcriptional specificity. | [10.1111/j.1432-1033.1993.tb17626.x](https://doi.org/10.1111/j.1432-1033.1993.tb17626.x) |
+| 1 | 1993 | Liu WM | Proposed roles for DNA methylation in Alu transcriptional repression and mutational inactivation. | [10.1093/nar/21.6.1351](https://doi.org/10.1093/nar/21.6.1351) |
+| 1 | 1994 | Liu WM | Alu transcripts: cytoplasmic localisation and regulation by DNA methylation. | [10.1093/nar/22.6.1087](https://doi.org/10.1093/nar/22.6.1087) |
+| 1 | 1994 | Sakagami M | A novel tRNA species as an origin of short interspersed repetitive elements (SINEs). Equine SINEs may have originated from tRNA(Ser). | [10.1006/jmbi.1994.1410](https://doi.org/10.1006/jmbi.1994.1410) |
+| 1 | 1995 | Chu WM | RNA polymerase III promoter and terminator elements affect Alu RNA expression. | [10.1093/nar/23.10.1750](https://doi.org/10.1093/nar/23.10.1750) |
+| 1 | 1995 | Englander EW | Nucleosome positioning by human Alu elements in chromatin. | [10.1074/jbc.270.17.10091](https://doi.org/10.1074/jbc.270.17.10091) |
+| 1 | 1995 | Smit AF | MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation. | [10.1093/nar/23.1.98](https://doi.org/10.1093/nar/23.1.98) |
+| 1 | 1996 | Chesnokov I | Flanking sequences of an Alu source stimulate transcription in vitro by interacting with sequence-specific transcription factors. | [10.1007/BF00163208](https://doi.org/10.1007/BF00163208) |
+| 1 | 1996 | Schmid CW | Alu: structure, origin, evolution, significance and function of one-tenth of human DNA. | [10.1016/s0079-6603(08)60148-8](https://doi.org/10.1016/s0079-6603(08)60148-8) |
+| 1 | 1996 | Deininger PL | Evolution, expression, and possible function of a master gene for amplification of an interspersed repeated DNA family in rodents. | [10.1016/s0079-6603(08)60964-2](https://doi.org/10.1016/s0079-6603(08)60964-2) |
+| 1 | 1996 | Chesnokov I | p53 inhibits RNA polymerase III-directed transcription in a promoter-dependent manner. | [10.1128/MCB.16.12.7084](https://doi.org/10.1128/MCB.16.12.7084) |
+| 1 | 1999 | Gilbert N | CORE-SINEs: eukaryotic short interspersed retroposing elements with common sequence motifs. | [10.1073/pnas.96.6.2869](https://doi.org/10.1073/pnas.96.6.2869) |
+| 1 | 2000 | Roy AM | Upstream flanking sequences and transcription of SINEs. | [10.1006/jmbi.2000.4027](https://doi.org/10.1006/jmbi.2000.4027) |
+| 1 | 2000 | Alemán C | Cis-acting influences on Alu RNA levels. | [10.1093/nar/28.23.4755](https://doi.org/10.1093/nar/28.23.4755) |
+| 1 | 2008 | Borodulina OR | Transcripts synthesized by RNA polymerase III can be polyadenylated in an AAUAAA-dependent manner. | [10.1261/rna.1006608](https://doi.org/10.1261/rna.1006608) |
+| 1 | 2010 | Barski A | Pol II and its associated epigenetic marks are present at Pol III-transcribed noncoding RNA genes. | [10.1038/nsmb.1806](https://doi.org/10.1038/nsmb.1806) |
+| 1 | 2015 | Varshney D | SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation. | [10.1038/ncomms7569](https://doi.org/10.1038/ncomms7569) |
+| 1 | 2016 | Borodulina OR | Polyadenylation of RNA transcribed from mammalian SINEs by RNA polymerase III: Complex requirements for nucleotide sequences. | [10.1016/j.bbagrm.2015.12.003](https://doi.org/10.1016/j.bbagrm.2015.12.003) |
+| 1 | 2018 | Abascal-Palacios G | Structural basis of RNA polymerase III transcription initiation. | [10.1038/nature25441](https://doi.org/10.1038/nature25441) |
+| 1 | 2018 | Vorländer MK | Molecular mechanism of promoter opening by RNA polymerase III. | [10.1038/nature25440](https://doi.org/10.1038/nature25440) |
+| 1 | 2020 | Ferrari R | TFIIIC Binding to Alu Elements Controls Gene Expression via Chromatin Looping and Histone Acetylation. | [10.1016/j.molcel.2019.10.020](https://doi.org/10.1016/j.molcel.2019.10.020) |
+| 1 | 2020 | Tatosyan KA | TATA-Like Boxes in RNA Polymerase III Promoters: Requirements for Nucleotide Sequences. | [10.3390/ijms21103706](https://doi.org/10.3390/ijms21103706) |
+| 1 | 2021 | Ustyantsev IG | Identification of nucleotide sequences and some proteins involved in polyadenylation of RNA transcribed by Pol III from SINEs. | [10.1080/15476286.2020.1857942](https://doi.org/10.1080/15476286.2020.1857942) |
+| 1 | 2023 | Stasenko DV | Nucleotide Context Can Modulate Promoter Strength in Genes Transcribed by RNA Polymerase III. | [10.3390/genes14040802](https://doi.org/10.3390/genes14040802) |
+| 1 | 2024 | Cantarella S | Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. | [10.1093/nar/gkae615](https://doi.org/10.1093/nar/gkae615) |
+| 1 | 2024 | Savina EA | Structural Features of DNA in tRNA Genes and Their Upstream Sequences. | [10.3390/ijms252111758](https://doi.org/10.3390/ijms252111758) |
+| 1 | 2025 | Borodulina OR | Analysis of RNA Transcribed by RNA Polymerase III from B2 SINEs in Mouse Cells. | [10.3390/ncrna11030039](https://doi.org/10.3390/ncrna11030039) |
+| 1 | 2025 | Moldovan JB | Identification of a minimal Alu domain required for retrotransposition. | [10.1093/nar/gkaf526](https://doi.org/10.1093/nar/gkaf526) |
+| 1 | 2025 | Lari A | RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. | [10.1073/pnas.2507186122](https://doi.org/10.1073/pnas.2507186122) |
+| 1 | 2026 | Verstraten R | Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. | [10.1038/s41467-025-68230-1](https://doi.org/10.1038/s41467-025-68230-1) |
+| 1 | 2026 | Ustyantsev IG | Family C of Short Interspersed Elements in the Genomes of Lagomorphs: Structure, Evolution, Transcription and Transcript Polyadenylation. | [10.3390/ani16050765](https://doi.org/10.3390/ani16050765) |
+| 2 | 1979 | De Robertis EM | Transcription and processing of cloned yeast tyrosine tRNA genes microinjected into frog oocytes. | [10.1038/278137a0](https://doi.org/10.1038/278137a0) |
+| 2 | 1981 | Duncan CH | Structural analysis of templates and RNA polymerase III transcripts of Alu family sequences interspersed among the human beta-like globin genes. | [10.1016/0378-1119(81)90007-x](https://doi.org/10.1016/0378-1119(81)90007-x) |
+| 2 | 1981 | Haynes SR | Low molecular weight RNAs transcribed in vitro by RNA polymerase III from Alu-type dispersed repeats in Chinese hamster DNA are also found in vivo. | [10.1073/pnas.78.10.6130](https://doi.org/10.1073/pnas.78.10.6130) |
+| 2 | 1981 | DeFranco D | Identification of regulatory sequences contained in the 5'-flanking region of *Drosophila* lysine tRNA2 genes. | [PubMed 6913581](https://pubmed.ncbi.nlm.nih.gov/6913581/) |
+| 2 | 1981 | Pan J | Structural analysis of interspersed repetitive polymerase III transcription units in human DNA. | [PubMed 7232213](https://pubmed.ncbi.nlm.nih.gov/7232213/) |
+| 2 | 1982 | Ullu E | Human 7SL RNA consists of a 140 nucleotide middle-repetitive sequence inserted in an alu sequence. | [10.1016/0092-8674(82)90103-9](https://doi.org/10.1016/0092-8674(82)90103-9) |
+| 2 | 1983 | Daniels GR | A second major class of Alu family repeated DNA sequences in a primate genome. | [10.1093/nar/11.21.7595](https://doi.org/10.1093/nar/11.21.7595) |
+| 2 | 1984 | Ullu E | Human genes and pseudogenes for the 7SL RNA component of signal recognition particle. | [10.1002/j.1460-2075.1984.tb02294.x](https://doi.org/10.1002/j.1460-2075.1984.tb02294.x) |
+| 2 | 1984 | Ullu E | Alu sequences are processed 7SL RNA genes. | [10.1038/312171a0](https://doi.org/10.1038/312171a0) |
+| 2 | 1985 | Kramerov DA | Nucleotide sequence of small polyadenylated B2 RNA. | [10.1093/nar/13.18.6423](https://doi.org/10.1093/nar/13.18.6423) |
+| 2 | 1985 | Singh K | Expression of enhanced levels of small RNA polymerase III transcripts encoded by the B2 repeats in simian virus 40-transformed mouse cells. | [10.1038/314553a0](https://doi.org/10.1038/314553a0) |
+| 2 | 1988 | Wilson ET | Transcriptional properties of BmX, a moderately repetitive silkworm gene that is an RNA polymerase III template. | [10.1128/mcb.8.2.624-631.1988](https://doi.org/10.1128/mcb.8.2.624-631.1988) |
+| 2 | 1990 | Endoh H | A highly repetitive and transcribable sequence in the tortoise genome is probably a retroposon. | [10.1111/j.1432-1033.1990.tb15455.x](https://doi.org/10.1111/j.1432-1033.1990.tb15455.x) |
+| 2 | 1990 | Shumyatsky GP | B2 RNA and 7SK RNA, RNA polymerase III transcripts, have a cap-like structure at their 5' end. | [10.1093/nar/18.21.6347](https://doi.org/10.1093/nar/18.21.6347) |
+| 2 | 1990 | Matera AG | A transpositionally and transcriptionally competent Alu subfamily. | [10.1128/mcb.10.10.5424-5432.1990](https://doi.org/10.1128/mcb.10.10.5424-5432.1990) |
+| 2 | 1991 | Nagahashi S | Characterization of a tandemly repeated DNA sequence family originally derived by retroposition of tRNA(Glu) in the newt. | [10.1016/0022-2836(91)90218-u](https://doi.org/10.1016/0022-2836(91)90218-u) |
+| 2 | 1991 | Jurka J | Reconstruction and analysis of human Alu genes. | [10.1007/BF02515383](https://doi.org/10.1007/BF02515383) |
+| 2 | 1991 | Kido Y | Shaping and reshaping of salmonid genomes by amplification of tRNA-derived retroposons during evolution. | [10.1073/pnas.88.6.2326](https://doi.org/10.1073/pnas.88.6.2326) |
+| 2 | 1991 | Maraia RJ | The subset of mouse B1 (Alu-equivalent) sequences expressed as small processed cytoplasmic transcripts. | [10.1093/nar/19.20.5695](https://doi.org/10.1093/nar/19.20.5695) |
+| 2 | 1992 | Quentin Y | Origin of the Alu family: a family of Alu-like monomers gave birth to the left and the right arms of the Alu elements. | [10.1093/nar/20.13.3397](https://doi.org/10.1093/nar/20.13.3397) |
+| 2 | 1993 | Leeflang EP | Mobility of short interspersed repeats within the chimpanzee lineage. | [10.1007/BF00182742](https://doi.org/10.1007/BF00182742) |
+| 2 | 1993 | Serdobova IM | [Use of the short retroposon B2 in the study of phylogenetic relationship in rodents]. | [PubMed 8119576](https://pubmed.ncbi.nlm.nih.gov/8119576/) |
+| 2 | 1993 | Martignetti JA | BC200 RNA: a neural RNA polymerase III product encoded by a monomeric Alu element. | [10.1073/pnas.90.24.11563](https://doi.org/10.1073/pnas.90.24.11563) |
+| 2 | 1993 | Ohshima K | Several short interspersed repetitive elements (SINEs) in distant species may have originated from a common ancestral retrovirus: characterization of a squid SINE and a possible mechanism for generation of tRNA-derived retroposons. | [10.1073/pnas.90.13.6260](https://doi.org/10.1073/pnas.90.13.6260) |
+| 2 | 1994 | Ohshima K | Generality of the tRNA origin of short interspersed repetitive elements (SINEs). Characterization of three different tRNA-derived retroposons in the octopus. | [10.1006/jmbi.1994.1627](https://doi.org/10.1006/jmbi.1994.1627) |
+| 2 | 1994 | Kim J | Rodent BC1 RNA gene as a master gene for ID element amplification. | [10.1073/pnas.91.9.3607](https://doi.org/10.1073/pnas.91.9.3607) |
+| 2 | 1995 | Chesnokov IN | Specific Alu binding protein from human sperm chromatin prevents DNA methylation. | [10.1074/jbc.270.31.18539](https://doi.org/10.1074/jbc.270.31.18539) |
+| 2 | 1995 | Liu WM | Cell stress and translational inhibitors transiently increase the abundance of mammalian SINE transcripts. | [10.1093/nar/23.10.1758](https://doi.org/10.1093/nar/23.10.1758) |
+| 2 | 1995 | Jurka J | Ubiquitous mammalian-wide interspersed repeats (MIRs) are molecular fossils from the mesozoic era. | [10.1093/nar/23.1.170](https://doi.org/10.1093/nar/23.1.170) |
+| 2 | 1996 | Englander EW | A naturally occurring T14A11 tract blocks nucleosome formation over the human neurofibromatosis type 1 (NF1)-Alu element. | [10.1074/jbc.271.10.5819](https://doi.org/10.1074/jbc.271.10.5819) |
+| 2 | 2000 | Roy AM | Potential gene conversion and source genes for recently integrated Alu elements. | [10.1101/gr.152300](https://doi.org/10.1101/gr.152300) |
+| 2 | 2002 | Roy-Engel AM | Active Alu element "A-tails": size does matter. | [10.1101/gr.384802](https://doi.org/10.1101/gr.384802) |
+| 2 | 2003 | Dewannieux M | LINE-mediated retrotransposition of marked Alu sequences. | [10.1038/ng1223](https://doi.org/10.1038/ng1223) |
+| 2 | 2005 | Ohshima K | SINEs and LINEs: symbionts of eukaryotic genomes with a common tail. | [10.1159/000084981](https://doi.org/10.1159/000084981) |
+| 2 | 2008 | Bennett EA | Active Alu retrotransposons in the human genome. | [10.1101/gr.081737.108](https://doi.org/10.1101/gr.081737.108) |
+| 2 | 2009 | Comeaux MS | Diverse cis factors controlling Alu retrotransposition: what causes Alu elements to die? | [10.1101/gr.089789.108](https://doi.org/10.1101/gr.089789.108) |
+| 2 | 2011 | Kramerov DA | Origin and evolution of SINEs in eukaryotic genomes. | [10.1038/hdy.2011.43](https://doi.org/10.1038/hdy.2011.43) |
+| 2 | 2011 | Kramerov DA | SINEs. | [10.1002/wrna.91](https://doi.org/10.1002/wrna.91) |
+| 2 | 2011 | Deininger P | Alu elements: know the SINEs. | [10.1186/gb-2011-12-12-236](https://doi.org/10.1186/gb-2011-12-12-236) |
+| 2 | 2012 | Roy-Engel AM | A tale of an A-tail: The lifeline of a SINE. | [10.4161/mge.23204](https://doi.org/10.4161/mge.23204) |
+| 2 | 2013 | Vassetzky NS | SINEBase: a database and tool for SINE analysis. | [10.1093/nar/gks1263](https://doi.org/10.1093/nar/gks1263) |
+| 2 | 2015 | Conti A | Identification of RNA polymerase III-transcribed Alu loci by computational screening of RNA-Seq data. | [10.1093/nar/gku1361](https://doi.org/10.1093/nar/gku1361) |
+| 2 | 2020 | Ustyantsev IG | [Polyadenylation of Sine Transcripts Generated by RNA Polymerase III Dramatically Prolongs Their Lifetime in Cells]. | [10.31857/S0026898419040165](https://doi.org/10.31857/S0026898419040165) |
+| 2 | 2022 | Baar T | RNA transcription and degradation of Alu retrotransposons depends on sequence features and evolutionary history. | [10.1093/g3journal/jkac054](https://doi.org/10.1093/g3journal/jkac054) |
+| 2 | 2024 | Ustyantsev IG | Ere, a Family of Short Interspersed Elements in the Genomes of Odd-Toed Ungulates (Perissodactyla). | [10.3390/ani14131982](https://doi.org/10.3390/ani14131982) |
+| 2 | 2024 | Gussakovsky D | The role of SRP9/SRP14 in regulating Alu RNA. | [10.1080/15476286.2024.2430817](https://doi.org/10.1080/15476286.2024.2430817) |
+| 2 | 2024 | Ustyantsev IG | [Participation of Proteins of the CPSF Complex in Polyadenylation of Transcripts Read by RNA Polymerase III from SINEs]. | [10.31857/S0026898424030083](https://doi.org/10.31857/S0026898424030083) |
+| 2 | 2024 | Moldovan JB | Identification of a minimal Alu domain required for retrotransposition. | [10.1101/2024.12.16.628748](https://doi.org/10.1101/2024.12.16.628748) |
+| 2 | 2025 | Choi JD | SINE retrotransposons import polyadenylation signals to 3'UTRs in dog (Canis familiaris). | [10.1186/s13100-024-00338-5](https://doi.org/10.1186/s13100-024-00338-5) |
+| 2 | 2025 | Matharu N | Massively parallel jumping assay decodes Alu retrotransposition activity. | [10.1038/s41467-025-59347-4](https://doi.org/10.1038/s41467-025-59347-4) |
+| 2 | 2025 | Gussakovsky D | Alu RNA pseudoknot alterations influence SRP9/SRP14 association. | [10.1261/rna.080359.124](https://doi.org/10.1261/rna.080359.124) |
+| 2 | 2025 | Zahavi EE | Repeat-element RNAs integrate a neuronal growth circuit. | [10.1016/j.cell.2025.04.030](https://doi.org/10.1016/j.cell.2025.04.030) |
+| 2 | 2025 | Limam S | Widespread induction of SINE-RNA expression in the mouse brain following transient focal ischemia. | [10.1016/j.expneurol.2025.115424](https://doi.org/10.1016/j.expneurol.2025.115424) |
+| 2 | 2025 | Pluta A | Identification of novel RNA polymerase III promoters in bovine leukemia virus miRNA cluster by cross-taxa analysis of small non-coding RNAs. | [10.1186/s12864-025-12074-y](https://doi.org/10.1186/s12864-025-12074-y) |
+| 2 | 2026 | Najjar R | Alu Overexpression Leads to an Increased Double-Stranded RNA Signature in Dermatomyositis. | [10.1002/art.43328](https://doi.org/10.1002/art.43328) |
+| 2 | 2026 | Kosushkin S | A dimeric SINE discovered in shrew mole is structurally similar to primate Alu. | [10.1186/s12915-026-02550-6](https://doi.org/10.1186/s12915-026-02550-6) |
+| 2 | 2026 | Su R | m(6)A reader Ythdf proteins control retrotransposon B2 repeat expression and safeguard early embryo development. | [10.1038/s44318-026-00728-w](https://doi.org/10.1038/s44318-026-00728-w) |
+| 2 | 2026 | Zahavi EE | Reading the SINEs - functionality in noncoding RNA 'cheap genes'. | [10.1080/15476286.2026.2649365](https://doi.org/10.1080/15476286.2026.2649365) |
+| 2 | 2026 | Singhal A | Cleavage region organizes the structural architecture of the SINE-derived B2 repressive ribozyme. | [10.1038/s42003-026-09819-0](https://doi.org/10.1038/s42003-026-09819-0) |
+| 2 | 2026 | Richter TA | Sex Differences in B2 SINE RNA Expression and Their Role in Hippocampal Development. | [10.3390/cells15090816](https://doi.org/10.3390/cells15090816) |
+| 2 | 2026 | Pan Y | Human Alu loci gain enhancer-type epigenetic modifications in monocytes during response to bacterial LPS. | [10.1186/s13072-026-00686-x](https://doi.org/10.1186/s13072-026-00686-x) |
+| 3 | 2026 | Ling YH | Live-cell single-molecule dynamics of eukaryotic RNA polymerase machineries. | [10.1126/science.ads0960](https://doi.org/10.1126/science.ads0960) |
+| 3 | 2026 | Leen E | Mechanism of interaction between the transactivation domain of N-myc and the DNA-binding surface of TFIIIC5. | [10.1093/nar/gkag181](https://doi.org/10.1093/nar/gkag181) |
+| 3 | 2026 | Ho JSY | Transposable element DNA and RNA: Drivers of gene expression, evolution, and disease. | [10.1016/j.cell.2026.05.003](https://doi.org/10.1016/j.cell.2026.05.003) |
+| 3 | 2026 | Vinayachandran V | Terminator-dependent facilitated recycling of RNA polymerase III provides gene-specific transcriptional activation in vivo. | [10.1126/sciadv.aeg6231](https://doi.org/10.1126/sciadv.aeg6231) |
+| 3 | 2026 | Strilets TI | YBX1 regulates RNA polymerase III transcripts to prevent inflammation. | [10.1073/pnas.2605741123](https://doi.org/10.1073/pnas.2605741123) |
+| 3 | 2025 | Seifert-Dávila W | Structural and kinetic insights into tRNA promoter engagement by yeast general transcription factor TFIIIC. | [10.1093/nar/gkae1174](https://doi.org/10.1093/nar/gkae1174) |
+| 3 | 2025 | Lari A | RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. | [10.1101/2025.05.14.654096](https://doi.org/10.1101/2025.05.14.654096) |
+| 3 | 2025 | Wang Q | Structural insights into human Pol III transcription initiation in action. | [10.1038/s41586-025-09093-w](https://doi.org/10.1038/s41586-025-09093-w) |
+| 3 | 2025 | Sun L | RNA Polymerase III-Transcribed RNAs in Health and Disease: Mechanisms, Dysfunction, and Future Directions. | [10.3390/ijms26125852](https://doi.org/10.3390/ijms26125852) |
+| 3 | 2025 | Seifert-Davila W | Should I stay or should I go: TFIIIC as assembly factor and barrier in RNA polymerase III transcription. | [10.1042/BST20253058](https://doi.org/10.1042/BST20253058) |
+| 3 | 2025 | Thompson L | RNA Polymerase III Regulates HIV Replication and Latency. | [10.3390/v17091278](https://doi.org/10.3390/v17091278) |
+| 3 | 2024 | van Breugel ME | The choreography of chromatin in RNA polymerase III regulation. | [10.1042/BST20230770](https://doi.org/10.1042/BST20230770) |
+| 3 | 2024 | Vidal R | Association with TFIIIC limits MYCN localisation in hubs of active promoters and chromatin accumulation of non-phosphorylated RNA polymerase II. | [10.7554/eLife.94407](https://doi.org/10.7554/eLife.94407) |
+| 3 | 2024 | K C R | Evidence of RNA polymerase III recruitment and transcription at protein-coding gene promoters. | [10.1016/j.molcel.2024.09.019](https://doi.org/10.1016/j.molcel.2024.09.019) |
+| 3 | 2023 | Zhou S | The Pol III transcriptome: Basic features, recurrent patterns, and emerging roles in cancer. | [10.1002/wrna.1782](https://doi.org/10.1002/wrna.1782) |
+| 3 | 2023 | Talyzina A | Structural basis of TFIIIC-dependent RNA polymerase III transcription initiation. | [10.1016/j.molcel.2023.06.015](https://doi.org/10.1016/j.molcel.2023.06.015) |
+| 3 | 2023 | Seifert-Davila W | Structural insights into human TFIIIC promoter recognition. | [10.1126/sciadv.adh2019](https://doi.org/10.1126/sciadv.adh2019) |
+| 3 | 2023 | Sachs P | The Conserved Chromatin Remodeler SMARCAD1 Interacts with TFIIIC and Architectural Proteins in Human and Mouse. | [10.3390/genes14091793](https://doi.org/10.3390/genes14091793) |
+| 3 | 2023 | van Breugel ME | Locus-specific proteome decoding reveals Fpt1 as a chromatin-associated negative regulator of RNA polymerase III assembly. | [10.1016/j.molcel.2023.10.037](https://doi.org/10.1016/j.molcel.2023.10.037) |
+| 3 | 2022 | de Llobet Cucalon L | An RNA Polymerase III General Transcription Factor Engages in Cell Type-Specific Chromatin Looping. | [10.3390/ijms23042260](https://doi.org/10.3390/ijms23042260) |
+| 3 | 2022 | Girbig M | Structural insights into nuclear transcription by eukaryotic DNA-dependent RNA polymerases. | [10.1038/s41580-022-00476-9](https://doi.org/10.1038/s41580-022-00476-9) |
+| 3 | 2021 | Girbig M | Cryo-EM structures of human RNA polymerase III in its unbound and transcribing states. | [10.1038/s41594-020-00555-5](https://doi.org/10.1038/s41594-020-00555-5) |
+| 3 | 2020 | Vorländer MK | Structural basis for RNA polymerase III transcription repression by Maf1. | [10.1038/s41594-020-0383-y](https://doi.org/10.1038/s41594-020-0383-y) |
+| 3 | 2018 | Tatosyan KA | [Small Noncoding 4.5SH and 4.5SI RNAs and Their Binding to Proteins]. | [10.1134/S0026898418060162](https://doi.org/10.1134/S0026898418060162) |
+| 3 | 2017 | Tatosyan KA | [4.5SI and 4.5SH RNAs: Expression in various rodent organs and abundance and distribution in the cell]. | [10.7868/S0026898417010177](https://doi.org/10.7868/S0026898417010177) |
+| 3 | 2015 | Koval AP | A 5'-3' terminal stem in small non-coding RNAs extends their lifetime. | [10.1016/j.gene.2014.10.061](https://doi.org/10.1016/j.gene.2014.10.061) |
+| 3 | 2015 | Male G | Architecture of TFIIIC and its role in RNA polymerase III pre-initiation complex assembly. | [10.1038/ncomms8387](https://doi.org/10.1038/ncomms8387) |
+| 3 | 2013 | Dieci G | Transcription reinitiation by RNA polymerase III. | [10.1016/j.bbagrm.2012.10.009](https://doi.org/10.1016/j.bbagrm.2012.10.009) |
+| 3 | 2013 | Taylor NM | RNA polymerase III-specific general transcription factor IIIC contains a heterodimer resembling TFIIF Rap30/Rap74. | [10.1093/nar/gkt664](https://doi.org/10.1093/nar/gkt664) |
+| 3 | 2012 | Carrière L | Genomic binding of Pol III transcription machinery and relationship with TFIIS transcription factor distribution in mouse embryonic stem cells. | [10.1093/nar/gkr737](https://doi.org/10.1093/nar/gkr737) |
+| 3 | 2011 | White RJ | Transcription by RNA polymerase III: more complex than we thought. | [10.1038/nrg3001](https://doi.org/10.1038/nrg3001) |
+| 3 | 2010 | Raha D | Close association of RNA polymerase II and many transcription factors with Pol III genes. | [10.1073/pnas.0911315106](https://doi.org/10.1073/pnas.0911315106) |
+| 3 | 2010 | Oler AJ | Human RNA polymerase III transcriptomes and relationships to Pol II promoter chromatin and enhancer-binding factors. | [10.1038/nsmb.1801](https://doi.org/10.1038/nsmb.1801) |
+| 3 | 2010 | Moqtaderi Z | Genomic binding profiles of functionally distinct RNA polymerase III transcription complexes in human cells. | [10.1038/nsmb.1794](https://doi.org/10.1038/nsmb.1794) |
+| 3 | 2007 | Dieci G | The expanding RNA polymerase III transcriptome. | [10.1016/j.tig.2007.09.001](https://doi.org/10.1016/j.tig.2007.09.001) |
+| 3 | 2002 | Schramm L | Recruitment of RNA polymerase III to its target promoters. | [10.1101/gad.1018902](https://doi.org/10.1101/gad.1018902) |
+| 3 | 1999 | Hsieh YJ | Cloning and characterization of two evolutionarily conserved subunits (TFIIIC102 and TFIIIC63) of human TFIIIC and their involvement in functional interactions with TFIIIB and RNA polymerase III. | [10.1128/MCB.19.7.4944](https://doi.org/10.1128/MCB.19.7.4944) |
+| 3 | 1991 | Gabrielsen OS | RNA polymerase III (C) and its transcription factors. | [10.1016/0968-0004(91)90166-s](https://doi.org/10.1016/0968-0004(91)90166-s) |
+| 3 | 1991 | Léveillard T | *Saccharomyces cerevisiae* transcription factors IIIB and IIIC bend the DNA of a tRNA(Gln) gene. | [PubMed 2002052](https://pubmed.ncbi.nlm.nih.gov/2002052/) |
+| 3 | 1989 | Howe JG | Epstein-Barr virus small RNA (EBER) genes: unique transcription units that combine RNA polymerase II and III promoter elements. | [10.1016/0092-8674(89)90797-6](https://doi.org/10.1016/0092-8674(89)90797-6) |
+| 3 | 1989 | Gabrielsen OS | Two polypeptide chains in yeast transcription factor tau interact with DNA. | [PubMed 2651441](https://pubmed.ncbi.nlm.nih.gov/2651441/) |
+| 3 | 1988 | Lofquist AK | A discrete region centered 22 base pairs upstream of the initiation site modulates transcription of *Drosophila* tRNAAsn genes. | [10.1128/mcb.8.10.4441-4449.1988](https://doi.org/10.1128/mcb.8.10.4441-4449.1988) |
+| 3 | 1988 | Railey JF 2nd | Organization of multiple regulatory elements in the control region of the adenovirus type 2-specific VARNA1 gene: fine mapping with linker-scanning mutants. | [10.1128/mcb.8.3.1147-1159.1988](https://doi.org/10.1128/mcb.8.3.1147-1159.1988) |
+| 3 | 1987 | Huibregtse JM | Comparison of tRNA gene transcription complexes formed in vitro and in nuclei. | [10.1128/mcb.7.9.3212-3220.1987](https://doi.org/10.1128/mcb.7.9.3212-3220.1987) |
+| 3 | 1987 | Raymond GJ | The 5'-flanking sequence of yeast tRNA(Leu3) genes enhances the rate of transcription from stable pre-initiation complexes. | [10.1093/nar/15.23.9881](https://doi.org/10.1093/nar/15.23.9881) |
+| 3 | 1987 | Ottonello S | The properties of a new polymerase III transcription factor reveal that transcription complexes can assemble by more than one pathway. | [10.1002/j.1460-2075.1987.tb02452.x](https://doi.org/10.1002/j.1460-2075.1987.tb02452.x) |
+| 3 | 1986 | Reyes VM | Mutational analysis of the coordinate expression of the yeast tRNAArg-tRNAAsp gene tandem. | [10.1128/mcb.6.7.2436-2442.1986](https://doi.org/10.1128/mcb.6.7.2436-2442.1986) |
+| 3 | 1986 | Morry MJ | Modulation of transcriptional activity and stable complex formation by 5'-flanking regions of mouse tRNAHis genes. | [10.1128/mcb.6.1.105-115.1986](https://doi.org/10.1128/mcb.6.1.105-115.1986) |
+| 3 | 1985 | Bogenhagen DF | The intragenic control region of the *Xenopus* 5 S RNA gene contains two factor A binding domains that must be aligned properly for efficient transcription initiation. | [PubMed 2581955](https://pubmed.ncbi.nlm.nih.gov/2581955/) |
+| 3 | 1985 | Pieler T | Point mutational analysis of the *Xenopus laevis* 5S gene promoter. | [10.1002/j.1460-2075.1985.tb03859.x](https://doi.org/10.1002/j.1460-2075.1985.tb03859.x) |
+| 3 | 1985 | Pieler T | Functional domains of the *Xenopus laevis* 5S gene promoter. | [10.1002/j.1460-2075.1985.tb04144.x](https://doi.org/10.1002/j.1460-2075.1985.tb04144.x) |
+| 3 | 1985 | Raymond KC | In vivo modulation of yeast tRNA gene expression by 5'-flanking sequences. | [10.1002/j.1460-2075.1985.tb03983.x](https://doi.org/10.1002/j.1460-2075.1985.tb03983.x) |
+| 3 | 1985 | Allison DS | Effects of alterations in the 3' flanking sequence on in vivo and in vitro expression of the yeast SUP4-o tRNATyr gene. | [10.1002/j.1460-2075.1985.tb03984.x](https://doi.org/10.1002/j.1460-2075.1985.tb03984.x) |
+| 3 | 1985 | Stewart TS | Point mutations in the 5' ICR and anticodon region of a *Drosophila* tRNAArg gene decrease in vitro transcription. | [10.1093/nar/13.2.435](https://doi.org/10.1093/nar/13.2.435) |
+| 3 | 1985 | Stillman DJ | Effects of temperature and single-stranded DNA on the interaction of an RNA polymerase III transcription factor with a tRNA gene. | [10.1016/0092-8674(85)90145-x](https://doi.org/10.1016/0092-8674(85)90145-x) |
+| 3 | 1984 | Fuhrman SA | HeLa cell RNA polymerase III transcription factors. Functional characterization of a fraction identified by its activity in a second template rescue assay. | [PubMed 6229542](https://pubmed.ncbi.nlm.nih.gov/6229542/) |
+| 3 | 1984 | Stillman DJ | Correlations between transcription of a yeast tRNA gene and transcription factor-DNA interactions. | [PubMed 6234307](https://pubmed.ncbi.nlm.nih.gov/6234307/) |
+| 3 | 1984 | Johnson JD | Three regions of a yeast tRNALeu3 gene promote RNA polymerase III transcription. | [PubMed 6371014](https://pubmed.ncbi.nlm.nih.gov/6371014/) |
+| 3 | 1984 | Shaw KJ | Effects of altered 5'-flanking sequences on the in vivo expression of a *Saccharomyces cerevisiae* tRNATyr gene. | [10.1128/mcb.4.4.657-665.1984](https://doi.org/10.1128/mcb.4.4.657-665.1984) |
+| 3 | 1984 | Traboni C | Mutations in Box B of the promoter of a eucaryotic tRNAPro gene affect rate of transcription, processing, and stability of the transcripts. | [10.1016/0092-8674(84)90087-4](https://doi.org/10.1016/0092-8674(84)90087-4) |
+| 3 | 1984 | Milner RJ | Brain-specific genes have identifier sequences in their introns. | [10.1073/pnas.81.3.713](https://doi.org/10.1073/pnas.81.3.713) |
+| 3 | 1984 | Schaack J | The extent of a eukaryotic tRNA gene. 5'- and 3'-flanking sequence dependence for transcription and stable complex formation. | [PubMed 6693417](https://pubmed.ncbi.nlm.nih.gov/6693417/) |
+| 3 | 1984 | Smith DR | Domains of the positive transcription factor specific for the *Xenopus* 5S RNA gene. | [10.1016/0092-8674(84)90396-9](https://doi.org/10.1016/0092-8674(84)90396-9) |
+| 3 | 1983 | Larson D | A short 5' flanking region containing conserved sequences is required for silkworm alanine tRNA gene activity. | [10.1073/pnas.80.11.3416](https://doi.org/10.1073/pnas.80.11.3416) |
+| 3 | 1983 | Newman AJ | tRNA gene transcription in yeast: effects of specified base substitutions in the intragenic promoter. | [10.1016/0092-8674(83)90214-3](https://doi.org/10.1016/0092-8674(83)90214-3) |
+| 3 | 1983 | Mattoccia E | Mutation in the a block of the yeast tRNAleu3 gene that allows transcription but abolishes splicing and 5'-end maturation. | [10.1016/0092-8674(83)90497-x](https://doi.org/10.1016/0092-8674(83)90497-x) |
+| 3 | 1983 | Raymond GJ | The role of non-coding DNA sequences in transcription and processing of a yeast tRNA. | [10.1093/nar/11.17.5969](https://doi.org/10.1093/nar/11.17.5969) |
+| 3 | 1983 | Allison DS | The promoter sequence of a yeast tRNAtyr gene. | [10.1016/0092-8674(83)90398-7](https://doi.org/10.1016/0092-8674(83)90398-7) |
+| 3 | 1983 | Hipskind RA | 5'-flanking sequences that inhibit in vitro transcription of a xenopus laevis tRNA gene. | [10.1016/0092-8674(83)90545-7](https://doi.org/10.1016/0092-8674(83)90545-7) |
+| 3 | 1983 | Sharp S | Transcription of eukaryotic tRNA genes in vitro. I. Analysis of control regions using a competition assay. | [PubMed 6549757](https://pubmed.ncbi.nlm.nih.gov/6549757/) |
+| 3 | 1983 | Schaack J | Transcription of eukaryotic tRNA genes in vitro. II. Formation of stable complexes. | [PubMed 6549758](https://pubmed.ncbi.nlm.nih.gov/6549758/) |
+| 3 | 1983 | Folk WR | A detailed mutational analysis of the eucaryotic tRNAmet1 gene promoter. | [10.1016/0092-8674(83)90439-7](https://doi.org/10.1016/0092-8674(83)90439-7) |
+| 3 | 1983 | Sharp S | Each element of the *Drosophila* tRNAArg gene split promoter directs transcription in *Xenopus* oocytes. | [10.1093/nar/11.24.8677](https://doi.org/10.1093/nar/11.24.8677) |
+| 3 | 1982 | Folk WR | Some bacterial tRNA genes are transcribed by eukaryotic RNA polymerase III. | [10.1093/nar/10.22.7153](https://doi.org/10.1093/nar/10.22.7153) |
+| 3 | 1982 | Sakonju S | Contact points between a positive transcription factor and the *Xenopus* 5S RNA gene. | [10.1016/0092-8674(82)90133-7](https://doi.org/10.1016/0092-8674(82)90133-7) |
+| 3 | 1982 | Koski RA | An in vitro RNA polymerase III system from *S. cerevisiae*: effects of deletions and point mutations upon SUP4 gene transcription. | [10.1093/nar/10.24.8127](https://doi.org/10.1093/nar/10.24.8127) |
+| 3 | 1982 | Traboni C | A novel method for site-directed mutagenesis: its application to an eukaryotic tRNAPro gene promoter. | [10.1002/j.1460-2075.1982.tb01184.x](https://doi.org/10.1002/j.1460-2075.1982.tb01184.x) |
+| 3 | 1982 | Ciampi MS | Site-directed mutagenesis of a tRNA gene: base alterations in the coding region affect transcription. | [10.1073/pnas.79.5.1388](https://doi.org/10.1073/pnas.79.5.1388) |
+| 3 | 1982 | Sutcliffe JG | Common 82-nucleotide sequence unique to brain RNA. | [10.1073/pnas.79.16.4942](https://doi.org/10.1073/pnas.79.16.4942) |
+| 3 | 1982 | Hall BD | Transcription initiation of eucaryotic transfer RNA genes. | [10.1016/0092-8674(82)90083-6](https://doi.org/10.1016/0092-8674(82)90083-6) |
+| 3 | 1982 | Shastry BS | Multiple factors involved in the transcription of class III genes in *Xenopus laevis*. | [PubMed 7130190](https://pubmed.ncbi.nlm.nih.gov/7130190/) |
+| 3 | 1981 | Carrara G | Deletion of the 3' half of the yeast tRNA-Leu3 gene does not abolish promotor function in vitro. | [10.1016/0092-8674(81)90420-7](https://doi.org/10.1016/0092-8674(81)90420-7) |
+| 3 | 1981 | Standring DN | Yeast tRNA3Leu gene transcribed and spliced in a HeLa cell extract. | [10.1073/pnas.78.10.5963](https://doi.org/10.1073/pnas.78.10.5963) |
+| 3 | 1981 | Sakonju S | The binding of a transcription factor to deletion mutants of a 5S ribosomal RNA gene. | [10.1016/0092-8674(81)90429-3](https://doi.org/10.1016/0092-8674(81)90429-3) |
+| 3 | 1980 | Kurjan J | Mutations at the yeast SUP4 tRNATyr locus: DNA sequence changes in mutants lacking suppressor activity. | [10.1016/0092-8674(80)90316-5](https://doi.org/10.1016/0092-8674(80)90316-5) |
+| 3 | 1980 | Cortese R | Transcription of tRNA genes in vivo: single-stranded compared to double-stranded templates. | [10.1073/pnas.77.7.4147](https://doi.org/10.1073/pnas.77.7.4147) |
+| 3 | 1980 | Pelham HR | A specific transcription factor that can bind either the 5S RNA gene or 5S RNA. | [10.1073/pnas.77.7.4170](https://doi.org/10.1073/pnas.77.7.4170) |
+| 3 | 1980 | Bogenhagen DF | A control region in the center of the 5S RNA gene directs specific initiation of transcription: II. The 3' border of the region. | [10.1016/0092-8674(80)90385-2](https://doi.org/10.1016/0092-8674(80)90385-2) |
+| 3 | 1980 | Sprague KU | 5' flanking sequence signals are required for activity of silkworm alanine tRNA genes in homologous in vitro transcription systems. | [10.1016/0092-8674(80)90165-8](https://doi.org/10.1016/0092-8674(80)90165-8) |
+| 3 | 1979 | Garber RL | Transcription of a cloned *Bombyx mori* tRNA2Ala gene: nucleotide sequence of the tRNA precursor and its processing in vitro. | [10.1016/0092-8674(79)90134-x](https://doi.org/10.1016/0092-8674(79)90134-x) |
+| 3 | 1979 | Melton DA | Transcription of cloned tRNA genes and the nuclear partitioning of a tRNA precursor. | [10.1016/0092-8674(79)90229-0](https://doi.org/10.1016/0092-8674(79)90229-0) |
+| 3 | 1979 | Hagenbüchle O | The primary transcription product of a silkworm alanine tRNA gene: identification of in vitro sites of initiation, termination and processing. | [10.1016/0092-8674(79)90234-4](https://doi.org/10.1016/0092-8674(79)90234-4) |
+| 3 | 1979 | Thimmappaya B | A mutation which alters initiation of transcription by RNA polymerase III on the Ad5 chromosome. | [10.1016/0092-8674(79)90207-1](https://doi.org/10.1016/0092-8674(79)90207-1) |
