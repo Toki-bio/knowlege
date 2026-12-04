@@ -603,10 +603,3 @@ a:hover {
   }
 }
 
-/* Full width on wide screens: boxes use the whole width; running text stays readable (at most 120 characters). */
-.prose p,
-.prose li,
-.prose blockquote,
-.hero-lead p {
-  max-width: 120ch;
-}
