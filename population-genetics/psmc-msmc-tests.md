@@ -364,6 +364,16 @@ studies appear in more than one category, once per test. The 2026-12-04 extensio
   > "SMC++ estimates are much more tightly concentrated around the true demography" — Results, "SMC++ compared to other methods"
   > "With 1% switch error, MSMC has difficulty accurately inferring the demography more recently than 20 kya" — Results, "Effect of phasing error"
   > "SMC++ tends to smooth over abrupt changes in the historical effective population size" — Results, Fig. 2
+- **Also tested (added 2026-12-04):** estimation of the recombination rate ρ (population-scaled, per base pair) on
+  simulations with ρ from 0.1θ to 10θ (θ = population-scaled mutation rate). Accurate over two orders of magnitude; the
+  only bias reported is downward, near ρ = 10θ.
+  > "SMC++ is able to estimate the rate of recombination fairly accurately over two orders of magnitude. It is most accurate when the ratio of recombination rate to mutation rate is below one. As ρ approaches 10θ, the estimates of the ratio ρ/θ exhibit some downward bias, which causes the inferred demographies to become too large." — Results, "Estimating the rate of recombination" (checked against the PMC full text, 2026-12-04)
+- **Note from the SMC++ source code (v1.15.4, read 2026-12-04; not a published statement):** the `rho` that
+  `smc++ estimate` reports when it learns ρ itself (no `-r`) is per bin of `-w` base pairs (default 100), not per base
+  pair. `bin_observations` in `smcpp/_estimation_tools.pyx` turns every 100-bp bin into one step of span 1, and the
+  transition matrix in `src/transition.cpp` uses `delta * rho` with no factor for the bin size; the bin size enters
+  only the emission (`alpha = w`). So a reported ρ of 38θ means about 0.38θ per base pair. GitHub issues #78 and #82
+  (https://github.com/popgenmethods/smcpp/issues/78, /issues/82) describe ρ and θ as per base pair and do not mention this.
 - **Access:** full text (PMC5470542)
 
 ### Beichman, Phung and Lohmueller 2017: MSMC vs SFS-based models
