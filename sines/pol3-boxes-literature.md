@@ -19,15 +19,16 @@ B1, B2 = mouse SINEs; ID = identifier SINE of rodents; BC1, BC200 = brain cytopl
 MIR = mammalian-wide interspersed repeat; nt = nucleotide; bp = base pair; ES cells = embryonic stem cells.
 
 **How each entry was made.** Each paper was read in full by a reader agent from the owner's library PDF
-(`research_notes/Pol III A and B boxes in SINEs/library_pdfs/`); pages without a usable text layer were read from page
-images. Every quote was matched word for word against the text extracted from the same PDF (only whitespace, line
+(`research_notes/Pol III A and B boxes in SINEs/library_pdfs/`) or, for open-access papers, from the Europe PMC
+full-text XML (these have no printed pages, so locators are section names); pages without a usable text layer were read from page
+images. Every quote was matched word for word against the text extracted from the same PDF or XML (only whitespace, line
 breaks and line-end hyphens may differ); quotes read from page images are marked "transcribed from scan" and were not
-machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 25 of
+machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 29 of
 278.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (25)</h2>
+<h2 id="index-of-works">Index of works (29)</h2>
 <p class="lit-index-sec">1. Discovery of the split promoter in tRNA and 5S genes (1981-1990)</p>
 <ol><li value="1"><a href="#src-1">Galli et al. 1981 - Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements</a></li><li value="2"><a href="#src-2">Hofstetter et al. 1981 - A split promoter for a eucaryotic tRNA gene</a></li><li value="3"><a href="#src-3">Ciliberto et al. 1983 - Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III</a></li><li value="4"><a href="#src-4">Kassavetis et al. 1990 - <em>S. cerevisiae</em> TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors</a></li></ol>
 <p class="lit-index-sec">2. Reviews, consensus strings and weight matrices</p>
@@ -38,6 +39,8 @@ machine-checked. Box strings are given as printed, with each paper's own numberi
 <ol><li value="15"><a href="#src-15">Perez-Stable et al. 1984 - Distinctive sequence organization and functional programming of an Alu repeat promoter</a></li><li value="16"><a href="#src-16">Martignetti &amp; Brosius 1995 - BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript</a></li><li value="17"><a href="#src-17">Shaikh et al. 1997 - cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts</a></li><li value="18"><a href="#src-18">Schmid 1998 - Does SINE evolution preclude Alu function?</a></li><li value="19"><a href="#src-19">Dewannieux &amp; Heidmann 2005 - L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells</a></li><li value="20"><a href="#src-20">Koval et al. 2011 - Additional box B of RNA polymerase III promoter in SINE B1 can be functional</a></li></ol>
 <p class="lit-index-sec">5. SINE structure reviews and genome-wide Pol III occupancy</p>
 <ol><li value="21"><a href="#src-21">Kramerov &amp; Vassetzky 2005 - Short retroposons in eukaryotic genomes</a></li><li value="22"><a href="#src-22">Gogolevsky et al. 2009 - 5S rRNA-derived and tRNA-derived SINEs in fruit bats</a></li><li value="23"><a href="#src-23">Akasaki et al. 2010 - Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish</a></li><li value="24"><a href="#src-24">Canella et al. 2010 - Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells</a></li><li value="25"><a href="#src-25">Schnabl-Baumgartner et al. 2026 - ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment</a></li></ol>
+<p class="lit-index-sec">6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)</p>
+<ol><li value="26"><a href="#src-26">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="27"><a href="#src-27">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="28"><a href="#src-28">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="29"><a href="#src-29">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -1008,6 +1011,179 @@ Results (p. 2766-2772): in the Fig. 1 meta-profiles the loci counted are labelle
 
 </details>
 
+## 6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)
+
+<hr class="entry-sep" id="src-26">
+
+### Varshney D, Vavrova-Anderson J, Oler AJ, Cowling VH, Cairns BR, White RJ (2015). SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation. Nat Commun 6:6569.
+
+[doi:10.1038/ncomms7569](https://doi.org/10.1038/ncomms7569) · [PubMed 25798578](https://pubmed.ncbi.nlm.nih.gov/25798578/) · Read: full text (Europe PMC PMC4382998 XML)
+
+SINE DNA is heavily CpG-methylated, and it was thought that this silences SINEs. The authors tested it in human HeLa cells, mouse fibroblasts and mouse embryonic stem cells. They used chromatin immunoprecipitation (ChIP) for Pol III, its factors TFIIIB and TFIIIC, and methyl-CpG-binding proteins (MeCP2, MBD1, MBD2), and also ChIP followed by bisulphite sequencing. Pol III and its factors sat on methylated Alu, B1 and B2 copies together with the methyl-binding proteins. Removing DNA methylation (5-azacytidine, or Dnmt1 knockout cells with under 5% of normal methylation) did not raise Pol III occupancy or SINE RNA. In contrast, a histone methyltransferase inhibitor (chaetocin, aimed at SUV39H1) lowered the repressive histone mark H3K9me3 at some Alus and raised Pol III binding and Alu RNA. The authors conclude histone methylation, not DNA methylation, is the main brake, at least in these cells.
+
+**Key findings.**
+
+- Background: the million Alu copies together give only about 10^3 transcripts in HeLa, the three 7SL genes about 10^6; about 99% of potentially active Alus with intact promoters may be silenced (Introduction).
+- MeCP2, MBD1 and MBD2 bind Alu (HeLa), and B1 and B2 (mouse A31 fibroblasts), while Pol III, TFIIIB and TFIIIC are also there; sequential ChIP showed they can be on the same DNA (Results; Figure 1, Figure 2d). Pol III detection at consensus Alu is about 6-fold weaker than at 7SL (Results, Figure 2c).
+- ChIP-BS-Seq: DNA methylation is the same in input and Pol III-bound Alu. The B-block region has 55-65% CpG methylation in AluY, 30-50% in AluS, 13% in AluJ. 12.9% of Alus, but only 0.4% of tRNA genes, were significantly enriched for methylation in the Pol III ChIP; AluYa5 had the highest Pol III occupancy while being among the most methylated. A and B block CpGs were methylated in Pol III-bound DNA at levels like the input (Results, Figure 3).
+- 5-azacytidine (16 h in ES cells, 72 h in HeLa) released MBD2 and MeCP2 but did not increase Pol III, TFIIIB, TFIIIC, or Alu/B1/B2 RNA (primer extension for Alu: P = 0.54); Dnmt1-/- cells showed no rise in B1/B2 RNA while Apo-E and p53BP2 rose (Results, Figures 4 and 5).
+- Chaetocin (100 nM, 24 h) lowered H3K9me3 and raised Pol III binding and Alu RNA at Alu loci where SUV39H1 was present, with no change at Alu(c6) where SUV39H1 was absent; it also raised B1 and B2 expression in Dnmt1-/- and wild-type cells (Results, Figures 6 and 7). TFIIIC binding was unchanged, so the authors say it is the Pol III recruitment step that is inefficient at SINEs (Discussion).
+- Pol III was found at about 1,400 Alu SINEs across the genome (Discussion).
+
+**⚠ Weaknesses and contradictions.** - Only a few Alu loci were examined individually by ChIP-PCR (4 Alus and consensus primers in HeLa); the genome-wide part is the ChIP-BS-Seq, whose enrichment statistics are in Supplementary Data 1 (not available to the reader). Findings are for HeLa, mouse fibroblasts and ES cells only; the authors state a dominant role of DNA methylation in other cells remains possible (Discussion).
+- The chaetocin effect is partial: it worked only at Alus where SUV39H1 was detected, and Alu(c6) did not respond, so some SINEs use other H3K9 methyltransferases (Results, Discussion). Chaetocin is a drug and its off-target effects are not excluded in the text (reader's note).
+- "Small but consistent decreases" in Pol III binding and transcripts after 5-azacytidine were seen and "not pursued" (Results).
+- Contradiction with Kramerov and Vassetzky 2005 (digested): the 2005 review lists DNA methylation among SINE repressors and cites Alu hypomethylation raising Alu transcription (p. 188 of that review); this paper finds no effect of DNA demethylation on occupancy or RNA in its systems and attributes the older increases to long treatments or mixed readouts (Discussion). The two do conflict directly on the role of DNA methylation; this paper's test is more direct (Pol III occupancy plus bisulphite on the same DNA) (reader's note).
+- Genome-wide occupancy: this paper reports Pol III at about 1,400 Alus and says earlier studies found very few (for example 13 Alu dimer loci in one cited study); it names Moqtaderi et al. with about 1,000 SINEs in K562 and only about 2% overlap of loci between the two studies (Discussion). The text gives the earlier reference only by number, so I cannot say if that cited study is Canella 2010 (digested); if so, the number of bound Alus differs 100-fold between studies because of antibody and threshold differences (reader's note).
+- Compared with Schnabl-Baumgartner 2026 (digested; ChAHP silences SINEs by inhibiting TFIIIB recruitment): here TFIIIB and TFIIIC are detected at SINEs by ChIP and the limited step is Pol III recruitment (Results, Discussion). The two mechanisms differ in the step affected, but ChIP at 500 bp resolution cannot settle which factor is missing at a given copy (Figure 4 legend); this is not a firm conflict (reader's note).
+- Compared with Shaikh 1997 (digested): both agree that most Alus with an apparently intact promoter are silent (about 99%); this paper adds chromatin as a cause (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The ChIP signals were tested at individual Alus on chromosomes 6, 10, 19, 22 and at consensus primers for about 10^3 members of an Alu subfamily (HeLa) and about 10^2 B1 or B2 copies (mouse) (Figure 1 legend). Apo-E (a Pol II gene known to be silenced by methyl-binding proteins) served as a control and 7SL (mostly unmethylated) as a highly active Pol III gene. ChIP-chop (MspI versus HpaII digestion) showed that Pol III- and TFIIIC-bound Alu DNA is methylated (Results; Supplementary Fig. 2, not available to the reader). Methyl-binding protein binding at B1 and B2 fell in Dnmt1-/- cells, which proves the loci were demethylated (Figure 4c).
+
+On transcript readout: RT-PCR cannot separate Pol III RNA from Pol II RNAs that contain Alu, so they used alpha-amanitin, a Pol III inhibitor control, and primer extension that reads only the Pol III start (Results; Figure 5d, Figure 6d). Chaetocin treatment raised Alu RNA but not 7SL, so a masking by abundant 7SL RNA was excluded (Results). H3K9me3 remained at B1 and B2 in Dnmt1-/- cells and was not reduced by 5-azacytidine, so the histone mark does not depend on DNA methylation (Figure 7). As an extra, 5-azacytidine raised translocation between two Alu copies in a mouse ES assay (significance P = 0.0008), while bleomycin did not; the authors call this preliminary (Results, Discussion; Figure 8).
+
+On disagreement with earlier work, the Discussion argues that earlier support for DNA-methylation silencing came from very long drug treatment (8 days; secondary effects), in vitro assays at low template concentration, or readouts that mixed Pol II and Pol III RNA. The authors say this was unexpected and that it holds "under the conditions we have studied", and that a larger role of DNA methylation in other cell types remains possible.
+
+**Quotes.**
+
+- "The data suggest that methylation of histones rather than DNA plays a dominant role in suppressing SINE transcription." (Abstract)
+- "It was estimated that ~99% of potentially active Alu SINEs with intact promoters may be silenced" (Introduction)
+- "Indeed, 12.9% of Alu SINEs show statistically significant enrichment for CpG methylation in the pol III ChIP relative to the input DNA, whereas this is only the case for 0.4% of tRNA genes." (Results, MBPs do not exclude pol III)
+- "We conclude that DNA methylation does not suppress the occupancy or activity of pol III at SINEs, despite attracting MBPs to these loci." (Results, SINE repression does not rely on DNA methylation)
+- "We believe it is the pol III recruitment step specifically that, rather than promoter recognition, is inefficient in vivo at Alu, B1 and B2 SINEs." (Discussion)
+- "we were able to detect pol III at ~1,400 Alu SINEs across the human genome, although with generally weaker binding than observed at active tRNA genes" (Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-27">
+
+### Tatosyan KA, Stasenko DV, Koval AP, Gogolevskaya IK, Kramerov DA (2020). TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences. Int J Mol Sci 21(10):3706.
+
+[doi:10.3390/ijms21103706](https://doi.org/10.3390/ijms21103706) · [PubMed 32466110](https://pubmed.ncbi.nlm.nih.gov/32466110/) · Read: full text (Europe PMC PMC7279448 XML)
+
+The authors asked whether the 5' flanking sequence, especially the 8 bp at positions -31 to -24 (a "TATA-like box"), changes how well Pol III transcribes genes with the internal A+B promoter. They used mouse 4.5SH and 4.5SI RNA genes and ten B1 and nine B2 SINE copies cloned with their own flanks, transfected into human HeLa cells, and measured RNA by Northern blot. For both RNA genes, deleting or mutating this box lowered transcription, mostly when A or T was changed to G or C. For SINEs, copies with near-identical A and B boxes but different flanks were transcribed at very different levels (B1: up to 50-fold; B2: within 2.5-fold). Swapping a poorly transcribed copy's -30/-24 region for a TATA box or the 4.5SH/4.5SI boxes raised transcription 2.3 to 4.4 fold; a GC-rich heptamer lowered it. The work is on transfected plasmids in one human cell line, so it does not show what endogenous, chromatin-packed copies do.
+
+**Key findings.**
+
+- The type 2 promoter has A and B boxes of 11 bp each; for human tRNA genes the consensus is TRGYnnARBGG (box A) and GGTTCRAnYCY (box B); box A at about +12 to +22, box B at about +54 to +64 (Introduction).
+- In the 4.5SH gene (box -31/-24 = TTCAAGTA), single changes at -30, -29, -28, -27 cut transcription 2.5-5 fold, and -31 changes about 2-fold; the three positions nearest the start (-26 to -24) had weak or no effect. Three strong mutations together cut transcription 10-fold, against 50-fold expected if additive (Results 2.3, Figures 3 and 4).
+- In the 4.5SI gene (box -31/-24 = CTACATGA), all positions except -31 mattered (2.3-3.5 fold; -25G>C 1.8-fold); three-nucleotide combinations cut transcription 6.4- and 7.4-fold, against about 27- and 40-fold expected (Results 2.4, Figures 5 and 6).
+- Ten mouse B1 copies differed up to 50-fold in transcription. B1_4 carries A instead of G at position 20 of box A; fixing that and position 7 gave a 10-fold rise. B1_1 has G at -30 and -31; changing them to T gave a 2.5-fold and 5-fold rise and moved the start site back to normal (Results 2.5, Figures 7 and 8; Discussion 3.2).
+- Nine mouse B2 copies were all transcribed strongly (within 2.5-fold). For B2_2, replacing -30/-24 with TATAAAA, the 4.5SI box or the 4.5SH box raised transcription 2.3, 2.6 and 4.4-fold; a GC-rich GGCGGCC almost abolished it (Results 2.6, Figure 10).
+- Mouse SINEs have no CREB/ATF or C/EBP sites near -50, unlike the other type 2 genes in Table 1; the authors suggest this may help repress SINEs in normal cells (a p53-TBP mechanism), and say this needs experimental confirmation (Discussion 3.4).
+
+**⚠ Weaknesses and contradictions.** - All SINE data come from plasmids in human HeLa cells, with short flanks (65-90 bp) and no endogenous chromatin; mouse copies in mouse cells were not tested (Results 2.5, Discussion 3.2). Varshney 2015 (this batch) points out that transfected reporters do not adopt endogenous chromatin (Discussion), so the ranking of copies here may not carry over to genomic copies (reader's note).
+- Ten B1 and nine B2 copies are a small sample of about 10^5-10^6 copies; the number per copy is 3 replicates (n = 3 in figure legends).
+- The 6-fold weaker internal promoter of 4.5SH is "unpublished data" (Discussion 3.1), not shown. The p53/ATF explanation for SINE silencing is flagged by the authors as needing confirmation (Discussion 3.4).
+- The authors' own caveat: the Alu in vitro data on flank deletions could reflect vector polylinker effects, not the flank (Discussion 3.2).
+- Against Kramerov and Vassetzky 2005 (digested): that review says A and B boxes suffice in vitro and flanks "can contribute" in vivo; this paper goes further and shows large flank effects (up to 50-fold in B1), though the review's statement is not contradicted. Shaikh 1997 (only intact-promoter Alu transcribed) is compatible: B1_4 with a box A mutation was weak and repaired by one change (reader's note).
+- The A to B box spacing is not tested here; Kramerov 2005's 30-35 bp is not examined.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Deletion of the 4.5SH 5' flank from 87 to 32 bp lowered transcription gradually to 50%; at 26 bp it fell to 10%, and shorter flanks changed the RNA length (Results 2.1, Figure 1). The 7SL gene region at -31/-24 has consensus CTCTAGTA; four substitutions there reduced human 7SL transcription 4-fold in vitro (cited, Results 2.2). They made 24 single-nucleotide constructs for each of the two genes (every position to the other three bases). A, T to G, C changes reduced transcription as a rule, and C to A at -28 in 4.5SI also did (Abstract, Results 2.3-2.4). Swapping the whole -31/-24 box between 4.5SI and 4.5SH lowered transcription by 20% and about 2-fold (Results 2.4, Figure 6B,C). A CRE-like site at -51/-44 in 4.5SH gave about 3-fold effect (deleting or replacing it); the Sp1/GC-box region gave at most 15-28% (Results 2.7). A C/EBP site in 4.5SI Mmu2 gave about 50% (Results 2.8, Figure S3, not available to the reader).
+
+For SINEs the authors cloned ten B1 and nine B2 copies from the mouse genome as 3'-truncated "mini-SINEs" with a TTTTT terminator, so that RNA runs as a band and not a smear. Some weakly transcribed copies (B1_1, B1_4, and B1_2, B1_6 to a lesser degree) gave longer-than-expected RNAs, read as a start-site shift upstream when the -31/-24 box is poor (Discussion 3.3). The B1_6 copy, a moderate one, rose 3.2, 4.2 and 2.7-fold with a TATA box, SH-box and SI-box, and fell 5-fold with a GC-rich heptamer (Figure 8C). Copy B2_5 has a very GC-rich -20 to -1 region but is transcribed strongly, which the authors attribute to its AT-rich -30/-24 (Discussion 3.2). Genes with type 2 promoters have TATA-like boxes that contain only 2-3 G or C in the heptamer (Table 1). They propose that box A of 4.5SH and B1/7SL/Alu carries a C at the last box A position, atypical for the tRNA consensus, which makes the internal promoter weak (said to be six times weaker than 4.5SI, "unpublished data") and the TATA-like box more important (Discussion 3.1, Figure 12B).
+
+Methods: HeLa cells were transfected, RNA was measured by Northern blot with a shrew SOR SINE as transfection control (Figure 1 legend, Results 2.3). The Methods section was only skimmed past the plasmid-construct paragraph, because the Results state the design.
+
+**Quotes.**
+
+- "the consensus sequence of the type 2 promoter may be presented as follows: TRGYnnARBGG (box A) and GGTTCRAnYCY (box B), where Y = C or T; R = G or A; B = T, C or G" (Introduction)
+- "The efficiency of the B1 copies transcription was very different: the transcription of B1_5, B1_7, B1_8, B1_9, and B1_10 was most intense" (Results 2.5)
+- "Upon transfection, the construct with these substitutions demonstrated a 10-fold increase of transcription level, as compared to the original B1_4 construct" (Results 2.5)
+- "All nine B2 copies were transcribed intensely and their transcription efficiency differed no more than 2.5-fold" (Results 2.6)
+- "Substitution with a GC-rich sequence suppressed the transcription almost completely, whereas substitution with TATA, SI-, and, especially, SH-box increased the transcription efficacy greatly" (Discussion 3.2)
+- "It is known that SINEs are hardly transcribed by pol III in normal cells, which protects their genomes from the integration of new SINE copies" (Discussion 3.4)
+
+</details>
+
+<hr class="entry-sep" id="src-28">
+
+### Stasenko DV, Tatosyan KA, Borodulina OR, Kramerov DA (2023). Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III. Genes 14(4):802.
+
+[doi:10.3390/genes14040802](https://doi.org/10.3390/genes14040802) · [PubMed 37107560](https://pubmed.ncbi.nlm.nih.gov/37107560/) · Read: full text (Europe PMC PMC10137851 XML)
+
+The paper follows Tatosyan 2020. The authors moved the A box, B box and TATA-like box from the strong mouse 4.5SI gene into the weak 4.5SH gene, one, two or three at a time, in HeLa cells. They also made the box more "canonical" by changing unusual bases to the consensus ones. They measured RNA by Northern blot and invented a way to compare promoter strength: co-transfect a target gene with different amounts of a competitor gene and find the competitor amount that halves the target's RNA (K0.5). By that test, the 4.5SI promoter is about 12 times stronger than 4.5SH. Moving the three 4.5SI boxes into 4.5SH did not help; moving all three lowered transcription to about 60%. The conclusion is that the same promoter boxes work worse in a foreign gene, so the gene's own sequence matters.
+
+**Key findings.**
+
+- 4.5SH box A has C at positions 10 and 11 where the consensus has G; fixing them to G lowered transcription to 65% (Results 3.2, Figure 4). The 4.5SI box B has G at position 7 (consensus A); fixing it gave 67% (Figure 5).
+- Single and double box swaps from 4.5SI into 4.5SH gave 80-100% of the control; the triple swap (SH9) gave 60%. In 4.5SI, replacing box A with the 4.5SH one halved transcription; changing TTC to CCT in box B (3 bases conserved among tRNAs and SINEs) left 20% (Results 3.2, Figure 5).
+- Competition assay: 0.3 microgram of 4.5SI plasmid halved 4 microgram of 4.5SH (K0.5 about 13); in reverse, about 2.8 microgram of 4.5SH halved 0.25 microgram of 4.5SI (about 11); the abstract and conclusions say 12-fold (Results 3.3, Figure 6).
+- Mouse B1_6 copy (from Tatosyan 2020) failed to compete even at 8-fold excess, so its promoter is weak; B2_2 halved 0.25 microgram of 4.5SI at 0.6 microgram (K0.5 about 0.4), about 2.4-fold weaker than 4.5SI (Results 3.3, Figure 7). B1 promoter weak, B2 strong (Conclusions).
+- Box A to B spacing is 32 bp in 4.5SI and 40 bp in 4.5SH; among 359 human tRNA genes, 32-34 bp (86% of genes) and 41-43 bp are the two spacing groups; 7SL has 52 bp (Results 3.3, Figure S6 not available).
+
+**⚠ Weaknesses and contradictions.** - Cell culture transfection of plasmids with only 34 bp of flank, no chromatin; the transcript is measured at 20 h (Methods 2.2).
+- The mechanism is not shown: bendability, spacing and extra nucleotides are guesses, and the data conflict in part, because the double swap SH7 (A + TATA-like) kept 100% while the triple swap fell to 60%, which the authors say they can only explain by "the effect of the 4.5SH RNA gene context" (Results 3.2).
+- The 12-fold figure rests on one method that the authors devised here; the two reciprocal estimates are 13 and 11 (Results 3.3). The 4.5SH and 4.5SI Northern signals were compared with different probes, so that comparison is qualitative (Results 3.3).
+- The B1 and B2 conclusions depend on two copies, B1_6 and B2_2, which the authors chose because they were moderate (Results 3.3).
+- Compared with Kramerov and Vassetzky 2005 (digested): the 2005 review gives A-B spacing as typically 30-35 bp and a consensus TGGCNNAGTGGN30-35GGTTCGANNCC. Here the A-B distances are 32 and 40 bp and for 359 human tRNA genes 32-34 or 41-43 bp; so the 40-bp 4.5SH spacing is in the second tRNA group but longer than the 2005 range. This extends rather than contradicts it (reader's note). The paper's consensus (TRGYnnARBGG) is a degenerate version of the same A-box idea.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The tRNA/SINE box consensus used is from 359 human tRNA genes and 175 SINEs of multicellular eukaryotes: TRGYnnARBGG and GGTTCRAnYCY (Results 3.2, Figure 3). Box A is 11 nt from the transcription start, box B is 30-40 nt downstream of box A (Introduction). To avoid the problem that a Pol III control competes with the test genes, they built a Pol II-transcribed control (pU1, 96 nt, U1 promoter) and normalised to it (Results 3.1). Constructs had a 34 bp 5' flank; all were made by site-directed mutagenesis to keep the insert orientation (Methods 2.1). Cells were harvested 20 h after transfection, three replicates; plasmid amounts were titrated to a plateau at 4 microgram (4.5SH) and 0.25 microgram (4.5SI) (Methods 2.2, Results 3.3, Figure S3 not available).
+
+In competition tests with box swaps, SH3 (box A swapped) halved 4.5SI at about 1.8 microgram (K0.5 about 0.14, roughly 1.5 times 4.5SH), SH5 (boxes A and B) went back to the original level, and SH9 (all three) at 4 microgram reduced 4.5SI to 65% only (Figure 8). The authors note that without competition the two genes gave similar signals; they explain this by an excess of Pol III machinery in the cell, so that only competition reveals weakness (Results 3.3). Possible mechanisms offered: DNA bendability (bend.it prediction: the 4.5SI TATA-like box area is highly bendable, 4.5SH not), spacing between A and B boxes, and bases outside the boxes (Results 3.3, Conclusions); none was tested directly. RNA stability was controlled: 4.5SH has a half-life of 20-30 min and 4.5SI about 20 h, but box changes should not alter it (Results 3.2).
+
+**Quotes.**
+
+- "The 4.5SH RNA gene promoter proved to be 12 times weaker than that of the 4.5SI RNA gene." (Conclusions)
+- "The murine B1 SINE promoter also proved to be weak, while that of B2 SINE was strong." (Conclusions)
+- "The SI3 transcription level proved to be as low as 20% of that of the wild-type gene SIwt" (Results 3.2)
+- "Thus, the strength of a pol III-directed promoter can depend on the nucleotide environment of the gene." (Abstract)
+- "The analysis of 359 human tRNA genes allowed us to divide them into two groups based on the distance between boxes A and B: 32–34 and 41–43 bp" (Results 3.3)
+
+</details>
+
+<hr class="entry-sep" id="src-29">
+
+### Borodulina OR, Kosushkin SA, Ustyantsev IG, Vassetzky NS, Kramerov DA (2025). Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells. Non-Coding RNA 11(3):39.
+
+[doi:10.3390/ncrna11030039](https://doi.org/10.3390/ncrna11030039) · [PubMed 40407597](https://pubmed.ncbi.nlm.nih.gov/40407597/) · Read: full text (Europe PMC PMC12101331 XML)
+
+The mouse B2 SINE ends with AATAAA, then a run of T (a Pol III terminator) and an A-rich tail. Earlier work in human HeLa cells showed that B2 Pol III transcripts are polyadenylated. Here the authors looked in mouse cells (L929 and 4T1 lines, brain, testis). They sequenced B2 RNA with two methods and mapped reads to single genomic B2 copies. They found 16,000-20,000 transcribed B2 copies per sample, about half of them shared by all four samples. About 40% of transcribed copies have a strong terminator, and their transcripts end inside the terminator followed by a poly(A) tail, which can only come from polyadenylation. The authors argue that more than half of B2a copies are transcribed. The numbers are limited by primers and a read cut-off, and the supplementary tables with per-copy data were not available.
+
+**Key findings.**
+
+- B2a has at least 59,000 copies in mouse (cited); the five B2 subfamilies are a, b, c, d, e (Introduction). B2 transcript on a Northern blot: primary 180 nt, processed about 120 nt, and a 200-500 nt smear of polyadenylated RNA; trace amounts in heart, spleen, lung, liver, kidney; high in brain and testis; tumor lines 4T1, L929 and CSML-100 were 2.0-, 6.5- and 3.5-fold above NIH-3T3 (Results 2.1, Figure 1).
+- Method 1 (cDNA primed inside B2, 130-180 nt fraction; B2a only): 22,699 (L929), 27,414 (4T1) and 24,335 (3T3-MHV, a published data set) transcribed copies; 13,832 copies shared by all three, which is 50-61% of each set (Results 2.2, Figure 3). Cut-off: fewer than 11 reads counted as not transcribed (Results 2.2).
+- Method 2 (200-400 nt RNA, oligo(dT) primer, all subfamilies): 17,700 (L929), 16,053 (4T1), 20,639 (brain) and 19,508 (testis) copies; about 30-40 copies had more than 10,000 reads while 10,657-13,980 had 11-100 reads; 48-62% of copies in each sample were transcribed in all four (Results 2.3.1, Figure 5).
+- Share of copies transcribed by subfamily: B2a 44%, B2b and B2c 16%, B2d 3%, B2e 5%; the library was 91% B2a (Results 2.3.1, Figure 5C,D). The authors attribute the low rate in old subfamilies to accumulated promoter mutations (inference by the authors).
+- Strong terminators are in approximately 40% of transcribed copies (Abstract; TCT >3 and T ≥4); in 300 copies analysed by hand, category A (TCT, TAT or T of 4 or more) is 36% (Results 2.3.4); their transcripts end within the terminator (peak at 3-4 T in testis, 4-5 in L929; fifth nucleotide for TCT6-18) followed by a poly(A) tail (Results 2.3.2 and 2.3.4, Figure 7). Weak TCTTT terminators stop only about 50% of transcripts; TATTT and TGTTT 40% and 20% (cited values, Discussion 3.2).
+- The authors estimate that more than half of B2a copies are capable of Pol III transcription in the cells studied, since each method found only 43-55% of the other's copies; they raise the estimate about 1.5-fold (Discussion 3.1).
+
+**⚠ Weaknesses and contradictions.** - Internal inconsistency in the text: the Abstract says 51-62% of copies are transcribed in all four cell types, but Results 2.3.1 gives 56, 62, 48 and 51% for the four samples (range 48-62%). The Abstract's "approximately 40%" of transcribed copies with an effective terminator is not the same measure as the 36% in Results 2.3.4: that 36% (category A, terminators TCT, TAT or T of 4 or more) comes from 300 copies analysed by hand (ranks 1-100, 501-600 and 1051-1150 by read count, Tables S3-S5), so the two need not agree.
+- Copy lists depend on a 11-read cut-off, on primer matching and on unique mapping; the two methods agree on only 43-55% of copies (Discussion 3.1). The "more than half of B2a" figure is an extrapolation from this overlap, not a count (reader's note).
+- Categories were assigned by manual inspection of 300 copies (three groups of 100), a limited sample, which the authors acknowledge ("based on a limited dataset", Results 2.3.4). Whether category B and D transcripts are polyadenylated is not directly shown; D is inferred from cDNA priming on genomic A tails.
+- Reads from Pol II RNAs are removed by size selection only (Methods 1: 130-180 nt cDNA; Method 2: 200-400 nt RNA); the authors argue by terminator truncation that intronic copies are Pol III products, but admit a small amount of mRNA breakdown product in exonic copies (Results 2.3.4).
+- Chromatin or Pol III subunit effects on termination are guesses without test (Results 2.3.3).
+- Compared with Kramerov and Vassetzky 2005 (digested): that review mentions SINE termination and polyadenylation; this paper confirms polyadenylation in mouse cells, which the earlier work had shown mainly in transfected HeLa. Compared with Canella 2010 and Varshney 2015: this paper reports 16,000-27,000 transcribed B2 copies per cell sample, much higher than the occupancy counts of about 1,000-1,400 Alus reported by Varshney 2015; the difference could reflect SINE family, cell type and method (RNA readout versus ChIP) and is not tested (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The primer for Method 1 matches the B2a 3' end, so it misses other subfamilies; Method 2 uses a 5'-terminal B2 primer, common to all subfamilies (Results 2.3.1). Of 7.7-15 million B2 reads per library, 35-40% (Method 1) and 60-72% (Method 2) mapped to a single copy (Discussion 3.1). The two methods agreed on only 43-55% of copies; one substitution within three bases of the primer 3' end blocked cDNA synthesis, so primer mismatches explain part of the difference (Discussion 3.1). An earlier method (Medium Length RNA-Seq, cited) found 8,088 Pol III-transcribed B2 copies from 250,000 reads (Discussion 3.1).
+
+Termination was studied on 32 chosen copies (19 from L929, Table 1; 13 from testis, Table 2) with terminators from TCTTT up to T9-T18. Termination was more efficient (earlier) in testis than in L929, with an increasing trend L929 < 4T1 < brain < testis; the authors suggest Pol III subunit modification or chromatin context as causes, without testing (Results 2.3.3). Copies were divided into four categories by terminator, by manual analysis of copies ranked 1-100, 501-600 and 1051-1150 (Results 2.3.4): A (long terminator, polyadenylated, 36%); B (TCTTT-type weak terminator, about 18%, hard to distinguish from priming on the genomic A tail); C (rudimentary terminator plus a full terminator within 60 bp downstream, about 15%, transcripts polyadenylated; tested distances 28-97 bp, mean 50 bp); D (rudimentary terminator, downstream terminator 60-220 bp away, about 31%, not polyadenylated; cDNA primed on the genomic A tail). Category A reads are about 43% of transcripts in brain and testis and 22-24% in L929 and 4T1 (Figure S7, not available). Of the sampled copies, about 44% were outside genes, 32% were intronic in the opposite direction to the gene, 18% intronic in the same direction, and 6% in exons (Results 2.3.4).
+
+The polyadenylation scheme from earlier HeLa work: the signal AAUAAA, a beta signal downstream of the B box, and a tau signal before the AAUAAA; factors CFIm, the four-subunit mPSF and poly(A) polymerase; the cleavage factor mCF is not needed (Discussion 3.2, cited). Polyadenylated B2 RNA is more stable than primary RNA (cited, Introduction).
+
+**Quotes.**
+
+- "Transcription occurred in 16,000–20,000 B2 copies in each cell type, 51–62% of which were transcribed in all four cell types." (Abstract)
+- "approximately 30 B2 copies had more than 10,000 reads, whereas the number of B2 copies with 11–100 reads totaled around 18,000" (Results 2.2)
+- "B2a is much more frequently transcribed (44%) than B2b and B2c (16%), and even more so than B2d and B2e (3% and 5%)." (Results 2.3.1)
+- "The detection of a significant number of the obtained cDNA library reads with the terminators that are shorter than those in their genomic copies unambiguously confirms the polyadenylation of pol III transcripts of B2 in mouse cells." (Results 2.3.2)
+- "Based on the observations made herein, it is estimated that more than half of all B2a copies are capable of pol III transcription in the studied cells." (Discussion 3.1)
+
+</details>
+
 ## Queue: papers still to be digested
 
 Tier 1 = cited on the A/B box page; 2 = other SINE papers of the research; 3 = the rest. Processed a few at a time.
@@ -1098,17 +1274,13 @@ Tier 1 = cited on the A/B box page; 2 = other SINE papers of the research; 3 = t
 | 1 | 2000 | Alemán C | Cis-acting influences on Alu RNA levels. | [10.1093/nar/28.23.4755](https://doi.org/10.1093/nar/28.23.4755) |
 | 1 | 2008 | Borodulina OR | Transcripts synthesized by RNA polymerase III can be polyadenylated in an AAUAAA-dependent manner. | [10.1261/rna.1006608](https://doi.org/10.1261/rna.1006608) |
 | 1 | 2010 | Barski A | Pol II and its associated epigenetic marks are present at Pol III-transcribed noncoding RNA genes. | [10.1038/nsmb.1806](https://doi.org/10.1038/nsmb.1806) |
-| 1 | 2015 | Varshney D | SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation. | [10.1038/ncomms7569](https://doi.org/10.1038/ncomms7569) |
 | 1 | 2016 | Borodulina OR | Polyadenylation of RNA transcribed from mammalian SINEs by RNA polymerase III: Complex requirements for nucleotide sequences. | [10.1016/j.bbagrm.2015.12.003](https://doi.org/10.1016/j.bbagrm.2015.12.003) |
 | 1 | 2018 | Abascal-Palacios G | Structural basis of RNA polymerase III transcription initiation. | [10.1038/nature25441](https://doi.org/10.1038/nature25441) |
 | 1 | 2018 | Vorländer MK | Molecular mechanism of promoter opening by RNA polymerase III. | [10.1038/nature25440](https://doi.org/10.1038/nature25440) |
 | 1 | 2020 | Ferrari R | TFIIIC Binding to Alu Elements Controls Gene Expression via Chromatin Looping and Histone Acetylation. | [10.1016/j.molcel.2019.10.020](https://doi.org/10.1016/j.molcel.2019.10.020) |
-| 1 | 2020 | Tatosyan KA | TATA-Like Boxes in RNA Polymerase III Promoters: Requirements for Nucleotide Sequences. | [10.3390/ijms21103706](https://doi.org/10.3390/ijms21103706) |
 | 1 | 2021 | Ustyantsev IG | Identification of nucleotide sequences and some proteins involved in polyadenylation of RNA transcribed by Pol III from SINEs. | [10.1080/15476286.2020.1857942](https://doi.org/10.1080/15476286.2020.1857942) |
-| 1 | 2023 | Stasenko DV | Nucleotide Context Can Modulate Promoter Strength in Genes Transcribed by RNA Polymerase III. | [10.3390/genes14040802](https://doi.org/10.3390/genes14040802) |
 | 1 | 2024 | Cantarella S | Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. | [10.1093/nar/gkae615](https://doi.org/10.1093/nar/gkae615) |
 | 1 | 2024 | Savina EA | Structural Features of DNA in tRNA Genes and Their Upstream Sequences. | [10.3390/ijms252111758](https://doi.org/10.3390/ijms252111758) |
-| 1 | 2025 | Borodulina OR | Analysis of RNA Transcribed by RNA Polymerase III from B2 SINEs in Mouse Cells. | [10.3390/ncrna11030039](https://doi.org/10.3390/ncrna11030039) |
 | 1 | 2025 | Moldovan JB | Identification of a minimal Alu domain required for retrotransposition. | [10.1093/nar/gkaf526](https://doi.org/10.1093/nar/gkaf526) |
 | 1 | 2025 | Lari A | RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. | [10.1073/pnas.2507186122](https://doi.org/10.1073/pnas.2507186122) |
 | 1 | 2026 | Verstraten R | Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. | [10.1038/s41467-025-68230-1](https://doi.org/10.1038/s41467-025-68230-1) |
