@@ -24,7 +24,7 @@ quote was matched word for word against the text extracted from the same file (`
 whitespace, line breaks and line-end hyphens may differ); quotes from the one scanned paper without a text layer
 (Arcot et al. 1995) were transcribed from the page images and are marked so. Page numbers are journal pages unless
 stated. "⚠ Weaknesses and contradictions" lists limits that matter to a reader and conflicts with other sources on
-this page; entries say "none found" when there are none. Sources: 24.
+this page; entries say "none found" when there are none. Sources: 27.
 
 ## Model-relevant numbers
 
@@ -278,6 +278,94 @@ BC1 and ID sequences (p. 11, Figs. 3-5). Regulatory sites (PSE, TATA, A and B bo
 - "These ID copies can actually represent fossils of the various evolutionary intermediates that are formed during the evolution of the BC1 RNA gene" (p. 12; Discussion)
 - "These amplifications are easiest to explain by specific stochastic events occurring in those lineages that increased the amplification rate." (p. 12; Discussion)
 - "The probability of forming a new SINE master gene, possibly either by gene duplication or retroposition into a new sequence environment that is highly effective at amplifying, seems to be quite low" (p. 12; Discussion)
+
+</details>
+
+### Price AL, Eskin E, Pevzner PA (2004). Whole-genome analysis of Alu repeat elements reveals complex evolutionary history. Genome Res 14:2245-2252.
+
+[doi:10.1101/gr.2693004](https://doi.org/10.1101/gr.2693004) · Read: full text (price_2004_genomeres.txt)
+
+The authors took about 480,000 full-length human Alu copies (genome Build 34, found by BLAST against the AluSx consensus) and wrote a statistical method that splits the whole set into subfamilies without using Repbase as a guide. The method looks for pairs of non-consensus bases that occur together more often than chance. It found 213 subfamilies, against 31 in Repbase. They joined the subfamilies in a minimum spanning tree. Because one source element can give a lineage of several subfamilies on a single path, the number of leaves of the tree is a lower bound on the number of source elements: at least 143 (against 14 from the Repbase tree). They conclude that Alu history is more complex than earlier studies said, and they guess at thousands of source elements. The method has stated blind spots (indels, frequent CpG changes, mosaic copies), so the 143 is a lower bound only. The tree and consensuses of all 213 subfamilies are in an online supplement that was not part of this text.
+
+**For the master-copy model.**
+
+- The paper reports that the old claim of a single master gene "was shown to be incorrect", and that the belief in only a few competent Alus persists (p. 2245).
+- A source element that evolves can give a lineage of more than one subfamily, so subfamilies can outnumber source elements. Leaves of the tree = lower bound on source elements: at least 143 for 213 subfamilies, 14 for the 31 Repbase subfamilies (p. 2247).
+- The authors conjecture "thousands" of subfamilies and of source elements, still a tiny fraction of the more than 1 million Alus; most Alus are not competent (pp. 2248-2249).
+- Short branches suggest many source elements work only briefly, perhaps because CpG mutations or poly-A tail changes remove competence (p. 2249, citing Batzer and Deininger 2002).
+- One source can make copies over a long time: older copies with many mutations from the consensus and newer copies with few. This biases any two mutations toward looking linked, by a factor up to 4/3, which they corrected (p. 2250).
+- Age scale used: 4 million years per 1% divergence from consensus (p. 2250).
+
+**⚠ Weaknesses and contradictions.** - The 143 is a lower bound that depends on the tree being a minimum spanning tree and on the 213-subfamily split; the authors state that the partition "need not be unique" and that the algorithm cannot find subfamilies defined by indels, frequent CpG changes or values already present elsewhere (p. 2249).
+- Only full-length copies were used (about 480,000 of more than 1 million), so truncated copies are not classified (p. 2249).
+- "Thousands" of source elements is a conjecture, not a result (p. 2248).
+- The age scale (4 My per 1%) is a constant scaling factor, applied to divergence from the subfamily consensus (p. 2250). Conflict with Kapitonov and Jurka 1996 (0.16% per Myr): 4 My per 1% equals 0.25% per Myr, about 1.6 times faster than 0.16% per Myr, so ages from Price would be shorter by that factor (reader's note; the 1996 value is from the task brief, not from this paper).
+- Conflict with Shen et al. 1991 and Deininger et al. 1992: Price states that the single-master view was shown incorrect (p. 2245), and that 143 source elements is "much larger than previous studies had indicated" (p. 2248), against "an extremely small group of master genes". The paper cites these two papers' wording but does not discuss their data. Its tree is a path-based bound, not a direct count of active masters at one time (reader's note).
+- Xing et al. 2004 (CpG/non-CpG ratio about 6): the paper gives no such ratio. It only excludes CpG mutations. No conflict.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Data and alignment (p. 2249). A BLAST search of Build 34 against the Repbase AluSx consensus (the paper says RepeatMasker would give the same set) gave the Alu copies. Each copy was tabulated by nucleotide at each of the 282 AluSx positions, with insertions kept apart. Copies missing more than 5 bases at either end were dropped, leaving roughly 480,000 full-length elements (of more than 1 million Alus, p. 2245).
+
+Method (pp. 2246-2251). The first test is for over-represented pairs of non-consensus values. For two mutations in a subfamily of N elements, the expected number with both is N1*N2/N. The authors compute a nonparametric tail probability (a hypergeometric-type sum), take the minimum over pairs, apply a Bonferroni correction, and split if the value is below 0.001. Elements are reassigned and consensuses recomputed until stable. Safeguards (p. 2250): a simulated uniform data set gave all P above 1 after Bonferroni; the age effect (up to 4/3) was corrected; indels were excluded and mutations must be at least 10 nt apart; CpG to TpG and CpG to CpA changes (and the reverse) were excluded because CpG sites mutate often and violate independence; mutations to values already in other subfamilies were excluded to avoid assigning Alu-Alu recombinant mosaics; pairs with fewer than 50 shared elements were excluded, giving a minimum subfamily size of 50. Table 1 (p. 2247) is a worked example with the five diagnostic positions of Ya5 (positions 91, 98, 146, 175, 238): k-means with k=2 splits 90/10 on a random mutation at position 2 and misses Ya5, while the pair test finds C at position 1 with A at position 2 at 12 times the expected frequency (0.0068 against 0.024 x 0.023), and a cluster of 0.7% of Alus that is Ya5.
+
+Results (pp. 2247-2248). The pair test gave a scaffold of 60 subfamilies. Mutation rates at each position were then calibrated from the scaffold, relative to the divergence of each subfamily from its consensus, taken as a proxy for age (p. 2251). A second pass with a binomial test for single mutations added 153 subfamilies, 213 in all. Sizes run from about 50 to 60,000 copies, most at least a few hundred; P-values from below 1e-6000 to near 0.001, most below 1e-40. Table 2 lists 12 chosen subfamilies, for example AluSx 39,724 and AluY 27,023 copies; AluY_8 has 107 (p. 2249). The method recovered only 19 of the 31 Repbase subfamilies; the other 12 are minor AluY branches, so 225 subfamilies are known in total (p. 2249).
+
+Tree (pp. 2247, 2250-2251). Subfamilies can be internal nodes of the tree because old copies stay in the genome as a fossil record, so ordinary phylogeny does not apply. The tree is a minimum spanning tree (Kruskal) on Hamming distance between consensuses (CpG transitions ignored, indels penalised), rooted at the subfamily with the highest average divergence. Figure 4 shows the 213-subfamily tree with a timeline using 4 million years per 1% divergence. The paper says Figure 4 has many short, low-copy branches and also many major branches that carried many copies (p. 2248). Figures 3 and 4 are images and were not read as pixels for this block.
+
+**Quotes.**
+
+- "Our evolutionary tree of 213 subfamilies implies that there are at least 143 Alu source elements. In contrast, the evolutionary tree of the 31 subfamilies currently reported in Repbase Update implies the existence of only 14 Alu source elements." (p. 2247; Results)
+- "As an Alu source element evolves over time, it may produce a lineage of more than one Alu subfamily (thus the number of Alu subfamilies may exceed the number of Alu source elements)" (p. 2247; Results)
+- "The conjecture of a single master gene was shown to be incorrect" (p. 2245; Introduction)
+- "We conjecture that there may be thousands of Alu subfamilies, and thousands of Alu source elements." (p. 2248; Discussion)
+- "perhaps because mutations to the CpG dinucleotides of an Alu source element, or to its poly-A tail, may eliminate their retrotransposition capability" (p. 2249; Discussion)
+- "a single source element might produce copies over a long span of time, thus producing older copies with many mutations from the consensus and newer copies with fewer mutations from the consensus." (p. 2250; Methods)
+
+</details>
+
+### Bennett EA, Keller H, Mills RE, Schmidt S, Moran JV, Weichenrieder O, Devine SE (2008). Active Alu retrotransposons in the human genome. Genome Res 18:1875-1883.
+
+[doi:10.1101/gr.081737.108](https://doi.org/10.1101/gr.081737.108) · Read: full text (1875.txt)
+
+The authors built a database of 850,044 full-length human Alu copies from the reference genome (hg18) and assigned each to a subfamily. They cloned 89 copies (8 AluJ, 27 AluS, 54 AluY) plus resurrected consensus elements, and tested each in a plasmid assay in HeLa cells, where an Alu with a marked neo gene is mobilised by L1 ORF2 protein. All consensus copies tested were active, activity fell as copies diverged, and no copy below 90% identity to consensus was active. No AluJ copy was active, but a resurrected consensus AluJo and AluSx were highly active, so the old lineages died of sequence decay and not because the consensus was bad. From the activity-versus-divergence data they estimate at least 852 consensus copies and up to 1836 "hot" copies in the genome, so thousands of potentially active cores. They also show that Alu RNA must bind the SRP9/14 protein to be mobilised. The assay works with plasmid copies without genomic flanks, so it counts potential and not real sources; the sample behind the estimate is 33 copies.
+
+**For the master-copy model.**
+
+- The AluJ lineage has 163,368 full-length copies, none with the consensus sequence; the average copy has 52 changes from the AluJo/AluJb consensus (18.6% variation) and none of 8 tested AluJ copies was active (p. 1875).
+- AluS (551,383 full-length copies): 4 of 16 tested copies active. AluY: all major subfamilies active; 134,441 of 135,293 (99.4%) AluY copies differ from consensus (p. 1876).
+- A resurrected consensus AluJo and a consensus AluSx were highly active, which supports a model of sequence decay: damage accumulated faster than active copies were replaced by new insertions (p. 1876).
+- No element below 10% variation from consensus (about 28 changes) was active (Fig. 1 legend, p. 1876); all copies identical to consensus are predicted active, 852 in the genome; estimate of "hot" copies up to 1836, moderate 10,535, low 36,664 (p. 1877). A second method (124 conserved positions) found 3437 copies with all 124 conserved and 12,431 with up to two changes, none of them AluJ (pp. 1877-1878).
+- Of the functional cores, 6-20% would sit in permissive genomic sites, from the earlier Cordaux et al. estimate for AluY (p. 1880).
+
+**⚠ Weaknesses and contradictions.** - The activity assay is a plasmid test with a 7SL enhancer and a constant tail; flanks, methylation, tail length and germ-cell expression are not tested, so the counts are of potential activity (p. 1879-1880). The authors call their estimate "liberal" (p. 1877).
+- The model rests on 33 unbiased copies in four bins, so the bin percentages are coarse (p. 1878, Fig. 3).
+- AluJ copies are inactive in the assay (8 tested), but the consensus AluJo is highly active: the lineage's loss is attributed to sequence decay, an inference from the data (p. 1876).
+- Conflict with Deininger et al. 1992 ("an extremely small group of master genes"): the paper reports at least 852 intact consensus copies and likely thousands of potentially active copies (p. 1877). After the authors' own 6-20% adjustment for permissive sites, the active pool would still be of the order of tens to thousands, depending on which base number is used (reader's note, arithmetic on 852 and 12,431). This counts potential, not realized sources; the paper gives no count of realized sources. The conflict with the 'few masters' view is real for potential activity, not shown for actual masters.
+- Conflict with Price et al. 2004: not a contradiction (143 is a lower bound on sources over time; this paper counts potentially active copies now), but the two numbers measure different things.
+- Kapitonov and Jurka 1996 (0.16% per Myr): this paper gives lineage ages (AluJ 65 My, AluS 30 My) and divergences (AluJ 18.6%) but no rate. A rate from these figures is the reader's note: 18.6%/65 My is about 0.29% per Myr, and mixes divergence from consensus with lineage age. No direct conflict testable here.
+- Xing et al. 2004 (CpG ratio about 6): this paper has no CpG ratio. None found.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Database and classification (p. 1880). Alu positions were taken from the UCSC RepeatMasker track; copies with core above 268 bp were treated as full length. They were reclassified by an in-house program (CAlu) against Repbase v21 subfamily profiles using ClustalW, and positional changes against AluY, AluSz and AluJo ancestors were compared with a library of diagnostic changes.
+
+Mobilization results (pp. 1875-1877). Figure 1 plots all 850,044 copies by number of changes against copy number, with the 89 tested copies marked. The AluJ lineage is 65 million years old and is thought to be extinct; the AluS lineage is 30 million years old. Some AluS copies were at least as active as consensus AluSx and AluYa5. AluYa5, AluYb8 and AluYd8 consensus elements were the most active; the higher activity of Ya5 and Yb8 may explain why 58.3% of polymorphic Alus belong to these two (citing Wang et al. 2006). Polymorphic AluY copies, that is recent inserts, were generally robust; randomly chosen AluY copies with mutations were often weak or inactive, but some copies with up to 7.4% variation were active. Subfamily status largely dictates activity, but other factors act too (p. 1876).
+
+Estimates (pp. 1877-1878). Figure 3 uses 33 non-polymorphic copies in four bins of identity to consensus (96.8-100%, 93.4-96.7%, 90-93.3%, below 89.9%); "active" means more than 5% of AluYa5 activity. The percent active per bin was scaled to genome copy numbers. For comparison, 80-100 human L1 copies are active in similar assays. The authors say the estimate is "liberal" because flanks, methylation and expression in germ cells are not tested (p. 1879). SRP9/14 (p. 1878): a G25C change in the left monomer lowers binding about 50-fold in 7SL and drops AluYa5 mobilization to 12% of wild type; the right-monomer change G159C has a smaller effect; the double mutant is severely reduced. Binding affinity falls sharply at the AluJ to AluS transition and stays low in AluY. The authors suggest this gave AluS an advantage over AluJ (p. 1880).
+
+Poly(A) (p. 1880). A constant poly(A) tail length was used in the assays, so tail length differences were not tested; the paper notes that tail length influences retrotransposition, citing Roy-Engel et al. 2002 and Dewannieux and Heidmann 2005. Methods: HeLa cells; triplicate transfections; 14 days of G418 selection; colony counts normalised to AluYa5; statistics by SAS PROC MIXED (p. 1881).
+
+**Quotes.**
+
+- "our database contains 163,368 full-length AluJ elements but completely lacks intact AluJ copies with consensus AluJ sequences" (p. 1875; Results)
+- "the AluJ lineage has degraded to the point where the average copy has 52 changes relative to the 280-bp AluJo and AluJb consensus sequences (equivalent to 18.6% sequence variation)" (p. 1875; Results)
+- "Overall, our data indicate that the subfamily status of a given Alu copy largely dictates its mobilization capacity" (p. 1876; Results)
+- "the pool of potentially active Alu copies in the reference genome includes at least 852 consensus copies and is likely to include thousands of copies." (p. 1877; Results)
+- "Batzer and colleagues reported that between 6% and 20% of a given AluY subfamily's copies are capable of serving as source genes" (p. 1880; Discussion)
+- "our assay does not evaluate differences in poly(A) tail length (a constant poly(A) tail length was used)" (p. 1880; Discussion)
 
 </details>
 
@@ -790,6 +878,49 @@ DNA transposons: with 45 more elements (405 total), two MER1 and MER2 radiations
 
 </details>
 
+### Roy-Engel AM, Salem AH, Oyeniran OO, Deininger L, Hedges DJ, Kilroy GE, Batzer MA, Deininger PL (2002). Active Alu element "A-tails": size does matter. Genome Res 12:1333-1344.
+
+[doi:10.1101/gr.384802](https://doi.org/10.1101/gr.384802) · Read: full text (royengel_2002_genomeres.txt)
+
+The authors measured the length of the A-rich tail at the 3' end of Alu elements of different ages and of 16 Alu inserts that caused human disease, which are the most recent inserts known. Old Alu copies (J and S) had a mean tail of 21 A and the young Ya5 of 26, while the disease inserts all had tails of 40 to 97 bases, mean 58. Only about 1000 of more than one million genomic Alus have 40 or more unbroken A's, and they are enriched in young subfamilies. They searched the genome for copies identical to the Ya5a2 Alu that inserted into the NF1 gene of one patient: of 19, only 5 had tails of 40 or more, and only two loci in the father or patient had a tail long enough to be the source. Tails of a single locus vary between people. They propose that tail length is one main factor for activity, with a model involving poly(A) binding protein. The data are correlations on small groups, and the model is described by the authors as highly speculative.
+
+**For the master-copy model.**
+
+- Mean A-tail (Table 1, p. 1335): Alu J and S 21 +/- 8 (n=100); Yb8 28 +/- 9 (79); Ya5 26 +/- 9 (235); Ya5a2 30 +/- 11 (23); Alu "disease" inserts 58 +/- 19 (16); L1 Ta 41 +/- 20 (50); L1 "disease" 77 +/- 33 (14). Disease Alu tails were all 40-97 bp (abstract, p. 1333).
+- Tails shorten over time: distributions in groups with large n roughly fit a Poisson distribution, "various forces" shrink tails to an equilibrium value; older Alus have shorter tails than young ones (p. 1335). The tail in one eya1 insert went from A97 to A31 in a single generation (p. 1339).
+- Only about 1000 of more than 1.1 million Alus have 40 or more A's; 1022 were retrieved (J 74, S 465, Y/Yc1 313, Ya5/Ya5a2 113, Yb8/Yb9 57); with 50 A's, 126. The share with long tails falls with subfamily age: Ya5/Ya5a2/Ya8 4.1%, Yb8/9 3.0%, Y 0.17%, S and J 0.06% (Table 2, p. 1337; text p. 1335).
+- Of 19 genomic Alus 100% identical to the NF1 Ya5a2 insert, only 5 had tails of 40 or more; in the patient and father only two loci carried an allele with a tail long enough to serve as the source (p. 1335). Observed tail length can differ between individuals at one locus (p. 1335).
+- Source and master terms: "any element that has made at least one copy is considered a source element"; "master" is used for those that amplified efficiently over a long period; older subfamilies make up about 85% of Alu copy number and "appear to be incapable of retroposition" (p. 1334).
+- Older elements also have accumulated mutations, both CpG and non-CpG, and 5' truncation and A/B box mutations, which may abolish activity (p. 1338).
+
+**⚠ Weaknesses and contradictions.** - The disease group is small (16 Alus) and defined as recent by assumption, not by dating (p. 1334). The source test uses one patient's family, with only the father's DNA, and the authors say exhaustive analysis of all alleles was not done (p. 1335).
+- The tail search counts only unbroken runs of 40 or 50 A's, so tails with an interruption are not counted (p. 1335, Methods p. 1342). Genome-draft tail lengths may include cloning or assembly errors; the authors note PCR and cloning could create size variation (p. 1335).
+- Transcript enrichment comes from cultured cells, not germ cells, and is "only an approximation" (p. 1339). The PABP model is "highly speculative" (p. 1341).
+- Conflict with Deininger et al. 1992? None: the paper's co-author group states that "very few Alu elements are capable of amplification at any given time" (p. 1334), in line with that view, while Price 2004 gives at least 143 sources over time. The paper defines "source" and "master" separately, so the three counts are of different things (reader's note).
+- Conflict with Shen et al. 1991: this paper describes subfamilies as showing "a generally sequential amplification" (p. 1334), which fits sequential masters, and does not argue a single master. No conflict stated.
+- Kapitonov and Jurka 1996 rate and Xing et al. 2004 CpG ratio: the paper gives neither (it says only "(both CpG and non-CpG)", p. 1338). None found.
+- Conflict with Bennett 2008: Bennett fixes tail length in its assay and finds core sequence decay decisive (p. 1880), while this paper makes tail length a principal factor; Bennett cites this paper and says tail length is not evaluated. A difference of emphasis, not of data.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Definitions and sources (pp. 1334-1335, 1341). A-tail length is the number of bases from the last base of the Alu consensus to the 3' flanking direct repeat, counting any A at the start of the repeat (Fig. 1). The old Alu set came from Alus of the Sc, Sx, Sg, Sq, Sp, Jo and Jb subfamilies in three gene sequences (FAA, NCF1, RRM1); the young subfamilies from earlier BLAST databases; 16 disease-causing Alu inserts; 50 L1 Ta copies and 14 recent or disease L1 inserts (Methods, pp. 1341-1342).
+
+Genome search (pp. 1335, 1337). BLAST of the draft genome for unbroken runs of 40 or 50 A's retrieved 1022 and 126 Alus (Table 2). Roughly half belong to the active Y, Ya5 and Yb8 subfamilies and half to the older J, Sx, Sg, Sc, so a long tail alone does not make an element active (p. 1337). Table 4 (p. 1340) combines a transcript enrichment factor (from earlier cDNA data, Shaikh et al. 1997) with the share of long-tailed members: the expected distribution among the 16 disease inserts correlates with the observed one, except that older S and J subfamilies are expected to give 4 of 16 and give 0 observed. The authors read this as other factors beyond tail and transcription limiting the old subfamilies (p. 1339).
+
+NF1 source search and polymorphism (pp. 1335-1337). Table 3 lists the genomic tail length (draft), in patient and father, and allele frequency of seven loci identical to Ya5a2; for example AD11 had 53 in the draft, 35 in the patient and 51 in the father, and AD12 had 46 in the draft, 26-28 and 45 in the patient. Twelve Ya5a2 loci from at least 25 clones each, in four population groups, showed wide variation in tail length (Fig. 3) and in non-A bases within the tail (p. 1336). The authors propose that non-A bases might stop further shortening, or seed microsatellites (p. 1340). BC1 and ID (p. 1337). Across rodent BC1 loci, the A-richness of the 3' region parallels the ID copy number (Fig. 5): guinea pig has about 200 ID copies and a short A stretch, *Peromyscus* long stretches and high copy numbers; rat has about 125,000 copies but the BC1 gene makes only about 12,000. The mechanism proposed (pp. 1340-1341) is binding of poly(A) binding protein, one molecule per about 25 A, so that two molecules protect the first 40-50 bases of the tail from priming; the authors say this model is highly speculative.
+
+**Quotes.**
+
+- "Analysis of the draft sequence of the human genome showed that only about 1000 of the over one million Alu elements have tails of 40 or more adenosine residues in length." (p. 1333; Abstract)
+- "The term `master' element is used to refer to elements that may have amplified very efficiently over a relatively long period of time" (p. 1334; Introduction)
+- "The lengths of the A stretches in the disease Alu elements are all over 40 bp, and in the L1 elements only one is <40 bp with the rest being over 53 bp in length." (p. 1334; Results)
+- "once the elements are within the genome, various forces act on the A-tails until they shrink to an equilibrium value" (p. 1335; Results)
+- "There is an inverse correlation between the age of the Alu subfamily and the proportion of the members with long A-tails in the genome" (p. 1335; Results)
+- "there is no question that A stretches are quite unstable in evolutionary terms and tend to approach the smaller size distribution relatively rapidly" (p. 1340; Discussion)
+
+</details>
+
 ### Wagstaff, Hedges, Derbes, Campos Sanchez, Chiaromonte, Makova, Roy-Engel (2012). Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion. PLoS Genet 8:e1002842.
 
 [doi:10.1371/journal.pgen.1002842](https://doi.org/10.1371/journal.pgen.1002842) · Read: full text (owner's PDF, 10.1371_journal.pgen.1002842.pdf; text extracted with pdftotext). Pages are the journal's e1002842 page numbers 1-11; supplementary figures/tables are not in the PDF.
@@ -1012,7 +1143,7 @@ Fot data come from Dufresne et al. 2011: Fot2 (28 copies), Fot3 (46), Fot5 (145)
 
 ## Still to be added
 
-Full text not yet retrieved (Europe PMC errors on 2026-12-04); quoted in the numbers table where used: [10.1101/gr.2693004](https://doi.org/10.1101/gr.2693004), [10.1101/gr.3492605](https://doi.org/10.1101/gr.3492605), [10.1101/gr.081737.108](https://doi.org/10.1101/gr.081737.108), [10.1038/nrg2640](https://doi.org/10.1038/nrg2640), [10.1016/j.ygeno.2009.04.002](https://doi.org/10.1016/j.ygeno.2009.04.002), [10.1073/pnas.0404142101](https://doi.org/10.1073/pnas.0404142101), [10.1073/pnas.022629899](https://doi.org/10.1073/pnas.022629899), [10.1093/nar/gkg745](https://doi.org/10.1093/nar/gkg745), [10.1101/gr.384802](https://doi.org/10.1101/gr.384802), [10.1101/gr.089789.108](https://doi.org/10.1101/gr.089789.108), [10.1016/j.gene.2006.01.019](https://doi.org/10.1016/j.gene.2006.01.019), [10.1073/pnas.1921046117](https://doi.org/10.1073/pnas.1921046117), [10.1093/nargab/lqac040](https://doi.org/10.1093/nargab/lqac040), [10.1534/genetics.104.027219](https://doi.org/10.1534/genetics.104.027219).
+Full text not yet retrieved (Europe PMC errors on 2026-12-04); quoted in the numbers table where used: [10.1101/gr.3492605](https://doi.org/10.1101/gr.3492605), [10.1038/nrg2640](https://doi.org/10.1038/nrg2640), [10.1016/j.ygeno.2009.04.002](https://doi.org/10.1016/j.ygeno.2009.04.002), [10.1073/pnas.0404142101](https://doi.org/10.1073/pnas.0404142101), [10.1073/pnas.022629899](https://doi.org/10.1073/pnas.022629899), [10.1093/nar/gkg745](https://doi.org/10.1093/nar/gkg745), [10.1101/gr.089789.108](https://doi.org/10.1101/gr.089789.108), [10.1016/j.gene.2006.01.019](https://doi.org/10.1016/j.gene.2006.01.019), [10.1073/pnas.1921046117](https://doi.org/10.1073/pnas.1921046117), [10.1093/nargab/lqac040](https://doi.org/10.1093/nargab/lqac040), [10.1534/genetics.104.027219](https://doi.org/10.1534/genetics.104.027219).
 
 ## Gaps (searched, nothing found that answers it)
 
