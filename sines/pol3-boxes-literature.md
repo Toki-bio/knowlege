@@ -869,6 +869,8 @@ Transcription (Fig. 3, p. 1653-1654): lanes with Alu clone JD7 as internal stand
 
 [doi:10.1007/BF02102862](https://doi.org/10.1007/BF02102862) · [PubMed 1774786](https://pubmed.ncbi.nlm.nih.gov/1774786/) · Read: full text (Shen_1991_JMolEvol.txt)
 
+**Also digested** on [SINE master genes](../sine-master-genes/#shen-batzer--deininger-1991-evolution-of-the-master-alu-genes-j-mol-evol-33311-320), which covers the master-gene model, subfamily dating and copy decay in more detail.
+
 The authors compared the sequences of recently amplified Alu subfamilies: 38 Alu elements picked from the EMBL 19 databank with a FASTN search using the catarrhine-specific (CS) subfamily consensus, plus Alus sequenced in their own laboratory. They aligned the subfamily consensus sequences (PS, AS, CS, HS-1, HS-2) and found 18 diagnostic positions, each new subfamily adding changes to those of the one before. To date the changes, they tested by PCR whether individual Alus are present at the same locus in human, chimpanzee, gorilla, orangutan, green monkey, owl monkey and galago DNA (six loci, seven Alus). Divergence of each element from a consensus was used as a second, weaker clock. The data fit a model in which one master gene (or a series of master genes, one replacing the next) made all Alu copies and slowly changed its own sequence. The changes came in two bursts, 40-25 million years (Myr) ago and the last 5 Myr, with none in the 20 Myr between. The paper says nothing about the Alu A and B boxes; promoter and transcription of the master gene are discussed only as possibilities. The dating rests on a handful of loci and a divergence clock of 0.15 percent per Myr.
 
 **Key findings.**
@@ -906,6 +908,8 @@ Discussion (pp. 317-319): the authors favour a single master gene, or less likel
 ### Deininger PL, Batzer MA, Hutchison CA 3rd, Edgell MH (1992). Master genes in mammalian repetitive DNA amplification. Trends Genet 8:307-311.
 
 [doi:10.1016/0168-9525(92)90262-3](https://doi.org/10.1016/0168-9525(92)90262-3) · [PubMed 1365396](https://pubmed.ncbi.nlm.nih.gov/1365396/) · Read: full text (Deininger_1992_TIG.txt; the first page of the file is the last page of an unrelated maize review and was ignored)
+
+**Also digested** on [SINE master genes](../sine-master-genes/#deininger-batzer-hutchison--edgell-1992-master-genes-in-mammalian-repetitive-dna-amplification-trends-genet-8307-311), which covers the master-gene model in more detail.
 
 This is a short review, not a data paper. It argues that the subfamilies of the SINE family Alu and of the LINE family L1 arose because only a few "master" elements keep amplifying, while the great majority of copies behave as pseudogenes. The evidence is the subfamily pattern itself (diagnostic positions that accumulate in order), the near-identity of the most recent Alu and L1 insertions (for example an Alu insertion into the *NF1* gene and two L1 insertions into the factor VIII gene), and the very limited transcription of Alu copies in cells. The authors list what may make a master special: its own upstream sequence for Pol III transcription, a methylation-free location, the ability to be reverse transcribed, and 3' end processing. No A or B box is discussed. For Alu the master is said to derive from the 7SL RNA gene, whose promoter needs about 37 bp of upstream sequence in vitro. The statements about the Alu promoter are inferences and citations, not new experiments.
 
