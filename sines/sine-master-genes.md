@@ -24,21 +24,21 @@ quote was matched word for word against the text extracted from the same file (`
 whitespace, line breaks and line-end hyphens may differ); quotes from the one scanned paper without a text layer
 (Arcot et al. 1995) were transcribed from the page images and are marked so. Page numbers are journal pages unless
 stated. "⚠ Weaknesses and contradictions" lists limits that matter to a reader and conflicts with other sources on
-this page; entries say "none found" when there are none. Sources: 37.
+this page; entries say "none found" when there are none. Sources: 38.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (37)</h2>
+<h2 id="index-of-works">Index of works (38)</h2>
 <p class="lit-index-sec">1. Master genes versus many sources</p>
 <ol><li value="1"><a href="#src-1">Shen et al. 1991 - Evolution of the master Alu gene(s)</a></li><li value="2"><a href="#src-2">Deininger et al. 1992 - Master genes in mammalian repetitive DNA amplification</a></li><li value="3"><a href="#src-3">Kim et al. 1994 - Rodent BC1 RNA gene as a master gene for ID element amplification</a></li><li value="4"><a href="#src-4">Kim &amp; Deininger 1996 - Recent amplification of rat ID sequences</a></li><li value="5"><a href="#src-5">Kass et al. 1996 - Sporadic amplification of ID elements in rodents</a></li><li value="6"><a href="#src-6">Price et al. 2004 - Whole-genome analysis of Alu repeat elements reveals complex evolutionary history</a></li><li value="7"><a href="#src-7">Han et al. 2005 - Under the genomic radar: The Stealth model of Alu amplification</a></li><li value="8"><a href="#src-8">Bennett et al. 2008 - Active Alu retrotransposons in the human genome</a></li><li value="9"><a href="#src-9">Deininger 2011 - Alu elements: know the SINEs</a></li><li value="10"><a href="#src-10">Cordaux &amp; Batzer 2009 - The impact of retrotransposons on human genome evolution</a></li><li value="11"><a href="#src-11">Batzer &amp; Deininger 2002 - Alu repeats and human genomic diversity</a></li><li value="12"><a href="#src-12">Levy et al. 2017 - Integrating networks and comparative genomics reveals retroelement proliferation dynamics in hominid genomes</a></li><li value="13"><a href="#src-13">Smit &amp; Riggs 1995 - MIRs are classic, tRNA-derived SINEs that amplified before the mammalian radiation</a></li></ol>
 <p class="lit-index-sec">2. Subfamily succession, gene conversion and dating</p>
 <ol><li value="14"><a href="#src-14">Wacholder et al. 2014 - Inference of transposable element ancestry</a></li><li value="15"><a href="#src-15">Kass et al. 1995 - Gene conversion as a secondary mechanism of short interspersed element (SINE) evolution</a></li><li value="16"><a href="#src-16">Roy-Engel et al. 2002 - Non-traditional Alu evolution and primate genomic diversity</a></li><li value="17"><a href="#src-17">Kapitonov &amp; Jurka 1996 - The age of Alu subfamilies</a></li><li value="18"><a href="#src-18">Marchani et al. 2009 - Estimating the age of retrotransposon subfamilies using maximum likelihood</a></li></ol>
 <p class="lit-index-sec">3. Decay of copies after insertion: rates, CpG, tails, truncation</p>
-<ol><li value="19"><a href="#src-19">Xing et al. 2004 - Alu element mutation spectra: molecular clocks and the effect of DNA methylation</a></li><li value="20"><a href="#src-20">Arndt et al. 2003 - Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation</a></li><li value="21"><a href="#src-21">Hwang &amp; Green 2004 - Bayesian Markov chain Monte Carlo sequence analysis reveals varying neutral substitution patterns in mammalian evolution</a></li><li value="22"><a href="#src-22">Kumar &amp; Subramanian 2002 - Mutation rates in mammalian genomes</a></li><li value="23"><a href="#src-23">Zhang &amp; Gerstein 2003 - Patterns of nucleotide substitution, insertion and deletion in the human genome inferred from pseudogenes</a></li><li value="24"><a href="#src-24">International Human Genome Sequencing Consortium 2001 - Initial sequencing and analysis of the human genome</a></li><li value="25"><a href="#src-25">Mouse Genome Sequencing Consortium 2002 - Initial sequencing and comparative analysis of the mouse genome</a></li><li value="26"><a href="#src-26">Giordano et al. 2007 - Evolutionary history of mammalian transposons determined by genome-wide defragmentation</a></li><li value="27"><a href="#src-27">Roy-Engel et al. 2002 - Active Alu element "A-tails": size does matter</a></li><li value="28"><a href="#src-28">Comeaux et al. 2009 - Diverse cis factors controlling Alu retrotransposition: What causes Alu elements to die?</a></li><li value="29"><a href="#src-29">Wagstaff et al. 2012 - Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion</a></li><li value="30"><a href="#src-30">Vassetzky et al. 2021 - Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators</a></li><li value="31"><a href="#src-31">Arcot et al. 1995 - Alu repeats: a source for the genesis of primate microsatellites</a></li></ol>
+<ol><li value="19"><a href="#src-19">Xing et al. 2004 - Alu element mutation spectra: molecular clocks and the effect of DNA methylation</a></li><li value="20"><a href="#src-20">Arndt et al. 2003 - Distinct changes of genomic biases in nucleotide substitution at the time of mammalian radiation</a></li><li value="21"><a href="#src-21">Hwang &amp; Green 2004 - Bayesian Markov chain Monte Carlo sequence analysis reveals varying neutral substitution patterns in mammalian evolution</a></li><li value="22"><a href="#src-22">Kumar &amp; Subramanian 2002 - Mutation rates in mammalian genomes</a></li><li value="23"><a href="#src-23">Zhang &amp; Gerstein 2003 - Patterns of nucleotide substitution, insertion and deletion in the human genome inferred from pseudogenes</a></li><li value="24"><a href="#src-24">International Human Genome Sequencing Consortium 2001 - Initial sequencing and analysis of the human genome</a></li><li value="25"><a href="#src-25">Mouse Genome Sequencing Consortium 2002 - Initial sequencing and comparative analysis of the mouse genome</a></li><li value="26"><a href="#src-26">Giordano et al. 2007 - Evolutionary history of mammalian transposons determined by genome-wide defragmentation</a></li><li value="27"><a href="#src-27">Roy-Engel et al. 2002 - Active Alu element "A-tails": size does matter</a></li><li value="28"><a href="#src-28">Comeaux et al. 2009 - Diverse cis factors controlling Alu retrotransposition: What causes Alu elements to die?</a></li><li value="29"><a href="#src-29">Wagstaff et al. 2012 - Rescuing Alu: recovery of new inserts shows LINE-1 preserves Alu activity through A-tail expansion</a></li><li value="30"><a href="#src-30">Vassetzky et al. 2021 - Analysis of SINE families B2, Dip, and Ves with special reference to polyadenylation signals and transcription terminators</a></li><li value="31"><a href="#src-31">Arcot et al. 1995 - Alu repeats: a source for the genesis of primate microsatellites</a></li><li value="32"><a href="#src-32">Cordaux et al. 2006 - Estimating the retrotransposition rate of human Alu elements</a></li></ol>
 <p class="lit-index-sec">4. Reconstructing the source sequence from decayed copies</p>
-<ol><li value="32"><a href="#src-32">Storer et al. 2021 - The Dfam community resource of transposable element families, sequence models, and genome annotations</a></li><li value="33"><a href="#src-33">Flynn et al. 2020 - RepeatModeler2 for automated genomic discovery of transposable element families</a></li><li value="34"><a href="#src-34">Hubley et al. 2022 - Accuracy of multiple sequence alignment methods in the reconstruction of transposable element families</a></li><li value="35"><a href="#src-35">Goubert et al. 2022 - A beginner's guide to manual curation of transposable elements</a></li></ol>
+<ol><li value="33"><a href="#src-33">Storer et al. 2021 - The Dfam community resource of transposable element families, sequence models, and genome annotations</a></li><li value="34"><a href="#src-34">Flynn et al. 2020 - RepeatModeler2 for automated genomic discovery of transposable element families</a></li><li value="35"><a href="#src-35">Hubley et al. 2022 - Accuracy of multiple sequence alignment methods in the reconstruction of transposable element families</a></li><li value="36"><a href="#src-36">Goubert et al. 2022 - A beginner's guide to manual curation of transposable elements</a></li></ol>
 <p class="lit-index-sec">5. Models of copy populations</p>
-<ol><li value="36"><a href="#src-36">Brookfield &amp; Johnson 2006 - The evolution of mobile DNAs: When will transposons create phylogenies that look as if there is a master gene?</a></li><li value="37"><a href="#src-37">Le Rouzic et al. 2013 - Reconstructing the evolutionary history of transposable elements</a></li></ol>
+<ol><li value="37"><a href="#src-37">Brookfield &amp; Johnson 2006 - The evolution of mobile DNAs: When will transposons create phylogenies that look as if there is a master gene?</a></li><li value="38"><a href="#src-38">Le Rouzic et al. 2013 - Reconstructing the evolutionary history of transposable elements</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -72,7 +72,7 @@ From the 2026-12-04 survey. Rows marked "abstract only" quote a source that was 
 | 22 | Divergence threshold for activity | no active copy below 90 % identity (more than 28 changes); about 10 % divergence makes activity "remote" | human Alu | Bennett et al. 2008; Cordaux & Batzer 2009 | "no elements below 10% variation (28 changes) were active" (Bennett, Figure 1 legend); "when an Alu copy reaches ~10% divergence from its subfamily consensus sequence, the likelihood that it continues to be active is remote" (Cordaux & Batzer, Box 2) |
 | 23 | Copies identical to consensus; potentially active copies | 852 intact consensus copies; up to 1836 "hot", 10,535 moderate, 36,664 low | human Alu | Bennett et al. 2008 | "All copies with intact consensus sequences are active in the mobilization assay (852 copies in the genome). ... we estimate that there are up to 1836 “hot” Alu copies that would be highly active in mobilization assays, 10,535 elements that would be moderately active, and 36,664 copies that would have low levels of activity" (section "Sequence variation also affects AluY mobilization") |
 | 24 | Positions that must be conserved for activity | 124 of about 280 | human Alu | Bennett et al. 2008 | "This led to the identification of 124 positions that are conserved in all known active Alu elements" (Figure 3 text) |
-| 25 | Current insertion rate | about 1 new Alu per 20 births | human | Cordaux et al. 2006 (abstract only) | "Both methods consistently yielded RR on the order of one new Alu insertion every approximately 20 births" (Abstract) |
+| 25 | Current insertion rate | about 1 new Alu per 20 births | human | Cordaux et al. 2006 | "Both methods consistently yielded RR on the order of one new Alu insertion every approximately 20 births" (Abstract) |
 | 26 | Lineage-specific fixed insertions | about 5,000 human and 2,400 chimpanzee in about 6 Myr; about 250 orangutan in 12 Myr | primates | Deininger 2011 | "since their divergence about 6 million years ago, there have been about 2,400 and 5,000 lineage-specific insertions fixed, respectively" and "The orangutan has only acquired approximately 250 lineage-specific insertions in the last 12 million years" (section "Alu elements and genome evolution"; the sentence names "chimpanzee and human genomes" in that order, so 2,400 = chimpanzee, 5,000 = human) |
 | 27 | A-tail length distribution | Poisson, mean 21 (old AluS/J) and 26 (AluYa5); de novo disease inserts 40-97 bp | human Alu | Roy-Engel et al. 2002 Genome Res | "had a Poisson distribution of A-tail lengths with a mean size of 21 and 26, respectively. In contrast, the A-tails of very recent Alu insertions (disease causing) were all between 40 and 97 bp in length." (Abstract) |
 | 28 | Fraction of copies with long (40+ A) tails | about 0.1 % of all Alu; 4.1 % of Ya5/Ya5a2/Ya8; 3.0 % of Yb8/9; 0.17 % of AluY | human Alu | Roy-Engel et al. 2002 Genome Res | "The 1000 Alus with long A-tails represents approximately 0.1% (1000/1.1×106) of the total number of Alu elements" and "about 4.1% (113/2750) of their members in this category, followed by Alu Yb8/9 with about 3.0% (38/1900), Alu Y with only 0.17% (313/∼190,000)" (sections "Alu Elements With Long A-Tails Are Uncommon..." and Table 2 text) |
@@ -1375,9 +1375,55 @@ Results for the old loci (Fig. 2, p. 139): flanks are more conserved than the re
 
 </details>
 
+<hr class="entry-sep" id="src-32">
+
+### Cordaux, Hedges, Herke & Batzer (2006). Estimating the retrotransposition rate of human Alu elements. Gene 373:134-137.
+
+[doi:10.1016/j.gene.2006.01.019](https://doi.org/10.1016/j.gene.2006.01.019) · Read: full text (author version, LSU Scholarly Repository PDF)
+
+The authors ask how often a new Alu copy (a short jumping DNA element) is made in a human, counted as one new insertion per so many births. Older estimates, from before the human and chimpanzee genomes were sequenced, said one insertion every 100-125 births. They redo the estimate in two independent ways. The first is evolutionary: take the number of fixed human-specific Alu copies (5,700, derived from 7,082 human-specific copies in the chimpanzee genome paper, of which they take 80% as fixed) and ask what rate of insertion per birth would produce them over the 6 million years since the human-chimpanzee split, if drift alone decides fixation. The second is mutation-based: compare disease-causing new Alu insertions (26) with disease-causing new point mutations (29,505) in the same genes in the Human Gene Mutation Database, correct for mutations the database misses, and scale by the point mutation rate. Both give about one new Alu per 20 births (18-26 and about 15). The authors say each method has its own weaknesses, and the database was not built for this use. This is a short methods paper with no new sequencing.
+
+**Key findings.**
+
+- Evolutionary method: 5,700 fixed human-specific Alu copies, 6 My divergence, generation 20-30 years give one insertion every 18-26 individuals, averaged over the past 6 My (p. 135; Results 3.1).
+- Mutation method: 26 de novo Alu insertions against 29,505 de novo nucleotide mutations in the HGMD (November 2004, 1,690 genes); corrected for missed mutations the nucleotide count is 51,000-57,000, so one Alu per 2,000-2,200 point mutations (p. 136; Results 3.2; Table 1).
+- With 140 spontaneous point mutations per diploid genome per generation (2.3 x 10^-8 per site, 6.2 x 10^9 nucleotides), the current-day rate is one new Alu every 15 individuals (14-16 in Table 1) (p. 136; Results 3.2).
+- Both methods agree on about one new Alu per 20 births, about five times faster than the older 100-125 births per insertion; the disease-based (current) rate is slightly faster than the 6-My average (p. 136; Discussion).
+- The Alu rate is similar to the L1 rate (also about one per 20 births), and the authors say the current rate is much lower than it was 40 My ago, when most Alus were made (p. 136; Discussion).
+
+**⚠ Weaknesses and contradictions.** - The rate is a single number from two crude methods; the authors themselves say each has its own inherent uncertainties (p. 136; Discussion). Neither gives an error interval, only the ranges 18-26 and 14-16.
+- Mutation method rests on the HGMD, a database "not designed" for this; only 26 Alu events, so the count is small (p. 135-136; Methods 2.2; Results 3.2). The two bias corrections are themselves rough: the parallel-mutation correction comes from 17 polymorphic sites, giving 0 to 11.8% (p. 136; Table 1 footnote b), and the synonymous correction assumes each codon position is hit equally (footnote a). Insertions that do not cause disease are not counted either (reader's note).
+- Evolutionary method assumes a constant rate and neutral fixation; 80% fixed is taken from Ya and Yb data and applied to all 7,082 copies; the divergence time (6 My) and generation time (20-30 years) are chosen values (p. 135; Results 3.1). The rate varies over time, as the authors say (p. 136; Discussion).
+- Conflict with the older estimate: Deininger and Batzer 1993 and 1995 gave one insertion per 100-125 births; this paper says its own value is about five times faster and attributes the gap to the new human and chimpanzee genome data (p. 136; Discussion).
+- Possible tension with the same group's later and earlier sources in this batch: Han et al. 2005 (E1) give "at least 5000" human-specific Alus since the split, a smaller figure than the 7,082 used here, which includes polymorphic copies; the two are not contradictory because this paper takes only the fixed share (5,700), but the reader should not mix the counts (reader's note). The review of Cordaux & Batzer 2009 (E1) repeats the one-per-20-births value, so it is consistent.
+- Mutation rate conflict (reader's note): the point mutation rate used here is 2.3 x 10^-8 per site per generation (Nachman and Crowell 2000, the pseudogene rate Marchani et al. 2009 use, E2). The synonymous-site rate of Kumar and Subramanian 2002 (E2) is about 2.2 x 10^-9 per year, about double that per year; if one used it, the 140 mutations per genome and hence the mutation-based Alu rate would change (a higher mutation rate would make the Alu rate faster). The authors do not discuss this; I have not recomputed it.
+- The paper is about the rate of making new copies; it does not say whether one or many source copies make them, and does not discuss the master gene model (reader's note).
+- Page numbers are those of the journal (Gene 373:134-137) printed in the author-version PDF.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Evolutionary method (p. 135, section 2.1). Under neutrality each new insertion has fixation probability 1/2Ne, so n fixed human-specific copies imply n x 2Ne insertions in total (fixed, lost or still polymorphic). Spread over t/g generations, the rate per birth is (n x 2Ne)/(t/g)/Ne, which they write as one insertion every (2ng/t)^-1 births. Ne cancels, so bottlenecks in recent human history do not matter for the calculation. Inputs: 7,082 human-specific Alu copies from the human-chimpanzee comparison (Chimpanzee Sequencing and Analysis Consortium 2005), including polymorphic and fixed; most belong to the Ya and Yb lineages where 80% are fixed (Carter et al. 2004; Otieno et al. 2004), giving 5,700 fixed. With t = 6 My (Goodman et al. 1998) and g = 20-30 years the result is 18-26 individuals per insertion (p. 135, section 3.1). I checked the arithmetic from the formula: 2 x 5,700 x 20 / 6,000,000 gives one insertion per 26 births, and with g = 30 per 17.5 births (reader's note).
+
+Mutation method (pp. 135-136, sections 2.2 and 3.2; Table 1 on p. 136). The method follows Kazazian 1999: count disease-causing de novo Alu insertions and disease-causing de novo point mutations in the same genes. HGMD lists 26 Alu insertions and 29,505 nucleotide mutations. Two corrections are made, both of which would otherwise make the Alu rate look too high. (1) Unreported mutations at sites with no detectable effect: nearly every Alu insertion in a coding region disrupts the gene, but many point mutations are synonymous or conservative and never reach the database. Using the BLOSUM62 matrix (144 of 190 amino acid changes non-conservative, 75.8%) and codon positions (96%, 100% and 33% non-synonymous at positions 1, 2 and 3, so 76.3%), the 29,505 mutations become about 38,930 and then about 51,000 (Table 1, footnote a). (2) Parallel mutations: a point mutation is counted once in HGMD even if it happened several times at one site, whereas Alu insertions are essentially homoplasy-free. From 500 kb of pseudogene sequence with 17 polymorphic substitution sites, at most two showed parallel mutation, so 0 to 11.8% is added, up to 57,000 (footnote b). The Alu rate is then 51,000/26/140 and 57,000/26/140, i.e. 14-16 births per insertion (footnote c).
+
+Discussion (p. 136-137). The authors point out that the evolutionary value is an average over 6 My and the disease-based value reflects today; the slightly faster current value may mean Alu is now in a phase of somewhat higher activity, and different recent subfamilies having different ages and copy numbers fits a changing rate (Xing et al. 2004; Hedges et al. 2005). They say the HGMD was not designed for rate estimation and that, if a better disease-based rate becomes available, comparing it with the neutral expectation could test for selection on Alu. They also note the apparent similarity with L1 is somewhat unexpected, since L1 proteins favour the RNA that encodes them over Alu RNA (Dewannieux et al. 2003). Table 1 is the one table; there are no figures.
+
+**Quotes.**
+
+- "Both methods consistently yielded RR on the order of one new Alu insertion every 20 births" (p. 134; Abstract)
+- "we deduce that there are 5700 fixed human-specific Alu elements" (p. 135; Results 3.1)
+- "Ne is factored out of the equation, the number or severity of population bottlenecks having occurred in recent human evolution is irrelevant to this calculation" (p. 135; Methods 2.1)
+- "The HGMD has not been specifically designed to calculate RR." (p. 135; Methods 2.2)
+- "Alu elements are essentially homoplasy-free characters" (p. 135; Methods 2.2.2)
+- "the HGMD contained 29,505 independent de novo nucleotide mutations as well as 26 de novo Alu insertions located in 1690 genes" (p. 136; Results 3.2)
+- "This translates into a current-day Alu RR of one new insertion every 15 individuals" (p. 136; Results 3.2)
+
+</details>
+
 ## 4. Reconstructing the source sequence from decayed copies
 
-<hr class="entry-sep" id="src-32">
+<hr class="entry-sep" id="src-33">
 
 ### Storer J, Hubley R, Rosen J, Wheeler TJ, Smit AF (2021). The Dfam community resource of transposable element families, sequence models, and genome annotations. Mob DNA 12:2.
 
@@ -1412,7 +1458,7 @@ The EBI import: RepeatModeler consensus libraries for 336 assemblies (116 bony f
 
 </details>
 
-<hr class="entry-sep" id="src-33">
+<hr class="entry-sep" id="src-34">
 
 ### Flynn, Hubley, Goubert, Rosen, Clark, Feschotte & Smit (2020). RepeatModeler2 for automated genomic discovery of transposable element families. Proc Natl Acad Sci USA 117:9451-9457.
 
@@ -1454,7 +1500,7 @@ Benchmark. Reference libraries: Repbase (D. melanogaster release 20181026; D. re
 
 </details>
 
-<hr class="entry-sep" id="src-34">
+<hr class="entry-sep" id="src-35">
 
 ### Hubley, Wheeler & Smit (2022). Accuracy of multiple sequence alignment methods in the reconstruction of transposable element families. NAR Genom Bioinform 4:lqac040.
 
@@ -1498,7 +1544,7 @@ Results. Fig. 3 shows SPS against divergence; MAFFT and Refiner significantly be
 
 </details>
 
-<hr class="entry-sep" id="src-35">
+<hr class="entry-sep" id="src-36">
 
 ### Goubert C, Craig RJ, Bilat AF, Peona V, Vogan AA, Protasio AV (2022). A beginner's guide to manual curation of transposable elements. Mob DNA 13:7.
 
@@ -1536,7 +1582,7 @@ Practical advice relevant to copy sets: remove non-independent copies (tandem du
 
 ## 5. Models of copy populations
 
-<hr class="entry-sep" id="src-36">
+<hr class="entry-sep" id="src-37">
 
 ### Brookfield & Johnson (2006). The evolution of mobile DNAs: When will transposons create phylogenies that look as if there is a master gene? Genetics 173:1115-1123.
 
@@ -1580,7 +1626,7 @@ Extensions and discussion. Inactivation at the moment of transposition (as in L1
 
 </details>
 
-<hr class="entry-sep" id="src-37">
+<hr class="entry-sep" id="src-38">
 
 ### Le Rouzic A, Payen T, Hua-Van A (2013). Reconstructing the evolutionary history of transposable elements. Genome Biol Evol 5:77-86.
 
@@ -1614,10 +1660,6 @@ Fot data come from Dufresne et al. 2011: Fot2 (28 copies), Fot3 (46), Fot5 (145)
 - "However, other TEs (such as class I elements) are known to generate a high proportion of “dead on arrival” copies after transposition" (Transposition Dynamics)
 
 </details>
-
-## Still to be added
-
-Full text not yet obtained (publisher access needed); quoted from the abstract in the numbers table where used: [10.1016/j.gene.2006.01.019](https://doi.org/10.1016/j.gene.2006.01.019).
 
 ## Gaps (searched, nothing found that answers it)
 
