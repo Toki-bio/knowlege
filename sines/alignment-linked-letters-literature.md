@@ -855,7 +855,7 @@ positions, so no combinations, carriers or null for them.
 
 ### Keilwagen J, Grau J (2015). Varying levels of complexity in transcription factor binding motifs. *Nucleic Acids Research* 43:e119.
 
-[doi:10.1093/nar/gkv577](https://doi.org/10.1093/nar/gkv577) · Read: in full by an agent (PMC4605289 text, quotes checked by script); supplement and figure images not seen
+[doi:10.1093/nar/gkv577](https://doi.org/10.1093/nar/gkv577) · Read: in full by an agent (PMC4605289 text), and the 36-page Supplementary Data by a second agent (`C:\work\aln_combos\lit_wave6\keilwagen_supp\`); quotes checked by script; figure images not seen
 
 The original dependency logos. Sequences are split recursively by the letters at the pair of most dependent positions
 (16 classes per split, at most 6 levels deep); partitions under 3% of the sequences are merged into another. Each
@@ -864,10 +864,20 @@ positions with a significant dependency ("chi-squared test, Bonferroni corrected
 combinations of positions"); below it, an ordinary logo. A position's strength here is "the average of the three
 largest mutual information values" (DepLogo 2019 uses the sum of the N largest). Larger sets appear only as paths of
 the splitting (for example position 14 always C when 12 and 13 are T). Cross-validation is used, but only for the
-binding-site prediction models.
+binding-site prediction models. The supplement's worked example (Text S1) shows the recipe: take the position with
+the strongest dependencies and its best partner, group the copies by their two letters (only non-empty classes are
+drawn: "only 3 non-empty groups" in the toy), repeat inside groups until no strong dependency is left, and connect
+the pair "by an arc between those two positions in the upper part of the dependency logo". Rows are ordered by a
+score each sequence carries ("the average of the associated values of the binding sites within the groups"). The
+authors add that "the transition between perceived dependencies to perceived heterogeneities is smooth". The
+supplement's simulations with 100, 1,000 and 10,000 training sequences concern prediction accuracy, not whether groups
+recur.
 
 **⚠ Weaknesses and contradictions.** Pairwise test only; no observed-vs-expected per letter combination, no carrier
-lists, no test that groups recur in another sample. The 3% merge hides rare combinations. ACGT only, no gaps.
+lists, no test that groups recur in another sample; no supplementary table counts letter combinations (Table S3
+counts dependent positions per data set). The 3% merge hides rare combinations; which partition receives them, and the
+depth limit of 6, are stated only in the main paper, without detail. Row order needs a per-sequence score, which SINE
+copies lack. ACGT only, no gaps.
 
 <hr class="entry-sep" id="src-38">
 
