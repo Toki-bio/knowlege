@@ -32,7 +32,7 @@ chance alone gives.
 states how it was read: *read in full (main session)*; *read in full by an agent* (a Sonnet subagent; its claims were
 not all re-checked); *abstract only*; *web page only*; or *not read* (title and DOI matched in Crossref, content known
 only from other papers or from a search summary). Every quote on this page was matched word for word against the text
-extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
+extracted from the PDF (line breaks and line-end hyphens ignored) on 2026-12-04; 73 of 73 matched. Later the same day five entries (Faulkner & Jurka 1988, Jurka & Milosavljevic 1991, Styles & Brookfield 2007 and 2009, Wacholder et al. 2014) were re-read page by page by agents against the goal above; every quote added from them was matched against the per-page PDF text (the scanned MASE note against its page image), and their claims were checked in the main session. Reading notes: `C:\work\aln_combos\reading\`. Quotes shown inside an entry's running text that come from an abstract or a web page are marked as such and were not checked against a PDF. PDFs:
 `C:\work\aln_combos\`, `C:\Temp\lit\`, `C:\work\ALU_audit\literature\`. Only sources relevant to the question are
 listed; leads from the record that are not (Alu nomenclature, generic summaries without a source) are left out. 78 entries (80 papers; two entries cover a conference paper and its journal version). Titles, authors, volumes and pages of every DOI were checked in Crossref on 2026-12-04.
 
@@ -132,7 +132,7 @@ secondary sources within subfamilies, which a four-class table cannot show.
 
 ### Faulkner DV, Jurka J (1988). Multiple aligned sequence editor (MASE). *Trends in Biochemical Sciences* 13:321-322.
 
-[doi:10.1016/0968-0004(88)90129-6](https://doi.org/10.1016/0968-0004%2888%2990129-6) · Read: in full (main session), PDF `C:\work\aln_combos\0968-00042990129-6.pdf` (scanned; the text layer is noisy and mixes the two columns)
+[doi:10.1016/0968-0004(88)90129-6](https://doi.org/10.1016/0968-0004%2888%2990129-6) · Read: in full (main session), PDF `C:\work\aln_combos\0968-00042990129-6.pdf` (scanned; the text layer is noisy and mixes the two columns; re-read from page images by an agent and checked against the page-2 image in the main session, notes `C:\work\aln_combos\reading\faulkner1988_notes.md`)
 
 A two-page note on the alignment editor that Jurka & Smith 1988 used. Its window display lets the user place any two
 alignment columns side by side. Its COLUMN-CORRELATION function counts, for any two positions, how often both differ
@@ -145,8 +145,10 @@ structure and was used for Alu classification.
 - The first tool found that tests pairs of positions for changes that go together, with a probability; pairs only.
 - Two reference choices: a fixed reference sequence, or the neighbour copy (a simple way to follow a lineage order).
 
-**⚠ Weaknesses and contradictions.** Pairs only, no sets of three or more; how the probability is computed is not
-stated in the note. Against a single reference, CpG decay at two sites makes false pairs, the problem later handled by
+**⚠ Weaknesses and contradictions.** Pairs only, no sets of three or more; the output is totals of simultaneous and
+non-simultaneous differences, with no list of the copies that carry them. The method for the probability is one
+phrase: it "is evaluated using the binominal formula" (spelled so in print), over the whole set; no formula, threshold
+or correction is given, and the method is left to Jurka & Smith 1988 (then in press). Against a single reference, CpG decay at two sites makes false pairs, the problem later handled by
 Price et al. 2004 (doi:10.1101/gr.2693004) and Cordaux et al. 2004 (doi:10.1016/j.tig.2004.07.012).
 
 <details markdown="1">
@@ -154,7 +156,7 @@ Price et al. 2004 (doi:10.1101/gr.2693004) and Cordaux et al. 2004 (doi:10.1016/
 
 - "the window display permits any two columns of characters be placed next to each other"
 - "sequence (order independent), or to its nearest neighbor (order dependent)"
-- "The probability of simultaneous and non-simultaneous base variations"
+- "The probability of simultaneous and non-simultaneous base variations in the whole set is evaluated using the binominal formula" (read from the page image)
 
 </details>
 
@@ -247,15 +249,19 @@ copies by minimum-length encoding; a forerunner of the MDL methods in section 6.
 
 ### Jurka J, Milosavljevic A (1991). Reconstruction and analysis of human Alu genes. *Journal of Molecular Evolution* 32:105-121.
 
-[doi:10.1007/bf02515383](https://doi.org/10.1007/bf02515383) · Read: in full (main session) up to the section on RNA secondary structure, PDF `C:\work\aln_combos\bf02515383.pdf`
+[doi:10.1007/bf02515383](https://doi.org/10.1007/bf02515383) · Read: in full (main session up to the section on RNA secondary structure; all 17 pages by an agent, its key claims checked in the main session, notes `C:\work\aln_combos\reading\jurka1991_notes.md`), PDF `C:\work\aln_combos\bf02515383.pdf`
 
 Two separate sets of copies: 259 Alu (preliminary set) to find subfamilies, 369 (testing set) to prove them. The
 program MASC (Milosavljevic et al. 1989, above) split the preliminary set in two, then split each part again. For each
 split, the most diagnostic position is found in the preliminary set. In the testing set that position is hidden, the
 copy's subfamily is predicted from its other positions, and the hidden letter is guessed from the predicted subfamily;
-a binomial test compares the hits with the best guess for one undivided family (example: 50 of 57 right, P = 0.0001;
-the score w = -log10 P). Six subfamilies (J, Sb, Sc, Sp, Sq, Sx) pass at P 0.005; the older Sd (= Quentin's E) is
-split into Sp and Sq. Tables give the letter counts at diagnostic positions per subfamily. The authors warn that any
+a binomial test compares the hits with the best guess for one undivided family (the paper explains it with an assumed
+set of 57 test sequences, a worked illustration and not data: 50 right against a best single guess of 37/57, P = 0.0001,
+recomputed here as 9.4e-5; the score w = -log10 P). Six subfamilies (J, Sb, Sc, Sp, Sq, Sx) pass at P 0.005, Sp/Sq
+exactly at the cut (w = 2.3); the Spq/Sx split is "not proven in the statistically rigorous sense" because its first
+test position (272) gave only marginal significance and position 262 was used instead, with an insertion after 264
+as independent support. The older Sd (= Quentin's E) is split into Sp and Sq. Diagnostic deletions and insertions were
+not used for the classification. Tables give the letter counts at diagnostic positions per subfamily. The authors warn that any
 position becomes "diagnostic" if the copies are split by that position alone, and that many diagnostic positions
 together are what make a subfamily unlikely to be chance.
 
@@ -265,7 +271,9 @@ together are what make a subfamily unlikely to be chance.
 - Letter counts per subfamily at diagnostic positions; gaps not used.
 
 **⚠ Weaknesses and contradictions.** Each test uses one position per split, not whole sets; the splits are binary and
-in a fixed order that the authors say need not match the evolutionary order. Subfamilies are treated as copies of one
+in a fixed order that the authors say need not match the evolutionary order. The cut-off between diagnostic and
+non-diagnostic positions (-log P = 1) is, in their word, arbitrary; no correction for multiple tests is stated. Tables
+give letter counts per position only, never the copies that carry several letters together. Subfamilies are treated as copies of one
 source gene each; Cordaux et al. 2004 (doi:10.1016/j.tig.2004.07.012) found 10-20 % secondary sources inside young
 subfamilies.
 
@@ -277,6 +285,9 @@ subfamilies.
 - "the most diagnostic position in the sequences from the testing set was hidden"
 - "The hidden base was then guessed based on the predicted subfamily membership"
 - "MASC was first applied to split the complete preliminary set of Alu sequences into two subfamilies"
+- "Assume that a set of 57 test se-" (p. 3, opening the worked illustration)
+- "We arbitrarily assume -log P = 1 as a cut-off point between diagnostic and nondiagnostic" (Table 3 legend)
+- "statistically rigorous sense, but the independent ev-" (p. 3, continuing "Thus, the split Spq/Sx is not proven in the")
 
 </details>
 
@@ -401,39 +412,86 @@ pairs of positions instead.
 
 ### Styles P, Brookfield JFY (2007). Analysis of the features and source gene composition of the AluYg6 subfamily of human retrotransposons. *BMC Evolutionary Biology* 7:102.
 
-[doi:10.1186/1471-2148-7-102](https://doi.org/10.1186/1471-2148-7-102) · Read: text layer read (main session), PDF `C:\work\ALU_audit\literature\styles_2007_bmcevolbiol.pdf`
+[doi:10.1186/1471-2148-7-102](https://doi.org/10.1186/1471-2148-7-102) · Read: in full by an agent (all 11 pages; key claims checked in the main session, notes `C:\work\aln_combos\reading\styles2007_notes.md`), PDF `C:\work\ALU_audit\literature\styles_2007_bmcevolbiol.pdf`
 
-Tallies of which combinations of pre-chosen diagnostic positions occur among the copies of one young Alu subfamily,
-used to infer how many source genes produced it.
+380 AluYg6 copies are checked at six diagnostic positions taken beforehand from the RepBase definition of the
+subfamily (281 carry all six); extra mutations in each copy relative to the consensus are listed by a script. One pair
+is tested: 40 copies carry 153T and 174A together, "significantly more often than would be expected due to parallel
+mutation (chi-squared test, p < 0.01)", from the counts of each mutation in the rest of the data (153T: 33 elsewhere,
+73 in total; 174A: 2 elsewhere, 42 in total). Such a co-occurring pair is read as a new source gene, giving at least
+three active source genes in the subfamily. A second chi-squared test concerns distribution over chromosomes, not
+linkage.
 
-**⚠ Weaknesses and contradictions.** The positions are chosen beforehand; there is no search for new combinations and no expected counts.
+**⚠ Weaknesses and contradictions.** The diagnostic positions are fixed beforehand and combinations are not searched:
+one pair is tested (no formula given, no correction), and a few other small groups (27 copies with three shared
+mutations; 2 copies sharing three rare changes) are reported without a test. Both 153 and 174 are CpG positions and
+CpG is not masked, while gene conversion, which the paper itself finds, can also create shared letters. Carriers
+are counted for named groups only; per-copy data are in supplementary files not read. No test across samples.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "40 elements were identified with all six of the AluYg6 diagnostic mutations along with two additional mutations (153T and 174A)." (p. 6)
+- "found together within a single element significantly more often than would be expected due to parallel mutation (chi-squared test, p < 0.01)" (p. 6)
+- "We have shown that there at least three active source genes within the AluYg6 subfamily" (p. 9)
+
+</details>
 
 <hr class="entry-sep" id="src-15">
 
 ### Styles P, Brookfield JFY (2009). Source gene composition and gene conversion of the AluYh and AluYi lineages of retrotransposons. *BMC Evolutionary Biology* 9:102.
 
-[doi:10.1186/1471-2148-9-102](https://doi.org/10.1186/1471-2148-9-102) · Read: text layer read (main session), PDF `C:\work\ALU_audit\literature\styles_2009_bmcevolbiol.pdf`
+[doi:10.1186/1471-2148-9-102](https://doi.org/10.1186/1471-2148-9-102) · Read: in full by an agent (all 12 pages; key claims checked in the main session, notes `C:\work\aln_combos\reading\styles2009_notes.md`), PDF `C:\work\ALU_audit\literature\styles_2009_bmcevolbiol.pdf`
 
-The same tallies for two more Alu lineages, with a chi-squared test in one case.
+The same approach for the AluYh and AluYi lineages in human and chimpanzee. Table 2 lists derivative subfamilies as
+nested sets of shared mutations, from single mutations to triples, with copy numbers (for example 151T + 131+A + 208T
+in 22 copies; counts of a smaller set include the copies with further mutations). The number of source genes is read
+as the number of such derivative subfamilies (up to 14 in AluYi6). The only test is binomial, for one CpG site
+mutated in 14 of 98 copies: 0.532 % per site, multiplied by the 44 CpG sites gives more than 20 %, so the shared
+change is consistent with parallel mutation. Complete gene conversion is found at orthologous loci by comparison with
+chimpanzee.
 
-**⚠ Weaknesses and contradictions.** As for 2007: fixed positions, one test.
+**⚠ Weaknesses and contradictions.** There is no chi-squared test and no expected count for any combination; the sets
+are built by hand from fixed diagnostic positions, not searched. The largest pair is shared by only 5 copies, which
+the authors say could be a secondary source or parallel mutation. Partial gene conversion cannot be told from back
+mutation. Carrier identities only in supplementary alignments. No test across samples.
+
+<details markdown="1">
+<summary>Quotes</summary>
+
+- "the probability that a given CpG base in the sequence would be mutated in 14 or more of the sequences is 0.532%" (p. 7)
+- "The greatest number of elements sharing a pair of mutations is 5" (p. 7)
+- "the copy number of elements with the single mutation includes copies with further shared mutations" (Table 2 note, p. 8)
+
+</details>
 
 <hr class="entry-sep" id="src-16">
 
 ### Wacholder AC, Cox C, Meyer TJ, Ruggiero RP, Vemulapalli V, Damert A, Carbone L, et al. (2014). Inference of transposable element ancestry. *PLoS Genetics* 10:e1004482.
 
-[doi:10.1371/journal.pgen.1004482](https://doi.org/10.1371/journal.pgen.1004482) · Read: pp. 1-4 (main session), PDF `C:\work\ALU_audit\literature\wacholder_2014_plosgenet.pdf`
+[doi:10.1371/journal.pgen.1004482](https://doi.org/10.1371/journal.pgen.1004482) · Read: pp. 1-4 (main session); all 13 pages by an agent (key claims checked in the main session, notes `C:\work\aln_combos\reading\wacholder2014_notes.md`), PDF `C:\work\ALU_audit\literature\wacholder_2014_plosgenet.pdf`
 
-Uses co-segregating pairs of sites (the CoSeg approach) to find subfamilies, then proposes ancestral elements (AnTE) as
-"discriminatory site sequences": the combination of letters at many diagnostic sites. Subfamily homogeneity is tested
-by resampling: substitutions are redrawn from the consensus 1,000 times. Cites median-joining networks (Cordaux et al.).
+CoSeg splits subfamilies on pairs of sites whose variants co-occur more often than random mutation from the consensus
+would give. Wacholder and colleagues then describe each copy by its "discriminatory site sequence", its letters at all
+selected sites (73 for LAVA), and infer candidate ancestors by Bayesian MCMC; each copy gets a posterior probability of
+descending from each ancestor, drawn as an ancestry network. Sites are added to the set by a Monte Carlo chi-square
+test of association (p < .01). Subfamily homogeneity is tested by redrawing each copy's substitutions from the
+consensus 1,000 times: "in 12 of the 14 CoSeg subfamilies, deviation from expectations exceeded the deviation among
+any of the 1000 resampling replicates", so most CoSeg subfamilies hold more than one source. CpG and gap sites are
+excluded; all differences are assumed to come from mutation, not gene conversion or recombination.
 
-**⚠ Weaknesses and contradictions.** Only pages 1-4 read. The resampling redraws mutations onto a consensus; it does not draw new samples of real copies, which is the owner's stability idea.
+**⚠ Weaknesses and contradictions.** Sets of three or more letters are never counted or listed; they exist only as
+whole inferred ancestor sequences, and no copy list per combination is given. The resampling redraws mutations onto a
+consensus; it does not draw new samples of real copies, which is the owner's stability idea. CpG exclusion removes
+the sites where Jurka & Smith 1988 found the subfamily differences; the paper itself notes some CpG sites may be
+discriminatory.
 
 <details markdown="1">
 <summary>Quote</summary>
 
 - "discriminatory site sequences"
+- "We excluded CpG sites from our analysis because their elevated mutation rate violates site independence." (p. 8)
+- "assumes that all differences between sequences and their ancestors are the result of mutation, rather than recombination or gene conversion." (p. 8)
 
 </details>
 
