@@ -110,8 +110,6 @@ The authors looked at the youngest Alu subfamilies in primates (Alu is the most 
 - Ages assume a constant neutral rate of 0.15% per Myr for non-CpG sites (p. 317); the PCR dating uses only seven loci, and galago gave no product (p. 315, p. 316).
 - Contradicted by later work: Price et al. 2004 state that the single master gene conjecture was shown to be incorrect (citing Matera 1990b, Jurka and Milosavljevic 1991, which Shen et al. themselves discuss, p. 317) and infer at least 143 Alu source elements; Han et al. 2005 propose low-activity "stealth driver" sources; Wacholder et al. 2014 find many more source sequences than subfamilies. Deininger 1992 (same batch) softens the claim to a very small group of masters.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -152,8 +150,6 @@ This is a review, not a new data set. It pulls together evidence on subfamilies 
 
 **⚠ Weaknesses and contradictions.** - A review with no new numbers; the best L1 master evidence is a personal communication and in-press work (p. 308). The "three near-identical Alus" argument rests on very few copies (p. 309).
 - Its premise of "an extremely small group" of masters (p. 307) is contradicted by Price et al. 2004 (at least 143 Alu source elements; the single master conjecture "shown to be incorrect"), by Han et al. 2005 (low-activity "stealth driver" sources) and by Wacholder et al. 2014 (many more source sequences than subfamilies). The authors themselves note that only high, long-lived masters can be seen (p. 310), which fits those later findings.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -198,8 +194,6 @@ ID is a short repeat in rodents. BC1 is a single-copy gene in rodents whose RNA 
 - Two positions (67 and position 5 in rat type 4) do not fit BC1 as master of rat types 2-4 (Fig. 5 legend, p. 3610); expression of the second guinea pig BC1 gene is not shown, and 10 of 10 brain BC1 cDNAs came from BC1-1 (p. 3610, p. 3611).
 - Same-batch support: Kim and Deininger 1996 and Kass 1996 confirm the second rat master line and the BC1 match in gerbil and deer mouse. The Alu-based later results (Price 2004; Han 2005; Wacholder 2014) concern Alu and L1, not ID; no direct contradiction found.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -240,8 +234,6 @@ The rat has about 130,000 copies of the ID repeat, far more than other rodents. 
 **⚠ Weaknesses and contradictions.** - Ages of the minor subfamilies are imprecise because they rest on few sequences (p. 324); only five ID loci and four rat species were typed by PCR (p. 325); ages assume a neutral rate of 0.5% per Myr (p. 324, Table 1 footnote).
 - The sequences come from the EMBL database, not a systematic genome sample, and subfamily counts are small (p. 323); the second master line is inferred, no master copy is identified, and the origin from BC1 is "uncertain" (Fig. 3 legend, p. 326).
 - No direct contradiction found. Price 2004, Han 2005 and Wacholder 2014 study Alu and L1; their finding of many weak sources would not by itself contradict a small number of dominant ID sources, but the claim of "only a small number" rests on subfamily structure alone (p. 326).
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -284,8 +276,6 @@ The ID repeat has very different copy numbers in different rodents. The authors 
 **⚠ Weaknesses and contradictions.** - The authors call the dot-blot copy numbers "relatively crude"; the squirrel value may include ID-like elements of another SINE family; guinea pig and nutria values drop with stringent washes (p. 9, p. 10). Only one to a few clones per species were sequenced (p. 11).
 - The cause of the bursts (new masters versus BC1 changes versus unrelated factors) is left open; no new master was found or tested (p. 12, p. 13). The paper's own Fig. 3 and text show the squirrel ID copy fits only one of the squirrel BC1 changes (p. 11, p. 12).
 - No direct contradiction found with Price 2004, Han 2005 or Wacholder 2014 (these deal with Alu and L1). Kim 1994 and Kim and Deininger 1996 agree on the BC1 and second-master picture.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -500,8 +490,6 @@ The authors study SVA, a young composite repeat (SINE-VNTR-Alu) of apes, which i
 - Activity times come from sequence identity and are called "not exact" (p. 4); assembly gaps and merged fragments in non-human genomes add error (p. 8, p. 9). The linear A to D series assumes a single long-lived master, which the paper itself treats as a hypothesis ("could be").
 - Possible tension with Price 2004 and Wacholder 2014 (many source elements, more than subfamilies): Levy also finds several parallel active communities per genome and says the two copies are examples of a larger set of masters (p. 8), so the conflict is partial; no direct contradiction found. Han 2005 stealth drivers are not tested here.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -542,8 +530,6 @@ MIR is an old interspersed repeat found in all mammals, including marsupials. Ea
 **⚠ Weaknesses and contradictions.** - The copy-number estimate is an extrapolation from 72 MIRs in six human contigs (670,000 bp), and 25-35% divergence makes detection depend on the search program (p. 100). The timing is qualitative, from orthology, not from a dated divergence model (p. 98, p. 102).
 - No master gene or subfamily succession could be shown for MIR; the consensus is only "an approximation" of the active element (p. 99, p. 100).
 - No contradiction found: the later Alu and L1 papers (Price 2004, Han 2005, Wacholder 2014) do not address MIR.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -748,8 +734,6 @@ The authors collected 5296 Alu copies from 20 subfamilies (young AluY, middle-ag
 - The neutral rate 0.0015/site/Myr is taken from literature, not measured; the Methods give 0.0010 (1-35 Myr) and 0.0035 (36-80 Myr) with 0.00117 "recent", while the Fig. 4a caption says 0.0035 to 0.00117 at about 35 Myr: the recent value differs between caption and Methods (p. 680-681). Small samples for Ya5a2 and Ya8 (n = 33) made R unreliable (p. 676-677). Data are seen "through the lens of the human lineage" only (p. 680). Poly(A), indels and consensus-based counting: counts are against subfamily consensus, so Wacholder et al. 2014 (not read by me) would predict overestimated divergence; the paper does not address this.
 - Conflict with Hwang & Green 2004 (as relayed by the owner: CpG/overall rate about 30 in great apes, under 15 in hedgehog): possibly in tension with R = 6 (alpha 6-7.5), but the quantities may be defined differently (substitution density per CpG site vs rate ratio); I cannot confirm without those papers. Conflict with Kumar & Subramanian 2.2e-9/bp/year: the 0.0015/Myr used here equals 1.5e-9/yr, lower than that average; not a direct contradiction (different lineage and taxa).
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -792,8 +776,6 @@ The authors use the huge numbers of repeat copies in the human genome (Alu, MIR,
 - Rates are relative to the average transversion rate; the absolute time scale rests on Alu insertion ages from Kapitonov and Jurka (1996) and is applied to all families (p. 11). Rates are assumed time-independent in each segment and fitted by two lines with the break chosen by least squares (p. 12). The authors say "the bigger estimation error is expected in the older, pre-90 MYA patterns" (p. 15). The explanation is "highly speculative" (p. 17). The RepBase ancestor is assumed correct (checked: under 1% differences, p. 8). Star phylogeny assumed (p. 5).
 - Possible conflict with Hwang & Green 2004 (relayed): they give CpG rate / overall rate about 30 in great apes to under 15 in hedgehog, with an elevated CpG rate in all eutherians, while this paper says the rise happened once, around 90 MYA, shared by eutherians; broadly compatible, but the ratios are not defined on the same denominator (here: average transversion). Compared with Xing 2004: Arndt finds the CpG rate lower in older material relative to young; Xing finds the CpG excess (R) lower in older Alu; same direction in the data, different interpretation (see Cross-paper notes). Wacholder 2014 (relayed): consensus-based divergences overestimate; this paper uses ML ancestors that match RepBase within 1%, partly answering it.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -834,8 +816,6 @@ The paper counts the repeats of the draft human genome: 45% is recognisable tran
 **⚠ Weaknesses and contradictions.** - Draft sequence with repeat counts "obviously underestimated" and the time calibration "may not be constant over time or between lineages", to be revisited (p. 881). Divergence uses the Jukes-Cantor model, which "tends to underestimate higher substitution levels" (Fig. 18 legend, p. 881). The 1.7-fold mouse/human figure is "not shown" and probably an underestimate (p. 883). Old repeats are lost by deletion and hard to detect (p. 882).
 - Consensus-based divergence and ages: Wacholder et al. 2014 (relayed, not read) argue this overestimates divergence times, which applies to the Alu ages in Fig. 23. The relayed 2.2e-9 per bp per year of Kumar and Subramanian agrees with the Mouse Genome paper's human lineage rate, but this paper gives no per-year rate (none found). Relation to Xing 2004: this paper's tenfold CpG figure compares C->T at CpG with other transitions, Xing's 6 compares CpG with non-CpG substitution density of all types; different quantities, no direct conflict.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -875,8 +855,6 @@ The mouse genome has fewer recognisable repeats than human (37.5% vs 46%) but on
 
 **⚠ Weaknesses and contradictions.** - The twofold ratio is an average over the whole period since the split and the factors "likely an underestimate because of an ascertainment bias against the most diverged copies" (Table 6 note and p. 531-532 text); the speciation time of 75 Myr is assumed (p. 531). The authors note that the draft WGS assembly misses young repeats (p. 532-533). Divergence is relative to consensus; Wacholder et al. 2014 (relayed) would predict overestimated divergence.
 - Agreement: the human-lineage 2.2 x 10^-9/yr here (p. 531) matches the Kumar and Subramanian value relayed by the owner (2.2e-9 per bp per year); the 4.5 x 10^-9 mouse figure is higher. This paper's CpG statement is qualitative (fivefold under-representation), so no conflict with Hwang & Green can be tested from it. Conflict with the IHGSC paper: the human paper gives 1.7-fold (2.6-fold in the last 25 Myr) while this gives about 2-fold; the authors present these as consistent.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -999,8 +977,6 @@ The team built an Alu construct that can be fished out of cells after it jumps, 
 
 **⚠ Weaknesses and contradictions.** - Tissue-culture, transient assay in HeLa with an engineered AluYa5 and artificial tails, 14 inserts for A30D ("much smaller" set, p. 4); the slippage mechanism is a model ("Although speculative", p. 8); PABP is a speculative candidate (p. 8). The claim that natural tails shrink rests on cited earlier work (refs 71, 72), not measured here (p. 8).
 - Expansion here vs the usual SINE model of tail decay does not conflict: the paper says both happen (expansion at insertion, decay afterwards). Conflict with other papers in the batch: none found; the substitution papers excluded or ignored tails. Tail change is not tied to a rate per Myr, so it cannot be put in the same units.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>

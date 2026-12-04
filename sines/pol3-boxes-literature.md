@@ -62,8 +62,6 @@ The authors cut away pieces of a cloned *Xenopus laevis* tRNA-Leu(CUG) gene, inj
 
 **⚠ Weaknesses and contradictions.** One tRNA gene (plus the earlier tRNA-Met gene) was mapped; the blocks are identified by coincidence of position with the mapped region, not by point mutations in them (pp. 629-630). Oocyte-injection system only; the Alu, B1, VAI, 4.5S and U-RNA genes are matched by homology alone (p. 630). The mapped element (13-20, 51-64) and the conserved block span (8-19, 52-62) are not the same coordinates. Ciliberto 1983 judged Galli's 5S GGTTAG similarity to the B block "probably without biological meaning" (p. 730), and Ciliberto's reference list gives Galli's title wrongly ("The conserved blocks ..."). Survey notes (survey note disagrees) in two places: 01_discovery line 172 says the strings as printed by Galli were not seen; they are printed on p. 630 and Fig. 4b as TGGCNNAGTGG and GGTTCGANNCC. Line 197 says it is unverified whether Galli wrote "block A" or "A block": the paper uses both forms ("sequence blocks A ... and B", "(A block)", "(B block)") and gives the coordinates 8-19 and 52-62 itself, so line 220's tracing of these coordinates to Hall et al. 1982 is not the earliest source (reader's note). The survey's abstract quotation and nt 13-20/51-64 are supported.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -98,8 +96,6 @@ The authors took the *Xenopus laevis* tRNA-Met-1 gene (75 nt mature tRNA) and ma
 - The first Ts of the conserved anterior and posterior sequences are "usually" 45-53 nt apart in tRNAs and in Alu, mouse B1, U2 RNA; none of the 5S RNA sequences shows the anterior motif; the VAI promoter had been mapped at 9-72 by others (pp. 582-583).
 
 **⚠ Weaknesses and contradictions.** Linker mapping on one gene (tRNA-Met-1), no point mutants, so boundaries are coarse (8-13 versus 8-30 for the front element) (pp. 573, 582); the authors say "The exact boundaries ... are currently being determined" (p. 583) and the motif frequencies are from an unpublished compilation. The text layer of p. 583 garbles the subscripts (G69-T69 where the image shows G81-T81); the image values are used here. The paper calls the elements anterior and posterior control elements, not A and B blocks (names from Galli 1981). The posterior boundary 51-72 differs from 51-64 in Galli 1981 (p. 626), a different gene. Heterologous in-vitro extracts gave different results (p. 580). Its 45-53 nt "first T to first T" spacing differs from Ciliberto's 30-40 bp edge-to-edge (p. 725); different measures (reader's note). Survey notes: 01_discovery lines 40, 168 and 205 for this paper are supported; no disagreement found.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -136,8 +132,6 @@ The paper asks whether the 34-bp internal control region (ICR) of the *Xenopus b
 
 **⚠ Weaknesses and contradictions.** Oocyte injection and S1 mapping only; no binding data; Alu and VA assignments by sequence comparison (Fig. 1). Coordinates differ between text and figure: tRNA-Pro box B "50 to 60" (p. 727) versus +53/+61 in Fig. 2; 5S box A equivalent +50 to +61 (p. 726) versus +50/+60 in Fig. 2 (reader's note). The 30-40 bp spacing differs from Hofstetter's 45-53 nt first-T spacing (p. 583), which measures something else (reader's note). The rejection of Galli's 5S GGTTAG resemblance rests on one maxigene (p. 730). The box A string RRYNNARY-GG is a purine/pyrimidine consensus with a variable-length dash and differs in form from Galli's TGGCNNAGTGG (p. 630). The reference list gives Galli's title incorrectly and the Curr Top Dev Biol review as pp. 59-87 (checked: the paper's list indeed prints those). Survey notes: (survey note disagrees) 01_discovery line 72 calls RRYNNARY-GG the "earliest verbatim printing" of the boxes; Galli 1981 (p. 630) and Hofstetter 1981 (p. 583) print consensus motifs earlier. Line 77 gives the 5S box A equivalent as +50..+60, whereas the text (p. 726) says +50 to +61. The other points in that note (30-60 nt, 11-18 bp, 6-13 nt, N spacers, 48 nt, 165/130 nt, DN1, "choice-determining element", reference list) are supported.
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -172,8 +166,6 @@ With purified yeast factors the authors assemble transcription complexes on the 
 - "The interaction of TFIIIC with box A must determine, or help to determine, the upstream placement of TFIIIB"; certain box A mutations change start sites, but removing TFIIIC after TFIIIB assembly does not (p. 242).
 
 **⚠ Weaknesses and contradictions.** Yeast factors and templates (SUP4 tRNA-Tyr, a 5S gene), in vitro; the authors say upstream binding should be re-examined for amphibian and mammalian complexes (p. 241). No box consensus strings, numeric box positions, or Alu/SINE data, and no tauA/tauB names; the notation "box B+" is not explained in the text read. "Nothing is currently known about the protein-protein contacts between TFIIIB and TFIIIC" (p. 242). Survey notes: 01_discovery line 162 (TFIIIB initiation factor proper; TFIIIC and TFIIIA assembly factors) is supported; the note cites the paper from memory, and its DOI and PMID remain unverified here.
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -606,8 +598,6 @@ The authors took one human Alu copy that lies 3' of the alpha-1 globin gene (cal
 - Survey line 208 labels +4 to +37 as the "anterior/A-box element": the element is larger than box A, which is the 10-mer G-G-C-G-C-G-G-T-G-G inside it. (survey note disagrees, minor)
 - Survey lines 187-189 say the verbatim strings could not be read; they are printed on p. 5294 (quoted above).
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -646,8 +636,6 @@ BC1 RNA is a small neuron-specific rodent RNA made by Pol III from a single-copy
 - The text file lost minus signs and primes, and Table 1 and Fig. 7 sequences are garbled; positions and box strings should be checked in the PDF before use. The BC1 A-box and b-box sequences themselves are only in Fig. 1 (underlined) and are not readable in the text.
 - No in vivo test; the transgenic mouse data are "preliminary" and not shown (p. 1648-1649).
 - Survey 02_sine_promoters_1979_2000.md line 202 says the variant B box is "rescued by the upstream region", and line 308 says "the internal boxes alone are not enough". This holds only for the cortex extract: HeLa extract needs only either box, and the upstream sequence alone is insufficient in both extracts (p. 1644-1645; p. 1648-1649). "Rescued" is also not the paper's word; the b box activity is "greatly increased" by the flank. (survey note disagrees, partly)
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
@@ -690,8 +678,6 @@ The group asked which Alu copies are really transcribed by Pol III in a human ce
 - The abstract says 26 cDNAs; the Results give 22 random clones plus Ya5 clones from the screen (4 Ya5 clones, of which 38F7 and 52D3 duplicate 3C12 and 17B7) (p. 224; p. 228).
 - Survey 02_sine_promoters_1979_2000.md lines 459-461 lists Shaikh 1997 as evidence that the A box's fidelity marks transcribed copies. The paper reports selection for the consensus in the first 42 bases and in the B box (positions 77-86); it states no A-box result. (survey note disagrees)
 
----
-
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
 
@@ -730,8 +716,6 @@ This is a Survey and Summary review, not an experiment. It asks why Alus have fl
 - The paper says "most Alus seem to be transcribed in vitro" but also that in vivo the internal promoter is not sufficient (p. 4546-4547); these concern different assays, not a contradiction.
 - The function proposals (PKR, sperm chromatin) are labelled speculation by the author (p. 4548-4549). It dates from 1998, before genome-wide Pol III occupancy data.
 - Survey 02_sine_promoters_1979_2000.md line 752 says volume and pages were unverified: they are Nucleic Acids Res 26(20):4541-4550. The survey calls it "the obvious pre-2000 statement of the 'most Alus are dead' position"; the paper says most Alus are transcribable in vitro and repressed in cells by several layers, and only old copies are "crippled" by promoter mutations. (survey note disagrees, partly)
-
----
 
 <details markdown="1">
 <summary>More detail and verbatim quotes</summary>
