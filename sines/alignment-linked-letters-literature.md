@@ -823,7 +823,7 @@ dependency structure" stays invisible. DepLogo splits the sequences by their let
 (by mutual information) and draws each group separately, with arcs or a grid connecting dependent positions. The
 strength of a position is the sum of its largest pairwise MI values. It accepts gapped alignments.
 
-**⚠ Weaknesses and contradictions.** Pairwise MI only; groups are made from the top positions, with no observed-vs-expected per combination and no carrier lists. Built for short motifs; Estabrook et al. 1976 (doi:10.1016/0025-5564(76)90035-3) show why sets beyond pairs can carry information that pairs miss.
+**⚠ Weaknesses and contradictions.** Pairwise MI only; groups are made from the top positions, with no observed-vs-expected per combination and no carrier lists. Built for short motifs. Pairwise statistics do not fix how many copies carry a triple or a larger set, which is what the owner's table counts (judgement); for the narrower question of whether letters fit one tree, pairs are enough for binary rooted characters (Estabrook et al. 1976, doi:10.1016/0025-5564(76)90035-3).
 
 <details markdown="1">
 <summary>Quotes</summary>
