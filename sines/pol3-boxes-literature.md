@@ -23,12 +23,12 @@ MIR = mammalian-wide interspersed repeat; nt = nucleotide; bp = base pair; ES ce
 full-text XML (these have no printed pages, so locators are section names); pages without a usable text layer were read from page
 images. Every quote was matched word for word against the text extracted from the same PDF or XML (only whitespace, line
 breaks and line-end hyphens may differ); quotes read from page images are marked "transcribed from scan" and were not
-machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 33 of
+machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 38 of
 278.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (33)</h2>
+<h2 id="index-of-works">Index of works (38)</h2>
 <p class="lit-index-sec">1. Discovery of the split promoter in tRNA and 5S genes (1981-1990)</p>
 <ol><li value="1"><a href="#src-1">Galli et al. 1981 - Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements</a></li><li value="2"><a href="#src-2">Hofstetter et al. 1981 - A split promoter for a eucaryotic tRNA gene</a></li><li value="3"><a href="#src-3">Ciliberto et al. 1983 - Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III</a></li><li value="4"><a href="#src-4">Kassavetis et al. 1990 - <em>S. cerevisiae</em> TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors</a></li></ol>
 <p class="lit-index-sec">2. Reviews, consensus strings and weight matrices</p>
@@ -43,6 +43,8 @@ machine-checked. Box strings are given as printed, with each paper's own numberi
 <ol><li value="26"><a href="#src-26">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="27"><a href="#src-27">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="28"><a href="#src-28">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="29"><a href="#src-29">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li><li value="30"><a href="#src-30">Ferrari et al. 2020 - TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation</a></li><li value="31"><a href="#src-31">Lari et al. 2025 - RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection</a></li></ol>
 <p class="lit-index-sec">7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)</p>
 <ol><li value="32"><a href="#src-32">Moldovan et al. 2025 - Identification of a minimal Alu domain required for retrotransposition</a></li><li value="33"><a href="#src-33">Ustyantsev et al. 2026 - Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation</a></li></ol>
+<p class="lit-index-sec">8. Pol III machinery at its genes and at SINEs: structure, chromatin, transcriptome (2010-2026)</p>
+<ol><li value="34"><a href="#src-34">Vorländer et al. 2018 - Molecular mechanism of promoter opening by RNA polymerase III</a></li><li value="35"><a href="#src-35">Barski et al. 2010 - Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes</a></li><li value="36"><a href="#src-36">Savina et al. 2024 - Structural features of DNA in tRNA genes and their upstream sequences</a></li><li value="37"><a href="#src-37">Cantarella et al. 2024 - Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler</a></li><li value="38"><a href="#src-38">Verstraten et al. 2026 - Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -1386,6 +1388,232 @@ Terminators: in rabbit C1, TCTTT is the moderately efficient terminator and TCTT
 
 </details>
 
+## 8. Pol III machinery at its genes and at SINEs: structure, chromatin, transcriptome (2010-2026)
+
+<hr class="entry-sep" id="src-34">
+
+### Vorländer MK, Khatter H, Wetzel R, Hagen WJH, Müller CW (2018). Molecular mechanism of promoter opening by RNA polymerase III. Nature 553:295-300.
+
+[doi:10.1038/nature25440](https://doi.org/10.1038/nature25440) · [PubMed 29345638](https://pubmed.ncbi.nlm.nih.gov/29345638/) · Read: full text (Europe PMC PMC5777638 XML)
+
+**⚠ Supplement not checked.** The paper has supplementary material that was not read for this entry; results resting on it are taken from the main text and legends only.
+
+The authors assembled yeast (*Saccharomyces cerevisiae*) Pol III with the three-part factor TFIIIB (TBP, Brf1, Bdp1) on a short DNA piece carrying the U6 promoter and froze the complexes for electron cryo-microscopy (cryo-EM). They got four maps at 3.7 to 5.5 angstrom: two with closed DNA, one with open DNA and one with a short RNA in the active site. TFIIIB wraps the TATA box in a tight protein ring, which explains why it stays on the promoter for many rounds. Pol III subunits (C34, C82, C37, C160) hold the edge of the melted DNA bubble, with Bdp1 acting as a tether. The U6 promoter is positioned by a TATA box, not by A and B boxes; TFIIIC is mentioned only as the assembly factor for other promoter types. All work is in vitro with purified yeast proteins and one DNA sequence.
+
+**Key findings.**
+
+- Four reconstructions: initially transcribing complex (ITC) 4.3 angstrom, open complex (OC) 3.7, closed complexes CC1 5.5 and CC2 4.2; maps EMD-4180 to EMD-4184, models 6f40-6f44 (Results, "Cryo-EM of Pol III pre-initiation complexes"; Data availability).
+- Scaffold: 81-nt DNA with the U6 promoter from -49 to +31; the ITC scaffold has a mismatch bubble and a 6-nt RNA (5'-GUUGCC-3') complementary to +1 to +6 (Results; Methods, DNA oligonucleotides).
+- In the ITC the DNA is melted after position -11 relative to the start site; the upstream bubble edge and duplex (bp -20 to -10) are held by C34 WH2, C82 WH4 with the cleft loop, the C160 clamp core and Brf1 cyclin I, mostly Pol III subunits (Results, "TFIIIB coordinates promoter opening").
+- In the closed complexes the upstream DNA is bent by 30 degrees around bp -15 and no DNA is visible after bp -2 (bp -5 in CC2); the C34 winged helix domains WH1 and WH2 and the Bdp1 tether are disordered (Results, "Closed DNA complexes").
+- Bdp1 and Brf1 act differently: a Brf1 mutant lacking residues 1-68 is rescued by mismatches at +2/+6 or -4/+1, Bdp1 lacking 355-372 by a mismatch at -9 to -5; the initial bubble is thought to start near -9 (Results, "TFIIIB coordinates promoter opening", citing earlier work, not new experiments).
+- Pol III needs only TFIIIB, which stays bound after each initiation, allowing high initiation frequency; the Pol II system needs TFIIB, TFIIE, TFIIF and TFIIH, and TFIIB and Pol II-TFIIF must rebind each round (Results, "The heterotrimer is TFIIF and TFIIE-like").
+
+**⚠ Weaknesses and contradictions.** - Yeast Pol III, recombinant Brf1-TBP fusion, glutaraldehyde crosslinking and one 81-nt U6 promoter scaffold; the paper tests no A box, B box, TFIIIC or SINE promoter, so nothing here shows how a type II (A/B box) promoter opens (Results, Methods). Whether TFIIIB assembled by TFIIIC on a tRNA or SINE promoter opens in the same way is not tested (reader's note).
+- Numbers that do not agree between Results and Methods: the Results state the mismatch bubble runs "from base pair (bp) -7 to +8", the Methods say a "15-nt mismatch from -6 to +8" (Results, "Cryo-EM of Pol III pre-initiation complexes" versus Methods, DNA oligonucleotides); -7 to +8 is 15 bp and -6 to +8 is 14 (reader's arithmetic). The scaffold is called 81 nt long but spans -49 to +31, which is 80 positions if there is no position 0 (reader's note; Results versus Methods).
+- Closed-complex maps are at 5.5 and 4.2 angstrom, the periphery is poorly resolved, and the open-clamp intermediate is a model, not a map (Results, "Model of promoter opening"). The OC map from the closed scaffold showed only fragmented template density, perhaps because of the pseudo-symmetric U6 TATA box (Extended Data Figure legend).
+- Mutation effects on promoter melting (Brf1 delta 1-68, Bdp1 delta 355-372, Brf1 delta 283-596) come from earlier papers, not from this one (Results, "TFIIIB coordinates promoter opening").
+- Relation to the part's other sources: Cantarella 2024 places TFIIIB about 30 bp upstream of the Alu start by TFIIIC; this paper shows how a TATA-positioned TFIIIB binds, so the same factor but a different positioning route. No conflict with Kramerov and Vassetzky 2005 (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Pol III was purified from yeast; Bdp1 and a Brf1-TBP fusion were made in *E. coli*; complexes were crosslinked with 0.05% glutaraldehyde and imaged on a Titan Krios, processed in RELION 2.0 (Methods). From 773k picked ITC particles, a class with 60% (464k) showed TFIIIB and DNA, and masked classification gave the ITC (29k particles, 3.8%) and an OC without downstream DNA (38k, 4.9%). The closed-complex data (226k particles pooled, 3.4 angstrom) split into CC1 (19k, 8.2%) and CC2 (34k, 15%); about 3% of particles were dimers with two Pol III on one DNA (Methods, Extended Data Figure 2). CC2 resembles the OC and ITC and is read as later than CC1.
+
+TFIIIB forms a compact core on the TATA box with two arms: a short arm (the Bdp1 tether, residues 360-398) and a long arm (a Bdp1-Brf1 coiled-coil) reaching Pol III. The Brf1 "lid" helix and the Bdp1 "basic" helix (293-319, 14 positively charged residues) form a positively charged ring with the cyclin folds, TBP and SANT domain. Bdp1 appears to compete with TFIIIC for the same Brf1 sites (Extended Data Figure 5). The authors compare with Pol II preinitiation complexes: both use an upstream promoter assembly with a kink around the TATA box and a downstream assembly of winged helix domains, but the domains do not superimpose; C34 WH2 binds further downstream than the Pol II TFIIF (Tfg2) domain. A modelled intermediate with an open clamp is proposed in which clamp closing forces melting by a clash of the C82 cleft loop with the duplex (Results, "Model of promoter opening", Figure 5; Methods). A 6-nt RNA extension assay is described in Methods; its result is in a figure not available as text.
+
+**Quotes.**
+
+- "TFIIIB can either be positioned by a strong upstream TATA box, as in the case of the yeast type III genes, or by the six-subunit assembly factor TFIIIC." (Introduction)
+- "In the ITC, DNA is melted after position -11 relative to the TSS and we could model four nucleotides of the unpaired non-template strand which have been opened in our preparation" (Results, "TFIIIB coordinates promoter opening")
+- "The upstream bubble edge and adjacent duplex DNA (bp -20 to -10) are stabilized by four different elements" (Results, "TFIIIB coordinates promoter opening")
+- "Brf1 functions in extending the initial transcription bubble, which is believed to nucleate around bp -9" (Results, "TFIIIB coordinates promoter opening")
+- "TFIIIB and Pol III subunit C37 together activate the intrinsic transcription factor-like activity of the Pol III-specific heterotrimer to initiate melting of double-stranded DNA in a mechanism similar as used in the Pol II system." (Summary)
+- "Pol III only requires TFIIIB, which forms very stable complexes on promoters and stays bound after each initiation event" (Results, "The heterotrimer is TFIIF and TFIIE-like")
+
+</details>
+
+<hr class="entry-sep" id="src-35">
+
+### Barski A, Chepelev I, Liko D, Cuddapah S, Fleming AB, Birch J, et al. (2010). Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes. Nat Struct Mol Biol 17:629-634.
+
+[doi:10.1038/nsmb.1806](https://doi.org/10.1038/nsmb.1806) · [PubMed 20418881](https://pubmed.ncbi.nlm.nih.gov/20418881/) · Read: full text (NCBI PMC PMC2917008 author manuscript XML)
+
+**⚠ Supplement not checked.** The paper has supplementary material (Figures S1-S2; Tables S1-S3, as cited in the main text) that was not read for this entry; results resting on it are taken from the main text and legends only.
+
+The authors mapped histone marks, Pol III, the Pol III factors TFIIIB and TFIIIC, and Pol II by ChIP-seq (chromatin immunoprecipitation followed by sequencing) in human CD4+ T cells, and Pol III in HeLa cells. They also did total RNA-seq. Active tRNA genes (called active because Pol III sits on them) carry the same kind of marks as active Pol II genes: H3K4 methylation and many histone acetylations, with H3K27me3 and H3K9me3 on inactive copies. They differ from Pol II genes in lacking H3K36me3 and H3K79me2 and in losing nucleosomes inside the gene. Pol II and its general factors were found about 200 bp upstream of many Pol III genes (tRNA, 7SK, MRP, HVG, U6), also in mouse cells and in *Drosophila*. About 177 new Pol III sites were found away from known Pol III genes and repeats. The study is correlative and mostly in two human cell types; it does not look at SINEs as such, because repeats were masked out when new sites were searched for.
+
+**Key findings.**
+
+- Pol III-bound tRNA genes are marked by H3K4me1/2/3 and acetylation (H3K9ac, H3K23ac, H3K27ac, H3K36ac and others) and H2A.Z; inactive copies carry H3K27me2/3 and H3K9me3; of 302 tRNA genes in non-repetitive regions the Pol III signal correlated with H3K4me1/2/3/ac (Results, first subsection, Figure 2).
+- Pol III templates lack H3K79me2 and H3K36me3 (marks of Pol II transcribed regions), and bound tRNA genes show a dramatic loss of histone H3 inside the gene; modifications are strongest at the -1 nucleosome (Results, first subsection, Figure 2e-g).
+- Of 49 annotated U6 snRNA gene copies only five show Pol III enrichment (chr14:31740801, chr14:31742026, chr15:65919237, chr19:844283, chr19:972320); 26% of tRNA genes were bound by Pol III in only one of CD4+ T and HeLa cells (Results, first and second subsections, Figure 3a).
+- 177 novel Pol III-bound sites (away from known Pol III genes and RepeatMasker repeats); 124 also bound by both TFIIIB and TFIIIC, 23 and 12 by one of them; total RNA-seq signal at 42% of them; 30 sit at Pol II gene promoters (Results, "Novel pol III targets", Figure 4).
+- Pol II, TFIIB, TFIIE, TFIIH and cyclin T1 are found at tRNA, 7SK, MRP, HVG and 5S genes; the Pol II peak lies about 200 bp upstream of tRNA genes; Pol II and Pol III signals at tRNA genes correlate (Spearman R2 0.768) (Results, "Pol II associates...", Discussion, Figure 5).
+
+**⚠ Weaknesses and contradictions.** - The Abstract says Pol II is present at "the majority" of Pol III-bound loci, but the main text gives no count: it says "a large proportion of tRNA genes" and gives only the R2 of 0.768 (Abstract versus Results, "Pol II associates..."; per-locus data are in figures and supplement, not available).
+- Correlation only: H3K4me/acetylation versus H3K27me3/H3K9me3 and Pol III presence cannot show cause and effect (Discussion); Pol II function at Pol III genes is unproven, no Pol II product was found, and the alpha-amanitin result mixes direct and indirect effects (Discussion, Figure 6).
+- Activity is inferred from Pol III occupancy because multi-copy genes cannot be read uniquely; inactive tRNA genes also show histone depletion that may come from low mappability (Results, first subsection). ChIP-seq cannot see 5S rRNA genes (Results).
+- SINEs were not analysed: novel sites were filtered against RepeatMasker repeats, so this paper says nothing about which Alu or B2 copies carry Pol III or marks. Compared with Canella 2010 (genome-wide Pol III occupancy, few SINEs bound): this is consistent but the two designs differ; here the repeat filter removes the question (reader's note).
+- Compared with Varshney 2015: the H3K9me3 finding (higher at inactive tRNA genes) points the same way as Varshney's H3K9me3 repression of SINEs; no conflict, but Barski tested tRNA genes, not Alu (reader's note).
+- Compared with Cantarella 2024 (this part): Cantarella cites Pol II and Pol III interplay at regulatory SINEs (its refs 116, 117, not named in the text); Barski supports the general idea at tRNA genes, not at SINEs.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+CD4+ T cells and HeLa cells; ChIP-seq on Illumina GAII, data in GEO GSE20072; total RNA-seq after rRNA depletion with only uniquely mapped reads kept, so multi-copy Pol III genes are often unmappable and Pol III occupancy is used as the activity indicator (Results, first subsection; Methods). The justification is a Spearman R2 of 0.796 between RNA-seq tags at tRNA genes in non-repetitive loci and nearby Pol III tags (Results, first subsection). Two copies of tRNA-Leu-TAA on chromosome 6 show the contrast: H3K4me1/2/3 and transcripts at one, H3K27me3 and no Pol III at the other (Figure 1).
+
+Novel sites were called with SISSRs on uniquely mapping tags, excluding known Pol III genes and RepeatMasker repeats (Results, "Novel pol III targets"; Supplementary Table 3, not available). TFIIIB and TFIIIC ChIP gave 111 and 185 novel sites away from known genes and repeats, most also bound by Pol III and the other factor (Results). The C19MC miRNA cluster and most miRNAs reported earlier as Pol III targets showed no Pol III in these cells; MIR565 is a tRNA fragment (Results).
+
+Pol II at Pol III genes was shown with four independent Pol II antibodies, in HeLa by ChIP-qPCR, in human and mouse stem, B and ES cells (data not shown) and in *Drosophila* S2 cells (Figure 5). Pol II with CTD phosphorylated at serine 2 and serine 5 and cyclin T1 were found there; the pol I factor TAF1 48 was absent (Results, Figure 5c). Alpha-amanitin (250 nM or 1000 nM, 4 h, Jurkat cells, n = 3) lowered 5S rRNA and pre-tRNA levels as well as Pol II transcripts (Figure 6), which the authors say cannot separate direct from indirect effects. In the Discussion SINEs appear only as an analogy: a B2 gene buffers the mouse growth hormone locus from heterochromatin, B2 binds USF, and an Alu insulated against enhancers in transgenic mice.
+
+**Quotes.**
+
+- "Our analysis also discovered an entirely unexpected phenomenon, namely that pol II is present at the majority of genomic loci that are bound by pol III." (Abstract)
+- "Among the 49 copies of U6 snRNA genes annotated in the human genome, we observed Pol III enrichment only at five loci" (Results, first subsection)
+- "a surprisingly large number (26%) of them were associated with pol III in only one of the cell types" (Results, "Cell type-specificity of pol III gene expression")
+- "Among the 177 novel sites bound by pol III, 124 loci were also bound by both TFIIIB and TFIIIC, while 23 and 12, respectively, were bound by individual transcription factors" (Results, "Novel pol III targets")
+- "A striking difference is that pol III templates lack enrichment for H3K79me2 and H3K36me3" (Results, first subsection)
+- "peaks of pol II were typically found ~200 bp upstream of these genes" (Results, "Pol II associates with pol III-transcribed genes in human cells")
+
+</details>
+
+<hr class="entry-sep" id="src-36">
+
+### Savina EA, Shumilina TG, Porolo VA, Lebedev GS, Orlov YL, Anashkina AA, et al. (2024). Structural features of DNA in tRNA genes and their upstream sequences. Int J Mol Sci 25:11758.
+
+[doi:10.3390/ijms252111758](https://doi.org/10.3390/ijms252111758) · [PubMed 39519309](https://pubmed.ncbi.nlm.nih.gov/39519309/) · Read: full text (Europe PMC PMC11547032 XML)
+
+**⚠ Supplement not checked.** The paper has supplementary material (Figures S1-S15, as cited in the main text) that was not read for this entry; results resting on it are taken from the main text and legends only.
+
+The authors took tRNA gene sets of 11 organisms (two bacteria, two archaea, seven eukaryotes) from the GtRNAdb database together with 50 bp upstream sequence. They drew sequence logos and computed DNA shape and mechanical profiles (stacking energy, roll, slide, stiffness, bendability, and cleavage indices for ultrasound and DNase I). The A box consensus is TRGYnnARBGG at positions +8 to +18 and the B box consensus GGTTCRAnYCY starts 21 nt before the 3' end of the gene; both are the same in all three domains and are the same B box as in human tRNA genes and SINEs. Upstream sequences differ between organisms: only *Schizosaccharomyces pombe* and Arabidopsis thaliana show a strong TBP-like site around -36 to -28. The work is computational, with no mutation or binding experiment, and the supplementary figures were not available.
+
+**Key findings.**
+
+- Box A consensus TRGYnnARBGG at +8/+18 relative to the gene start, in all organisms; Box B consensus GGTTCRAnYCY, "identical" in bacteria, archaea and eukaryotes and the same as known for human tRNA genes and SINEs; in archaea and eukaryotes B box starts at -21 from the 3' end (Results, 2.1.1; Discussion).
+- Conservation differs: archaeal Box A has absolute T (+8), G (+10), A (+14), G (+15) and variable last three positions; bacteria have T at +8 and A at +14 in 100% of genes; in eukaryotes only +18 (G) is 100% conserved, though +8 and +14 are 100% in *S. pombe*, A. thaliana and D. melanogaster (Results, 2.1.1).
+- Bacterial Box B sits shifted toward the gene start, by "three positions" in the Results and "two bp positions" in the Conclusions (see weaknesses); the base before Box B is always G/G and the base before Box A is Pu/Pyr, taken as difficult to deform and perhaps important for TFIIIC recognition (Results, 2.1.1).
+- Upstream regions: bacteria have extremely low information content (at most 0.016 up to -17); mammals (mouse, human) resemble each other; only *S. pombe* and A. thaliana have a clear AT-rich TBP-like site at -34/-28 (*S. pombe* -36 to -28 by structure), weaker at -22 and -15; *S. cerevisiae* shows none, in agreement with earlier experiments (Results, 2.1.1 and 2.1.2; Discussion).
+- Fragment of about 20 bp just upstream of the start site has low, nearly constant cleavage intensity in all organisms; the authors hypothesise it is the contact with TFIIIC and perhaps TFIIIB, and conclude TBP is "not a determinant regulator of transcription" (Results, 2.1.2; Conclusions).
+- Gene numbers: *E. coli* 89, B. subtilis 86, M. barkeri 63, H. volcanii 53, *S. pombe* 171, *S. cerevisiae* 273, A. thaliana 580, D. melanogaster 290, *C. elegans* 568, mouse 400, human 429 (Methods).
+
+**⚠ Weaknesses and contradictions.** - Mismatch inside the paper, three places: the Abstract says the location of the boxes relative to the gene ends "is also identical" in all three domains, but the Results say the bacterial Box B is shifted three positions toward the gene start and the Conclusions say two bp positions (Abstract versus Results, 2.1.1 versus Conclusions).
+- Computational only: no binding, footprinting or mutation test, tRNA genes only (no SINE data of its own), no statistical test is given for the TBP-site calls, and the TBP, TFIIIC and TFIIIB contact hypotheses are the authors' reading of shape profiles (Results, 2.1.2; Discussion). Supplementary figures were not available.
+- Text slips: the Results call *E. coli* "Gram-positive" and B. subtilis "Gram-negative", which is the reverse of the usual classification (Results, 2.1.2); "TFIII3C" and "TFIIID" appear where TFIIIC and TFIIIB are probably meant, and "from position 18 ± 1" before the start is unclear (Results, 2.1.2; Conclusions) (reader's note).
+- Relation to Kramerov and Vassetzky 2005 (TGGCNNAGTGGN30-35GGTTCGANNCC): the SINE consensus fits inside Savina's boxes (TGGCNNAGTGG against TRGYnnARBGG; GGTTCGANNCC against GGTTCRAnYCY), so no conflict, and the paper itself says its Box B is the same as in SINEs. The A-B spacing depends on gene length because Box B is counted from the 3' end, whereas SINE spacing is given as 30-35 bp; the paper gives no spacing figure (reader's note).
+- Relation to Tatosyan 2020 (TATA-like boxes upstream of Pol III genes needed for B1/B2 promoter activity) and Cantarella 2024 (upstream motifs AP-1/TEAD at expressed Alus): this paper finds no strong TBP site upstream of mammalian tRNA genes (mouse and human logos only weakly informative) and concludes TBP is not a determinant, which sits uneasily with a requirement for TATA-like boxes at B1/B2; the two studied different elements (tRNA genes against SINE copies in reporter assays) (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+The data are high-confidence tRNA genes from GtRNAdb (tRNAscan-SE predictions), with 50 bp upstream sequence taken from GenBank by the GtRNAdb coordinates. Logos were drawn with WebLogo at 2.0 bits for the 50 + 30 bp window around the start and 0.4 bits for the upstream region, and at 2.0 bits for 60 bp aligned on the 3' end; the shape profiles were compared with 3,000 computer-simulated random 80-bp sequences and with earlier published Pol II promoter profiles (Figures 5-7; Methods).
+
+Shape results: the slide value in the upstream region is below that of random sequence in all organisms (negative slide is an A-DNA feature, so a B to A transition is considered likely); tRNA and mRNA profiles resemble each other only at the transcription start; inside the gene the large oscillations follow the base pairs of the cloverleaf and the A box. For *S. pombe* a roll minimum with higher bendability toward the major groove at -36 to -28 is read as the likely TBP site; A. thaliana has the same at -34 to -28. The DNase I data show no octanucleotide with a wide minor groove in any organism, which the authors read as lack of strong TBP binding. The profile of ultrasonic and DNase I cleavage inverts between the two strands when crossing the gene start, which the authors link to two promoter types around the start (intragenic Box A for TFIIIC, upstream region for TBP in TFIIIB). Most of the individual profiles (*E. coli*, B. subtilis, archaea, and all cleavage profiles other than *S. pombe* and A. thaliana) are in supplementary figures S1-S15, not available.
+
+**Quotes.**
+
+- "Representative tRNA gene sets of 11 organisms were taken from the GtRNAdb database." (Abstract)
+- "In all organisms without exception, the intragenic Box A is represented as the TRGYnnARBGG consensus located at positions +8/+18." (Results, 2.1.1)
+- "It turned out that the Box B consensus, GGTTCRAnYCY, is identical in bacteria, archaea, and eukaryotes and is the same as that known earlier for human tRNA genes and SINEs" (Results, 2.1.1)
+- "The same consensus of Box B in bacteria is shifted three positions towards the start of the genes." (Results, 2.1.1)
+- "In bacteria, Box B is shifted two bp positions to the center." (Conclusions)
+- "Well-expressed TBP binding positions are found only in *S. pombe* and A. thaliana" (Abstract)
+- "Therefore, the TBP is not a determinant regulator of transcription." (Conclusions)
+
+</details>
+
+<hr class="entry-sep" id="src-37">
+
+### Cantarella S, Vezzoli M, Carnevali D, Morselli M, Zemke NR, Montanini B, et al. (2024). Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. Nucleic Acids Res 52:9481-9500.
+
+[doi:10.1093/nar/gkae615](https://doi.org/10.1093/nar/gkae615) · [PubMed 39011896](https://pubmed.ncbi.nlm.nih.gov/39011896/) · Read: full text (Europe PMC PMC11381368 XML)
+
+**⚠ Supplement not checked.** The paper has supplementary material (Figures S1-S7; Tables S1-S2, as cited in the main text) that was not read for this entry; results resting on it are taken from the main text and legends only.
+
+The authors infected resting human lung fibroblasts (IMR90) with an adenovirus that makes only the small form of the E1A protein (e1a), or with a virus lacking E1A, and read Alu RNA from individual Alu copies by RNA-seq. With e1a, 1,783 Alus were expressed against 973 in mock cells, yet this is only 0.22% of the intergenic and antisense Alus. By ChIP-seq, TFIIIC was already on these Alus without e1a, while the TFIIIB subunit Bdp1 increased at the upregulated ones. The responsive Alus have enhancer-like marks (H3K4me1 gained, H3K27ac lost) and motifs for AP-1 and TEAD upstream. An e1a mutant that cannot bind the chromatin remodeler EP400 lost about 90% of the Alu activation, and knocking down EP400 blocked it for two tested Alus. Non-Alu Pol III genes (7SL, 7SK, U6, RNase P, a tRNA) did not respond. This is one cell type, one virus, with the key mechanism tested on two Alu loci by RT-qPCR; the A box and B box analysis is only mentioned ("data not shown").
+
+**Key findings.**
+
+- Of about 802,431 intergenic/antisense Alus, 1,783 were expressed after e1a (dl 1500), 974 with the E1A-deleted virus (dl 312) and 973 in mock; 1,805 expression-positive Alus in all; 666 more than in dl 312/mock; of 953 shared by dl 312 and dl 1500, 385 were differentially expressed and all but one went up; average Alu RNA rose about 4-fold (Results, first subsection, Figure 1, Table 1).
+- Only 0.22% of intergenic/antisense Alus were expressed with e1a, against 0.12% constitutively (Results, first subsection).
+- Subfamily: Alu S is enriched among expressed Alus (84.07% in dl 1500 against 60.43% of all annotated, enrichment 1.39), Alu J and Alu Y are under-represented (J 10.49% against 26.6%; Y 5.38% against 12.57%) (Table 1).
+- A and B box consensus of expressed Alus matches the tRNA-gene consensus (A-box TRGYnnAnnnG; B-box GWTCRAnnC) except that the last A-box position is C, not G (Results, "Alu expression"; data not shown).
+- Only 137 of 404,371 intergenic/antisense MIRs were expression-positive, with no e1a response (Results, first subsection, data not shown).
+- e1a raised Bdp1 (TFIIIB) at upstream positions of Alus without changing TFIIIC; about 90% of the Alus activated by wild-type e1a were not activated by the EP400-binding mutant (Results, second and fourth subsections, Figures 2, 5).
+
+**⚠ Weaknesses and contradictions.** - Number mismatch: the Methods give 802 571 intergenic/antisense Alus, the Results and Table 1 give 802 431 (Methods, "Alu proximity to protein-coding genes" versus Results, first subsection and Table 1). The Abstract says "hundreds of individual Alus"; Results give 666 more expressed and 385 differentially expressed, which fits.
+- The Abstract states that e1a acts by "promoting TFIIIB recruitment by Alu-bound TFIIIC", but TFIIIB was measured only through Bdp1, and the clear increase was shown for differentially expressed Alus in the top quartile; at all 1,805 expression-positive Alus the Bdp1 signal was weak and absent in mock cells (Results, second subsection, Figure 2C-D). The authors write "very likely TFIIIB" (Results).
+- The A and B box analysis and the MIR result are "data not shown"; whether the 22 Alus expressed only in dl 312/mock matter is not discussed (Results). Detection depends on unique read mapping, so Alus with identical neighbours are probably missed; the 0.22% is a lower bound and the authors say the figures may reflect detection limits (Results, first subsection).
+- One primary cell type, one virus; the key causal test (EP400 knockdown) used two Alu loci, two replicates and only 50-60% knockdown (Methods; Figure 6E). The model that e1a-induced Alu RNA acts as enhancer RNA is speculation (Discussion).
+- Compared with Varshney 2015 (Pol III at about 1,400 Alu, recruitment limiting): here expressed Alus number 973 in mock and 1,783 with e1a, a similar order; the finding that TFIIIB (Bdp1) rather than TFIIIC increases fits the idea that Pol III recruitment limits (reader's note).
+- Compared with Ferrari 2020 (TFIIIC at Alus without Pol III machinery; ADNP/ChAHP): here clusters 3 and 4 are TFIIIC without Bdp1 and are Alu-rich, which agrees; ChAHP components also appear at expressed Alus (Figure 4B). This differs in direction from Schnabl-Baumgartner 2026 (ChAHP blocks TFIIIB at mouse SINEs), but the species, cell type and readout differ (reader's note).
+- Compared with Tatosyan 2020 (TATA-like boxes upstream of Pol III genes needed for B1/B2 promoter activity): the upstream motifs found here are AP-1, TEAD and other Pol II-type factor motifs, not TATA-like boxes; the paper does not test upstream sequences functionally.
+- Compared with Kramerov and Vassetzky 2005 (consensus TGGCNNAGTGGN30-35GGTTCGANNCC): the A-box consensus here, TRGYnnAnnnG, is compatible with it, and the C at the last A-box position is a point the earlier consensus does not mention (reader's note).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Cells were G1-arrested IMR90 infected for 24 h at MOI 40 for dl 1500 and dl 312 (other MOIs were set for the mutants to equalise e1a), RNA-seq at about 60 million paired-end reads of 100 bases per sample for the first experiment and about 100 million 150-base reads for the mutant experiment, two replicates each (Methods). Reads aligned to GRCh38 with STAR, unique reads only; Alus needed at least 1,000 nt of coverage (5 paired-end reads) and the analysis was limited to intergenic and antisense Alus so that Alu RNA inside Pol II transcripts would not be counted. Replicate overlap was above 75% (Results, Supplementary Figure S1, not available).
+
+Chromatin: ChIP-seq of TFIIIC (GTF3C2) and Bdp1 gave four clusters; clusters 1 and 2 (TFIIIC and Bdp1, tRNA-gene rich) gain Bdp1 with e1a; clusters 3 and 4 (TFIIIC without Bdp1) are rich in Alu and MIR, and cluster 4 loses TFIIIC with e1a (Figure 2). Expression-positive Alus have an upstream peak of p300 and RB1, more open upstream chromatin and two nucleosomes also on random Alus (Results, Figure 3, Supplementary Figure S4). Motif search in the 200 bp upstream (against 20,000 random unexpressed Alus) gave AP-1 first, then TEAD1-4, NFIX, CTCF, ZBTB7A, ETV6, BHLHA15 and CEBPE; the Cistrome tool found POLR3A, POLR3D, GTF3C2, GTF3C5, TBP, all three ChAHP components (CHD4, ADNP, CBX3), YAP1, BRD4, JUN, FOSL1 and CEBPB at the expressed Alus (Figure 4). Expressed Alus lie closer to protein-coding gene start sites within 32 kb (Supplementary Figure S2, not available), but protein-coding genes near induced Alus did not change.
+
+Mutants: e1a binding mutants for RB, p300 and EP400 (MOI 160, 60, 6). The RB mutant gave slightly more changed Alus, the p300 mutant fewer, the EP400 mutant much fewer; Bdp1 at the Alus fell with the EP400 mutant (Figure 5). In K562 cells EP400 and H2A.Z are enriched at the 285 Alus expressed in both K562 and IMR90, and at 3,764 Alus expressed in K562 (Figure 6, from public ChIP-seq). siRNA against EP400 (50-60% depletion) did not raise Alu RNA in mock cells but abolished the e1a rise of AluSp and AluSc by RT-qPCR (two replicates).
+
+**Quotes.**
+
+- "Alu transcription is thought to mostly depend on the RNA polymerase (Pol) III machinery, through the recognition of A- and B-box promoter DNA sequences within the transcribed region by the multi-subunit transcription factor TFIIIC." (Introduction)
+- "Only 0.22% of the total intergenic/antisense Alu sequences could be detected as expressed after dl 1500 infection" (Results, first subsection)
+- "showing a substantial match with canonical tRNA gene-derived consensus sequences for the two internal control regions (A-box: TRGYnnAnnnG; B-box: GWTCRAnnC)" (Results, "Alu expression" subsection)
+- "only 137 were expression-positive" (Results, first subsection; MIR elements)
+- "the data suggest that Alu upregulation by e1a does not entail increased TFIIIC occupancy but does involve increased Bdp1" (Results, "e1a-dependent Alu derepression occurs through increased TFIIIB recruitment...")
+- "the internal pol III elements (A and B boxes) are likely to synergize with the upstream flanking region for Alu transcription" (Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-38">
+
+### Verstraten R, Cetraro P, Fitzpatrick AH, Alwie Y, Frommeyer YN, Loliashvili E, et al. (2026). Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. Nat Commun 17:143.
+
+[doi:10.1038/s41467-025-68230-1](https://doi.org/10.1038/s41467-025-68230-1) · [PubMed 41490974](https://pubmed.ncbi.nlm.nih.gov/41490974/) · Read: full text (Europe PMC PMC12775064 XML)
+
+**⚠ Supplement not checked.** The paper has supplementary material (Datasets S1-S3; Figures S1-S11; Tables S1-S4, as cited in the main text) that was not read for this entry; results resting on it are taken from the main text and legends only.
+
+The authors built DRAP3R, a nanopore direct RNA sequencing method that catches short RNAs with a 3' run of four or more U, which is what Pol III terminators leave. They removed poly(A) RNA and ribosomal RNA, ligated a special adapter to U-tailed RNAs, degraded unadapted RNA, and sequenced on RNA004 flow cells. In three human cell lines about 60 to 70% of aligned reads came from known Pol III genes, 362 tRNA genes were seen to be expressed (24 of 40 low-confidence tRNA genes had at least 10 reads), and eight ChIP-seq-suggested Pol III targets, including one Alu element (AluJb), gave RNA. Novel RNAs have A box and B box-like motifs and a nearby T-run, the type II layout. They also read pseudouridine and methyl-A modifications and the effect of herpes simplex virus (HSV-1). The study is in cultured human cells with two replicates for the infection and a threshold-based modification call.
+
+**Key findings.**
+
+- Each library gave 0.925 to 2.611 million reads; modal length about 140 nt including a roughly 70-nt adapter; with optimised alignment (bwa mem -W 13 -k 6 -T 20 -x ont2d) more than 99.9% of reads aligned, against 33.2% with minimap2 -ax map-ont (Results, first and second subsections, Supplementary Figure S1d).
+- About 60 to 70% of read alignments fell in known Pol III genes and pseudogenes (pseudogenes 0.8-1%), 2 to 3% in Pol II transcripts (mainly U1 and U2), about 5% did not match any annotation (Results, "DRAP3R is highly selective for poly(U) RNAs", Figure 1c).
+- tRNA genes: GtRNAdb predicts 619 human tRNA genes, 429 high-confidence; 362 distinct tRNA genes had at least five reads (mapQ at least 10), of which 322 high-confidence; of 40 low-confidence genes, 24 had 10 or more unique alignments and six had hundreds to thousands (Results, same subsection).
+- Of eight ChIP-seq-suggested putative Pol III genes, four are now high-confidence tRNA genes, two putative tRNA genes, one is an Alu/SINE element (AluJb_SINE_Alu, reported as a Pol III target by Canella et al.) and one is nc111; RNA from every one was seen in all three cell lines, with A and B box-like motifs and 3' poly(T) tracts 100 to 250 nt downstream of the Pol III subunit binding site (Results, "DRAP3R expands the RNA polymerase III transcriptome", Figure 2).
+- Six additional novel putative Pol III genes were found in the authors' own data; at 50 micrograms per millilitre alpha-amanitin, six of the eight tested candidates were unaffected and two (novel tx 1 and 6) fell together with Pol II RNAs (Results, same subsection, Figure 2b).
+- Pseudouridine (confidence above 0.98) was 0.5 to 1% of U sites; sites at tRNA positions 13, 27-28, 31/32, 35/36, 55 and 65; 11 m6A and 24 pseudouridine sites outside tRNAs in 15 transcript isoforms; HSV-1 infection raised about 50 pre-tRNAs and lowered pseudouridine stoichiometry (Results, later subsections, Figures 4-6).
+
+**⚠ Weaknesses and contradictions.** - The method captures only RNAs with a 3' poly(U) tract of four or more nt after removal of poly(A) RNA, so polyadenylated Pol III SINE transcripts (Lari 2025 for B2; Borodulina 2025) would be removed by design, and only one Alu locus is treated; Alu or B2 transcription in general cannot be judged from this paper (Results, first subsection; reader's note). The method also gives no 5' end sequence (Discussion).
+- The count of candidate genes is hard to follow: the Results speak of eight ChIP-seq-suggested genes and of six additional ones found in the authors' own data, but the alpha-amanitin assay tests "8 candidate" RNAs and Figure 2a shows eight; which of them include the AluJb locus, and whether the AluJb is one of the two amanitin-sensitive RNAs (novel tx 1 and 6), is not stated in the main text (Results, same subsection; Figure 2 legend; Supplementary Table 3, not available) (reader's note).
+- The modification calls rest on a probability cut-off of 0.98 chosen from in-vitro transcribed controls; the authors say it "does not establish a null model" and that false positives remain possible, and the HSV-1 result has two replicates and two time points; no spike-in means counts are relative (Results, Discussion).
+- Alpha-amanitin at 50 micrograms per millilitre is a dose-dependent Pol III inhibitor, so the "insensitive therefore Pol III" argument is indirect; the authors acknowledge the two sensitive RNAs may need Pol II activity (Results; Discussion).
+- Compared with Canella 2010: this paper supports at least one of the few SINE sites reported there as a Pol III target (an AluJb) with RNA in three cell lines, but with one locus it neither confirms nor contradicts the "few SINEs bound" picture (reader's note). Compared with Barski 2010: Barski found 177 novel Pol III sites and RNA at 42%; here eight reported ChIP-seq genes are confirmed and six new ones added, so ChIP-seq novelty is only partly confirmed by RNA (reader's note).
+- No numeric mismatch found between Abstract and Results (the Abstract carries no counts). The Introduction says "in excess of 400 tRNA genes", which agrees with 429 high-confidence in the Results.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Cells were ARPE-19 (two replicates plus a La-protein siRNA run), normal human dermal fibroblasts and CRO-AP5 B lymphoma cells (high EBER2, modal length about 220 nt), plus a standard poly(A) direct-RNA run and a pool of in-vitro transcribed RNAs (RN7SK, three tRNAs, EBER2) as modification-free controls (Results, first subsection). Alignments needed 25% overlap with an annotation (Gencode v45, GtRNAdb) to be assigned. The Dorado basecaller trimmed adapters unreliably on poly(U) reads, so no trimming was used and adapters were soft-clipped by bwa (Results, second subsection).
+
+La protein knock-down raised the 5' to 3' decay rate of some pre-tRNAs (for example tRNA-Trp-CCA-2-1, tRNA-Tyr-GTA-2-1) but not of other Pol III RNAs, with the caveat of a single knock-down dataset (Results, Figure 3). A comparison with mature tRNA nanopore sequencing (nano-tRNA-Seq, adapted by the authors) showed that pseudouridine at 13, 32, 55 and 59 is present in the pre-tRNA, while m1G at 9 and 50, dihydrouridine at 20 and mcm5s2U at 35 appear later (Figure 5g). Of the modified sites about 32% of pseudouridine and about 5% of m6A sites had stoichiometry above 10%. In the HSV-1 experiment (MOI 10, 6 and 12 hours, two replicates) a few poly(U) reads align near Pol II start sites of the viral genome, which the authors say may be Pol II RNAs caught at poly(T) tracts (Results, last subsection).
+
+**Quotes.**
+
+- "Here, DRAP3R identified RNAs originating from each of these locations for all three cell lines" (Results, "DRAP3R expands the RNA polymerase III transcriptome")
+- "one comprises an Alu/SINE element (AluJb_SINE_Alu) reported as a Pol III binding target by Canella et al." (Results, same subsection)
+- "along with short 3’ poly(T) tracts between 100 and 250 nt downstream of the relevant Pol III subunit binding site" (Results, same subsection)
+- "we observe expression of 362 distinct tRNA genes with read alignment counts between 5 to >30,000" (Results, "DRAP3R is highly selective for poly(U) RNAs")
+- "Of the 40 low-confidence tRNA genes, 24 were supported by 10 or more unique read alignments" (Results, same subsection)
+- "This combination of sequence elements is characteristic of type 2 promoter architecture" (Results, "DRAP3R expands the RNA polymerase III transcriptome")
+
+</details>
+
 ## Queue: papers still to be digested
 
 Tier 1 = cited on the A/B box page; 2 = other SINE papers of the research; 3 = the rest. Processed a few at a time.
@@ -1478,14 +1706,9 @@ wait for a download list.
 | 1 | 2000 | Roy AM | Upstream flanking sequences and transcription of SINEs. | PDF needed from the owner (not in Europe PMC) | [10.1006/jmbi.2000.4027](https://doi.org/10.1006/jmbi.2000.4027) |
 | 1 | 2000 | Alemán C | Cis-acting influences on Alu RNA levels. | PDF needed from the owner (Europe PMC has only a scan) | [10.1093/nar/28.23.4755](https://doi.org/10.1093/nar/28.23.4755) |
 | 1 | 2008 | Borodulina OR | Transcripts synthesized by RNA polymerase III can be polyadenylated in an AAUAAA-dependent manner. | PDF needed from the owner (Europe PMC has only a scan) | [10.1261/rna.1006608](https://doi.org/10.1261/rna.1006608) |
-| 1 | 2010 | Barski A | Pol II and its associated epigenetic marks are present at Pol III-transcribed noncoding RNA genes. | open full text (Europe PMC), fetched in a later batch | [10.1038/nsmb.1806](https://doi.org/10.1038/nsmb.1806) |
 | 1 | 2016 | Borodulina OR | Polyadenylation of RNA transcribed from mammalian SINEs by RNA polymerase III: Complex requirements for nucleotide sequences. | PDF needed from the owner (not in Europe PMC) | [10.1016/j.bbagrm.2015.12.003](https://doi.org/10.1016/j.bbagrm.2015.12.003) |
 | 1 | 2018 | Abascal-Palacios G | Structural basis of RNA polymerase III transcription initiation. | PDF needed from the owner (not in Europe PMC) | [10.1038/nature25441](https://doi.org/10.1038/nature25441) |
-| 1 | 2018 | Vorländer MK | Molecular mechanism of promoter opening by RNA polymerase III. | open full text (Europe PMC), fetched in a later batch | [10.1038/nature25440](https://doi.org/10.1038/nature25440) |
 | 1 | 2021 | Ustyantsev IG | Identification of nucleotide sequences and some proteins involved in polyadenylation of RNA transcribed by Pol III from SINEs. | PDF needed from the owner (Europe PMC has only a scan) | [10.1080/15476286.2020.1857942](https://doi.org/10.1080/15476286.2020.1857942) |
-| 1 | 2024 | Cantarella S | Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. | open full text (Europe PMC), fetched in a later batch | [10.1093/nar/gkae615](https://doi.org/10.1093/nar/gkae615) |
-| 1 | 2024 | Savina EA | Structural Features of DNA in tRNA Genes and Their Upstream Sequences. | open full text (Europe PMC), fetched in a later batch | [10.3390/ijms252111758](https://doi.org/10.3390/ijms252111758) |
-| 1 | 2026 | Verstraten R | Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. | open full text (Europe PMC), fetched in a later batch | [10.1038/s41467-025-68230-1](https://doi.org/10.1038/s41467-025-68230-1) |
 | 2 | 1979 | De Robertis EM | Transcription and processing of cloned yeast tyrosine tRNA genes microinjected into frog oocytes. | PDF needed from the owner (not in Europe PMC) | [10.1038/278137a0](https://doi.org/10.1038/278137a0) |
 | 2 | 1981 | Duncan CH | Structural analysis of templates and RNA polymerase III transcripts of Alu family sequences interspersed among the human beta-like globin genes. | PDF needed from the owner (not in Europe PMC) | [10.1016/0378-1119(81)90007-x](https://doi.org/10.1016/0378-1119(81)90007-x) |
 | 2 | 1981 | Haynes SR | Low molecular weight RNAs transcribed in vitro by RNA polymerase III from Alu-type dispersed repeats in Chinese hamster DNA are also found in vivo. | PDF needed from the owner (Europe PMC has only a scan) | [10.1073/pnas.78.10.6130](https://doi.org/10.1073/pnas.78.10.6130) |
