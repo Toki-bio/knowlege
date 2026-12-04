@@ -22,7 +22,7 @@ Around the boxes, three further cis layers are now documented. First, a TATA-lik
 
 ## Timeline of discoveries, 1978–2026
 
-The table runs from the first oocyte-injection assays to the 2026 papers. Coordinates are quoted with the reference point each source used.
+The table runs from the 1978 oocyte-injection assays to the 2026 papers. Coordinates are quoted with the reference point each source used.
 
 | Year | Discovery | Source |
 |---|---|---|
