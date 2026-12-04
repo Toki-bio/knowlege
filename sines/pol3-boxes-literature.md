@@ -23,34 +23,102 @@ MIR = mammalian-wide interspersed repeat; nt = nucleotide; bp = base pair; ES ce
 full-text XML (these have no printed pages, so locators are section names); pages without a usable text layer were read from page
 images. Every quote was matched word for word against the text extracted from the same PDF or XML (only whitespace, line
 breaks and line-end hyphens may differ); quotes read from page images are marked "transcribed from scan" and were not
-machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 38 of
+machine-checked. Box strings are given as printed, with each paper's own numbering. Sources done: 41 of
 278.
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (38)</h2>
-<p class="lit-index-sec">1. Discovery of the split promoter in tRNA and 5S genes (1981-1990)</p>
-<ol><li value="1"><a href="#src-1">Galli et al. 1981 - Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements</a></li><li value="2"><a href="#src-2">Hofstetter et al. 1981 - A split promoter for a eucaryotic tRNA gene</a></li><li value="3"><a href="#src-3">Ciliberto et al. 1983 - Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III</a></li><li value="4"><a href="#src-4">Kassavetis et al. 1990 - <em>S. cerevisiae</em> TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors</a></li></ol>
+<h2 id="index-of-works">Index of works (41)</h2>
+<p class="lit-index-sec">1. Discovery of the split promoter in tRNA and 5S genes (1978-1990)</p>
+<ol><li value="1"><a href="#src-1">Kressmann et al. 1978 - Transcription of cloned tRNA gene fragments and subfragments injected into the oocyte nucleus of <em>Xenopus laevis</em></a></li><li value="2"><a href="#src-2">Schmidt et al. 1978 - Specific transcription of eukaryotic tRNA genes in <em>Xenopus</em> germinal vesicle extracts</a></li><li value="3"><a href="#src-3">Galli et al. 1981 - Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements</a></li><li value="4"><a href="#src-4">Hofstetter et al. 1981 - A split promoter for a eucaryotic tRNA gene</a></li><li value="5"><a href="#src-5">Ciliberto et al. 1983 - Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III</a></li><li value="6"><a href="#src-6">Kassavetis et al. 1990 - <em>S. cerevisiae</em> TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors</a></li></ol>
 <p class="lit-index-sec">2. Reviews, consensus strings and weight matrices</p>
-<ol><li value="5"><a href="#src-5">Ciliberto et al. 1983 - Transcription by RNA polymerase III</a></li><li value="6"><a href="#src-6">Geiduschek &amp; Tocchini-Valentini 1988 - Transcription by RNA polymerase III</a></li><li value="7"><a href="#src-7">Fichant &amp; Burks 1991 - Identifying potential tRNA genes in genomic DNA sequences</a></li><li value="8"><a href="#src-8">Pavesi et al. 1994 - Identification of new eukaryotic tRNA genes in genomic DNA databases by a multistep weight matrix analysis of transcriptional control regions</a></li></ol>
+<ol><li value="7"><a href="#src-7">Ciliberto et al. 1983 - Transcription by RNA polymerase III</a></li><li value="8"><a href="#src-8">Geiduschek &amp; Tocchini-Valentini 1988 - Transcription by RNA polymerase III</a></li><li value="9"><a href="#src-9">Fichant &amp; Burks 1991 - Identifying potential tRNA genes in genomic DNA sequences</a></li><li value="10"><a href="#src-10">Pavesi et al. 1994 - Identification of new eukaryotic tRNA genes in genomic DNA databases by a multistep weight matrix analysis of transcriptional control regions</a></li></ol>
 <p class="lit-index-sec">3. SINEs found, and their tRNA origin (1979-1991)</p>
-<ol><li value="9"><a href="#src-9">Kramerov et al. 1979 - Long double-stranded sequences (dsRNA-B) of nuclear pre-mRNA consist of a few highly abundant classes of sequences: evidence from DNA cloning experiments</a></li><li value="10"><a href="#src-10">Krayev et al. 1980 - The nucleotide sequence of the ubiquitous repetitive DNA sequence B1 complementary to the most abundant class of mouse fold-back RNA</a></li><li value="11"><a href="#src-11">Krayev et al. 1982 - Ubiquitous transposon-like repeats B1 and B2 of the mouse genome: B2 sequencing</a></li><li value="12"><a href="#src-12">Daniels &amp; Deininger 1985 - Repeat sequence families derived from mammalian tRNA genes</a></li><li value="13"><a href="#src-13">Sakamoto &amp; Okada 1985 - Rodent type 2 Alu family, rat identifier sequence, rabbit C family, and bovine or goat 73-bp repeat may have evolved from tRNA genes</a></li><li value="14"><a href="#src-14">Daniels &amp; Deininger 1991 - Characterization of a third major SINE family of repetitive sequences in the galago genome</a></li></ol>
+<ol><li value="11"><a href="#src-11">Kramerov et al. 1979 - Long double-stranded sequences (dsRNA-B) of nuclear pre-mRNA consist of a few highly abundant classes of sequences: evidence from DNA cloning experiments</a></li><li value="12"><a href="#src-12">Krayev et al. 1980 - The nucleotide sequence of the ubiquitous repetitive DNA sequence B1 complementary to the most abundant class of mouse fold-back RNA</a></li><li value="13"><a href="#src-13">Krayev et al. 1982 - Ubiquitous transposon-like repeats B1 and B2 of the mouse genome: B2 sequencing</a></li><li value="14"><a href="#src-14">Daniels &amp; Deininger 1985 - Repeat sequence families derived from mammalian tRNA genes</a></li><li value="15"><a href="#src-15">Sakamoto &amp; Okada 1985 - Rodent type 2 Alu family, rat identifier sequence, rabbit C family, and bovine or goat 73-bp repeat may have evolved from tRNA genes</a></li><li value="16"><a href="#src-16">Sakamoto &amp; Okada 1985 - 5-Methylcytidylic modification of in vitro transcript from the rat identifier sequence; evidence that the transcript forms a tRNA-like structure</a></li><li value="17"><a href="#src-17">Daniels &amp; Deininger 1991 - Characterization of a third major SINE family of repetitive sequences in the galago genome</a></li></ol>
 <p class="lit-index-sec">4. Transcription of SINEs and box mutations</p>
-<ol><li value="15"><a href="#src-15">Perez-Stable et al. 1984 - Distinctive sequence organization and functional programming of an Alu repeat promoter</a></li><li value="16"><a href="#src-16">Martignetti &amp; Brosius 1995 - BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript</a></li><li value="17"><a href="#src-17">Shaikh et al. 1997 - cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts</a></li><li value="18"><a href="#src-18">Schmid 1998 - Does SINE evolution preclude Alu function?</a></li><li value="19"><a href="#src-19">Dewannieux &amp; Heidmann 2005 - L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells</a></li><li value="20"><a href="#src-20">Koval et al. 2011 - Additional box B of RNA polymerase III promoter in SINE B1 can be functional</a></li></ol>
+<ol><li value="18"><a href="#src-18">Perez-Stable et al. 1984 - Distinctive sequence organization and functional programming of an Alu repeat promoter</a></li><li value="19"><a href="#src-19">Martignetti &amp; Brosius 1995 - BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript</a></li><li value="20"><a href="#src-20">Shaikh et al. 1997 - cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts</a></li><li value="21"><a href="#src-21">Schmid 1998 - Does SINE evolution preclude Alu function?</a></li><li value="22"><a href="#src-22">Dewannieux &amp; Heidmann 2005 - L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells</a></li><li value="23"><a href="#src-23">Koval et al. 2011 - Additional box B of RNA polymerase III promoter in SINE B1 can be functional</a></li></ol>
 <p class="lit-index-sec">5. SINE structure reviews and genome-wide Pol III occupancy</p>
-<ol><li value="21"><a href="#src-21">Kramerov &amp; Vassetzky 2005 - Short retroposons in eukaryotic genomes</a></li><li value="22"><a href="#src-22">Gogolevsky et al. 2009 - 5S rRNA-derived and tRNA-derived SINEs in fruit bats</a></li><li value="23"><a href="#src-23">Akasaki et al. 2010 - Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish</a></li><li value="24"><a href="#src-24">Canella et al. 2010 - Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells</a></li><li value="25"><a href="#src-25">Schnabl-Baumgartner et al. 2026 - ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment</a></li></ol>
+<ol><li value="24"><a href="#src-24">Kramerov &amp; Vassetzky 2005 - Short retroposons in eukaryotic genomes</a></li><li value="25"><a href="#src-25">Gogolevsky et al. 2009 - 5S rRNA-derived and tRNA-derived SINEs in fruit bats</a></li><li value="26"><a href="#src-26">Akasaki et al. 2010 - Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish</a></li><li value="27"><a href="#src-27">Canella et al. 2010 - Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells</a></li><li value="28"><a href="#src-28">Schnabl-Baumgartner et al. 2026 - ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment</a></li></ol>
 <p class="lit-index-sec">6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)</p>
-<ol><li value="26"><a href="#src-26">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="27"><a href="#src-27">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="28"><a href="#src-28">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="29"><a href="#src-29">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li><li value="30"><a href="#src-30">Ferrari et al. 2020 - TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation</a></li><li value="31"><a href="#src-31">Lari et al. 2025 - RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection</a></li></ol>
+<ol><li value="29"><a href="#src-29">Varshney et al. 2015 - SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation</a></li><li value="30"><a href="#src-30">Tatosyan et al. 2020 - TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences</a></li><li value="31"><a href="#src-31">Stasenko et al. 2023 - Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III</a></li><li value="32"><a href="#src-32">Borodulina et al. 2025 - Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells</a></li><li value="33"><a href="#src-33">Ferrari et al. 2020 - TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation</a></li><li value="34"><a href="#src-34">Lari et al. 2025 - RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection</a></li></ol>
 <p class="lit-index-sec">7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)</p>
-<ol><li value="32"><a href="#src-32">Moldovan et al. 2025 - Identification of a minimal Alu domain required for retrotransposition</a></li><li value="33"><a href="#src-33">Ustyantsev et al. 2026 - Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation</a></li></ol>
+<ol><li value="35"><a href="#src-35">Moldovan et al. 2025 - Identification of a minimal Alu domain required for retrotransposition</a></li><li value="36"><a href="#src-36">Ustyantsev et al. 2026 - Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation</a></li></ol>
 <p class="lit-index-sec">8. Pol III machinery at its genes and at SINEs: structure, chromatin, transcriptome (2010-2026)</p>
-<ol><li value="34"><a href="#src-34">Vorländer et al. 2018 - Molecular mechanism of promoter opening by RNA polymerase III</a></li><li value="35"><a href="#src-35">Barski et al. 2010 - Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes</a></li><li value="36"><a href="#src-36">Savina et al. 2024 - Structural features of DNA in tRNA genes and their upstream sequences</a></li><li value="37"><a href="#src-37">Cantarella et al. 2024 - Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler</a></li><li value="38"><a href="#src-38">Verstraten et al. 2026 - Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing</a></li></ol>
+<ol><li value="37"><a href="#src-37">Vorländer et al. 2018 - Molecular mechanism of promoter opening by RNA polymerase III</a></li><li value="38"><a href="#src-38">Barski et al. 2010 - Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes</a></li><li value="39"><a href="#src-39">Savina et al. 2024 - Structural features of DNA in tRNA genes and their upstream sequences</a></li><li value="40"><a href="#src-40">Cantarella et al. 2024 - Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler</a></li><li value="41"><a href="#src-41">Verstraten et al. 2026 - Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
-## 1. Discovery of the split promoter in tRNA and 5S genes (1981-1990)
+## 1. Discovery of the split promoter in tRNA and 5S genes (1978-1990)
 
 <hr class="entry-sep" id="src-1">
+
+### Kressmann A, Clarkson SG, Pirrotta V, Birnstiel ML (1978). Transcription of cloned tRNA gene fragments and subfragments injected into the oocyte nucleus of *Xenopus laevis*. Proc Natl Acad Sci USA 75:1176-1180.
+
+[doi:10.1073/pnas.75.3.1176](https://doi.org/10.1073/pnas.75.3.1176) · [PubMed 274710](https://pubmed.ncbi.nlm.nih.gov/274710/) · Read: full text (Kressmann_1978_PNAS.pdf)
+
+The authors injected a cloned 3.18-kb *Xenopus laevis* DNA fragment (clone Xt210) that carries tRNA-Met genes into the nucleus of frog oocytes, together with labelled GTP. The oocytes made large amounts of 4S RNA, including a tRNA-Met that matched the natural one by RNase T1 fingerprint. They then cut the fragment at its single Sst I site into a 1.76-kb left arm and a 1.42-kb right arm and injected each half separately. Both halves were transcribed, each giving its own subset of the RNAs of the whole fragment, so the genes of one half do not need the genes of the other. The authors conclude that the fragment has at least two transcriptional units. The paper does not map any promoter: it does not say whether the control region lies inside the gene or in the 5' flank. It is a method and proof-of-principle paper, with fragment-level resolution only.
+
+**Key findings.**
+
+- Injection of the intact 3.18-kb fragment gave strongly enhanced 4S RNA synthesis, which "can account for 30-70% of the incorporated GTP in 4-7 hr"; 2 and 4 ng of DNA per oocyte gave the same extent, so both doses are saturating (p. 1178).
+- Spot C of the injected-oocyte RNA had the same RNase T1 fingerprint as tRNA-Met isolated from somatic cell RNA by hybridisation to the cloned fragment, except for the unlabelled 3' terminal oligonucleotide (CUACCA-OH); the authors conclude oocytes make tRNA-Met "faithfully and in fully modified form" (p. 1178). Estimated synthesis rate about 6 x 10^9 tRNA-Met molecules per hour per oocyte injected with 2 ng DNA (pp. 1176, 1178).
+- Gene layout of the fragment (Fig. 4, p. 1179): two tRNA-Met genes on the same strand about 0.35 kb apart in the left half, and at least two further 4S RNA genes to the right of the Sst I site; the left Sst I fragment is 1.76 kb, the right 1.42 kb (pp. 1178-1179).
+- Each Sst I half was transcribed "although at a somewhat decreased rate" and gave RNA components unique to it; together they accounted for all spots of the intact fragment except one 4S-5S component, and only one 4S spot (B) was underrepresented (Fig. 2 c, d; p. 1179).
+- The authors suggest the Sst I site lies "in or near a sequence important for their transcription" for the lost components (p. 1180).
+
+**⚠ Weaknesses and contradictions.** Mapping is at the level of two restriction halves; no promoter, flank or intragenic region is localised, and the "sequence important for their transcription" is an inference from one lost component (p. 1180). Identification of the tRNA-Met product rests on fingerprints of one spot; the authors themselves say more rigorous criteria are needed to prove faithful transcription (p. 1180). The paper therefore says nothing about where the promoter lies; the intragenic location came from Hofstetter 1981 (split promoter, two intragenic blocks in *Xenopus* tRNA-Met, front element 8-13 and back element 51-72, 5' flank dispensable) and Galli 1981 (nt 13-20 and 51-64 of tRNA-Leu; A and B blocks), on the same gene family and the same oocyte system (reader's note: these are the follow-ups of this injection method). No direct conflict with another source.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+DNA came from clone Xt210 (HindIII fragment of 3.18 kb), and the 1.76 and 1.42 kb pieces were prepared from Sst I digests; oocytes (stage V and VI) were centrifuged onto a nylon net so the nucleus could be located under the pigment ring, then about 20 nl containing 2-4 ng DNA and labelled GTP was injected per oocyte and incubated 4-7 h at 18 degrees (p. 1177). About 50 percent of injected oocytes transcribed, taken as those that received DNA in the nucleus (p. 1178). The centrifuged oocytes incorporated GTP at 1.55 pmol per oocyte per hour, 70 percent of the initial rate of uncentrifuged stage VI oocytes (p. 1178).
+
+Products were analysed on a 3.5 % polyacrylamide / 0.5 % agarose gel (Fig. 1, p. 1177), where tDNA injection gave 4S RNA and minor 4S-5S, 5S and 200-250 nt species, and on two-dimensional gels of the 3S-10S fraction (Fig. 2, p. 1178): four major and two minor 4S spots and at least three minor 4S-5S spots. Only two stable RNAs of cultured X. laevis kidney cells hybridise with the cloned fragment (spots alpha and beta); they co-migrate with injected-oocyte spots A and C (p. 1178). The authors argue against a polycistronic precursor because each half still yields its RNAs (p. 1179). They add that the extra RNAs may be tRNA precursors or oocyte-specific transcripts, and that stricter criteria are needed to prove faithful transcription (p. 1180). The paper discusses no sequence, no deletion mutant and no flank.
+
+**Quotes.**
+
+- "When the tDNA fragment is cleaved into two halves with the restriction endonuclease Sst I, each injected half gives rise to a subset of the RNAs produced after injection of the intact fragment." (p. 1176; Abstract)
+- "We conclude that 4S RNA synthesis from either half of this tDNA fragment does not require the presence of the 4S RNA genes in the other half." (p. 1179; Results)
+- "The results suggest that this is not the case and that there are, instead, at least two transcriptional units on this cloned tDNA fragment (Fig. 2)." (p. 1180; Discussion)
+- "Most simply, this suggests that these two components are interrelated and that the cleavage site is in or near a sequence important for their transcription." (p. 1180; Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-2">
+
+### Schmidt O, Mao JI, Silverman S, Hovemann B, Soll D (1978). Specific transcription of eukaryotic tRNA genes in *Xenopus* germinal vesicle extracts. Proc Natl Acad Sci USA 75:4819-4823.
+
+[doi:10.1073/pnas.75.10.4819](https://doi.org/10.1073/pnas.75.10.4819) · [PubMed 105357](https://pubmed.ncbi.nlm.nih.gov/105357/) · Read: full text (Schmidt_1978_PNAS.pdf)
+
+The authors asked whether cloned tRNA genes from other species can be transcribed in a cell-free extract of *Xenopus* germinal vesicles (oocyte nuclei), which was already known to transcribe 5S DNA. They used plasmid pCIT12 (a 9.3-kb *Drosophila melanogaster* DNA piece with genes for tRNA-Lys, tRNA-Arg and tRNA-Asn) and plasmid pYM7 (a 2.5-kb *Schizosaccharomyces pombe* HindIII fragment with an unknown tRNA gene). Both gave tRNA-sized products and 5S-sized precursors, while the parent vector ColE1 gave virtually none. Low alpha-amanitin did not stop 4S synthesis and high concentrations did, which points to RNA polymerase III. One product (RNA-5) was shown by fingerprinting to be mature *Drosophila* tRNA-Lys, made through a larger unmodified precursor. The paper does not map a promoter; it offers the system as a tool to do so.
+
+**Key findings.**
+
+- pCIT12: *Drosophila* tRNA-Lys hybridised to Hpa I/EcoRI fragments B (1.47 kb), D (0.85 kb) and G (0.50 kb), tRNA-Arg to fragment A (8.9 kb); tRNA-Asn to B, G and I (0.27 kb), possibly A (Fig. 1, p. 4820). The assignments are said to match Davidson's tRNA-1 to tRNA-4 and in situ hybridisation to 42A on chromosome 2R (p. 4820).
+- Transcription of pCIT12 gave at least seven RNA species (Fig. 3B, p. 4821): species 2, 4, 5, 6 and 7 of tRNA length, species 1 and 3 of 5S RNA length; RNA-5 hybridised like tRNA-Lys, RNA-6 and RNA-7 like tRNA-Arg, RNA-2 to fragment B and RNA-4 to G and I (p. 4821).
+- Template amounts: optimal DNA 0.03-0.05 microgram per microlitre of extract; incorporation linear for at least 3 h; supercoiled DNA several-fold better than S1-relaxed DNA (p. 4821). A 120-min pCIT12 reaction gave 7000 dpm per microlitre, 0.7 % of input radioactivity (p. 4821).
+- RNA-5 was fingerprinted: 5' end pG-C, 3' end C-C-A-OH; ribothymidine and all three pseudouridines formed, m1A only in fractional amounts, while m2G, D, t6A, m5C, Tm and m7G were absent (Tables 1 and 2, p. 4822). Short incubation (20 min) showed larger precursors p3 and p7; RNA-1 and RNA-3 are precursors of RNA-4 and RNA-5 (pp. 4822-4823).
+- Low alpha-amanitin lowered non-specific transcription of vector DNA but not the pYM7 4S product, while higher concentrations virtually abolished the tRNA-gene transcription; the authors read this as RNA polymerase III (Fig. 2, p. 4820; concentrations are garbled in the text layer and not used).
+
+**⚠ Weaknesses and contradictions.** Whole plasmids, not defined fragments, were used, so no region is mapped; the assignment of transcripts to genes rests on hybridisation and, for one species, fingerprinting (p. 4821). The extract was not optimised and incompletely washed, so processing and modification results are tentative (p. 4822). Where the control region lies is left open by the authors, and the later answer was an intragenic split promoter (Hofstetter 1981; Galli 1981), for which the extract system became one of the tools (reader's note). The authors expected the extract to work for mammalian tRNA genes but did not test it (p. 4822). Overlap with Kressmann 1978: both show *Xenopus* nuclear systems transcribe tRNA genes, and the 1978 Schmidt paper cites it for undermodified m7G in the oocyte product (p. 4822); no conflict.
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Extracts were made as in Birkenmeier, Brown and Jordan: germinal vesicles from stage V and VI oocytes were ruptured in J buffer and the 5000 g supernatant was used within minutes; incubation mixtures held 75 % extract by volume, 0.2 mM each unlabelled NTP and 0.01 mM [alpha-32P]NTP, at 23-24 degrees for up to 180 min; alpha-amanitin at 5 micrograms per ml was added routinely in later experiments (p. 4819). Product identity for pCIT12 was shown by hybridising labelled RNA to the separated restriction fragments, which the authors call "strong evidence" though "not proof" (p. 4821). Only *Drosophila* tRNA-Lys has a known sequence, so only RNA-5 could be sequenced (p. 4821).
+
+In the Discussion the authors say that accurate initiation cannot be shown in vitro; the size of precursors suggests initiation "at or close to the true site". They note unpublished transcription of *S. cerevisiae* tRNA genes in pBR313 giving precursors with intervening sequences and dimeric precursors, and of *Drosophila* or *S. pombe* tRNA genes in ColE1, pMB9 and pBR322 backbones (p. 4822). They propose that sequence analysis of a cloned gene and of its first precursor product should indicate the presumptive promoter and terminator, and that in vitro chemical modification of these regions followed by transcription tests should permit "the definitive localization of these sites" (p. 4822).
+
+**Quotes.**
+
+- "Cloned tRNA genes from *Drosophila* and from yeast have been transcribed faithfully in extracts prepared from *Xenopus* germinal vesicles." (p. 4819; Abstract)
+- "The enzyme appears to recognize selectively transcription initiation sites of tRNA genes; only on a low level of transcription of DNA regions devoid of tRNA genes was observed." (p. 4822; Discussion)
+- "It provides a system in which the DNA regions responsible for the initiation and termination of transcription of these genes can be studied." (p. 4822; Discussion)
+- "Therefore it is unlikely that only certain bacterial plasmid DNAs allow the specific transcription of cloned tRNA genes." (p. 4822; Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-3">
 
 ### Galli G, Hofstetter H, Birnstiel ML (1981). Two conserved sequence blocks within eukaryotic tRNA genes are major promoter elements. Nature 294:626-631.
 
@@ -86,7 +154,7 @@ Fig. 4a (p. 629) is a frequency profile of the most common nucleotide at each po
 
 </details>
 
-<hr class="entry-sep" id="src-2">
+<hr class="entry-sep" id="src-4">
 
 ### Hofstetter H, Kressmann A, Birnstiel ML (1981). A split promoter for a eucaryotic tRNA gene. Cell 24:573-585.
 
@@ -121,7 +189,7 @@ Insertion mutants have the same 5' ends as wild type by RNase T1 fingerprints (F
 
 </details>
 
-<hr class="entry-sep" id="src-3">
+<hr class="entry-sep" id="src-5">
 
 ### Ciliberto G, Raugei G, Costanzo F, Dente L, Cortese R (1983). Common and interchangeable elements in the promoters of genes transcribed by RNA polymerase III. Cell 32:725-733.
 
@@ -156,7 +224,7 @@ The discussion (p. 730) states that in the maxigene the start keeps a fixed dist
 
 </details>
 
-<hr class="entry-sep" id="src-4">
+<hr class="entry-sep" id="src-6">
 
 ### Kassavetis GA, Braun BR, Nguyen LH, Geiduschek EP (1990). *S. cerevisiae* TFIIIB is the transcription initiation factor proper of RNA polymerase III, while TFIIIA and TFIIIC are assembly factors. Cell 60:235-245.
 
@@ -193,7 +261,7 @@ The discussion calls TFIIIB the central factor of yeast Pol III and a functional
 
 ## 2. Reviews, consensus strings and weight matrices
 
-<hr class="entry-sep" id="src-5">
+<hr class="entry-sep" id="src-7">
 
 ### Ciliberto G, Castagnoli L, Cortese R (1983). Transcription by RNA polymerase III. Curr Top Dev Biol 18:59-88.
 
@@ -231,7 +299,7 @@ Fig. 4 (p. 79) draws all Pol III gene types on one scale: tDNA box A and box B a
 
 </details>
 
-<hr class="entry-sep" id="src-6">
+<hr class="entry-sep" id="src-8">
 
 ### Geiduschek EP, Tocchini-Valentini GP (1988). Transcription by RNA polymerase III. Annu Rev Biochem 57:873-914.
 
@@ -273,7 +341,7 @@ In the TFIIIC section (pp. 895-898) the authors conclude the yeast C-like factor
 
 </details>
 
-<hr class="entry-sep" id="src-7">
+<hr class="entry-sep" id="src-9">
 
 ### Fichant GA, Burks C (1991). Identifying potential tRNA genes in genomic DNA sequences. J Mol Biol 220:659-671.
 
@@ -308,7 +376,7 @@ Test sets (Table 1, p. 662): primates 41 genes (1 missed), rodents 50 (0), verte
 
 </details>
 
-<hr class="entry-sep" id="src-8">
+<hr class="entry-sep" id="src-10">
 
 ### Pavesi A, Conterio F, Bolchi A, Dieci G, Ottonello S (1994). Identification of new eukaryotic tRNA genes in genomic DNA databases by a multistep weight matrix analysis of transcriptional control regions. Nucleic Acids Res 22:1247-1256.
 
@@ -350,7 +418,7 @@ The method follows Staden's weight-matrix procedure. Scores are sums of ln(frequ
 
 ## 3. SINEs found, and their tRNA origin (1979-1991)
 
-<hr class="entry-sep" id="src-9">
+<hr class="entry-sep" id="src-11">
 
 ### Kramerov DA, Grigoryan AA, Ryskov AP, Georgiev GP (1979). Long double-stranded sequences (dsRNA-B) of nuclear pre-mRNA consist of a few highly abundant classes of sequences: evidence from DNA cloning experiments. Nucleic Acids Res 6:697-713.
 
@@ -388,7 +456,7 @@ Tm of cRNA hybrids (Fig. 2, p. 708): cRNA-B1 hybrids on other B1 clones are only
 
 </details>
 
-<hr class="entry-sep" id="src-10">
+<hr class="entry-sep" id="src-12">
 
 ### Krayev AS, Kramerov DA, Skryabin KG, Ryskov AP, Bayev AA, Georgiev GP (1980). The nucleotide sequence of the ubiquitous repetitive DNA sequence B1 complementary to the most abundant class of mouse fold-back RNA. Nucleic Acids Res 8:1201-1215.
 
@@ -425,7 +493,7 @@ The 3' flank of each B1 (Fig. 4A, p. 1208) is a run of A with some C, and in B1b
 
 </details>
 
-<hr class="entry-sep" id="src-11">
+<hr class="entry-sep" id="src-13">
 
 ### Krayev AS, Markusheva TV, Kramerov DA, Ryskov AP, Skryabin KG, Bayev AA, Georgiev GP (1982). Ubiquitous transposon-like repeats B1 and B2 of the mouse genome: B2 sequencing. Nucleic Acids Res 10:7461-7475.
 
@@ -463,7 +531,7 @@ Fig. 4A aligns the B2 consensus with mouse 4.5S RNA I, with the two boxed promot
 
 </details>
 
-<hr class="entry-sep" id="src-12">
+<hr class="entry-sep" id="src-14">
 
 ### Daniels GR, Deininger PL (1985). Repeat sequence families derived from mammalian tRNA genes. Nature 317:819-822.
 
@@ -503,7 +571,7 @@ For ID the first comparison gave 64% with human Phe tRNA, then a better match, 7
 
 </details>
 
-<hr class="entry-sep" id="src-13">
+<hr class="entry-sep" id="src-15">
 
 ### Sakamoto K, Okada N (1985). Rodent type 2 Alu family, rat identifier sequence, rabbit C family, and bovine or goat 73-bp repeat may have evolved from tRNA genes. J Mol Evol 22:134-140.
 
@@ -541,7 +609,42 @@ In the further discussion they note that in all four the tRNA-like part lacks th
 
 </details>
 
-<hr class="entry-sep" id="src-14">
+<hr class="entry-sep" id="src-16">
+
+### Sakamoto K, Okada N (1985). 5-Methylcytidylic modification of in vitro transcript from the rat identifier sequence; evidence that the transcript forms a tRNA-like structure. Nucleic Acids Res 13:7195-7206.
+
+[doi:10.1093/nar/13.20.7195](https://doi.org/10.1093/nar/13.20.7195) · [PubMed 2414735](https://pubmed.ncbi.nlm.nih.gov/2414735/) · Read: full text (Sakamoto_1985_NAR.pdf)
+
+The rat identifier (ID) sequence is a short repeat of 75 core nucleotides found in introns of rat brain genes. The authors transcribed the ID plasmid p2A120 in a HeLa cell extract and digested the RNA to find whether it carries tRNA-type modifications. They found 5-methylcytidine, a modification made by tRNA (cytosine-5) methyltransferase. Mapping on a shorter 110-nt transcript (from a Pst I-cut template) placed it in the oligonucleotide CpCp(m5C)pUpGp, which corresponds to the extra loop and T-psi stem region of phenylalanine tRNA. In tRNA-Phe the modified C sits in a different position of the corresponding oligonucleotide, so the enzyme appears to recognise the folded structure and not the primary sequence. No ribothymidine, pseudouridine or other tested modified bases were found. This is in vitro work with one template and a HeLa extract; the authors say in vivo transcripts still have to be tested.
+
+**Key findings.**
+
+- The ID core is 75 nt (poly-A not counted); 57 of these correspond to tRNA nucleotides and 45 of those are identical with mammalian phenylalanine tRNA, and the homology extends to secondary structure ("almost a pseudogene of a tRNA") (p. 7196).
+- Transcription of p2A120 in HeLa extract gave two RNAs of about 250 and 480 nt; with the Pst I-digested template, an RNA of 110 nt (Fig. 2a, p. 7198; p. 7199). Both digests contained 5-methylcytidine 5'-monophosphate (Fig. 2b, c), but no 5-methylcytidine 3'-monophosphate after RNase T2, so the base 3' of the modified C is not C (p. 7200).
+- RNase T1 fingerprint of the 110-nt RNA (Fig. 3): 5-methylcytidine was found only in spot 6, a mixture of CpCpCpUpGp and CpUpCpCpGp; the U-labelled and G-labelled digests fixed the sequence as CpCp(m5C)pUpGp, placed at the extra loop and T-psi stem region of tRNA-Phe, whereas the tRNA-Phe oligonucleotide is Cp(m5C)pCpUpGp (p. 7202; Figs. 3 and 4).
+- No ribothymidine, pseudouridine, m2G, m1G, m7G or m1A was found; only 5-methylcytidylic modification seems to occur in the ID transcript in vitro (p. 7202).
+- Promoter remark: the authors cite Sutcliffe et al. that the ID sequence contains GTGGTAG "in a position overlapping the Ablock of the polymerase III split promoter"; they derive it from the tRNA-Phe sequence GUUGGGAG by deleting U17 and replacing G20 by U (p. 7204). BC1 and BC2 RNAs, expressed in neural tissue, are transcribed by RNA polymerase III; BC2 is about 100 nt (p. 7203).
+
+**⚠ Weaknesses and contradictions.** One template (p2A120) and one cell-free HeLa extract; whether the modification occurs in vivo is untested (p. 7203). The paper shows modification of a transcript, not the sequence of a tRNA-like fold: the structure argument is inferred from the position of the modified C and from the sequence alignment shown in Fig. 1b, which is garbled in the text layer (reader's note). The A-block statement is borrowed from Sutcliffe et al.; the paper maps no promoter and gives no coordinates for it, and the 250/480-nt sizes mean transcription runs well past the 75-nt core (pp. 7199, 7203). The paper does not say where the polymerase III promoter lies in the ID repeat beyond the A-block remark. Relation to later work: the derivation of ID from a tRNA is argued in Sakamoto and Okada 1985 J Mol Evol (rodent type 2 Alu, ID, rabbit C and bovine SINEs from tRNA), which is cited here as in press; Daniels and Deininger 1985 reach the same kind of conclusion for other SINE families; Kramerov and Vassetzky 2005 give a consensus for the SINE promoter boxes, whose A-box position is what the GTGGTAG remark points at (reader's note; those details are in the other digests, not in this paper). The in vitro finding that the ID transcript is modified differently from tRNA (no T, no psi, m5C in a shifted position) means the transcript is only partly tRNA-like in processing (p. 7202).
+
+<details markdown="1">
+<summary>More detail and verbatim quotes</summary>
+
+Reaction mixtures held 10 mM Hepes pH 7.9, 60 mM KCl, 7.5 mM MgCl2, 0.6 mM each ATP, UTP and GTP, 25 micromolar [alpha-32P]CTP, 2 micrograms plasmid DNA, 4 mM S-adenosylmethionine and 20 microlitres HeLa extract (final 50 microlitres), 60 min at 28 degrees; the extract followed Manley et al. with the Talkington modification (pp. 7196-7197). The CCA end of tRNAs already in the extract is labelled by the CCA-adding enzyme because the precursor was labelled CTP (legend of Fig. 2a, p. 7198). Nucleotides were analysed by nuclease P1 or RNase T2 digestion and thin-layer chromatography (pp. 7199-7200); the 110-nt RNA was fingerprinted by RNase T1 digestion with two-dimensional cellulose acetate and PEI-cellulose homochromatography (Fig. 3, p. 7200).
+
+In the Discussion the authors recall the Sutcliffe model, in which a few ID sequences are transcribed by RNA polymerase III in neurons to give BC1 and BC2 RNAs, which then act in trans on non-transcribed ID sequences; they propose that 5-methylcytidylic modification may be needed for maturation of BC1 RNA or act as a trans-activator, and propose the region GCCCTG as the site where the methyltransferase might interact (pp. 7203-7204). They also suggest that other repeat families derived from a tRNA gene may carry the same modification (p. 7205). The earlier paper that places the ID, rodent type 2 Alu, rabbit C and bovine 73-bp repeat next to specific tRNAs is cited as in press (J Mol Evol); this paper adds the transcript evidence only for ID.
+
+**Quotes.**
+
+- "Of the 75 core nucleotides forming the ID sequence, 57 nucleotides correspond to those of a tRNA, and of these, 45 are identical with those in the phenylalanine tRNA sequence." (p. 7196; Introduction)
+- "Therefore, the ID sequence is almost a pseudogene of a tRNA." (p. 7196; Introduction)
+- "Thus the nucleoside on the 3' side of 5-methylcytidine is not cytidine." (p. 7200; Results)
+- "The ID sequence contains a somewhat homologous sequence, GTGGTAG, in a position overlapping the Ablock of the polymerase III split promoter." (p. 7204; Discussion)
+- "Assuming that the progenitor of the ID sequence is the phenylalanine tRNA gene, U17 in the tRNA is deleted and G20 in the tRNA is replaced by U" (p. 7204; Discussion)
+
+</details>
+
+<hr class="entry-sep" id="src-17">
 
 ### Daniels GR, Deininger PL (1991). Characterization of a third major SINE family of repetitive sequences in the galago genome. Nucleic Acids Res 19:1649-1656.
 
@@ -582,7 +685,7 @@ Transcription (Fig. 3, p. 1653-1654): lanes with Alu clone JD7 as internal stand
 
 ## 4. Transcription of SINEs and box mutations
 
-<hr class="entry-sep" id="src-15">
+<hr class="entry-sep" id="src-18">
 
 ### Perez-Stable C, Ayres TM, Shen CK (1984). Distinctive sequence organization and functional programming of an Alu repeat promoter. Proc Natl Acad Sci USA 81:5291-5295.
 
@@ -623,7 +726,7 @@ Discussion: the 13-bp directing element contains 7 bp of the 5' part of a box B-
 
 </details>
 
-<hr class="entry-sep" id="src-16">
+<hr class="entry-sep" id="src-19">
 
 ### Martignetti JA, Brosius J (1995). BC1 RNA: transcriptional analysis of a neural cell-specific RNA polymerase III transcript. Mol Cell Biol 15:1642-1650.
 
@@ -663,7 +766,7 @@ Discussion: the BC1 gene is a class III gene where both coding-region and upstre
 
 </details>
 
-<hr class="entry-sep" id="src-17">
+<hr class="entry-sep" id="src-20">
 
 ### Shaikh TH, Roy AM, Kim J, Batzer MA, Deininger PL (1997). cDNAs derived from primary and small cytoplasmic Alu (scAlu) transcripts. J Mol Biol 271:222-234.
 
@@ -703,7 +806,7 @@ Locus isolation: oligos HS-3C12 and HS-17B7 against the 3' unique ends hit a 600
 
 </details>
 
-<hr class="entry-sep" id="src-18">
+<hr class="entry-sep" id="src-21">
 
 ### Schmid CW (1998). Does SINE evolution preclude Alu function? Nucleic Acids Res 26:4541-4550.
 
@@ -740,7 +843,7 @@ Sections 6-7 (p. 4544-4546) cover methylation: young Alu CpG content is 9% and A
 
 </details>
 
-<hr class="entry-sep" id="src-19">
+<hr class="entry-sep" id="src-22">
 
 ### Dewannieux M, Heidmann T (2005). L1-mediated retrotransposition of murine B1 and B2 SINEs recapitulated in cultured cells. J Mol Biol 349:241-247.
 
@@ -773,7 +876,7 @@ Method: B1 and B2 copies chosen as recent (polymorphic between mouse strains); e
 
 </details>
 
-<hr class="entry-sep" id="src-20">
+<hr class="entry-sep" id="src-23">
 
 ### Koval AP, Veniaminova NA, Kramerov DA (2011). Additional box B of RNA polymerase III promoter in SINE B1 can be functional. Gene 487:113-117.
 
@@ -817,7 +920,7 @@ Interpretation (p. 116-117): the 29-bp duplication arose in a pB1 copy in the co
 
 ## 5. SINE structure reviews and genome-wide Pol III occupancy
 
-<hr class="entry-sep" id="src-21">
+<hr class="entry-sep" id="src-24">
 
 ### Kramerov DA, Vassetzky NS (2005). Short retroposons in eukaryotic genomes. Int Rev Cytol 247:165-221.
 
@@ -858,7 +961,7 @@ Regulation (Section III.B, p. 186-189): SINE transcription is high in early embr
 
 </details>
 
-<hr class="entry-sep" id="src-22">
+<hr class="entry-sep" id="src-25">
 
 ### Gogolevsky KP, Vassetzky NS, Kramerov DA (2009). 5S rRNA-derived and tRNA-derived SINEs in fruit bats. Genomics 93:494-500.
 
@@ -900,7 +1003,7 @@ Interpretation (Discussion, p. 497-499): 5S rRNA, like 7SL RNA and tRNA, is an a
 
 </details>
 
-<hr class="entry-sep" id="src-23">
+<hr class="entry-sep" id="src-26">
 
 ### Akasaki T, Nikaido M, Nishihara H, Tsuchiya K, Segawa S, Okada N (2010). Characterization of a novel SINE superfamily from invertebrates: "Ceph-SINEs" from the genomes of squids and cuttlefish. Gene 454:8-19.
 
@@ -940,7 +1043,7 @@ Results (p. 11-14): average identity among clones of one family is 77.0% (SepiaS
 
 </details>
 
-<hr class="entry-sep" id="src-24">
+<hr class="entry-sep" id="src-27">
 
 ### Canella D, Praz V, Reina JH, Cousin P, Hernandez N (2010). Defining the RNA polymerase III transcriptome: Genome-wide localization of the RNA polymerase III transcription machinery in human cells. Genome Res 20:710-721.
 
@@ -982,7 +1085,7 @@ Other results: SNAPC2 35 peaks near POLR3D, 25 completely overlapping, 2 without
 
 </details>
 
-<hr class="entry-sep" id="src-25">
+<hr class="entry-sep" id="src-28">
 
 ### Schnabl-Baumgartner J, Mohn F, Schwaiger M, Ahel J, Steiner J, Shimada Y, et al. (2026). ChAHP silences SINE retrotransposons by inhibiting TFIIIB recruitment. Mol Cell 86(14):2765-2776.
 
@@ -1027,7 +1130,7 @@ Results (p. 2766-2772): in the Fig. 1 meta-profiles the loci counted are labelle
 
 ## 6. Promoter context, chromatin and the fate of SINE Pol III transcripts (2015-2025)
 
-<hr class="entry-sep" id="src-26">
+<hr class="entry-sep" id="src-29">
 
 ### Varshney D, Vavrova-Anderson J, Oler AJ, Cowling VH, Cairns BR, White RJ (2015). SINE transcription by RNA polymerase III is suppressed by histone methylation but not by DNA methylation. Nat Commun 6:6569.
 
@@ -1074,7 +1177,7 @@ On disagreement with earlier work, the Discussion argues that earlier support fo
 
 </details>
 
-<hr class="entry-sep" id="src-27">
+<hr class="entry-sep" id="src-30">
 
 ### Tatosyan KA, Stasenko DV, Koval AP, Gogolevskaya IK, Kramerov DA (2020). TATA-like boxes in RNA polymerase III promoters: requirements for nucleotide sequences. Int J Mol Sci 21(10):3706.
 
@@ -1120,7 +1223,7 @@ Methods: HeLa cells were transfected, RNA was measured by Northern blot with a s
 
 </details>
 
-<hr class="entry-sep" id="src-28">
+<hr class="entry-sep" id="src-31">
 
 ### Stasenko DV, Tatosyan KA, Borodulina OR, Kramerov DA (2023). Nucleotide context can modulate promoter strength in genes transcribed by RNA polymerase III. Genes 14(4):802.
 
@@ -1161,7 +1264,7 @@ In competition tests with box swaps, SH3 (box A swapped) halved 4.5SI at about 1
 
 </details>
 
-<hr class="entry-sep" id="src-29">
+<hr class="entry-sep" id="src-32">
 
 ### Borodulina OR, Kosushkin SA, Ustyantsev IG, Vassetzky NS, Kramerov DA (2025). Analysis of RNA transcribed by RNA polymerase III from B2 SINEs in mouse cells. Non-Coding RNA 11(3):39.
 
@@ -1206,7 +1309,7 @@ The polyadenylation scheme from earlier HeLa work: the signal AAUAAA, a beta sig
 
 </details>
 
-<hr class="entry-sep" id="src-30">
+<hr class="entry-sep" id="src-33">
 
 ### Ferrari R, de Llobet Cucalon LI, Di Vona C, Le Dilly F, Vidal E, Lioutas A, et al. (2020). TFIIIC binding to Alu elements controls gene expression via chromatin looping and histone acetylation. Mol Cell 77:475-487.e11.
 
@@ -1250,7 +1353,7 @@ Replicates and controls: knockdown efficiency about 80% (STAR Methods); two biol
 
 </details>
 
-<hr class="entry-sep" id="src-31">
+<hr class="entry-sep" id="src-34">
 
 ### Lari A, Shah SB, Mao X, Sanghrajka P, Karijolich J, Lareau LF, et al. (2025). RNA polymerase III transcription-associated polyadenylation promotes the accumulation of noncoding retrotransposons during infection. Proc Natl Acad Sci U S A 122(32):e2507186122.
 
@@ -1297,7 +1400,7 @@ The authors discuss that B3 and B3A lack intact tau motifs, which may explain th
 
 ## 7. What a SINE needs to spread; a lagomorph SINE family (2025-2026)
 
-<hr class="entry-sep" id="src-32">
+<hr class="entry-sep" id="src-35">
 
 ### Moldovan JB, Yin J, Moran JV (2025). Identification of a minimal Alu domain required for retrotransposition. Nucleic Acids Res 53:gkaf526.
 
@@ -1341,7 +1444,7 @@ Methods: HeLa-HA only; 0.5 microgram driver plus 0.5 microgram reporter per six-
 
 </details>
 
-<hr class="entry-sep" id="src-33">
+<hr class="entry-sep" id="src-36">
 
 ### Ustyantsev IG, Kosushkin SA, Kramerov DA, Stasenko DV, Borodulina OR (2026). Family C of short interspersed elements in the genomes of lagomorphs: structure, evolution, transcription and transcript polyadenylation. Animals 16:765.
 
@@ -1390,7 +1493,7 @@ Terminators: in rabbit C1, TCTTT is the moderately efficient terminator and TCTT
 
 ## 8. Pol III machinery at its genes and at SINEs: structure, chromatin, transcriptome (2010-2026)
 
-<hr class="entry-sep" id="src-34">
+<hr class="entry-sep" id="src-37">
 
 ### Vorländer MK, Khatter H, Wetzel R, Hagen WJH, Müller CW (2018). Molecular mechanism of promoter opening by RNA polymerase III. Nature 553:295-300.
 
@@ -1433,7 +1536,7 @@ TFIIIB forms a compact core on the TATA box with two arms: a short arm (the Bdp1
 
 </details>
 
-<hr class="entry-sep" id="src-35">
+<hr class="entry-sep" id="src-38">
 
 ### Barski A, Chepelev I, Liko D, Cuddapah S, Fleming AB, Birch J, et al. (2010). Pol II and its associated epigenetic marks are present at pol III-transcribed non-coding RNA genes. Nat Struct Mol Biol 17:629-634.
 
@@ -1478,7 +1581,7 @@ Pol II at Pol III genes was shown with four independent Pol II antibodies, in He
 
 </details>
 
-<hr class="entry-sep" id="src-36">
+<hr class="entry-sep" id="src-39">
 
 ### Savina EA, Shumilina TG, Porolo VA, Lebedev GS, Orlov YL, Anashkina AA, et al. (2024). Structural features of DNA in tRNA genes and their upstream sequences. Int J Mol Sci 25:11758.
 
@@ -1522,7 +1625,7 @@ Shape results: the slide value in the upstream region is below that of random se
 
 </details>
 
-<hr class="entry-sep" id="src-37">
+<hr class="entry-sep" id="src-40">
 
 ### Cantarella S, Vezzoli M, Carnevali D, Morselli M, Zemke NR, Montanini B, et al. (2024). Adenovirus small E1A directs activation of Alu transcription at YAP/TEAD- and AP-1-bound enhancers through interactions with the EP400 chromatin remodeler. Nucleic Acids Res 52:9481-9500.
 
@@ -1570,7 +1673,7 @@ Mutants: e1a binding mutants for RB, p300 and EP400 (MOI 160, 60, 6). The RB mut
 
 </details>
 
-<hr class="entry-sep" id="src-38">
+<hr class="entry-sep" id="src-41">
 
 ### Verstraten R, Cetraro P, Fitzpatrick AH, Alwie Y, Frommeyer YN, Loliashvili E, et al. (2026). Defining expansions and perturbations to the RNA polymerase III transcriptome and epitranscriptome by modified direct RNA nanopore sequencing. Nat Commun 17:143.
 
@@ -1623,9 +1726,6 @@ wait for a download list.
 
 | Tier | Year | First author | Title | Full text | Link |
 |---|---|---|---|---|---|
-| 1 | 1985 | Sakamoto K | 5-Methylcytidylic modification of in vitro transcript from the rat identifier sequence; evidence that the transcript forms a tRNA-like structure. | PDF needed from the owner (Europe PMC has only a scan) | [10.1093/nar/13.20.7195](https://doi.org/10.1093/nar/13.20.7195) |
-| 1 | 1978 | Schmidt O | Specific transcription of eukaryotic tRNA genes in *Xenopus* germinal vesicle extracts. | PDF needed from the owner (Europe PMC has only a scan) | [10.1073/pnas.75.10.4819](https://doi.org/10.1073/pnas.75.10.4819) |
-| 1 | 1978 | Kressmann A | Transcription of cloned tRNA gene fragments and subfragments injected into the oocyte nucleus of *Xenopus laevis*. | PDF needed from the owner (Europe PMC has only a scan) | [10.1073/pnas.75.3.1176](https://doi.org/10.1073/pnas.75.3.1176) |
 | 1 | 1979 | Telford JL | Delimitation of a promoter for RNA polymerase III by means of a functional test. | PDF needed from the owner (Europe PMC has only a scan) | [10.1073/pnas.76.6.2590](https://doi.org/10.1073/pnas.76.6.2590) |
 | 1 | 1979 | Kressmann A | A tRNA gene of *Xenopus laevis* contains at least two sites promoting transcription. | PDF needed from the owner (Europe PMC has only a scan) | [10.1093/nar/7.7.1749](https://doi.org/10.1093/nar/7.7.1749) |
 | 1 | 1980 | Engelke DR | Specific interaction of a purified transcription factor with an internal control region of 5S RNA genes. | PDF needed from the owner (not in Europe PMC) | [10.1016/s0092-8674(80)80048-1](https://doi.org/10.1016/s0092-8674(80)80048-1) |
