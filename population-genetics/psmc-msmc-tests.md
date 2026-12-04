@@ -28,15 +28,207 @@ programs; ONT = Oxford Nanopore Technologies long reads; HiFi = PacBio high-fide
 
 **How the entries were checked.** Every source was opened. Every quote below was matched, word for word, against
 full text fetched on 2026-11-22 (PubMed Central XML or HTML, the journal supplement for Freedman et al. 2014,
-the bioRxiv full text for Hilgers et al. 2025). Entries marked *abstract only* quote the abstract and nothing else.
+the bioRxiv full text for Hilgers et al. 2025; for Li and Durbin 2011 also the whole Supplementary Information, NIHMS36009, on 2026-12-04). Entries marked *abstract only* quote the abstract and nothing else.
 Figures and supplementary figures were mostly not viewed; where an entry relies on a figure, the text that
 describes it is quoted instead.
 
-**Counts (50 entries after the 2026-12-04 extension; 42 on 2026-11-22).** (1) ROH / inbreeding masking: 6 · (2) data
+**Counts (50 entries after the 2026-12-04 extension; 42 on 2026-11-22), plus section 0: the original PSMC paper (Li and Durbin 2011) told in full, main text and supplement, added 2026-12-04.** (1) ROH / inbreeding masking: 6 · (2) data
 quality, reference, assembly: 12 · (3) structure and gene flow: 7 · (4) time intervals and false peaks: 6 · (5) method
 benchmarks: 8 · (6) mutation-rate and generation-time scaling: 4 · (7) selection, recombination, phasing: 7. Several
 studies appear in more than one category, once per test. The 2026-12-04 extension (from the survey
 `LIT_psmc_stability.md`) adds 8 entries and extends 2 existing ones (Mazet et al. 2016, Prasad et al.) with a second DOI.
+
+---
+
+## 0. Start here: the PSMC paper itself (Li and Durbin 2011), told in plain words
+
+### Li and Durbin 2011: the whole paper and its supplement, step by step
+
+**The idea in a few sentences.** Every person carries two copies of each chromosome, one from each parent. Trace any small piece of those two copies back in time and they meet in one shared ancestor. Along the genome that meeting time changes, because recombination has cut the chromosomes into pieces with different family histories. Where the meeting time is old, the two copies have had a long time to collect mutations, so they differ at many sites (many heterozygous sites). Where it is recent, they are almost identical. PSMC reads the genome as a string of 100-base boxes marked "differs" or "same", works out which meeting time best explains each stretch, and then asks one question: how large must the population have been at each moment in the past to give this mix of old and recent meeting times? In a small population two copies find their common ancestor quickly; in a large one it takes long. The paper checks this on simulated genomes with a known history, then applies it to seven human genomes. Europeans and Chinese show a ten-fold drop in size between 40 and 20 thousand years ago (kya); Yoruba show a milder drop; and X chromosomes suggest that Africans and non-Africans kept exchanging genes until 20 to 40 kya. The supplement tests false and missing heterozygous sites, regions with too many differences, uneven mutation and recombination rates, population structure, gaps in the assembly, the number of fitting rounds and masking of genes. Nearly all later robustness tests on this page start from this paper.
+
+- **Source:** Li H, Durbin R (2011). Inference of human population history from individual whole-genome sequences. *Nature* 475:493-496. [doi:10.1038/nature10231](https://doi.org/10.1038/nature10231). Main text and Online Methods: PMC3154645 (author manuscript, fetched as XML from NCBI). Supplementary Information: the author-manuscript supplement from Europe PMC (NIHMS36009, "Supplementary Information", dated 4 May 2011), which also contains the mathematical appendix "The Pairwise Sequentially Markovian Coalescent Model" (dated 24 January 2008).
+
+<details markdown="1">
+<summary>Details, part 1: how the method works, without equations</summary>
+
+**What one genome holds.** The paper's starting point: one diploid genome contains "hundreds of thousands of independent loci", each with its own meeting time of the two copies. A single locus, such as mitochondrial DNA, gives one meeting time and says nothing beyond it (for humans, nothing beyond about 200 kya).
+
+> "In principle it should be possible to reconstruct the TMRCA distribution across the autosomes and chromosome X by studying how the local density of heterozygous sites changes across the genome, reflecting segments of constant TMRCA separated by historical recombination events." — main text, introduction
+
+
+**Two clocks in the data.** (1) The number of differences inside a stretch is a mutation clock: more differences, older meeting. (2) The length of the stretches is a second clock: an old stretch has had more generations for recombination to cut it, so old stretches are short and recent stretches are long. The appendix (Remark 1) writes out that the stretch length shrinks as the meeting time grows. This second clock is why a long stretch with no differences (a run of homozygosity) means "very recent meeting".
+
+**From meeting times to population size.** Imagine two lineages walking back in time. In each generation they have a chance to land on the same parent. That chance is one in (twice the population size). So in a small population they meet soon; in a large population they wander for a long time. If many stretches of the genome meet at a certain time, the population was small then; if almost none meet in a period, the population was large (or split; see part 3). PSMC turns the spread of meeting times along the genome into a curve of size through time. Later papers call this quantity the inverse instantaneous coalescence rate (IICR, section 3 of this page), because PSMC really measures how fast lineages meet, and only reads that as size.
+
+**The hidden Markov model (HMM) in words.** The meeting time of each box cannot be seen; only "differs", "same" or "no data" can be seen. An HMM is a model for exactly this case: a hidden quantity that changes along a sequence, and a visible signal that depends on it. PSMC gives two sets of rules. The first is how likely an old or a recent meeting time is to make a box "differ" (older, more likely). The second is how likely the meeting time is to jump to a new value between one box and the next (a jump means a recombination happened there). With these rules a standard HMM calculation (forward-backward) gives, for every box, the probability of every meeting time. Figure 1b shows this on a simulated 200-kb region: the inferred meeting time "usually includes the correct time, with the greatest errors at transition points", that is, at the recombination breakpoints.
+
+**Time is cut into bands.** Meeting time is continuous, but the model uses 64 time bands ("atomic intervals"). They are narrow near the present and wider into the past, roughly evenly spaced on a log scale. The oldest band edge (Tmax = 15, in the model's own time unit) is chosen so that only a few percent of meetings fall beyond it (appendix, Remark 7).
+
+**Bands are grouped into free size values (the -p pattern).** Fitting a separate size to each of 64 bands would chase noise, because the very recent and very ancient bands hold very few stretches. So adjacent bands share one size value. The human pattern is "1*4+25*2+1*4+1*6", which is the same as the program's default 4+25*2+4+6: one size for the four youngest bands, then 25 sizes covering two bands each, then one size for four bands and one for the last six. That is 28 free sizes plus the mutation and recombination parameters. The appendix gives the rule behind it (Remark 8): if a band is expected to hold fewer than about 20 stretches, its size cannot be trusted, and it should be merged with its neighbours. This lowers the resolution but gives a much steadier estimate.
+
+> "If this number is small (less than 20, for instance)" … "This will lower the resolution but will yield much better estimation." — Supplementary appendix, Remark 8
+
+
+**How the fit is found.** The fit starts from a population of constant size. The mutation parameter starts at the value that matches the genome's observed heterozygosity, and the recombination parameter at a quarter of that. Then the program repeats two steps: (1) given the current sizes, work out how often each meeting time and each jump is used along the genome; (2) adjust the sizes, mutation and recombination parameters so that they fit those counts better (Powell's method, a general way of improving numbers without derivatives). This loop is called expectation-maximization (EM; the supplement calls it Baum-Welch). It ran 20 rounds, and round 20 is the result.
+
+> "Parameter values stablized by the 20th iteration, and these were taken as the final estimate." — Methods Summary (spelling as in the source)
+
+
+**Missing data.** A box with no usable data ("." in the input) simply gives no information: the model walks through it, and the meeting time can still change inside it (appendix, Remark 6: the box counts as equally likely under every meeting time).
+
+> "Missing data can be easily incorporated into an HMM." — Supplementary appendix, Remark 6
+
+
+**Turning model units into years.** The model gives times and sizes only relative to one unknown reference size. To get real numbers one needs the mutation rate per generation (2.5 × 10^-8 here) and the generation time (25 years), which together give 1.0 × 10^-9 per year. Two practical consequences are spelled out. (1) If a fixed fraction of the true heterozygous sites is missed (low coverage), that looks exactly like a lower mutation rate, so it is corrected by using a mutation rate lowered by that fraction. (2) For the X chromosome the mutation rate is set lower (2.2 × 10^-8), because men pass on more new mutations than women and the X spends less time in men; the paper uses a male-to-female ratio of 2.
+
+> "Missing heterozygotes uniformly at a probability p is equivalent to reducing the neutral mutation rate from μ to μ’=μ·(1-p). False negatives due to the lack of coverage can thus be corrected." — Online Methods, "Scaling to real time"
+
+
+**Error bars (bootstrap).** To see how much the curve could vary by chance, the genome is cut into pieces, a new genome of the same size is built by drawing pieces at random (some twice, some not at all), and PSMC is run again; this is repeated 100 times (the thin lines in the figures). The Online Methods use 5 Mb pieces; the appendix (Remark 9) gives 30 Mb pieces and 100 repeats as typical values.
+
+**Checking the fit (appendix Remarks 10 and 11).** Two checks are proposed. (1) The model predicts how often each meeting-time band should be used; compare that with how often it is actually used on the data. (2) Count how often every pattern of 10 to 20 consecutive boxes appears, and compare with the model's prediction. A growing gap between prediction and data means the fit is getting worse.
+
+**Access:** full text of the main text, Online Methods and the whole Supplementary Information, read 2026-12-04. The figures were not viewed as images; the figure numbers and values here come from the figure legends and the text that describes them.
+
+</details>
+
+<details markdown="1">
+<summary>Details, part 2: how the genomes were prepared</summary>
+
+**Reads and calls.** Seven people: a Chinese man (YH), a Korean man (SJK), three Europeans (Craig Venter, NA12891, NA12878) and two Yoruba men (NA18507, NA19239). Reads were mapped with BWA 0.5.5 to the human reference (build 36), and a diploid consensus sequence was called with SAMtools pileup.
+
+**Five filters; failing sites become "no data".** A site was marked missing if (a) its read depth was more than twice or less than half the average; (b) the reads covering it had low mapping quality (root-mean-square below 25); (c) it lay within 10 bp of a predicted short insertion or deletion; (d) the consensus quality was below 20 (10 for the older capillary reads); or (e) the reference around it was not unique (fewer than 18 of the 35 overlapping 35-base words could be placed only once).
+
+**The 100-bp boxes.** The consensus was cut into 100-bp boxes. A box is "." (missing) if 90 or more of its bases were filtered or uncalled; "1" (differs) if more than 10 bases were called and at least one is heterozygous; otherwise "0" (same). A whole 100-bp box with one heterozygous site counts the same as a box with three.
+
+> "as ‘1’ (heterozygous) if over 10bp are called and there is at least one heterozygote; or as ‘0’ (homozygous) otherwise." — Online Methods, "Calling the consensus sequence"
+
+
+**Table 1, what the data looked like.** Autosomes of six genomes, 9x to 40x coverage, about 2.1 billion called bases each; heterozygosity 0.58 to 1.05 per thousand bases. The 9x genome (Venter, EUR1.A) has clearly fewer heterozygous sites than the 38x European (0.578 against 0.791 per thousand), which the authors attribute to low coverage missing heterozygous sites. In Figure 3a they assume that 5%, 10% and 29% of heterozygous sites are missing in the Chinese, Korean and Venter genomes and correct the mutation rate accordingly. The paper does not say how these three fractions were chosen.
+
+**X chromosomes and the "pseudo-diploid" trick.** A man has only one X, so his X has no heterozygous sites; the few called were thrown out as errors. Taking the X of one man and the X of another man and marking every difference as "heterozygous" makes an artificial diploid whose two copies come from two different people, even from two different populations. This trick is the basis of the gene-flow result (part 4) and of the later hPSMC method (section 2 of this page).
+
+</details>
+
+<details markdown="1">
+<summary>Details, part 3: does it work? Every test in the main text and supplement</summary>
+
+**The standard simulation (main text Figure 2a; supplement section 1).** One hundred simulated diploid sequences of 30 Mb each, with a sharp out-of-Africa-like drop followed by growth, and mutation and recombination rates set to those estimated from the Chinese genome. PSMC recovered the history; the spread between repeats was small between 20 kya and 3 million years ago (Mya). Outside that window there are too few stretches left to measure, so the estimate is noisy.
+
+> "More recently than 20kya or more anciently than 3Mya few recombination events are left in the present sequence, which reduces the power of PSMC" — main text
+
+
+**Sudden changes are smoothed.** A sudden drop from 12,000 to 1,200 at 100 kya came out as a slow decline spread over the 50,000 years before it. So a steep cliff in a PSMC curve is really steeper and later than drawn; a gentle slope may be a cliff.
+
+> "the instantaneous reduction from 12,000 to 1,200 at 100kya in the simulation was spread over the preceding 50,000 years in the PSMC reconstruction." — main text
+
+
+**Six more simulated histories (supplement 1.1, Figure S1).** The text says "five" but lists six: sim-1 (a history like the non-African estimate), sim-2 (does PSMC invent a large recent size by itself? It did not), sim-3 (a very sharp bottleneck), sim-YH (simulate from PSMC's own estimate for the Chinese genome and see whether the same curve comes back), sim-split (two populations of constant size that split 60 kya) and sim-split2 (after the split one population goes through a severe bottleneck, the other does not). To score the fit they define an average gap between the true and estimated curves on a log scale from 10 kya to 2 Mya (a score of 0 means a perfect match). Scores were 0.06 to 0.13 (standard 0.13, sim-1 0.10, sim-2 0.10, sim-3 0.12, sim-YH 0.06). In plain terms, by my conversion of their formula: on average the estimated size was within about 13% (score 0.06) to 30% (score 0.13) of the true size.
+
+> "In general, PSMC does well in recovering the history, although it may smooth out steep changes in the population size." — Supplement 1.1
+
+
+**A split looks like an infinitely large population.** When the two copies come from two populations that have stopped mixing, they cannot meet until you go back past the split. PSMC sees no meetings and draws the size going up to infinity. This is the key to reading pseudo-diploid curves (part 4).
+
+> "After this split point, there are no coalescences, which PSMC reflects as an infinite population size." — Supplement 1.1
+
+
+**False heterozygous sites (supplement 1.2, Figure S2a).** 10% extra heterozygous sites were scattered at random over the standard simulation. The whole curve moved older and higher. Extra false sites also cut long recent stretches into shorter ones, which removes evidence of recent meetings and makes the recent population look larger than it was.
+
+> "Adding FP also breaks long recent segments and decreases the number of recent recombinations, which has a similar effect to increased recent population sizes." — Supplement 1.2
+
+
+**Missing heterozygous sites (supplement 1.2, Figure S2b).** 10% of the true heterozygous sites were turned into "same", as low coverage does. The curve moved toward the present (younger and smaller). Because random missing sites act like a lower mutation rate, lowering the mutation rate by 10% put the curve back.
+
+> "Fortunately, FN is largely equivalent to lower neutral mutation rate µ. We can correct for FN by reducing µ (the blue curve)." — Supplement 1.2
+
+
+**Long regions with far too many differences (supplement 1.3, Figure S3).** Such regions come from balancing selection (old variants kept on purpose) or from false heterozygous sites in segmental duplications, where reads from two gene copies pile onto one place. Three 30 Mb sequences with ten times the mutation rate were mixed into the hundred normal ones. Only the oldest end of the curve rose; the rest did not change. This is the authors' main reason to distrust the human rise beyond 1 to 3 Mya.
+
+> "these hypermutated segments may lead to excessively large ancient population sizes, but the rest of curve is essentially unaffected." — Supplement 1.3
+
+
+**Mutation rate that varies along the genome (supplement 1.4, Figure S4, main Figure 2b).** The local mutation rate was taken from the human–macaque difference in 20-kb windows (average 6.03%, standard deviation 0.76% between windows), and the simulated sequences were given these real ups and downs, including the real unaligned stretches as "N". The estimate stayed close to the truth.
+
+**Recombination hotspots (supplement 1.5, main Figure 2b).** Hotspots from the HapMap map, ten times the background rate, in three hundred 10 Mb sequences. No real effect, because the method mostly reads how the differences are spread, and hotspots barely change that.
+
+> "local variation in recombination rate has little effect on this distribution." — Supplement 1.5
+
+
+**Population structure (supplement 1.6, Figure S5).** The authors explain why a split population looks bigger. If the population is cut into two halves that later merge again, two copies taken from different halves cannot meet while the halves are apart, so meetings become rarer. Rarer meetings is what a large population looks like. So during a split PSMC shows a size larger than the two halves added together, and the longer the split, the bigger the effect. To test it they took PSMC's Yoruba curve, flattened its hump between 30 and 600 kya, and simulated a split into two halves at 250 kya that merged at 60 kya, keeping the total size flat. PSMC put a hump back. With three sub-populations the false hump was larger. So the human hump at 60 to 200 kya can be structure, not growth.
+
+> "As having fewer coalescences is equivalent to a larger effective population size, the effective population size in the structured population between time s and t is larger than the sum of the sizes of the two sub-populations." — Supplement 1.6.1
+
+
+**A published human model simulated (supplement 1.7, Figure S6).** Data simulated from the Schaffner et al. (2005) best-fit model (uneven recombination, hotspots, migration, gene conversion) gave a reasonable PSMC curve. But it did not reproduce two features of the real data: the mild Yoruba bottleneck at 20 to 60 kya and the large size beyond 1 Mya. For an African-Asian pseudo-diploid built from that model, PSMC jumped up right at the simulated split (about 52 kya), unlike the real African-Korean X curve, which stays low until about 20 kya. So the long gene flow seen in the real data is not something PSMC produces from a clean split.
+
+> "PSMC predicts a sudden rise in population size right at the split of African and Asian populations around 52kya" — Supplement 1.7
+
+
+**Mutation rate per year (supplement 3.1, Table S1).** Human–chimpanzee, human–orangutan and human–macaque differences with fossil split dates give about 1 × 10^-9 per site per year (0.94, 0.91 and 1.21 × 10^-9). Counts in families (pedigrees) suggested about 1 × 10^-8 per generation, half the rate used. The authors kept their rate, arguing that PSMC needs the long-term average, which a few periods of faster mutation can raise.
+
+> "what matters for population genetic based methods such as PSMC is the time average." — Supplement 3.1
+
+
+**Recombination is underestimated (supplement 3.2, Figure S9).** PSMC misses recombinations that change the meeting time only a little, because the two sides then look alike. In the standard simulation the true ratio of mutation to recombination was 5; PSMC estimated 8.63 ± 0.10, so it saw too few recombinations. The size curve was not harmed. On the Chinese genome PSMC counted 2.3 × 10^5 recombinations, an average unbroken stretch of 12 kb (10 kb in a Yoruba genome); the true stretches must be shorter.
+
+> "PSMC is not good at inferring recombination events that result in small changes in TMRCA" — Supplement 3.2
+
+
+**Gaps in the reference (supplement 3.3, Figure S10).** Centromeres and telomeres appear as long runs of "N". Removing every N run longer than 100 kb and splitting the sequence there gave almost the same curve (Korean genome).
+
+> "The resulting estimate is almost identical to that without this preprocessing (Figure S10)." — Supplement 3.3
+
+
+**Male-to-female mutation ratio (supplement 3.4, Figure S11).** Changing the ratio from 2 to 5 changes the X mutation rate only from 2.22 to 1.94 × 10^-8, which does not change the conclusions.
+
+**How many fitting rounds (supplement 3.5, Figure S12).** The out-of-Africa bottleneck (11 to 50 kya) is already visible after one round. The part from 50 kya to 2 Mya needs about 10 rounds to settle. The likelihood (how well the model explains the data) keeps rising after 30 rounds, but the independent fit check (part 1) gets worse after 20. More rounds then fit noise (overfitting), which is why 20 rounds is the default.
+
+> "although the likelihood of the data continues to increase after 30 iterations, the goodness of fit (GOF) statistics G10 gets worse after 20 (Figure S12b), which implies that applying more iterations may lead to overfitting." — Supplement 3.5
+
+
+**Masking genes (supplement 3.6, Figure S13).** Selection around genes removes some variation nearby. All exons plus 5 kb on each side were masked (about 1.0 Gb). The rest had 5% higher heterozygosity than the genome average. After correcting the mutation rate for that 5%, the curve was nearly the same as the curve from the whole genome (Korean genome). This is the only masking test in the paper; runs of homozygosity were not masked.
+
+> "The observed heterozygosity in the regions left after masking is 5% higher than the genome average." — Supplement 3.6
+
+
+</details>
+
+<details markdown="1">
+<summary>Details, part 4: the human and orangutan results, and how they compare with other studies</summary>
+
+**Autosomes (main text Figure 3a).** All populations look alike between 150 and 1,500 kya. The Yoruba curve separates from the non-African ones at about 100 to 120 kya (at 110 kya, Yoruba 15,313 ± 559, Chinese 12,829 ± 485). European and East Asian curves are nearly identical older than 11 kya: from a peak of 13,500 at 150 kya they drop ten-fold to about 1,200 between 40 and 20 kya, followed by a sharp rise whose height the method cannot measure. The Yoruba drop is milder and recovers earlier: from 16,100 at 100 to 150 kya to 5,700 at 50 kya, back to 8,700 by 20 kya. All populations show a raised size between 60 and 200 kya (possibly structure, part 3) and a rise beyond 1 Mya, steep beyond 3 Mya (possibly balancing selection or false heterozygous sites in duplications, part 3).
+
+**More genomes (supplement 2.1, Figure S7).** Further 1000 Genomes trio members and other genomes gave autosome curves that agree closely except in the very recent past; X chromosome curves are noisier. The bootstrap repeats for the Korean autosomes and for a Korean-Chinese X pseudo-diploid are in Figure S7e and S7f.
+
+**X chromosome (main Figure 3b).** One European woman's X gave the same history as the autosomes once scaled by 0.75 (the X has three-quarters as many copies in a population). The X showed no deeper bottleneck than the autosomes.
+
+**African and non-African X chromosomes together: the gene-flow result.** Pseudo-diploid X chromosomes made from one Yoruba man and one non-African man. If the two populations had separated completely at some time, this curve would shoot up to infinity at that time (part 3). Instead, the curve leaves the single-population curve at about 60 to 80 kya but stays low (finite) until about 20 kya, meaning the two lineages still met, so genes were still being exchanged. Two checks:
+- a clean separation at 60 kya, simulated under the Schaffner model, gave a raised size between 20 and 60 kya, not the low size seen in the real data;
+- from the Yoruba-Korean X, they took the stretches that PSMC dated younger than 50 kya: 220 stretches, 31.2 Mb, more than 20% of the X. These stretches had 1,363 differences in 20.7 Mb of callable sequence, an average meeting time of 37.4 kya. The same procedure on the simulated clean split found such stretches in only 0.4% of the chromosome. These stretches were not simply slow-mutating regions: their human–macaque difference was only 4% below the chromosome average.
+
+> "The human-macaque divergence in the 220 segments was only 4% lower than the chromosome average, so regional variability in mutation rates cannot explain these results." — main text
+
+
+**The authors' own caveats.** The dates depend on the mutation rate per year: a 29-year generation or a lower mutation rate per generation would make the dates older, though the authors find a final gene flow as old as 60 kya hard to reconcile with the data. The X result might not represent the autosomes, because men and women may have moved differently (sex-biased processes).
+
+**Comparison with allele-frequency methods (supplement 4.2, Table S2).** Earlier estimates of the African/non-African split vary widely, mostly because each study assumed a different model. From the Chinese PSMC curve they generated the expected allele frequency spectrum (AFS, how common each variant is in a sample) and fitted a simple three-period model to it, as the AFS studies did. It found a bottleneck at 12 to 40 kya with an inbreeding coefficient of 0.36, matching those studies. The same fit to the Yoruba curve could not find the mild Yoruba bottleneck that PSMC shows, so the authors suggest that AFS studies miss the African bottleneck through lack of power.
+
+> "which may indicate that the lack of African bottleneck in AFS-based studies might be due to the lack of power in fitting the AFS." — Supplement 4.2
+
+
+**Fossils (supplement 4.3).** Modern humans reached Europe 41 to 46 kya and Australia by 45 kya, older than the gene-flow end date and older than published European–East Asian split dates of 17 to 25 kya. The authors offer, as a possible explanation, renewed contact when populations retreated during the Last Glacial Maximum (about 20 kya), and say more autosomal data are needed.
+
+**Orangutans (supplement 2.2, Figure S8).** Three orangutans (two Bornean, one Sumatran), processed like the humans. One Bornean has far more data than the other, yet their curves match once missing heterozygous sites are allowed for. The Bornean-Sumatran X pseudo-diploid stays low from 5 Mya to 500 kya (still one population), then rises and goes to infinity at about 300 kya. The authors read this as a long speciation with final gene flow about 300 kya, in agreement with 334 ± 145 kya from a different method (Locke et al. 2011).
+
+> "the final gene flow may occur around 300kya" — Supplement 2.2
+
+
+**What a user of PSMC on one genome can take from this paper (my reading, not the authors' list).** Trust the middle of the curve (about 20 kya to 3 Mya in humans), not the ends. A sudden event shows up as a slope that starts earlier than the event. Low coverage pushes the curve toward the present and is fixed by lowering the mutation rate; scattered false heterozygous sites push it older and higher and raise the recent part. Clusters of false heterozygous sites raise only the oldest part. A hump can be a split population, not growth. More than 20 fitting rounds over-fit. Gaps in the reference do not matter much; masking genes changes little once the mutation rate is corrected.
+
+</details>
+
+**Weaknesses and contradictions:** Internal inconsistencies in the sources: the bootstrap piece is 5 Mb in the Online Methods but 30 Mb in the appendix (Remark 9); supplement 1.1 says "five alternative" histories but lists six, and cites Figure S1d (sim-YH) where the split result is in Figure S1e; the abstract places the non-African bottleneck at 10–60 kya while the results give the low point (1,200) at 40–20 kya. My reading, not checked against the published Nature PDF: in the author manuscript the Online Methods emission formula gives e^(−θt) for "1" (heterozygous), which reads as swapped, since an older meeting should make a difference more likely. The error tests use one level (10%) of uniform errors; clustered errors are tested only as whole 30 Mb hypermutated sequences. The only masking test is of exons, not of runs of homozygosity. Contradictions with other work on this page: Mazet et al. 2016 (doi:10.1038/hdy.2015.104) and Chikhi et al. 2018 (doi:10.1038/s41437-017-0005-6) show that structure alone can produce declines and rises, so the paper's size reading of the human curve is one of several; Hilgers et al. 2025 (doi:10.1016/j.cub.2024.09.028) show that the default pattern used here (four youngest bands in one value) can create a false recent peak; Sellinger 2021 (doi:10.1111/1755-0998.13416) found that more than 10% spurious SNPs strongly over-estimate recent size; Li and Durbin tested only 10%; Schiffels and Durbin 2014 (doi:10.1038/ng.3015) rescale with 1.25e-8, half the rate used here, which doubles all times.
 
 ---
 
@@ -197,16 +389,16 @@ In the original PSMC paper, the authors added errors to simulated data and looke
 
 - **Data:** Coalescent simulations (ms) with added ascertainment errors, variable mutation rate and hotspots; six human diploid genomes of 9x-40x coverage (Table 1); PSMC.
 - **Tested:** Whether a uniform rate of SNP ascertainment errors changes the PSMC result, and how missing heterozygotes (from low coverage) are handled.
-- **Found:** In the main text, uniform ascertainment errors did not change the qualitative result. The low-coverage genome (9x) had underestimated heterozygosity, which the authors correct by adjusting the mutation rate in scaling; in Fig. 3a fractions of heterozygotes (5%, 10%, 29%) are assumed missing in three genomes. The supplementary tests (Supplementary Text, Fig. S2) were not opened; only the main text was read.
+- **Found:** In the main text, uniform ascertainment errors did not change the qualitative result. The low-coverage genome (9x) had underestimated heterozygosity, which the authors correct by adjusting the mutation rate in scaling; in Fig. 3a fractions of heterozygotes (5%, 10%, 29%) are assumed missing in three genomes. Supplement 1.2 (Fig. S2): 10% random false heterozygous sites moved the curve older and higher and raised the recent size; 10% random missing heterozygous sites moved it toward the present, and lowering the mutation rate by 10% put it back. Full story in section 0.
   > "A uniform rate of SNP ascertainment errors does not change our qualitative results, either (Figure S2)." — Results
   > "The relatively lower coverage for EUR1.A leads to higher sampling bias at heterozygotes, which leads to underestimated heterozygosity but can be corrected by adjusting the neutral mutation rate in scaling (Supplementary Section S1.2)." — Table 1 legend
   > "5%, 10% and 29% of heterozygotes are assumed to be missing in CHN.A, KOR.A and EUR1.A, respectively." — Figure 3 legend
   > "...our method may also be subject to artifacts in this region due to regions of balancing selection or clustered false heterozygotes related to segmental duplications (Figure S3)." — Results
-- **Access:** full text main text (PMC3154645); supplement not read
+- **Access:** full text, main text (PMC3154645) and Supplementary Information (Europe PMC, NIHMS36009), read 2026-12-04
 
 </details>
 
-**Weaknesses and contradictions:** Only the main text was read; the supplementary tests (Supplementary Text, Fig. S2) were not opened (page: Found and Access lines). Differs from Sellinger 2021 (doi:10.1111/1755-0998.13416), where more than 10% spurious SNPs strongly over-estimated recent size, and from Rogers and Slatkin 2017 (doi:10.1371/journal.pgen.1006601), where low-quality genomes with false heterozygotes gave abnormal PSMC; the page does not give the error rate Li and Durbin used, so the studies may not overlap. Li and Durbin say variable mutation rate and hotspots left PSMC close to the truth, whereas Sellinger 2021 found a mutation-rate change between scaffolds gave poor estimates (see the heterogeneity entry, section 7).
+**Weaknesses and contradictions:** Only one error level (10%) of uniformly scattered errors was tested (supplement 1.2). Differs from Sellinger 2021 (doi:10.1111/1755-0998.13416), where more than 10% spurious SNPs strongly over-estimated recent size, and from Rogers and Slatkin 2017 (doi:10.1371/journal.pgen.1006601), where low-quality genomes with false heterozygotes gave abnormal PSMC; Li and Durbin tested only 10%, the level where Sellinger's effect begins, so the two do not directly conflict. Li and Durbin say variable mutation rate and hotspots left PSMC close to the truth, whereas Sellinger 2021 found a mutation-rate change between scaffolds gave poor estimates (see the heterogeneity entry, section 7).
 
 ### Tasmanian devil: assembly quality and genotype caller (PSMC, MSMC, SMC++)
 
@@ -482,15 +674,15 @@ The original PSMC paper notes that the high ancient size seen in humans could in
 <details markdown="1">
 <summary>Details: data, methods, results, quotes</summary>
 
-- **Data:** Original PSMC paper; human genomes, simulations (supplement not opened).
+- **Data:** Original PSMC paper; human genomes; a simulation in Supplement 1.6 (Figure S5): the Yoruba curve with its hump removed, split into two (or three) sub-populations at 250 kya that merged at 60 kya, total size kept flat.
 - **Tested:** Not a dedicated test; the main text states that structure and admixture could produce the elevated inferred size.
-  > "An alternative to an increase in actual population size during this time would be that there was population structure involving separation and admixture" — Results (main text; the supplementary Figure S5 it cites was not opened)
-- **Found:** The PSMC authors themselves flag that an inferred increase may reflect structure, not a real size increase.
-- **Access:** full text, main text only (PMC3154645)
+  > "An alternative to an increase in actual population size during this time would be that there was population structure involving separation and admixture" — Results (main text)
+- **Found:** The PSMC authors themselves flag that an inferred increase may reflect structure, not a real size increase. In the Supplement 1.6 simulation, PSMC put the hump back: during the split it showed a size larger than the two halves added together, and larger still with three sub-populations. Full story in section 0.
+- **Access:** full text, main text (PMC3154645) and Supplementary Information (NIHMS36009), read 2026-12-04
 
 </details>
 
-**Weaknesses and contradictions:** Not a dedicated test; the cited supplementary Figure S5 and the supplement were not opened; main text only (page: Tested and Access lines).
+**Weaknesses and contradictions:** One simulated split scenario (two or three equal halves, 250 to 60 kya); the figure itself was not viewed, only its legend and text. Mazet et al. 2016 (doi:10.1038/hdy.2015.104) and Chikhi et al. 2018 (doi:10.1038/s41437-017-0005-6) later generalised this point: structure alone can produce both rises and declines.
 
 ### Beichman et al.: PSMC/MSMC versus site frequency spectrum, with migration and archaic admixture simulated
 
@@ -598,7 +790,7 @@ The original PSMC paper describes how the time intervals are chosen, where the e
 
 </details>
 
-**Weaknesses and contradictions:** The -p option itself is not named in the text (page: Found line). Simulations of 30 Mbp sequences; main text only (author manuscript; page: Access line).
+**Weaknesses and contradictions:** The -p option itself is not named in the text (page: Found line). The supplement appendix gives the rule behind the grouping (Remark 8: a size value backed by fewer than about 20 expected stretches cannot be trusted) and gives 30 Mb bootstrap pieces (Remark 9), against 5 Mb in the Online Methods. Hilgers et al. 2025 (doi:10.1016/j.cub.2024.09.028) show the default grouping of the four youngest intervals can create a false recent peak. Full story in section 0.
 
 ### Mather, Traves and Ho 2020: overfitting, interval number, peaks, bootstrap
 
@@ -898,11 +1090,11 @@ In the original PSMC paper, the human genomes were scaled with 25 years per gene
 - **Tested:** Discussion of how mutation rate and generation time uncertainty move the date of the last gene flow between Africans and non-Africans (a reasoned argument, not a simulation in the main text).
 - **Found:** Lower per-generation mutation rates or longer generation times would make the dates older; the main text does not give a quantitative scaling test.
   > "An important caveat to this result is uncertainty of the per-year mutation rate 1.0×10^−9 (=2.5×10^−8/25). While this mutation rate agrees well with the rates estimated between primates averaged over millions of years (Supplementary Section S3.1), generation intervals as high as 29 years per generation over the last few thousands of years[23] and present mutation rates lower than 2.5×10^−8 per generation[9] are possible in principle, and these could make our recent date estimates somewhat older" — Results
-- **Access:** full text main text (PMC3154645); supplement not read
+- **Access:** full text, main text (PMC3154645) and Supplementary Information (Europe PMC, NIHMS36009), read 2026-12-04
 
 </details>
 
-**Weaknesses and contradictions:** A reasoned argument, not a simulation; no quantitative scaling test; supplement not read (page: Tested, Found and Access lines). The scaling here (2.5e-8 per generation) differs from Schiffels and Durbin 2014 (doi:10.1038/ng.3015), who use 1.25e-8 and state the older rate 'would halve the times' (page: quote), so dates in the two papers are on different scales.
+**Weaknesses and contradictions:** A reasoned argument, not a simulation; no quantitative scaling test (page: Tested and Found lines). Supplement 3.1 (Table S1) supports 1 × 10^-9 per year from human–chimpanzee, –orangutan and –macaque divergence (0.94, 0.91, 1.21 × 10^-9) and notes that pedigree counts gave about half the per-generation rate; the authors keep the long-term average. The scaling here (2.5e-8 per generation) differs from Schiffels and Durbin 2014 (doi:10.1038/ng.3015), who use 1.25e-8 and state the older rate 'would halve the times' (page: quote), so dates in the two papers are on different scales.
 
 ### Human MSMC: rescaling with 2.5e-8 instead of 1.25e-8
 
