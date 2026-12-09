@@ -9,6 +9,7 @@ the hifiasm code that matters, and the task for independent reviewers.
 |---|---|
 | [FACTS.md](FACTS.md) | every measurement with its method: data, assemblies, where sequence is lost, hifiasm stage statistics, correction at het sites, interventions that failed, what is ruled out, what is not measured |
 | [PROMPT_QWEN.md](PROMPT_QWEN.md) | the task for a reviewer with web access (Qwen) |
+| [UPDATE_1_FOR_QWEN.md](UPDATE_1_FOR_QWEN.md) | what was tested after the first reviews (Qwen, Gemini, GLM, Kimi), and the next question |
 | [GLM_TASKS.md](GLM_TASKS.md) | the same question split into narrow read-only tasks for a local model with the full hifiasm source |
 | `code_1_correction_rounds_and_vote.cpp` | hifiasm 0.25.0: correction round loop, per-base vote, which overlaps vote |
 | `code_2_het_sites.cpp` | the heterozygous-site rule that splits an overlap off as "other haplotype" |

@@ -63,9 +63,10 @@ A at 1/5 (3.4x) gave 0.068 Gb of raw unitigs (N50 20 kb); A at 1/10: 0.005 Gb. t
 | overlaps found (final round) | 41.3 M | 91.9 M |
 | strong / weak | 15.4 M / 26.0 M | 50.9 M / 41.0 M |
 | exact / inexact | 29.2 M / 12.1 M (29 % inexact) | 87.8 M / 4.0 M (4.4 % inexact) |
+| (caveat) | the exact/inexact counter carries the authors comment "this seems not right" (Assembly.cpp 1429); not yet recomputed from --write-paf | |
 | r_utg segments / links / bases | 58,818 / 15,696 / 1.53 Gb | 106,578 / 240,824 / 5.18 Gb |
 | "primary contig coverage range" line | [27, infinity] | [10, infinity] |
-| tips removed (ug_ext_gfa) | 21,106 | 10,608 |
+| dead-end tips put back by ug_ext_gfa ("# tips::" line; it rescues deleted tips, gfa_ut.cpp 3256-3300) | 21,106 | 10,608 |
 B default: corrected 84.1 / 82.4 / 42.1 Mb; overlaps 47.2 M, exact 32.6 M.
 Correction per round at 10 rounds (-r 10) on random read subsets: A 1/10: 0.634, 0.645, 0.204, 0.132, 0.068, 0.041, 0.025, 0.018, 0.012,
 0.009 Mb; A 1/5: 3.48, 3.63, 1.48, 1.01, 0.54, 0.33, 0.19, 0.12, 0.07, 0.04 Mb; B 1/10: 1.015, 1.037, 0.415 ... 0.029 Mb;
@@ -122,7 +123,50 @@ The weak-overlap clean-up removes 3-10 % and almost no read loses its last overl
 These counts are of R_INF.paf (sources), which holds only overlaps with is_match == 1 (same haplotype); is_match == 2 (other haplotype)
 overlaps go to R_INF.reverse_paf (push_final_overlaps, Assembly.cpp 683-684, 1592-1593). The read graph is built from sources.
 Lost regions have far more strong (het-site) overlaps (54-77 % after the clean-up vs 10 % in the control).
-Next: count reverse_paf too, and the same counts on A-like trizona regions.
+Next: done in 7e.
+
+## 7e. Same-haplotype and other-haplotype overlaps, A vs A-like trizona (job 34649128 on Monsoon, log /scratch/sk4386/hetflip/dbgweak2_34649128.log, 2026-12-09)
+Same counters plus R_INF.reverse_paf (other haplotype). Trizona regions: three 90-kb windows of trizona contigs, reads cut to A's length and depth (150-194 reads).
+Read selection identical for A and trizona: primary alignment wholly inside the window, >= 90 % of the read aligned, identity >= 98 % (script tri_regions.sh; trizona reads from therioserver:/home/toki/gof/ctl31/edited.bam, half the reads cut to 6.6 kb).
+| region | reads | same-hap overlaps per read | other-hap overlaps | reads with no overlap of either kind | reads with only other-hap overlaps | r_utg bases / region bp |
+|---|---|---|---|---|---|---|
+| A control | 190 | 7.9 | 86 | 44 (23 %) | 0 | 72,193 / 91,317 |
+| A lost 1 | 171 | 3.8 | 164 | 57 (33 %) | 1 | 64,565 / 72,529 |
+| A lost 2 | 713 | 1.9 | 1,744 | 268 (38 %) | 138 (19 %) | 28,542 / 88,856 |
+| A lost 3 | 484 | 6.7 | 1,880 | 126 (26 %) | 1 | 160,793 / 174,306 |
+| trizona 1 | 150 | 12.8 | 1,042 | 0 | 0 | 158,849 / 90,000 (both haplotypes) |
+| trizona 2 | 170 | 14.3 | 1,614 | 0 | 0 | 167,476 / 90,000 |
+| trizona 3 | 194 | 16.6 | 2,486 | 0 | 0 | 181,303 / 90,000 |
+Reading (counts are of each read's OWN overlap list; see 7f for both sides of a pair): in A, 23-38 % of reads have an empty own list, even in the
+control that hifiasm keeps; in trizona at the same length and depth none do.
+The split by haplotype (reads left with only other-haplotype overlaps) matters in one region (lost 2, 19 %), not in the others.
+So most of the loss is that overlaps are not found, or found from one read only (7f), before any haplotype classing. The het-split hypothesis is
+at most a second factor. Trizona keeps both haplotypes (r_utg about 2x the window); A keeps about one or less.
+Next: an independent all-vs-all overlap census (minimap2) on the same read sets: do the no-overlap reads have partners that hifiasm misses?
+
+
+## 7f. Independent overlap census and one-sided overlaps (job 34649131 on Monsoon, log /scratch/sk4386/hetflip/ovcensus_34649131.log, 2026-12-09)
+Same 7 read sets. Stock hifiasm 0.25.0 (module) with --write-paf (h.ovlp.paf = R_INF.paf, same-haplotype list, written at the end of correction).
+minimap2 2.30 -c -X -x ava-pb; a "proper" overlap = block >= 1000 bp, identity >= 0.96, both alignment ends reach a read end within 500 bp.
+| region | reads | no hifiasm same-hap overlap, either side of the pair | of these, minimap2 finds partners | their minimap2 partners (median) / best identity (median) | no overlap in the read's OWN list | overlap pairs listed by one read only |
+|---|---|---|---|---|---|---|
+| A control | 190 | 7 | 7 | 4 / 0.9989 | 36 | 354 of 1,844 (19 %) |
+| A lost 1 | 171 | 14 | 14 | 3 / 0.9993 | 45 | 249 of 883 (28 %) |
+| A lost 2 | 713 | 184 | 182 | 329 / 0.9945 | 257 | 829 of 1,915 (43 %) |
+| A lost 3 | 484 | 27 | 27 | 5 / 0.9994 | 95 | 691 of 3,891 (18 %) |
+| trizona 1 | 150 | 0 | - | - | 0 | 51 of 1,903 (2.7 %) |
+| trizona 2 | 170 | 0 | - | - | 0 | 5 of 2,437 (0.2 %) |
+| trizona 3 | 194 | 0 | - | - | 0 | 14 of 3,230 (0.4 %) |
+Reading:
+- Section 7e's "no overlap at all" (23-38 %) counted each read's OWN list only. Counting both sides of a pair, only 4-8 % of A reads have no
+  same-haplotype overlap (lost 2: 26 %). The difference is the next finding:
+- In A, 18-43 % of overlap pairs are found from one read only (X lists Y, Y does not list X); in trizona 0.2-2.7 %.
+  Whether hifiasm keeps or drops one-sided pairs is NOT yet traced: ma_sg_gen (Overlaps.cpp 2900) makes one arc per listed overlap;
+  asg_symm -> asg_arc_del_asymm (1008-1033) deletes arcs without their reverse; asg_symm is called e.g. from asg_arc_del_triangular_advance (4393).
+  If one-sided pairs reach ma_sg_gen unrepaired, A loses up to 43 % of its read-graph edges there.
+- The reads hifiasm leaves without any same-hap overlap DO overlap other reads (minimap2, identity about 0.999): hifiasm misses real overlaps.
+- Lost 2 is a high-copy repeat: 713 reads in 89 kb (about 50x vs 13x), the missed reads overlap a median 329 other reads at 0.9945.
+  Its loss is a repeat problem (k-mer occurrence filter / chain cap), not the same mechanism as lost 1 and 3.
 
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
