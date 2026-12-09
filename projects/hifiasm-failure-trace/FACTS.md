@@ -261,6 +261,14 @@ Index check (Monsoon job 34649223, first 200,000 reads per file): one 10-bp dual
 (about 84 % of reads; the rest 1-base variants); B carries the adapters too; median read length 5.6-6.9 kb; adapter core inside a read
 (possible chimeras) 0.3-0.4 %. So hifiasm is not weak against Ampli-Fi as such: it needs the adapters removed, as the vendor's procedure does.
 
+## 7l. Whole genome, one-sided pairs kept (Monsoon jobs 34649161/34649163 hifiasm, 34649162/34649164 BUSCO v6.1.0, 2026-12-09)
+hifiasm 0.25.0 on all A reads with the KEEP1SIDE test patch (8,340,322 one-sided same-haplotype overlaps kept instead of deleted):
+| run | p_ctg | BUSCO C (S, D) | stock BUSCO C |
+|---|---|---|---|
+| default | 35,254 segments, 1.531 Gb | 56.7 % (55.8, 0.9) | 44.4 % |
+| -n 1 | 43,238 segments, 1.960 Gb | 72.1 % (69.8, 2.3) | 60.4 % |
+Keeping the one-sided pairs helps but leaves the assembly far below Flye (92.6 %): the deletion is a consequence, the adapters (7j, 7k) the cause.
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
