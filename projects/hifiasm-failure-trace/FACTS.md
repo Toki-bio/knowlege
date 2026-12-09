@@ -45,6 +45,17 @@ A at 1/5 (3.4x) gave 0.068 Gb of raw unitigs (N50 20 kb); A at 1/10: 0.005 Gb. t
   Read depth on the Flye assembly 1-3 kb inside and beyond those ends is 12-13x on both sides (as elsewhere): reads cover the ends.
 - Fragmented genes lie at contig ends: of 936 genes hifiasm fragments and Flye has whole, 60 % are within 2 kb of a contig end (24 % for genes complete in both).
 
+- Control for the dead ends (share of unitig ends with no link in r_utg; script deadends.sh, 2026-12-09):
+| r_utg | ends without a link | unitigs >= 20 kb |
+|---|---|---|
+| A default | 90.2 % | 94.9 % |
+| A -n 1 | 85.4 % | 84.5 % |
+| trizona 1/2, reads cut to 6.6 kb (A-like) | 20.9 % | 32.9 % |
+| trizona 1/2 | 47.8 % | 49.8 % |
+| trizona all reads | 8.3 % | 8.9 % |
+  At the same depth and read length trizona unitigs end without a link 4x less often: the dead ends are specific to A, not a product of
+  fragmentation alone.
+
 ## 4. hifiasm stage statistics (from the hifiasm logs)
 | | A, 16x, default | trizona 1/2 cut to 6.6 kb |
 |---|---|---|
@@ -88,6 +99,17 @@ bases (control round 1: 81 of 3,278).
 low depth alone; short reads alone; both together (A-like trizona still N50 0.98 Mb, 96.5 % complete); read accuracy (A better than trizona);
 heterozygosity (A lower than trizona); uneven coverage (A over-dispersion lower). John's options (-s 0.30 --primary --dual-scaf) vs default:
 identical log numbers.
+
+## 7b. Correction to the code excerpts (2026-12-09)
+In clean_graph (Overlaps.cpp) lines 39397-39415 are inside a /** ... **/ comment: ma_hit_sub, detect_chimeric_reads, ma_hit_cut, ma_hit_flt,
+ma_hit_contained_advance, ma_sg_gen and asg_arc_del_trans are NOT called there. The active path is clean_weak_ma_hit_t (line 39390) then
+gen_init_sg (line 39394), then ul_clean_gfa (39432) and the tip cut. (Pointed out by a reviewer; checked in the source. An earlier version of
+this dossier listed those calls as active steps.)
+
+## 7c. Caveats raised by reviewers, not yet tested
+- A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
+- Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
+- Het-site shares in section 5 are measured against one Flye haplotype sequence.
 
 ## 8. Not yet measured
 - Per-read fate through clean_graph (which filter removes which overlap / read) in a lost region.
