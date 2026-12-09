@@ -40,7 +40,7 @@ to do.
   >= 70 had < 1 % of positions in shared 16-mers, and 7 shared no 12-mer. At 70–85 % identity the mismatches are 3–7 bp apart,
   so no 12–20-mer survives. The uniform-mutation expectation (85 % gives ~9 % shared 15-mers) does not hold on real old arrays.
 - **TRF cannot do kb units:** TRF 4.10 refuses a maximum period above 2,000 bp; toy arrays of 2,500 and 7,000 bp units give no
-  record.
+  record. TRF internals, why it stalls on some long arrays, and alternatives: skill `trf`.
 - **Dimeric arrays exist:** rsi MEG-RS alternates 2,155 and 1,460 bp units sharing ~800 bp. Compare lag 1 **and** lag 2.
 - **Run length is not the criterion, sequence is:** rle MEG-RS arrays are missed by the family share, and a run-length rule
   would take 1,850 rsi clusters of copies.
