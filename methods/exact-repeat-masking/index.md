@@ -147,3 +147,119 @@ in other arrays. The 9.4 % not covered are arrays whose units share no exact 32-
 - No minimum length or count filter: at t=2 segmental duplications and young TE copies are masked. For a TRF pre-mask keep
   only tandem rows (with a period range); for a TE mask raise -t.
 - Positions are 32-bit: genomes above 4.29 Gb overflow.
+
+## xrep v2 (`xrep2.c`, 2026-12-10): threads, low memory, real tandem arrays
+
+Code: `xrep2.c` in this folder (design notes in its header comment); test and benchmark scripts in `xrep2_tests/`
+(`gen2.py` planted-truth toy, `eval2.sh` per-family recall and period table, `agree.awk` period agreement, `toy100.sh`,
+`tr_toy.sh`, `eeu.sh`, `eeu_eval.sh`, `eval3.sh`, `wm_upper.sh`). Everything ran on therioserver in
+`/home/toki/tmp/xrep2/` (toy) and `/home/toki/tmp/xrep2/eeu/` (genome); logs `times.txt`, `eval_toy100.txt`,
+`eval_toy_tr.txt`, `eeu/times.txt`, `eeu/eeu_eval.txt`. Machine load during timings: 4-26 (of 128 threads).
+
+### What changed and why
+
+| v1 problem (section above) | v2 |
+|---|---|
+| one thread | pthreads (`-p N`) for counting, marking and the tandem scan; work cut into fixed 1-Mb chunks per record, results stitched in chunk order, so output is byte-identical for any `-p` (checked: 1/8/32 threads on toy and genome) |
+| one hash slot per window: 70 GB on 2.7 Gb | k-mer space split into P parts by hash bits; one genome scan per part fills a lock-free table, then only k-mers with count >= `-t` are kept; exact counts; P chosen so a round table fits `-M` GB (default 4): 7.0 GB peak on the hedgehog genome |
+| 32-bit positions; `last[]` crossed record ends | 64-bit positions; every state lives inside one record |
+| tandem = same 32-mer within 2 kb: diverged arrays missed, inverted copies called tandem, period from the first window | separate local test: forward-strand 12-mer seeds within `-d` 2000; hits of the same distance chained; period scored over multiples (hits of diverged arrays fall at p, 2p, 3p); each array checked against itself one period away in 32-bp windows (ends trimmed; kept if >= 60 % of windows are >= 50 % identical) |
+| `count` = genome copies, no filters | tandem rows: `count` = units in the array, `period`, plus `ident` (mean window identity) and `frac`; filters `-t`, `-m`, `-u`, `-F`, `--pmin/--pmax`, `--tandem-only`, `--no-tandem`; disp rows = k-mer intervals minus tandem arrays, rows never overlap |
+
+The interspersed (k-mer) mask is the v1 algorithm unchanged: `xrep2 --no-tandem` gives the same merged mask as v1 at the
+same `-k -t -g` (identical files on the toy and on the genome). `-b` (any bytes) gives the same intervals as v1
+(checked on a 33 MB text toy and on a source file cut into 25 chunks).
+
+Iterations on a 10 Mb toy before any long run (each was a measured failure): chains broke at every mismatch in
+microsatellites (gap rule widened to 2(d+s), min 3 hits); the most-weighted distance gave 667 for a 30-bp array
+(replaced by the score over multiples); same-strand dispersed copies at near-equal spacing in crowded toy families
+were called tandem (window check added: such rows had frac 0.10-0.49, true arrays 0.66-1.00).
+
+### Toy with planted truth (`gen2.py 1e8 1`: 100 Mb, 4 records)
+
+Arrays: each unit mutated from one consensus (substitutions at 0.9 x rate, 1-3 bp indels at 0.1 x rate). Recall = planted
+bases covered by tandem rows (for dust tools: by any row; they have no tandem rows). Single seed.
+
+| planted array | xrep v1 tandem | **xrep2** | TRF patched | tantan -w100 | tantan -w2000 | ULTRA -p100 | ULTRA -p2000 | sdust (any) | WindowMasker (any) |
+|---|---|---|---|---|---|---|---|---|---|
+| (TTAGGG) 57 kb, 171 x200, (CA)n exact | 1.0 | 1.0 | 1.0 | tel, CA 1.0; 171: 0 | 1.0 | tel, CA 1.0; 171: 0 | 1.0 | tel, CA 1.0; 171: 0 | 1.0 |
+| period 6, 5 / 10 / 20 % | 0.51 / 0 / 0 | 1.00 / 0.97 / 0.87 | 1.00 / 0.99 / 0.94 | 0.86 / 0.62 / 0.17 | 0.86 / 0.47 / 0.17 | 1.00 / 1.00 / 0.97 | 1.00 / 1.00 / 0.97 | 1.00 / 1.00 / 0.60 | 0.93 / 0.65 / 0.13 |
+| period 30 | 0.09 / 0.03 / 0 | 0.99 / 0.99 / 0.98 | 1.00 / 1.00 / 0.96 | 0.91 / 0.65 / 0.07 | 0.81 / 0.49 / 0.07 | 1.00 / 0.99 / 0.96 | 1.00 / 0.99 / 0.96 | ~0 | 0.78 / 0.46 / 0.17 |
+| period 146 | 0 / 0 / 0 | 0.99 / 1.00 / 0.92 | 1.00 / 1.00 / 0 | 0 | 0.92 / 0.72 / 0 | 0 | 0.99 / 0.92 / 0.20 | 0 | 0.74 / 0.49 / 0.00 |
+| period 171 | 0.04 / 0 / 0 | 1.00 / 1.00 / 0.97 | 1.00 / 1.00 / 0 | 0 | 0.98 / 0.59 / 0.00 | 0 | 1.00 / 0.93 / 0.20 | 0 | 0.77 / 0.52 / 0.00 |
+| period 1000 | 0 / 0 / 0 | 0.99 / 0.99 / 0.85 | 1.00 / 1.00 / 0 | 0 | 1.00 / 0.99 / 0 | 0 | 0.68 / 0 / 0 | 0 | 0.64 / 0.08 / 0.00 |
+| tandem precision (bp in planted arrays) | 0.942 | **1.000** | 0.987 | 0.579 | 0.737 | 0.660 | 0.785 | - | - |
+| inverted pair 200 bp apart called tandem | 0.375 | 0 | 0 | | | | | | |
+| wall time, 100 Mb | 9.5 s | 11.5 s (1 thr), 2.1 s (8), 1.2 s (32); `--tandem-only` 0.4 s | 35.7 s | 49.6 s | 985 s | 26 s (32 thr) | 396 s (32 thr) | 1.6 s | 43 s |
+| peak RAM | 4.3 GB | 1.7-2.2 GB | 0.15 GB | 0.04 GB | 0.25 GB | 0.7 GB | 53 GB | 0.03 GB | 0.4 GB |
+
+Periods reported by xrep2 (best-overlap row): right for every array except the 30-bp 20 % array, called 61 (twice the
+unit). The 1000-bp arrays were called 1009-1019: the planted units are longer than 1000 on average because insertions
+add 1-3 bp and deletions remove 1. The interspersed
+families are found exactly as by v1 (same mask).
+
+### Hedgehog genome (mEriEur2.1 primary, 2.72 Gb, 1,174 records)
+
+| run | wall | CPU | peak RAM |
+|---|---|---|---|
+| xrep v1 (k32 t2), 1 thread | 7 min 15 s | | 69.8 GB |
+| xrep2, 32 threads | 61 s | 1,002 s | 7.0 GB |
+| xrep2, 8 threads | 132 s | 839 s | 7.0 GB |
+| xrep2, 1 thread | 765 s | 763 s | 7.0 GB |
+| xrep2 `--no-tandem`, 32 threads | 53 s | 941 s | 7.0 GB |
+| xrep2 `--tandem-only`, 32 threads | 15.6 s | 160 s | 4.6 GB |
+| sdust / dustmasker (1 thread) | 535 s / 371 s | | 0.2 / 0.4 GB |
+| WindowMasker counts + mask (1 thread) | 1,100 + 1,247 s | | 1.7 GB |
+| TRF patched, 3 chromosomes (46 + 19 + 16 Mb) | 206 + 80 + 99 s | | 0.3 GB |
+
+One thread is slower than v1 (16 counting rounds instead of one table, plus the tandem pass); with threads the
+counting is limited by memory bandwidth (8 to 32 threads: 2.2 x).
+
+Masks (merged bp; NCBI soft-mask = lowercase of the FASTA, 1,463.9 Mb):
+
+| mask | bp | % genome | % inside soft-mask | % of soft-mask covered | covers TRF arrays p>=80 c>=5 (8.93 Mb) |
+|---|---|---|---|---|---|
+| xrep v1 | 1,108.5 Mb | 40.7 | 93.3 | 70.7 | 90.6 % (tandem label 37.1 %) |
+| xrep2 all rows | 1,120.0 Mb | 41.2 | 93.0 | 71.2 | 97.3 % (tandem rows 71.6 %) |
+| xrep2 tandem rows | 77.9 Mb | 2.9 | 82.6 | 4.4 | 71.6 % |
+| sdust | 271.5 Mb | 10.0 | 93.1 | 17.3 | 24.2 % |
+| dustmasker | 272.2 Mb | 10.0 | 92.8 | 17.3 | 24.2 % |
+| WindowMasker (default, upper-cased input) | 1,463.9 Mb | 53.8 | 100.0 | 100.0 | 65.5 % |
+
+WindowMasker with default settings covers exactly the bases of the FASTA's soft-mask (1,463,928,689 bp, 100 % both ways),
+both on the soft-masked file and on an upper-cased copy (`wm_upper.sh`). So the lowercase in this RefSeq FASTA is
+WindowMasker's mask (inferred from the identical coverage; I did not find it stated in the assembly record), and
+"NCBI soft-mask" and "WindowMasker" are one column here. xrep2 at t = 2 covers 71 % of it; 93 % of xrep2 lies inside it.
+
+xrep2 tandem rows: 1,156,038 rows, 77.9 Mb; by period 1-6 bp 43.3 Mb, 7-20 8.3 Mb, 21-79 18.6 Mb, 80-300 2.5 Mb,
+301-2000 5.2 Mb. Largest: 718 kb of period 58 (NC_080181.1:36,107,518), 465 kb of period 59 (NC_080179.1).
+
+**Against TRF.** (1) satpipe's TRF list (period >= 80, copies >= 5): xrep2 tandem rows cover 71.6 % of its bases (v1
+37.1 %). Period of the best-overlapping xrep2 row: same 17.6 %, multiple 59.4 %, other 7.3 %, no row 15.6 % of 4,494
+arrays; in the "multiple" cases xrep2 gives the shorter unit (xrep2/TRF ratio about 1/2 or 1/3 in 1,450 arrays, below
+0.3 in 1,475): these regions are built of 36-60 bp units, and the list keeps TRF's 116, 231 ... rows because of its
+period >= 80 filter. (2) Full patched TRF, all periods (`2 7 7 80 10 50 2000`), on NC_080182.1, NC_080183.1,
+NC_080184.1 (80 Mb; 56,711 rows, 5.06 Mb merged):
+
+| tool on the same 3 chromosomes | masked bp | recall of TRF bp | bp inside TRF rows |
+|---|---|---|---|
+| xrep2 tandem rows | 3.81 Mb | 0.640 | 0.848 |
+| tantan (default -w 100) | 6.06 Mb | 0.742 | 0.620 |
+| ULTRA 1.4.2 (default -p 100) | 11.44 Mb | 0.939 | 0.415 |
+| sdust / dustmasker | 9.85 / 9.87 Mb | 0.618 / 0.618 | 0.318 / 0.317 |
+
+xrep2 recall by TRF row: arrays >= 5 kb with >= 80 % match 1.00; 500 bp-5 kb 0.77-0.88; 100-499 bp 0.56-0.72; under
+50 bp 0.17-0.58; >= 5 kb with < 80 % match 0.26. Period agreement per TRF row >= 100 bp (11,995 rows, TRF keeps
+overlapping rows of several periods): same 29.2 %, multiple 30.3 %, other 16.1 %, none 24.4 %. xrep2 tandem bases
+outside any TRF row: 0.58 Mb, 0.40 Mb of them period 1-6.
+
+### What v2 still cannot do
+
+- Diverged interspersed copies: the k-mer mask is v1's (10 % diverged x1000 family: 0.41 recall at k = 32).
+- Short or impure tandem repeats: arrays under ~100 bp and long arrays below ~80 % identity are mostly missed (TRF
+  comparison above); 20 %-diverged arrays are found on the toy but with 0.85-0.97 recall.
+- Periods above `-d` (2000) are not seen as tandem; nested periods (HOR, 58 vs 116 vs 231) are reported once, as the
+  shortest unit that explains the hits, and a highly diverged short array can be given twice its unit (P30 20 % -> 61).
+- No unit consensus, no alignment, no score comparable with TRF; `ident` is a window identity, not an alignment identity.
+- Compound arrays of two unit types that touch are one row with one period.
+- Single-thread speed is below v1; scaling flattens after ~8 threads (memory bound). Input must be plain (no gzip).
