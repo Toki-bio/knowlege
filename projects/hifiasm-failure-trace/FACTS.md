@@ -189,6 +189,28 @@ recover sequence: lost 1 gets worse, lost 3 gets a longer contig but fewer bases
 BUSCO 34649162 / 34649164.
 Still open: why A produces one-sided pairs at all (overlap search is per query; see GLM hf-7, incomplete).
 
+
+## 7h. Where one-sided pairs come from: per-query log of the final overlap pass (job 34649169 on Monsoon, log /scratch/sk4386/hetflip/dirlog_34649169.log, 2026-12-09)
+Code: the final lists (R_INF.paf, written by --write-paf) come from one pass after the correction rounds: Assembly.cpp 2107 ha_ec_ff(1) ->
+ecovlp.cpp 6385 cal_ov_r -> ha_print_ovlp_stat_0 -> worker_hap_dc_ec_gen_new_idx (ecovlp.cpp 3981): h_ec_lchain with bandwidth 0.001, then
+h_ec_lchain_fast_new (5047). In fast_new a chained candidate is kept as before if the target is in the read's lists from the previous round
+(same or other haplotype) and the coordinates agree (5077-5113); a candidate NOT in those lists is kept only if exact_ec_check passes,
+i.e. the two corrected reads match exactly (5114-5123); previous entries with el == 1 (exact) are added back (5138-5165).
+Test patch: env HIFIASM_DBG_DIR logs, per query read, the chained candidates, the kept targets with class, and the previous lists
+(script dirclass2.awk). Counts agree with --write-paf (1,844 / 883 / 1,915 / 3,891 kept entries; one-sided pairs as in 7f).
+One-sided pair = X keeps Y as same haplotype, Y does not keep X. X always re-chained Y and had Y in its previous same-hap list.
+| region | one-sided | Y chained X, X not in Y's previous lists, exact check failed | Y chained X, classed other haplotype | Y never found X |
+|---|---|---|---|---|
+| A control | 354 | 330 | 24 | 0 |
+| A lost 1 | 249 | 213 | 36 | 0 |
+| A lost 2 (repeat) | 829 | 519 | 264 | 46 |
+| A lost 3 | 691 | 563 | 128 | 0 |
+| trizona 1 / 2 / 3 | 51 / 5 / 14 | 6 / 3 / 6 | 45 / 2 / 8 | 0 |
+Reading: the overlap finder is NOT the problem (Y finds X as a candidate almost always). The asymmetry is inherited from the last
+correction round: X recorded Y, Y recorded nothing for X (or recorded it as other haplotype). In the final pass a candidate without a
+previous record survives only by an exact match, which inexact A overlaps fail; then normalization (7g) deletes the one-sided pair.
+Next: the same per-query log inside the correction rounds (worker_hap_ec: chained -> aligned -> phased), to see why Y drops X there.
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
