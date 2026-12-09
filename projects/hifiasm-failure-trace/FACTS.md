@@ -111,6 +111,19 @@ clean_weak_ma_hit_t (11177-11248): an overlap with ml == 0 ("weak") is marked an
 weak overlap's interval and itself overlaps the weak partner. An overlap is made strong in Correct.cpp (8768, 9089, 9097; also 8013, 8054)
 when it spans a heterozygous site in use (score 1, at least 2 reads per allele); weak = spans no such site.
 
+## 7d. Counts around clean_weak_ma_hit_t (A, 4 region read sets, stock 0.25.0 defaults + counters, HIFIASM_DBG_WEAK; 2026-12-09)
+| region | reads | overlaps before (per read) | weak | deleted by the weak clean-up | reads with >= 1 overlap |
+|---|---|---|---|---|---|
+| control | 190 | 1,500 (7.9) | 91 % | 52 (3.5 %) | 146 (77 %) |
+| lost 1 | 171 | 642 (3.8) | 76 % | 28 (4.4 %) | 113 (66 %) |
+| lost 2 | 713 | 1,350 (1.9) | 51 % | 112 (8.3 %) | 307 (43 %) |
+| lost 3 | 484 | 3,240 (6.7) | 31 % | 334 (10.3 %) | 357 -> 352 (74 %) |
+The weak-overlap clean-up removes 3-10 % and almost no read loses its last overlap there: it is NOT the main loss. The loss is earlier.
+These counts are of R_INF.paf (sources), which holds only overlaps with is_match == 1 (same haplotype); is_match == 2 (other haplotype)
+overlaps go to R_INF.reverse_paf (push_final_overlaps, Assembly.cpp 683-684, 1592-1593). The read graph is built from sources.
+Lost regions have far more strong (het-site) overlaps (54-77 % after the clean-up vs 10 % in the control).
+Next: count reverse_paf too, and the same counts on A-like trizona regions.
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
