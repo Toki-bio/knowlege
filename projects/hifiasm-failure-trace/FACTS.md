@@ -272,6 +272,16 @@ hifiasm 0.25.0 on all A reads with the KEEP1SIDE test patch (8,340,322 one-sided
 | -n 1 | 43,238 segments, 1.960 Gb | 72.1 % (69.8, 2.3) | 60.4 % |
 Keeping the one-sided pairs helps but leaves the assembly far below Flye (92.6 %): the deletion is a consequence, the adapters (7j, 7k) the cause.
 
+## 7m. Whole genome with read ends trimmed: hifiasm -z 100 on A (Monsoon jobs 34649187 hifiasm 0.25.0, 34649188 BUSCO v6.1.0, 2026-12-09)
+Stock hifiasm 0.25.0, all A reads, -z 100 (same other options as every earlier A run). Primary contigs: 6,161, 2.215 Gb, N50 0.816 Mb.
+BUSCO sauropsida_odb12: C 96.0 % (S 85.6, D 10.4), F 1.0 %, M 3.0 % (stock 44.4 %; purged Flye 92.6 %, N50 0.424 Mb).
+Trimming the read ends alone turns the worst assembly into the best one: the adapters are the cause. D 10.4 % = second-haplotype copies
+in the primary set, not yet purged.
+Project-wide census (first 200,000 reads of each of 103 distinct HiFi files of the same project, 71 samples, job 34649215): 55 files
+(30 samples) carry the adapters at both ends of 82-95 % of reads, 48 files none; three samples have files of both kinds.
+Vendor-style clean-up (lima with the sample's Twist UDI pair, pbmarkdup) on A and B: lima kept 99.92-99.94 % of reads, PCR duplicates
+2.2 % (A) and 6.6 % (B); hifiasm on the cleaned reads running.
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
