@@ -233,9 +233,9 @@ An independent minimap2 census (7f) aligns the same pairs at about 99.9 % identi
 read ends carry sequence that breaks the end-to-end alignment (soft-clips against the region reference; hifiasm -z to trim ends).
 
 
-## 7j. Cause found: Illumina adapters on both ends of A's HiFi reads (jobs 34649183 on Monsoon, log /scratch/sk4386/hetflip/readends_34649183.log, 2026-12-09)
+## 7j. Cause found: Twist universal (Ampli-Fi) adapters, Illumina TruSeq-compatible, on both ends of A's HiFi reads (jobs 34649183 on Monsoon, log /scratch/sk4386/hetflip/readends_34649183.log, 2026-12-09)
 Reads of the 4 A regions mapped to their region reference (minimap2 2.30 -x map-hifi): 92-97 % of reads have > 50 bp soft-clipped at the
-start and at the end (median 68 bp, 90th percentile 72, 99th 105); trizona regions 0.5-3 %. The clipped sequence is an Illumina TruSeq
+start and at the end (median 68 bp, 90th percentile 72, 99th 105); trizona regions 0.5-3 %. The clipped sequence is the Twist universal adapter (identified as PacBio Ampli-Fi in 7k), whose sequence is the Illumina TruSeq
 dual-index adapter: read starts carry P5 AATGATACGGCGACCACCGAGATCTACAC + index + ACACTCTTTCCCTACACGACGCTCTTCCGATCT, or P7
 CAAGCAGAAGACGGCATACGAGAT + index + GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT; read ends carry the reverse complements (AGATCGGAAGAGC...).
 These are the Twist universal adapters of PacBio Ampli-Fi (7k): PacBio's barcode set Amplifi_TwistUDIadapters_noP7P5 lists, for the index pairs

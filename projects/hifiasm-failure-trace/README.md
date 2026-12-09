@@ -11,7 +11,7 @@ the hifiasm code that matters, and the task for independent reviewers.
 | [PROMPT_QWEN.md](PROMPT_QWEN.md) | the task for a reviewer with web access (Qwen) |
 | [UPDATE_1_FOR_QWEN.md](UPDATE_1_FOR_QWEN.md) | what was tested after the first reviews (Qwen, Gemini, GLM, Kimi), and the next question |
 | [UPDATE_2_FOR_REVIEWERS.md](UPDATE_2_FOR_REVIEWERS.md) | where one-sided pairs come from (final pass), and the next question about the correction rounds |
-| [UPDATE_3_FOR_REVIEWERS.md](UPDATE_3_FOR_REVIEWERS.md) | the cause: Illumina adapters at both read ends (FACTS 7j); questions on library origin and trimming |
+| [UPDATE_3_FOR_REVIEWERS.md](UPDATE_3_FOR_REVIEWERS.md) | the cause: Twist (Ampli-Fi) adapters, Illumina TruSeq-compatible, at both read ends (FACTS 7j, 7k); questions on library origin and trimming |
 | [GLM_TASKS.md](GLM_TASKS.md) | the same question split into narrow read-only tasks for a local model with the full hifiasm source |
 | `code_1_correction_rounds_and_vote.cpp` | hifiasm 0.25.0: correction round loop, per-base vote, which overlaps vote |
 | `code_2_het_sites.cpp` | the heterozygous-site rule that splits an overlap off as "other haplotype" |
