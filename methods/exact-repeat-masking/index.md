@@ -150,6 +150,13 @@ in other arrays. The 9.4 % not covered are arrays whose units share no exact 32-
 
 ## xrep v2 (`xrep2.c`, 2026-12-10): threads, low memory, real tandem arrays
 
+Build: `gcc -O2 -pthread -o xrep2 xrep2.c -lpthread -lm` (`-lm` is needed: without it the link fails on `sqrt`).
+
+Independent check (main session, 2026-12-10; therioserver:/home/toki/tmp/xrep2_mycheck/): 300 kb random toy with a 300-bp copy,
+its reverse complement, (TTAGGG)x500, a 146-bp unit x60 at 10 % divergence per base, and a 20-kb copy as a second record.
+All found: disp 39998-40300 / 49998-50300 / 120000-120300 (3 copies), tandem 150000-153001 period 6 (500.2 units, ident 1.00),
+tandem 199998-208753 period 146 (60.0 units, ident 0.84), the 20-kb duplicate as disp in both records; `-p 1` and `-p 8` byte-identical.
+
 Code: `xrep2.c` in this folder (design notes in its header comment); test and benchmark scripts in `xrep2_tests/`
 (`gen2.py` planted-truth toy, `eval2.sh` per-family recall and period table, `agree.awk` period agreement, `toy100.sh`,
 `tr_toy.sh`, `eeu.sh`, `eeu_eval.sh`, `eval3.sh`, `wm_upper.sh`). Everything ran on therioserver in
