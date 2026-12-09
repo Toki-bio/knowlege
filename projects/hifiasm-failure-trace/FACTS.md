@@ -240,7 +240,7 @@ dual-index adapter: read starts carry P5 AATGATACGGCGACCACCGAGATCTACAC + index +
 CAAGCAGAAGACGGCATACGAGAT + index + GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT; read ends carry the reverse complements (AGATCGGAAGAGC...).
 hifiasm's correction-round alignment is end to end over the overlap (7i), so about 70 bp of unrelated sequence at each read end makes most
 alignments fail, from one read or both; minimap2 and Flye clip it and are not affected.
-hifiasm -z N trims N bases from both read ends (stock option). Same region read sets, round-1 aligned candidates per read and primary contigs:
+hifiasm -z N trims N bases from both read ends (stock option `-z`/adapterLen, CommandLines.cpp 893; reads are stored from base N with length l-2N, htab.cpp 762-780). Same region read sets, round-1 aligned candidates per read and primary contigs:
 | region (bp) | stock | -z 20 | -z 50 | -z 100 |
 |---|---|---|---|---|
 | A control (91,317) | 2.6 aligned; p_ctg 72,193 (1) | 12.5; 80,945 (1) | 23.4; 92,292 (1) | 26.5; 92,185 (1) |
