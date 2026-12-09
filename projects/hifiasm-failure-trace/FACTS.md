@@ -168,6 +168,27 @@ Reading:
 - Lost 2 is a high-copy repeat: 713 reads in 89 kb (about 50x vs 13x), the missed reads overlap a median 329 other reads at 0.9945.
   Its loss is a repeat problem (k-mer occurrence filter / chain cap), not the same mechanism as lost 1 and 3.
 
+
+## 7g. One-sided pairs are deleted, and keeping them (job 34649144 on Monsoon, log /scratch/sk4386/hetflip/keep1side_34649144.log, 2026-12-09)
+Code (found by the ChatGPT reviewer, checked): clean_graph calls normalize_ma_hit_t_single_side_advance (Overlaps.cpp 1139-1200) on sources
+(39362) and reverse_sources (39364), before clean_weak_ma_hit_t (39390). A pair listed by one read only gets a reciprocal record built
+(set_reverse_overlap) and BOTH records are set del = 1 (1185-1191). The exception (recuse_el && el) is off for HiFi (recuse_el = is_ont = 0).
+So 7d/7e counted the lists after this deletion. Patch for the test: env HIFIASM_KEEP1SIDE keeps the one-sided pairs (del = 0) in the
+sources call only; everything else stock. Same 7 read sets, stock vs keep:
+| region | one-sided pairs | reads with no overlap at all: stock -> keep | r_utg bases (segments, links): stock -> keep | p_ctg bases (longest): stock -> keep | region bp |
+|---|---|---|---|---|---|
+| A control | 349 | 44 -> 7 | 72,193 (1, 0) -> 142,455 (9, 22) | 72,193 -> 89,825 (89,825) | 91,317 |
+| A lost 1 | 245 | 57 -> 14 | 64,565 (3, 0) -> 36,489 (1, 0) | 64,565 (25,087) -> 36,489 (36,489) | 72,529 |
+| A lost 2 (repeat) | 697 | 268 -> 139 | 28,542 -> 31,443 | 28,542 -> 31,443 | 88,856 |
+| A lost 3 | 671 | 126 -> 27 | 160,793 (7, 0) -> 215,379 (13, 16) | 124,289 (40,504) -> 115,635 (63,341) | 174,306 |
+| trizona 1-3 | 18 / 5 / 14 | 0 -> 0 | unchanged within 3 % | unchanged | 90,000 |
+Reading: the deletion of one-sided pairs is where most A reads lose their overlaps (no-overlap reads fall by 50-85 % when they are kept);
+in trizona it removes almost nothing. Keeping them reconnects reads and gives the control its full length, but it does not reliably
+recover sequence: lost 1 gets worse, lost 3 gets a longer contig but fewer bases. Possible reasons: some kept one-sided overlaps are wrong
+(another copy), or a region read set is too small to judge. The whole-genome test (BUSCO) decides; jobs 34649161 (default) and 34649163 (-n 1),
+BUSCO 34649162 / 34649164.
+Still open: why A produces one-sided pairs at all (overlap search is per query; see GLM hf-7, incomplete).
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
