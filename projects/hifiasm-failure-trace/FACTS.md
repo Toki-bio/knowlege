@@ -238,6 +238,9 @@ Reads of the 4 A regions mapped to their region reference (minimap2 2.30 -x map-
 start and at the end (median 68 bp, 90th percentile 72, 99th 105); trizona regions 0.5-3 %. The clipped sequence is an Illumina TruSeq
 dual-index adapter: read starts carry P5 AATGATACGGCGACCACCGAGATCTACAC + index + ACACTCTTTCCCTACACGACGCTCTTCCGATCT, or P7
 CAAGCAGAAGACGGCATACGAGAT + index + GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT; read ends carry the reverse complements (AGATCGGAAGAGC...).
+These are the Twist universal adapters of PacBio Ampli-Fi (7k): PacBio's barcode set Amplifi_TwistUDIadapters_noP7P5 lists, for the index pairs
+found in A and in B, index + ACACTCTTTCCCTACACGACGCTCTTCCGATCT (forward) and index + GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT (reverse), i.e. the
+TruSeq read-1/read-2 sequences; "TruSeq" above names the sequence, Twist the product.
 hifiasm's correction-round alignment is end to end over the overlap (7i), so about 70 bp of unrelated sequence at each read end makes most
 alignments fail, from one read or both; minimap2 and Flye clip it and are not affected.
 hifiasm -z N trims N bases from both read ends (stock option `-z`/adapterLen, CommandLines.cpp 893; reads are stored from base N with length l-2N, htab.cpp 762-780). Same region read sets, round-1 aligned candidates per read and primary contigs:
