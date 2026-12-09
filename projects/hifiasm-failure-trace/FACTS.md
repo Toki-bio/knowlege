@@ -211,6 +211,46 @@ correction round: X recorded Y, Y recorded nothing for X (or recorded it as othe
 previous record survives only by an exact match, which inexact A overlaps fail; then normalization (7g) deletes the one-sided pair.
 Next: the same per-query log inside the correction rounds (worker_hap_ec: chained -> aligned -> phased), to see why Y drops X there.
 
+
+## 7i. The asymmetry is made by the alignment step of each correction round (jobs 34649174 and 34649179 on Monsoon, logs /scratch/sk4386/hetflip/asymstage_34649174.log, dirlog2_34649179.log, 2026-12-09)
+Counter after every stage of every correction round (one-sided same-hap entries in R_INF.paf): only the full search worker_hap_ec changes
+the lists; cal_update_ec_multiple and worker_hap_post_rev change nothing (no sub-rounds ran at default settings). A control: one-sided
+304 of 426 after round 1, 450 of 1,034 after round 2, 431 of 1,623 after round 3, 354 of 1,844 after the final pass; trizona 1: 179 of
+1,753, then flat, 51 of 1,903 after the final pass.
+Per-query log inside worker_hap_ec (candidates after h_ec_lchain -> kept after gen_hc_r_alin_ea -> class after rphase_hc), per read:
+| region | round 1: candidates / aligned / same-hap | round 3: candidates / aligned / same-hap |
+|---|---|---|
+| A control | 29.5 / 2.6 / 2.4 | 29.6 / 9.7 / 8.8 |
+| A lost 1 | 30.3 / 2.0 / 1.9 | 30.3 / 6.5 / 4.6 |
+| A lost 2 (repeat) | 178.6 / 3.2 / 1.2 | 180.3 / 11.1 / 2.5 |
+| A lost 3 | 44.2 / 3.0 / 2.1 | 44.4 / 12.8 / 7.0 |
+| trizona 1 / 2 / 3 | 22.9 / 20.2 / 12.7; 26.0 / 23.8 / 14.2; 30.4 / 29.5 / 16.5 | unchanged |
+In A only 7-10 % of chained candidates pass the alignment step in round 1 (trizona 88-97 %). In the one-sided pairs of every round, more
+than 90 % are "Y had X as a candidate, the alignment Y->X failed", while X->Y passed (alignment error count / overlap length in X's
+direction about 2 %, below the limit max_ov_diff_ec = 0.04, option --max-od-ec, CommandLines.cpp 272). The alignment (Correct.cpp 25617 gen_hc_r_alin: extension error rr <= err over
+windows of the QUERY, e_max = 1.5 err) is end to end and tiled on the query read, so it can pass from one read and fail from the other.
+An independent minimap2 census (7f) aligns the same pairs at about 99.9 % identity, but minimap2 clips read ends. Being tested: whether A's
+read ends carry sequence that breaks the end-to-end alignment (soft-clips against the region reference; hifiasm -z to trim ends).
+
+
+## 7j. Cause found: Illumina adapters on both ends of A's HiFi reads (jobs 34649183 on Monsoon, log /scratch/sk4386/hetflip/readends_34649183.log, 2026-12-09)
+Reads of the 4 A regions mapped to their region reference (minimap2 2.30 -x map-hifi): 92-97 % of reads have > 50 bp soft-clipped at the
+start and at the end (median 68 bp, 90th percentile 72, 99th 105); trizona regions 0.5-3 %. The clipped sequence is an Illumina TruSeq
+dual-index adapter: read starts carry P5 AATGATACGGCGACCACCGAGATCTACAC + index + ACACTCTTTCCCTACACGACGCTCTTCCGATCT, or P7
+CAAGCAGAAGACGGCATACGAGAT + index + GTGACTGGAGTTCAGACGTGTGCTCTTCCGATCT; read ends carry the reverse complements (AGATCGGAAGAGC...).
+hifiasm's correction-round alignment is end to end over the overlap (7i), so about 70 bp of unrelated sequence at each read end makes most
+alignments fail, from one read or both; minimap2 and Flye clip it and are not affected.
+hifiasm -z N trims N bases from both read ends (stock option). Same region read sets, round-1 aligned candidates per read and primary contigs:
+| region (bp) | stock | -z 20 | -z 50 | -z 100 |
+|---|---|---|---|---|
+| A control (91,317) | 2.6 aligned; p_ctg 72,193 (1) | 12.5; 80,945 (1) | 23.4; 92,292 (1) | 26.5; 92,185 (1) |
+| A lost 1 (72,529) | 2.0; 64,565 (3) | 9.4; 78,265 (2) | 21.8; 61,930 (1) | 26.6; 104,852 (2) |
+| A lost 2, repeat (88,856) | 3.2; 28,542 (1) | 24.1; 93,600 (3) | 114.8; 88,116 (1) | 155.0; 115,960 (3) |
+| A lost 3 (174,306) | 3.0; 124,289 (4) | 15.3; 175,380 (1) | 30.7; 175,337 (1) | 36.5; 243,349 (2) |
+| trizona 1-3 | 20-30 aligned; 81-88 kb | unchanged | unchanged | unchanged |
+Everything in 7d-7i (few overlaps, one-sided pairs, the slow correction, the deletions) follows from this. Whole-genome test: stock hifiasm
+0.25.0 -z 100 on all A reads, then BUSCO (running). Adapter share in the full read files of A, B and the other data sets of the same project: running.
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
