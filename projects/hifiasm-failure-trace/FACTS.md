@@ -251,6 +251,16 @@ hifiasm -z N trims N bases from both read ends (stock option `-z`/adapterLen, Co
 Everything in 7d-7i (few overlaps, one-sided pairs, the slow correction, the deletions) follows from this. Whole-genome test: stock hifiasm
 0.25.0 -z 100 on all A reads, then BUSCO (running). Adapter share in the full read files of A, B and the other data sets of the same project: running.
 
+## 7k. Origin: PacBio Ampli-Fi libraries left without the Twist-adapter clean-up (2026-12-09)
+The data owner reports that poorly performing samples went through PacBio Ampli-Fi. PacBio's "Procedure & checklist - Amplifying genomic DNA
+for SMRTbell library preparation and HiFi sequencing" (https://www.pacb.com/wp-content/uploads/Procedure-checklist-Amplifying-genomic-DNA-for-SMRTbell-library-preparation-and-HiFi-sequencing.pdf):
+1-50 ng input, shear to 7-11 kb, ligate the Twist Universal Adapter System (dual-index UDIs), PCR, then SMRTbell prep. Its analysis section
+demultiplexes the Twist UDIs (lima, barcode set Amplifi_TwistUDIadapters_noP7P5) and says lima "can also be used to remove Twist universal
+adapters", then removes PCR duplicates (pbmarkdup). The delivered HiFi files carry only the SMRTbell-index demultiplexing.
+Index check (Monsoon job 34649223, first 200,000 reads per file): one 10-bp dual-index pair per animal, identical in both runs of A and of B
+(about 84 % of reads; the rest 1-base variants); B carries the adapters too; median read length 5.6-6.9 kb; adapter core inside a read
+(possible chimeras) 0.3-0.4 %. So hifiasm is not weak against Ampli-Fi as such: it needs the adapters removed, as the vendor's procedure does.
+
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
 - Fragmented genes near contig ends (60 % vs 24 %) are not corrected for contig and gene length.
