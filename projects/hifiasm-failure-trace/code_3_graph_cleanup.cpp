@@ -1,6 +1,6 @@
 // Part 3: from corrected reads to the raw unitig graph (r_utg): the clean-up order, the tip cut (-n).
-// NOTE: lines 39397-39415 are commented out (/** ... **/): ma_hit_flt and the calls next to it are NOT active in 0.25.0; the active path is
-// clean_weak_ma_hit_t (39390) -> gen_init_sg (39394) -> ul_clean_gfa (39432) -> asg_cut_tip (39468). ma_hit_flt is shown for reference only.
+// NOTE: lines 39397-39415 are a commented-out old copy; the same calls (ma_hit_sub, detect_chimeric_reads, ma_hit_cut, ma_hit_flt,
+// ma_hit_contained_advance, ma_sg_gen, asg_arc_del_trans) now run inside gen_init_sg (Overlaps.cpp 39228-39269), called at line 39394.
 
 // ===== hifiasm 0.25.0 Overlaps.cpp lines 39332-39470: clean_graph: order of filters up to the tip cut =====
  39332  void clean_graph(

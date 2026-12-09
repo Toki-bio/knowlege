@@ -100,11 +100,16 @@ low depth alone; short reads alone; both together (A-like trizona still N50 0.98
 heterozygosity (A lower than trizona); uneven coverage (A over-dispersion lower). John's options (-s 0.30 --primary --dual-scaf) vs default:
 identical log numbers.
 
-## 7b. Correction to the code excerpts (2026-12-09)
-In clean_graph (Overlaps.cpp) lines 39397-39415 are inside a /** ... **/ comment: ma_hit_sub, detect_chimeric_reads, ma_hit_cut, ma_hit_flt,
-ma_hit_contained_advance, ma_sg_gen and asg_arc_del_trans are NOT called there. The active path is clean_weak_ma_hit_t (line 39390) then
-gen_init_sg (line 39394), then ul_clean_gfa (39432) and the tip cut. (Pointed out by a reviewer; checked in the source. An earlier version of
-this dossier listed those calls as active steps.)
+## 7b. Order of the filters (checked in the source, 2026-12-09)
+clean_graph (Overlaps.cpp) calls clean_weak_ma_hit_t (line 39390), then gen_init_sg (line 39394). Lines 39397-39415 of clean_graph are a
+commented-out OLD copy of the next steps; the same calls now live INSIDE gen_init_sg (lines 39228-39269) and DO run: ma_hit_sub (39235),
+detect_chimeric_reads (39237), ma_hit_cut (39239), ma_hit_flt (39241), ma_hit_contained_advance (39243), ma_sg_gen (39247), --dbg-gfa
+writes the graph at this point ("raw", 39248), then asg_arc_del_trans (39249). After that: ul_clean_gfa (39432) and asg_cut_tip (39468).
+(An earlier version of this section, from one reviewer's reading, said these calls were not active; that was wrong: they moved.)
+clean_weak_ma_hit_t (11177-11248): an overlap with ml == 0 ("weak") is marked and then deleted in both directions (update_weak_by_contain,
+11154) unless check_weak_ma_hit (5655-5686) finds a strong (ml == 1), undeleted overlap of the same read with a third read that spans the
+weak overlap's interval and itself overlaps the weak partner. An overlap is made strong in Correct.cpp (8768, 9089, 9097; also 8013, 8054)
+when it spans a heterozygous site in use (score 1, at least 2 reads per allele); weak = spans no such site.
 
 ## 7c. Caveats raised by reviewers, not yet tested
 - A's reads are natively short (Revio, mean 6.3 kb); trizona reads cut in silico to 6.6 kb keep long-read library properties.
