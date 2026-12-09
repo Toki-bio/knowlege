@@ -112,3 +112,38 @@ Precision 0.975 (mask 945,770 bytes, 922,056 inside planted ranges; I did not tr
 - TRF, KMC, tantan, RepeatMasker and Red were not run.
 - Positions are 32-bit: input is limited to about 4 Gb per run. Table memory is about 16 bytes per window x 1.5 (4.3 GB at 100 MB): for a 3 Gb genome this is about 130 GB; use a machine with that memory, or split the genome and combine counts (not built).
 - Hash collisions (64-bit hash) are not checked; at 10^8 windows the chance of any collision is about 10^16 / 2^65, i.e. below 0.001.
+
+## Real genome: *Erinaceus europaeus* mEriEur2.1 primary (2026-12-10)
+
+Run: `xrep EEU_pri.fa` (k=32, t=2) on therioserver, one core; input therioserver:/home/toki/tmp/gymnure_keratin/genomes/EEU_pri.fa
+(2,720,683,831 bp, 1,174 sequences); output and evaluation in therioserver:/home/toki/tmp/xrep_eeu/ (`eeu.k32t2.bed`, `eval.out`, `eval2.out`).
+
+| measure | value |
+|---|---|
+| wall time / peak RAM | 7 min 15 s / 69.8 GB (2^32 hash slots x 16 B) |
+| intervals | 7,584,576 (tandem 62,547; disp 7,522,029) |
+| masked | 1,108,481,176 bp = 40.7 % (tandem 18.6 Mb, disp 1,089.8 Mb) |
+| inside the genome's own soft-mask | 93.3 % of xrep bases (soft-mask total 1,463.9 Mb) |
+| TRF arrays period >=80, copies >=5 (satpipe `trf_p80c5.bed`, 8.93 Mb) covered | any kind 90.6 %; labelled tandem only 37.1 % |
+| tandem rows by period | 1-6 bp 3.98 Mb; 7-20 0.61 Mb; 21-79 6.83 Mb; 80-300 5.14 Mb; 301-2000 2.09 Mb |
+
+Reading: at t=2 xrep masks every duplicated 32-mer, so on a mammal genome it is mainly a TE mask (93 % agrees with the
+NCBI soft-mask). It does find nearly all satellite arrays (90.6 % of TRF bases), but labels most of them `disp`: monomers of
+a real satellite differ by more than one base per 32, so a 32-mer rarely recurs inside the same array within 2 kb; it recurs
+in other arrays. The 9.4 % not covered are arrays whose units share no exact 32-mer anywhere.
+
+## Source walkthrough: what to change for DNA (from reading xrep.c, 79 lines)
+
+- Memory: the table has one slot per WINDOW (next power of two above 1.5 x windows), not per distinct k-mer. A first pass
+  that keeps only k-mers seen twice (Bloom filter, or a jellyfish/KMC count) would cut RAM several-fold and allow threads.
+- Exactness: keys are an invertible mix of the canonical 2-bit k-mer, so at k=32 counts are exact (no collisions); only
+  poly-A (mix(0) forced to 1) can share a slot with one other k-mer.
+- Tandem test: "previous occurrence of the same canonical k-mer within -d 2000 bp", decided by majority of windows; period =
+  distance at the FIRST tandem window. Weaknesses: canonical k-mers make a nearby inverted copy look tandem; `last[]` uses
+  genome-global positions, so a scaffold end can make the next scaffold's start look tandem; diverged arrays fail (above).
+  Better for DNA: a shorter or spaced seed for the tandem test only (e.g. k=12-16 within the local 2 kb), period = mode of
+  distances, and a strand-aware (non-canonical) check for tandem.
+- `count` = genome-wide copies of the most frequent k-mer in the interval, not units in the array.
+- No minimum length or count filter: at t=2 segmental duplications and young TE copies are masked. For a TRF pre-mask keep
+  only tandem rows (with a period range); for a TE mask raise -t.
+- Positions are 32-bit: genomes above 4.29 Gb overflow.
