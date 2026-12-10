@@ -447,6 +447,24 @@ Shinde D, Lai Y, Sun F, Arnheim N. 2003. *Nucleic Acids Research* 31: 974-980. [
 - Buroker NE et al. 1990. Sturgeon length heteroplasmy, illegitimate elongation model. *Genetics* 124: 157. [doi:10.1093/genetics/124.1.157](https://doi.org/10.1093/genetics/124.1.157) (Crossref-checked; not opened).
 
 
+## Could the older reports be NUMTs or artefacts?
+
+Judged from each paper's own methods (full texts above; Densmore 1985 not read). NUMT: a nuclear copy is inherited from both parents and stays at a fixed share, so it cannot make an offspring homoplasmic for the other base, and it is removed by purifying mtDNA. PCR artefacts (stutter, slippage, template switching) need a PCR.
+
+| Report | Template | NUMT excluded by | PCR artefact excluded by | Verdict |
+|---|---|---|---|---|
+| *Cnemidophorus* (Moritz & Brown 1987), *Heteronotia* (Zevering 1991) | purified mtDNA (CsCl ultracentrifugation in Zevering; purification cited in Moritz), restriction digests, no PCR | purification; bands at mtDNA intensity | no PCR | solid for length/duplication heteroplasmy; partial digests are the remaining doubt |
+| Right whale (McLeod 2010) | PCR, Sanger, clones | segregation: calves of a heteroplasmic mother became homoplasmic for either base | reverse reads, second samples, 6 clones, blanks | solid |
+| Crocodile (Ray & Densmore 2003) | PCR, clones | CsCl mtDNA for "selected animals" | none (2 clones per size) | probably real; recombinant clones not excluded |
+| Shrike (Mundy 1996) | PCR from alkaline-lysis mtDNA and feathers | mtDNA-enriched template | pattern repeatable across PCR conditions; ratios differ between birds | probably real |
+| Human 9-bp repeat (Thomas 1998) | PCR | not addressed | plasmid controls: PCR itself makes extra lengths from the 4-copy array, but less than seen | partly artefact, by the authors' own test |
+| Green turtle (Tikochinski 2020) | PCR amplicon, Illumina, triplicates | not addressed | synthetic repeat control read correctly in 97.2 % of reads; minor forms at 10-40 % | real at that level; stutter explains only a few % |
+| Bats (Wilkinson 1997), loggerhead (Drosopoulou 2012), *Tomistoma* (Kaur 2011) | PCR, gel band sizes | not addressed | not tested (Drosopoulou: short TATAT motif, "data not shown") | weak; stutter or NUMT not excluded. Wilkinson & Chapman 1991 (stable mother-offspring transmission) would strengthen the bat case (abstract only) |
+| *Lacerta lepida* (Miraldo 2012) | PCR, clones, long amplicon, single-molecule PCR | long amplicon + smPCR: most double peaks WERE NUMTs | Taq-error filter; clone recombinants removed | the cautionary case; the 2 true heteroplasmies are well tested |
+| Tuatara (Macey 2021) | WGS short and long reads, no PCR | no read joins the minor genome to nuclear DNA | no PCR | real two genomes; one-animal or mixture origin not tested |
+
+**In short.** Length heteroplasmy in reptiles is real: the restriction studies on purified mtDNA cannot be NUMTs or PCR products. Many PCR-gel reports (turtle, bats, *Tomistoma*) could be partly stutter or NUMT. None of these errors would make a fixed link between a length form and a substitution elsewhere; NUMTs would, which is why the read-share and error tests matter.
+
 ## Source requests (not opened; content not guessed)
 
 - Densmore et al. 1985 (source 1) full text: are length forms linked to base changes on the same molecules? The most important unread source (scan only).
