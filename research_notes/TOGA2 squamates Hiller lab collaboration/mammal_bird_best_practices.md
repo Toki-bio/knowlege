@@ -81,7 +81,9 @@ Every large Hiller-lab TOGA/TOGA2 resource used pairwise, reference-anchored LAS
 ### Cited Findings
 - TOGA 2023 used LASTZ (1.04.00 or 1.04.03) with custom K, L, H and Y and the default matrix; axtChain linearGap=loose; RepeatFiller; chainCleaner (minBrokenChainScore=75,000, -doPairs). Chains scoring below 15,000 were not classified. The full TOGA2 recipe (K=2400, L=3000, Y=9400, H=2000; RepeatModeler and RepeatMasker soft-masking, plus WindowMasker and SRF for tandem-repeat-rich genomes) is in `toga2_fulltext.md`, section 4. — [Kirilenko et al. 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10193443/)
 - TOGA2 code defaults (v2.0.12):
-  - `min_chain_score: 5000` and `min_orthologous_chain_score: 15000` (`src/python/modules/defaults.py:44–45`).
+  - The command-line defaults are `--min_chain_score/-mcs 15000` and `--min_orthologous_chain_score/-minscore 15000` (`toga2.py:420–438`).
+  - The internal defaults dictionary differs: `min_chain_score: 5000` (`src/python/modules/defaults.py:44–45`). This dictionary is probably the fallback for config or project-file runs; that is inference, not checked.
+  - The wiki says both are 15,000 and that "lowering the threshold below 1000 is not recommended". — [TOGA2 wiki, Input-files, "Chain file sanity checklist"](https://github.com/hillerlab/TOGA2/wiki/Input-files)
   - Chains below `min_chain_score` are filtered before classification (`src/python/modules/toga_main.py:1858`, `:1924–1929`).
   - `orthology_threshold: 0.5` (`defaults.py:47`).
 - Earlier Hiller-lab gene-loss screens used the same family of settings, for example hippo vs hg38: LASTZ K=2400, L=3000, default matrix, then axtChain, chainCleaner and chainNet. — [Huelsmann et al. 2019, Sci Adv (MPI-CBG PDF)](https://publications.mpi-cbg.de/Huelsmann_2019_7513.pdf)
@@ -96,12 +98,55 @@ Every large Hiller-lab TOGA/TOGA2 resource used pairwise, reference-anchored LAS
 - GPU aligner options in make_lastz_chains (KegAlign, hspz) are covered in `projection_tools.md`, Q4 and are not repeated here.
 - Perciformes study: make_lastz_chains v1.0.0 for 37 genomes × 2 references. No custom parameters are reported. — [PMC12154703](https://pmc.ncbi.nlm.nih.gov/articles/PMC12154703/)
 
+#### Running TOGA/TOGA2 from a Progressive Cactus HAL (priority topic for this project)
+- **No Hiller-lab use of HAL as TOGA input was found.**
+  - TOGA 2023 used LASTZ chains only. A grep of the TOGA2 preprint text for "Cactus", "HAL" and "halLiftover" found no hits. The only "multiple genome alignment" mentions are to an illustrative figure (ref. 102).
+  - A grep of the TOGA2 v2.0.12 code for `hal`, `halLiftover` and `cactus` found no HAL handling. The only hit is a gene name in a training TSV.
+  - The wiki says TOGA2 "was developed and tested with pairwise genome alignment data produced by the Hiller Lab LASTZ pipeline", which "produces high-scoring, highly contiguous alignment chains ideal for TOGA annotation". The section "Extracting alignment chains from HAL multiple genome alignment format" reads only "To be expanded".
+  — [TOGA2 wiki, Input-files](https://github.com/hillerlab/TOGA2/wiki/Input-files); local clone at 942b45c.
+- **Zoonomia did not feed its Cactus HAL to TOGA, as far as found.** The Zoonomia TOGA annotations are the Kirilenko et al. LASTZ-chain products, cited separately from the Cactus alignment. — [Zoonomia "The Data"](https://zoonomiaproject.org/the-data/); [Kirilenko et al. 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10193443/)
+- **Official conversion route (Cactus): `cactus-hal2chains`.**
+  - It builds UCSC chains between any set of `--queryGenomes` and `--targetGenomes`. With either flag unset, it uses all leaf genomes.
+  - By default it runs `halLiftover | axtChain` ("as in CAT"); `--useHalSynteny` is an alternative.
+  - It batches pairs per node so each node copies the HAL once, because "the HAL copy required by each chain-building job is often the dominant cost". Example from the docs: 500 chain sets with `--batchCount 10 --batchCores 50 --batchParallelHal2chains 50`.
+  — [Cactus doc/progressive.md, "Chains Export"](https://github.com/ComparativeGenomicsToolkit/cactus/blob/master/doc/progressive.md)
+- **Duplication pitfall (from the Cactus docs).** "`halLiftover` only follows paralogies that coalesce at or below the most recent common ancestor (MRCA) of the query and target, so it misses homology between gene copies that are separate in the MRCA and only merge further up the tree." `--coalescenceLimit <ancestor>` raises this limit (the root is always valid) but cannot be combined with `--useHalSynteny`. — [Cactus doc/progressive.md](https://github.com/ComparativeGenomicsToolkit/cactus/blob/master/doc/progressive.md)
+- **Manual route (HAL docs), same as TOGA issue #143:**
+  - `hal2fasta | faToTwoBit` for both genomes.
+  - `halStats --bedSequences <source>`.
+  - `halLiftover --outPSL <hal> <source> <bed> <dest> /dev/stdout | pslPosTarget`. This can be split per sequence on a cluster.
+  - `axtChain -psl -linearGap=loose <psl> <dest.2bit> <source.2bit>`.
+  - The docs say that "Chaining outside of HAL is necessary, as the pairwise alignments extract[ed] from HAL are fragmented and lack long-range continuity". They also warn that query/target orientation differs between tools: liftOver treats the *target* as the source.
+  — [HAL doc/chaining-mapping.md (branch chaining-doc)](https://github.com/ComparativeGenomicsToolkit/hal/blob/chaining-doc/doc/chaining-mapping.md)
+- **Neither route runs RepeatFiller or chainCleaner.** Both are part of make_lastz_chains (LASTZ → axtChain → RepeatFiller → chainCleaner; see `projection_tools.md`, Q4). TOGA 2023 used chainCleaner with minBrokenChainScore=75,000 and -doPairs. — [Kirilenko et al. 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10193443/)
+- **HAL-specific properties** (Cactus docs):
+  - The HAL contains reconstructed ancestral genomes.
+  - Cactus derives lastz and chaining parameters from guide-tree branch lengths. Too-short branches give "unexpectedly low" sensitivity; `--branchScale` compensates.
+  - Fully masked ancestral contigs "never align up the tree" unless the experimental `--remask` is used.
+  - `hal2maf` paralog handling is imperfect; `--onlyOrthologs` "is still a work in progress".
+  - Inputs must be soft-masked, and assemblies can be flagged `*` as reference quality to serve as outgroups.
+  — [Cactus doc/progressive.md](https://github.com/ComparativeGenomicsToolkit/cactus/blob/master/doc/progressive.md)
+- **Sensitivity comparison (indirect only).** In the Progressive Cactus paper's transcript-mapping test, Cactus mapped 74% of 84,001 transcripts against 67% for LASTZ. Both had low multi-mapping (2–3%). That LASTZ comparison was not run with the Hiller-lab K/L/Y/H recipe, RepeatFiller or chainCleaner, so it says nothing about make_lastz_chains vs Cactus for TOGA. — [Armstrong et al. 2020, Nature](https://www.nature.com/articles/s41586-020-2871-y); [bioRxiv 730531](https://www.biorxiv.org/content/10.1101/730531v3.full)
+- **CAT is the established annotation consumer of HAL.** It uses transMap over halLiftover chains plus AugustusCGP/PB. Cost is about 2,880 core-h per internal node. See `projection_tools.md`, Q1/Q4. — [Fiddes et al. 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6028123/)
+
 ### Inferences
 - With R references and N queries, the compute unit is R × N pairwise chain runs (for example 4 × 100 = 400). This scales linearly, and each pair is independent and can be resumed. A Cactus run for 100+ squamates would serve constraint or phyloP work but adds a HAL→chain conversion step that the Hiller lab has not validated for TOGA features. The TOGA classifier's features (synteny, intron/flank coverage) were trained on LASTZ chains, and chains derived from HAL may have different coverage statistics. This is untested inference.
+- **One HAL can serve all references, mechanically.** A single `cactus-hal2chains --queryGenomes <ref1,ref2,…> --targetGenomes <all>` run produces every reference×query chain set, so there is no need to realign per reference. Whether the chains are good enough for TOGA's classifier is untested.
+- **Risks specific to HAL-derived chains for TOGA** (inference from how the classifier works and from the Cactus docs):
+  1. **Paralog context is thinner.** TOGA classifies a locus by comparing the orthologous chain against competing paralogous chains (synteny, flank and intron coverage features). halLiftover follows only paralogies coalescing at or below the MRCA, so many old-paralog chains that LASTZ would report are absent. This could inflate apparent 1:1 calls and make processed-pseudogene and retrocopy detection weaker. `--coalescenceLimit <root>` is the documented mitigation.
+  2. **Collapsed duplications.** Cactus resolves duplications in a tree context. A duplication collapsed in an ancestor may not appear as two loci in pairwise extraction, which affects the many:many and 1:many classes and gene-family counts.
+  3. **No RepeatFiller or chainCleaner.** These two steps exist to raise exon-level sensitivity and remove chain-breaking artefacts. Running them on HAL-derived chains is possible in principle: both take chains plus 2bit files. That use is not documented.
+  4. **Reference quality ties to Cactus guide-tree parameters.** Sensitivity is set by branch lengths. Long squamate branches (snake vs lizard) may need `--branchScale`. Low-quality or outgroup assemblies affect ancestral reconstruction, which then affects the alignment of every descendant.
+  5. **Orientation.** TOGA expects the reference as the chain *target* (Hiller pipeline convention). The HAL docs warn that conventions differ, so check on one pair that TOGA2 finds expected orthologs before running everything.
+- **Recommended de-risking for the collaboration** (inference):
+  - On 3–5 representative pairs at different distances (within family, lacertid→iguanian, lizard→snake), run TOGA2 on both make_lastz_chains chains and `cactus-hal2chains` chains, with and without `--coalescenceLimit`.
+  - Compare FI+I counts, 1:1 counts, paralogous-projection and PP counts, loss calls on a set of known-conserved genes (false-loss rate), and compleasm of the projected proteomes.
+  - Adopt HAL chains project-wide only if they match LASTZ chains closely. Otherwise use the HAL for constraint and phylogenomics, and use make_lastz_chains (R×N runs, GPU-accelerated if available) for TOGA2.
 - Masking: use soft-masking with a species-specific RepeatModeler library. Squamate repeat landscapes (CR1, L2, BovB, many unclassified repeats) make generic libraries inadequate (see `squamate_specifics.md`). Add WindowMasker or SRF for satellite-rich genomes, following the TOGA2 approach for tandem-rich fish.
 
 ### Gaps
-- No Hiller-lab or external benchmark of TOGA on HAL-derived vs LASTZ chains.
+- No Hiller-lab or external benchmark of TOGA on HAL-derived vs LASTZ chains was found: not in TOGA 2023, the TOGA2 preprint, the TOGA2 wiki or code, or web searches. The relative sensitivity and ortholog counts are unknown.
+- Whether the Hiller lab has an internal HAL→chain recipe (the wiki section is a placeholder) is unknown. This is worth asking them directly.
 - The TOGA issue threads #123 (lastz parameters and low BUSCO) and #143 (HAL) could not be read in full because GitHub API access was blocked in this session.
 
 ---
