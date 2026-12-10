@@ -45,19 +45,21 @@ Long reads of one wild squamate showed two mtDNA haplotypes, the minor one at ro
 
 ### 1. Densmore, Wright & Brown 1985: frequent length variation and heteroplasmy in whiptail lizards
 
-Densmore LD, Wright JW, Brown WM. 1985. Length variation and heteroplasmy are frequent in mitochondrial DNA from parthenogenetic and bisexual lizards (genus *Cnemidophorus*). *Genetics* 110: 689-707. [doi:10.1093/genetics/110.4.689](https://doi.org/10.1093/genetics/110.4.689) (Crossref-checked). Read level: abstract only (PubMed Central holds a scan only).
+Densmore LD, Wright JW, Brown WM. 1985. Length variation and heteroplasmy are frequent in mitochondrial DNA from parthenogenetic and bisexual lizards (genus *Cnemidophorus*). *Genetics* 110: 689-707. [doi:10.1093/genetics/110.4.689](https://doi.org/10.1093/genetics/110.4.689) (Crossref-checked). Read level: full text (PDF scan, OCR text; figures and tables partly garbled).
 
-**In short.** Restriction digests of mtDNA from 92 lizards: almost no site changes, but two fragments vary in length, and the same two regions are often heteroplasmic. One region is next to the D-loop.
+**In short.** CsCl-purified mtDNA of 92 lizards (72 parthenogenetic *C. tesselatus*, 20 *C. tigris marmoratus*), end-labelled restriction fragments, no PCR. Almost no cleavage-site differences, but two length-variable regions: one next to the D-loop varying by up to about 370 bp (partly copy number of a 64-bp repeat) and one varying by exactly 35 bp. 21 of 92 animals were heteroplasmic in all four enzyme digests; more than 40 of 92 in *Msp*I digests.
 
 <details><summary>More</summary>
 
-- Quote: "one by a variable amount up to a maximum difference of approximately 370 base pairs (bp) and the other by a discrete amount of 35 bp, these two fragments occasionally varied within, as well as between, samples" (abstract).
-- Quote: "Variability in the copy number of a tandemly repeated 64-bp sequence appears to be one component of the variation, but others (e.g., base substitutions or small additions/deletions) must also be involved." (abstract)
-- Quote: "The frequent occurrence of these length variations suggests either that they can be generated rapidly or that they were inherited from a highly polymorphic ancestor. The former interpretation is favored." (abstract)
+- Methods: mtDNA from tissue purified on propidium iodide-CsCl gradients, so the bands come from mitochondrial molecules, not nuclear copies or PCR products. Heteroplasmy was seen as "two or more adjacent bands, each of lowered intensity relative to bands that contained single fragments" (Heteroplasmy section).
+- Counts: "Twenty-one of the samples were heteroplasmic in all digests ... Only the CV fragment was heteroplasmic in 15 of these, only the DV fragment in four and both were heteroplasmic in two." (CV = continuously variable region next to the D-loop; DV = the 35-bp region, 76-97 map units). The ratio of the length forms in one animal was the same with every enzyme.
+- Link to substitutions: the 35-bp variant: "No other differences were noted that correlated with either the 810- or 845-bp fragments." The abstract's "base substitutions or small additions/deletions" is an inference: the 64-bp copy number explains only part of the CV size range (correlation with relative CV size: Pearson 0.63, Spearman 0.72, 23 samples), so "an additional component or components of variation must also be present". No substitution was observed on a length form.
+- The only cleavage-site polymorphisms: an extra *Mbo*I site inside the CV fragment (all *C. tesselatus* F and six *marmoratus*) and one *Eco*RV site in some *marmoratus*. Whether the extra *Mbo*I site was ever heteroplasmic is not stated.
+- Heteroplasmic in all digests: about 20 % of diploids and *marmoratus*, 57 % of triploids (Table 3). The authors favour a high rate of length mutation, by slipped mispairing, over an inherited heteroplasmic set.
 
 </details>
 
-⚠ Weaknesses and contradictions: restriction fragments cannot show which base changes sit on which molecule. Whether the substitutions mentioned are linked to particular length forms is not in the abstract (source request).
+⚠ Weaknesses and contradictions: restriction fragments of bulk DNA cannot show which variants share a molecule, and with only two cleavage-site polymorphisms there was little to link; heteroplasmy rests on band intensity; tissue type per animal is not given; no pedigrees. The *Msp*I digests give a different size range and more heteroplasmy than the other enzymes, explained only in part. It is the earliest reptile report and a solid one (no PCR), but it does not answer whether a length form travels with a substitution.
 
 <hr class="entry-sep" id="src-2">
 
@@ -463,7 +465,7 @@ Judged from each paper's own methods (full texts above; Densmore 1985 not read).
 
 | Report | Template | NUMT excluded by | PCR artefact excluded by | Verdict |
 |---|---|---|---|---|
-| *Cnemidophorus* (Moritz & Brown 1987), *Heteronotia* (Zevering 1991) | purified mtDNA (CsCl ultracentrifugation in Zevering; purification cited in Moritz), restriction digests, no PCR | purification; bands at mtDNA intensity | no PCR | solid for length/duplication heteroplasmy; partial digests are the remaining doubt |
+| *Cnemidophorus* (Densmore 1985; Moritz & Brown 1987), *Heteronotia* (Zevering 1991) | purified mtDNA (CsCl ultracentrifugation in Zevering; purification cited in Moritz), restriction digests, no PCR | purification; bands at mtDNA intensity | no PCR | solid for length/duplication heteroplasmy; partial digests are the remaining doubt |
 | Right whale (McLeod 2010) | PCR, Sanger, clones | segregation: calves of a heteroplasmic mother became homoplasmic for either base | reverse reads, second samples, 6 clones, blanks | solid |
 | Crocodile (Ray & Densmore 2003) | PCR, clones | CsCl mtDNA for "selected animals" | none (2 clones per size) | probably real; recombinant clones not excluded |
 | Shrike (Mundy 1996) | PCR from alkaline-lysis mtDNA and feathers | mtDNA-enriched template | pattern repeatable across PCR conditions; ratios differ between birds | probably real |
@@ -479,7 +481,6 @@ Judged from each paper's own methods (full texts above; Densmore 1985 not read).
 
 ## Source requests (not opened; content not guessed)
 
-- Densmore et al. 1985 (source 1) full text: are length forms linked to base changes on the same molecules? The most important unread source (scan only).
 - Bentzen P, Leggett WC, Brown GG. 1988. Length and restriction site heteroplasmy in the mitochondrial DNA of American shad. *Genetics* 118: 509-518. [doi:10.1093/genetics/118.3.509](https://doi.org/10.1093/genetics/118.3.509) (Crossref-checked; cited by source 7; not opened): length and a restriction-site difference heteroplasmic in one fish species; are they on the same molecules?
 - Restriction-site heteroplasmy in anchovy from biparental inheritance (Mol Biol Evol 1993), [doi:10.1093/oxfordjournals.molbev.a040016](https://doi.org/10.1093/oxfordjournals.molbev.a040016) (Crossref-checked; found by search; not opened).
 - Moritz C, Dowling TE, Brown WM. 1987. Evolution of animal mitochondrial DNA: relevance for population biology and systematics. *Annu Rev Ecol Syst* 18: 269-292. [doi:10.1146/annurev.ecolsys.18.1.269](https://doi.org/10.1146/annurev.ecolsys.18.1.269) (Crossref-checked; not opened): review of length variation and heteroplasmy, cited by sources 7b.
