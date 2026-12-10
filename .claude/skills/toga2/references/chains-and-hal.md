@@ -7,7 +7,7 @@
 
 | Item | Expectation | Evidence |
 |---|---|---|
-| Genomes | `--ref_2bit`, `--query_2bit` in UCSC 2bit; same reference 2bit as used for `prepare-input` | `toga2.py:196-213`; `toga2.py:1730` docstring |
+| Genomes | `--ref_2bit`, `--query_2bit` in UCSC 2bit; same reference 2bit as used for `prepare-input` | `toga2.py:196-213`; `toga2.py:1734` docstring |
 | Chain orientation | "Genome alignment chains, with REF_2BIT as reference and QUERY_2BIT as query" = UCSC target (tName) is the reference | `toga2.py:214-224`; test chain header `chain 13035227 chr9 ... JH567521 ...` (hg38 first) in `test_input/hg38/lastz/vs_mm10/axtChain/hg38.mm10.allfilled.chain:1` |
 | Compression | plain or gzip; gzip detected only by the `.gz` extension; a path with no extension panics (`extension().unwrap()`) | `src/rust/src/bin/chain_filter.rs:50-59` |
 | Whole file in RAM | the filter reads the full (decompressed) file into memory | `chain_filter.rs:44-59` |
