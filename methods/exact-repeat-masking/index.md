@@ -270,3 +270,10 @@ outside any TRF row: 0.58 Mb, 0.40 Mb of them period 1-6.
 - No unit consensus, no alignment, no score comparable with TRF; `ident` is a window identity, not an alignment identity.
 - Compound arrays of two unit types that touch are one row with one period.
 - Single-thread speed is below v1; scaling flattens after ~8 threads (memory bound). Input must be plain (no gzip).
+
+### Known false-positive mode: arrays bridged across inserts (found 2026-12-10)
+On the hedgehog bank11c genome, 97 SINE copies lay >= 50 % inside xrep2 tandem rows (>= 5 units, period >= 20). Patched TRF
+on the same regions put an array over only 1 of them: xrep2 joins array pieces on both sides of an inserted sequence (here a
+SINE) into one row, e.g. NC_080171.1:124,033,280-124,037,368 (period 30, frac 0.65) where TRF reports one 2,465-bp array that
+stops before the SINE. Rows with frac well below 1 should be treated as "array nearby", not "this base is tandem".
+Evidence: Toki-bio/Tal eri/LOG.md, 2026-12-10, and eri/runs/eeu_bank11/alignments/xrep_arrays/.
