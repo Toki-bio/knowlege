@@ -4,7 +4,7 @@
 #   2. patched TRF scans every record with the settled arrays replaced by N, so short and impure arrays are still found.
 # Usage: xrep_trf.sh GENOME.fa OUTDIR [THREADS]
 #   MODE=full  -> skip xrep2, plain TRF on every record (the reference for testing)
-# Env (defaults): XREP2, TRF, SET_MINLEN=5000 SET_IDENT=0.90 SET_FRAC=0.99, TRF_ARGS="2 7 7 80 10 50 2000"
+# Env (defaults): XREP2, TRF, SET_MINLEN=5000 SET_IDENT=0.90 SET_FRAC=0.99 SET_MINUNITS=5, TRF_ARGS="2 7 7 80 10 50 2000"
 # Output OUTDIR/tandem.tsv: chrom start end source period copies identity unit
 #   source xrep2: copies = units, identity = xrep2 window identity x100, unit = first period bases of the array (not a consensus)
 #   source trf  : TRF -ngs row (start-1), copies, percent match, TRF consensus
@@ -14,7 +14,7 @@ trap 'echo "ERR line $LINENO" >&2' ERR
 G=$(readlink -f "$1"); O=$2; P=${3:-32}
 XREP2=${XREP2:-/home/toki/tmp/xrep2/xrep2}
 TRF=${TRF:-/home/toki/tmp/trf_study/build_patched/src/trf_patched}
-SET_MINLEN=${SET_MINLEN:-5000}; SET_IDENT=${SET_IDENT:-0.90}; SET_FRAC=${SET_FRAC:-0.99}
+SET_MINLEN=${SET_MINLEN:-5000}; SET_IDENT=${SET_IDENT:-0.90}; SET_FRAC=${SET_FRAC:-0.99}; SET_MINUNITS=${SET_MINUNITS:-5}
 TRF_ARGS=${TRF_ARGS:-"2 7 7 80 10 50 2000"}
 MODE=${MODE:-b}
 mkdir -p "$O"; O=$(readlink -f "$O"); cd "$O" || exit 1
@@ -23,7 +23,7 @@ mkdir -p "$O"; O=$(readlink -f "$O"); cd "$O" || exit 1
 if [ "$MODE" != full ]; then
   t0=$(date +%s.%N)
   "$XREP2" -p "$P" --tandem-only "$G" > xrep2_tandem.bed 2> xrep2.log
-  awk -F'\t' -v L=$SET_MINLEN -v I=$SET_IDENT -v F=$SET_FRAC 'BEGIN{OFS="\t"} $4=="tandem" && $3-$2>=L && $7>=I && $8>=F {print $1,$2,$3,$6,$5,$7}' xrep2_tandem.bed | sort -k1,1 -k2,2n > settled.bed
+  awk -F'\t' -v L=$SET_MINLEN -v I=$SET_IDENT -v F=$SET_FRAC -v U=$SET_MINUNITS 'BEGIN{OFS="\t"} $4=="tandem" && $3-$2>=L && $7>=I && $8>=F && $5>=U {print $1,$2,$3,$6,$5,$7}' xrep2_tandem.bed | sort -k1,1 -k2,2n > settled.bed
   echo -e "xrep2\t$(awk -v a=$t0 -v b=$(date +%s.%N) 'BEGIN{printf "%.1f",b-a}')" > xrep2_time.tsv
 fi
 mkdir -p rec tmp
