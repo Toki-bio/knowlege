@@ -228,17 +228,20 @@ Ujvari B, Dowton M, Madsen T. 2007. Mitochondrial DNA recombination in a free-ra
 
 ### 10. Vilaça et al. 2023: paternal leakage in sea-turtle hybrids
 
-Vilaça ST, Maroso F, Lara P et al. 2023. *Molecular Ecology* 32: 628-643. [doi:10.1111/mec.16773](https://doi.org/10.1111/mec.16773) (Crossref-checked). Read level: abstract only (publisher and bioRxiv pages refused the fetch).
+Vilaça ST, Maroso F, Lara P, de Thoisy B, Chevallier D, Arantes LS, Santos FR, Bertorelle G, Mazzoni CJ. 2023. Evidence of backcross inviability and mitochondrial DNA paternal leakage in sea turtle hybrids. *Molecular Ecology* 32: 628-643. [doi:10.1111/mec.16773](https://doi.org/10.1111/mec.16773) (Crossref-checked). Read level: full text (PDF; supplement Table S1 not seen).
 
-**In short.** Loggerhead x hawksbill F1 hybrids carry mitochondria of the father's species in varying proportions.
+**In short.** Loggerhead (mother) x hawksbill (father) F1 hybrids in Brazil; the two mitogenomes are about 7 % divergent. A species-specific long PCR (2,420 bp, 16S to ND2) found both mtDNAs in 10 of 12 hybrids and in none of 98 pure animals. Amplicon deep sequencing (ND3-ND5, 40 animals, 27 repeated from independent PCRs) put the paternal share at 0.01 to 0.77.
 
 <details><summary>More</summary>
 
-- Quote: "We detected paternal leakage in F1 hybrids and different proportions of mitochondria from maternal and paternal species." (abstract)
+- Quote: "In hybrids with heteroplasmy, the coverage for the hawksbill mitochondria varied from 3 to 490× and the abundance of the second mitochondria varied from 0.01 to 0.77 (Table S1)." (Results 3.5). The maternal (loggerhead) type was always the more abundant.
+- Detection: the PCR found a second species at 1:99 in planted mixtures and down to a 1:10,000 dilution; calling rule for sequencing: even coverage over the fragment and mean coverage of at least 3 for both species.
+- NUMT check: the hawksbill mitogenome was aligned to a draft loggerhead genome (none found); no frameshifts or stop codons; the "leaked" sequences were identical to hawksbill mtDNA from the same population. Within each species' mtDNA "We also did not observe any polymorphisms in the sequenced region that would indicate heteroplasmy" (Results 3.5).
+- One F1 showed no paternal mtDNA; a backcross hatchling had none, although its F1 mother had 0.01. The authors link the low or absent paternal mtDNA to the lack of adult backcrosses (hybrid breakdown), as a hypothesis.
 
 </details>
 
-⚠ Weaknesses and contradictions: interspecific hybrids of deeply divergent species; per-animal proportions not in the abstract (source request).
+⚠ Weaknesses and contradictions: the NUMT check looked in the wrong genome. A hawksbill-derived NUMT would sit in the hawksbill nuclear genome, which every F1 inherits from its father, and in pure hawksbills it would map to their own mtDNA unseen; the mega-NUMT case they cite (Wei et al. 2020) is exactly this trap. It cannot explain the high shares (0.77) but could explain the lowest (0.01). Both assays are PCR amplicons, so a one-sided PCR bias changes the shares. Divergent species, many differing sites: not a model for a one-substitution pair within a species.
 
 <hr class="entry-sep" id="src-12">
 
@@ -461,6 +464,7 @@ Judged from each paper's own methods (full texts above; Densmore 1985 not read).
 | Green turtle (Tikochinski 2020) | PCR amplicon, Illumina, triplicates | not addressed | synthetic repeat control read correctly in 97.2 % of reads; minor forms at 10-40 % | real at that level; stutter explains only a few % |
 | Bats (Wilkinson 1997), loggerhead (Drosopoulou 2012), *Tomistoma* (Kaur 2011) | PCR, gel band sizes | not addressed | not tested (Drosopoulou: short TATAT motif, "data not shown") | weak; stutter or NUMT not excluded. Wilkinson & Chapman 1991 (stable mother-offspring transmission) would strengthen the bat case (abstract only) |
 | *Lacerta lepida* (Miraldo 2012) | PCR, clones, long amplicon, single-molecule PCR | long amplicon + smPCR: most double peaks WERE NUMTs | Taq-error filter; clone recombinants removed | the cautionary case; the 2 true heteroplasmies are well tested |
+| Sea-turtle F1 hybrids (Vilaça 2023) | long species-specific PCR; amplicon Illumina | NUMT searched in the maternal species' genome only | blanks, species controls, planted mixtures, 27 repeat PCRs | high shares real; the lowest (0.01) not safe from a paternal-genome NUMT |
 | Tuatara (Macey 2021) | WGS short and long reads, no PCR | no read joins the minor genome to nuclear DNA | no PCR | real two genomes; one-animal or mixture origin not tested |
 
 **In short.** Length heteroplasmy in reptiles is real: the restriction studies on purified mtDNA cannot be NUMTs or PCR products. Many PCR-gel reports (turtle, bats, *Tomistoma*) could be partly stutter or NUMT. None of these errors would make a fixed link between a length form and a substitution elsewhere; NUMTs would, which is why the read-share and error tests matter.
@@ -468,7 +472,6 @@ Judged from each paper's own methods (full texts above; Densmore 1985 not read).
 ## Source requests (not opened; content not guessed)
 
 - Densmore et al. 1985 (source 1) full text: are length forms linked to base changes on the same molecules? The most important unread source (scan only).
-- Vilaça et al. 2023 (source 10): paternal share per hybrid.
 - Wilkinson & Chapman 1991 (source 7): full text (scan); mother-offspring data and rate.
 - Moritz C, Dowling TE, Brown WM. 1987. Evolution of animal mitochondrial DNA: relevance for population biology and systematics. *Annu Rev Ecol Syst* 18: 269-292. [doi:10.1146/annurev.ecolsys.18.1.269](https://doi.org/10.1146/annurev.ecolsys.18.1.269) (Crossref-checked; not opened): review of length variation and heteroplasmy, cited by sources 7b.
 - Ray & Densmore 2002 (*J Exp Zool* 294: 334-345), first report of the crocodilian heteroplasmic repeats; Laurent et al. 1998 (turtle microsatellite, 7 % heteroplasmy); Casane et al. 1994 (rabbit repeat heteroplasmy, mother-offspring); Petri, von Haeseler & Pääbo 1996 (sequence heteroplasmy in bats); Kvist et al. 2003 (paternal leakage, great tit): cited by the full texts above, not opened.
