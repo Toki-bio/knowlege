@@ -163,7 +163,7 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 </details>
 
-*Weaknesses.* The rate is a crocodilian-derived value from Green et al. 2014 (not opened by me; see source requests).
+*Weaknesses.* The rate is a crocodilian per-generation value from Green et al. 2014 (see the Green et al. 2014 entry): borrowing it for a lizard with another generation time changes the implied rate per year.
 
 <hr class="entry-sep" id="src-8">
 
@@ -288,6 +288,26 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 *Weaknesses.* All three depend on one crocodilian value (Green et al. 2014), not opened here.
 
+
+### Green et al. 2014, Science: where the 7.9e-9 crocodilian rate comes from
+
+Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evolution among archosaurs. *Science* 346:1254449. DOI 10.1126/science.1254449. Full text read (author manuscript PMC4386873, via PubMed Central); supplement not read.
+
+**Short summary.** Genomes of the American alligator, saltwater crocodile and Indian gharial (Illumina, AllPaths-LG / SOAPdenovo). PSMC on each, g = 20 years. The mutation rate is phylogenetic, not measured in a pedigree: "we estimate the overall divergence between alligator and crocodile to be 7.1%", with "90 MY as the time of the most recent common ancestor" and "an average generation time of 20 years". 0.071 / (2 x 90 My) = 3.9e-10 per site per year, x 20 years = 7.9e-9 per generation.
+
+<details><summary>Broader coverage</summary>
+
+- Main text: "μ = 7.9 × 10^-9 substitutions site^-1 generation^-1" from the alligator-crocodile divergence; crocodilian rate per year about an order of magnitude below lepidosaurs and mammals.
+- Heterozygosity from reads mapped to the own assembly (BWA, GATK, sites at exactly mean depth): alligator 0.000136, gharial 0.000217, crocodile 0.000360.
+- PSMC: SAMtools calls, mapping quality > 30, base quality > 20; 100 bootstraps by splitting scaffolds.
+- Infinite-sites assumption (no correction for back mutations), stated as justified by the small divergence.
+</details>
+
+**⚠ Weaknesses and contradictions.**
+- Unit slip in the Methods: the same value is printed as "7.89 × 10^-9/year/site"; the arithmetic and the main text make it per generation.
+- The value depends on the 90 My calibration and the 20-year generation time; it is a crocodilian rate. Papers on Komodo dragon (g 12 y), sea turtles and other reptiles borrow 7.9e-9 per generation unchanged, which implies a different rate per year for each (for g = 12 y: 6.6e-10 per year, close to the squamate 4D rate of Perry et al. 2018 by coincidence, not by derivation).
+- Phylogenetic rates and pedigree rates differ; the only pedigree-based reptile mean (Bergeron et al. 2023) is 1.17e-8 per generation.
+
 ## 5. Mutation rates and generation-time scaling
 
 <hr class="entry-sep" id="src-15">
@@ -351,7 +371,7 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 | 2e-9 | per site per year | Kishida et al. 2021 (laticaudin sea kraits; not opened) | phylogenetic |
 | 4.71e-9 | "per site per year" | Peng et al. 2020 (Hydrophis curtus; not opened; unit doubtful) | phylogenetic |
 | 1.17e-8 | per generation | Bergeron et al. 2023 (mean of 6 reptiles) | pedigree mean |
-| 7.9e-9 / 7.89e-9 | per generation | Green et al. 2014 (crocodilians; not opened) | phylogenetic |
+| 7.9e-9 / 7.89e-9 | per generation | Green et al. 2014 (crocodilians; alligator-crocodile divergence 7.1 %, split 90 My, g 20 y) | phylogenetic |
 | 3.05e-9 | per generation | crocodile lizard paper (BaseML, 4 years) | phylogenetic |
 | 5e-9 | per generation | toad-headed agamid (4D sites, 3 years) | phylogenetic |
 | 7.29e-9 | per generation | Ochoa and Gibbs 2021 (rattlesnake) | not opened |
@@ -363,7 +383,7 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 ## Source requests (not opened; no guess made)
 
-Green et al. 2014 Science (DOI 10.1126/science.1254449; Europe PMC serves no full text); Bergeron et al. 2023 Supplementary Table 1; Kishida et al. 2021; Peng et al. 2020; Ochoa and Gibbs 2021 (DOI 10.1111/mec.16147); Shaffer et al. 2013; the references behind 2.4e-9 and 1.25e-8; reference 53 of the Testudo graeca paper; full text of Hilgers et al. 2025.
+Bergeron et al. 2023 Supplementary Table 1; Kishida et al. 2021; Peng et al. 2020; Ochoa and Gibbs 2021 (DOI 10.1111/mec.16147); Shaffer et al. 2013; the references behind 2.4e-9 and 1.25e-8; reference 53 of the Testudo graeca paper; full text of Hilgers et al. 2025.
 
 ## Not found
 
