@@ -277,3 +277,25 @@ on the same regions put an array over only 1 of them: xrep2 joins array pieces o
 SINE) into one row, e.g. NC_080171.1:124,033,280-124,037,368 (period 30, frac 0.65) where TRF reports one 2,465-bp array that
 stops before the SINE. Rows with frac well below 1 should be treated as "array nearby", not "this base is tandem".
 Evidence: Toki-bio/Tal eri/LOG.md, 2026-12-10, and eri/runs/eeu_bank11/alignments/xrep_arrays/.
+
+## xrep2 then patched TRF, one step (`xrep_trf.sh`, owner's design B, 2026-12-10)
+xrep2 `--tandem-only` finds arrays; rows >= 5,000 bp with ident >= 0.90 and frac >= 0.99 are "settled" and reported from
+xrep2 (period, units, first unit); patched TRF (`2 7 7 80 10 50 2000`) then scans every record with the settled rows
+replaced by N, so short and impure arrays are still found. `MODE=full` runs plain TRF for comparison;
+`xrep_trf_compare.sh` compares the two. Run: therioserver:/home/toki/tmp/xreptrf/ (EEU_pri.fa, 32 jobs, load 0.5-9).
+
+| hedgehog mEriEur2.1, 1,174 records | plain patched TRF | xrep2 + patched TRF |
+|---|---|---|
+| wall time | 476 s | 486 s (xrep2 16.7 s) |
+| TRF CPU, summed over records | 6,834 s | 6,500 s |
+| slowest record | NC_080170.1 456 s | NC_080170.1 435 s |
+| tandem bp (merged) | 103,681,654 | 103,665,928 (99.98 % of plain TRF kept; 1,269 bp outside it) |
+| arrays period >= 80, copies >= 5 | 3,774 | 3,773 covered >= 90 %; 1 covered 47 % |
+
+- Control: on records with nothing settled the TRF rows are byte-identical (md5); on NC_080184.1 the plain mode equals the
+  earlier TRF run of that chromosome (md5). 246 rows settled (2.68 Mb).
+- The one array lost: NC_080167.1:6,395,314-6,406,723, TRF period 1,906, 5.8 copies, 73 % match. xrep2 settled only its
+  near-exact first 5.4 kb (2.8 units, ident 0.99), and TRF no longer sees the diverged rest. A minimum of units for
+  settled rows would avoid this.
+- Speed: no gain on this genome. The patched TRF does not stall on any hedgehog array, so masking 2.7 Mb removes only 5 % of
+  TRF's time. The pre-pass can only pay off on a genome where patched TRF is still slow on long arrays; not tested.
