@@ -3,7 +3,7 @@ title: Two mitochondrial haplotypes in one animal - length heteroplasmy, point h
 type: literature-digest
 ---
 
-> Type: literature digest. Compiled 2026-12-10 from three reading passes (control-region length heteroplasmy in reptiles; point heteroplasmy, paternal leakage and recombination; telling heteroplasmy from a mixed sample, and PCR artefacts). Read level is stated per entry: **raw full text** (PubMed Central text read directly), **full text via extract** (page read through a fetch tool that returns a model-made summary; its quotes were not checked against the original), **abstract only**.
+> Type: literature digest. Compiled 2026-12-10 from three reading passes (control-region length heteroplasmy in reptiles; point heteroplasmy, paternal leakage and recombination; telling heteroplasmy from a mixed sample, and PCR artefacts). Full texts of 13 papers were added the same day from PDF copies (read level **full text (PDF)**; every quote was checked by a script against the text extracted from the PDF). Read level is stated per entry: **raw full text** (PubMed Central text read directly), **full text via extract** (page read through a fetch tool that returns a model-made summary; its quotes were not checked against the original), **abstract only**.
 > Use when the topic is: heteroplasmy (more than one mitochondrial DNA (mtDNA) type inside one individual), length variation of tandem repeats in the mitochondrial control region (CR), two mtDNA haplotypes found in long reads (PacBio HiFi, Oxford Nanopore) of one animal, paternal leakage, telling heteroplasmy from DNA of two individuals mixed in one sample, PCR chimeras and stutter in amplified libraries.
 > Related page: [Mitogenome assembly, NUMT filtering and heteroplasmy calling: tools and benchmarks](../mitogenome-assembly-numt-heteroplasmy-tools/) (tools; this page is about the biology and the evidence). NUMT = nuclear copy of mitochondrial DNA.
 
@@ -15,7 +15,7 @@ type: literature-digest
 <p class="lit-index-sec">A. Control-region repeats and length heteroplasmy in reptiles</p>
 <ol><li value="1"><a href="#src-1">1. Densmore, Wright &amp; Brown 1985: frequent length variation and heteroplasmy in whiptail lizards</a></li><li value="2"><a href="#src-2">2. Ray &amp; Densmore 2003: heteroplasmic tandem repeats in crocodilian control regions</a></li><li value="3"><a href="#src-3">3. Kaur &amp; Ong 2011: control-region repeats in <em>Tomistoma</em></a></li><li value="4"><a href="#src-4">4. Drosopoulou et al. 2012: loggerhead turtle mitogenome</a></li><li value="5"><a href="#src-5">5. Xiaokaiti et al. 2022: sea-snake mitogenomes with Nanopore reads</a></li><li value="6"><a href="#src-6">6. Formenti et al. 2021 (VGP): long-read mitogenomes of 100 vertebrates</a></li><li value="7"><a href="#src-7">7. Wilkinson &amp; Chapman 1991: inheritance and rate of length heteroplasmy in bats</a></li><li value="8"><a href="#src-8">7b. Large mtDNA duplications in lizards (Moritz &amp; Brown 1987; Stanton et al. 1994; Zevering et al. 1991)</a></li></ol>
 <p class="lit-index-sec">B. Two haplotypes in one animal: point heteroplasmy, paternal leakage, recombination</p>
-<ol><li value="9"><a href="#src-9">8. Macey et al. 2021: two deeply divergent mitogenomes in one tuatara</a></li><li value="10"><a href="#src-10">9. Ujvari, Dowton &amp; Madsen 2007: mtDNA recombination in a frillneck lizard hybrid zone</a></li><li value="11"><a href="#src-11">10. Vilaça et al. 2023: paternal leakage in sea-turtle hybrids</a></li><li value="12"><a href="#src-12">11. Wolff et al. 2008: no paternal leakage in 10,082 chinook salmon offspring</a></li><li value="13"><a href="#src-13">12. Rensch et al. 2016: heteroplasmy in vertebrates from ChIP-seq reads</a></li><li value="14"><a href="#src-14">13. Zaidi et al. 2019: bottleneck and persistence of heteroplasmy in human families</a></li><li value="15"><a href="#src-15">14. Freyer et al. 2012: where the shift happens (mouse)</a></li><li value="16"><a href="#src-16">14b. Further sources on heteroplasmy in wild vertebrates (abstract only)</a></li></ol>
+<ol><li value="9"><a href="#src-9">8. Macey et al. 2021: two deeply divergent mitogenomes in one tuatara</a></li><li value="10"><a href="#src-10">9. Ujvari, Dowton &amp; Madsen 2007: mtDNA recombination in a frillneck lizard hybrid zone</a></li><li value="11"><a href="#src-11">10. Vilaça et al. 2023: paternal leakage in sea-turtle hybrids</a></li><li value="12"><a href="#src-12">11. Wolff et al. 2008: no paternal leakage in 10,082 chinook salmon offspring</a></li><li value="13"><a href="#src-13">12. Rensch et al. 2016: heteroplasmy in vertebrates from ChIP-seq reads</a></li><li value="14"><a href="#src-14">13. Zaidi et al. 2019: bottleneck and persistence of heteroplasmy in human families</a></li><li value="15"><a href="#src-15">14. Freyer et al. 2012: where the shift happens (mouse)</a></li><li value="16"><a href="#src-16">14b. Further sources on heteroplasmy in wild vertebrates</a></li></ol>
 <p class="lit-index-sec">C. Heteroplasmy or two animals mixed? Linked variants on single molecules</p>
 <ol><li value="17"><a href="#src-17">15. Weissensteiner et al. 2021 (haplocheck): contamination from the mtDNA tree</a></li><li value="18"><a href="#src-18">16. Zhang et al. 2020 (VerifyBamID2): contamination from nuclear allele fractions</a></li><li value="19"><a href="#src-19">17. Forensic mtDNA: mixtures versus heteroplasmy (Holland et al. 2011; Just et al. 2015)</a></li><li value="20"><a href="#src-20">18. Lüth et al. 2026: two-haplotype mixtures phased on PacBio HiFi reads</a></li><li value="21"><a href="#src-21">19. Rebolledo-Jaramillo et al. 2014: mother-child mtDNA differences</a></li></ol>
 <p class="lit-index-sec">D. PCR artefacts that make or break linkage</p>
@@ -30,9 +30,10 @@ Long reads of one wild squamate showed two mtDNA haplotypes, the minor one at ro
 ## Summary
 
 - **Length heteroplasmy of control-region repeats is old and common knowledge in reptiles**: whiptail lizards (*Cnemidophorus*, source 1), crocodilians (sources 2, 3), turtles (source 4), sea snakes read with Nanopore (source 5), the sand lizard and other vertebrates in long-read mitogenomes (source 6). The favoured mechanism is slippage during replication; in bats the rate is about 1 % per generation and heteroplasmy passes stably from mother to offspring (source 7).
-- **A point substitution linked to a repeat-length form on the same molecules: no reptile report found.** No reader found any animal paper that phases a control-region repeat length with a substitution elsewhere on single long reads. Cloning studies (source 3) and restriction studies (source 1) could not do this. Absence in three searches is not proof that none exists.
+- **A point substitution linked to a repeat-length form on the same molecules: no reptile report found.** No reader found any animal paper that phases a control-region repeat length with a substitution elsewhere on single long reads. Cloning studies (source 3) and restriction studies (source 1) could not do this. All 13 papers read in full answer no. The nearest are across animals, not on one molecule: in *Tomistoma* the same two animals share a repeat-region deletion and a C-to-T change (source 3); two shrikes with 2 and 3 repeat copies differ by one C/T inside every copy (source 24). Absence in three searches is not proof that none exists.
 - **The nearest reptile precedent is the tuatara** (source 8): one male carries two whole mitogenomes, the minor at 14.5 % of reads, but they are **10.4 % divergent**, so it is a different class from a one-substitution pair. The authors leave the origin open.
-- **Paternal leakage is a poor fit for a one-substitution pair**: reported reptile cases are hybrids or hybrid zones where the two types differ at many sites (sources 9, 10); in a wild fish no leakage was seen in 10,082 offspring (source 11).
+- **Paternal leakage is a poor fit for a one-substitution pair**: reported reptile cases are hybrids or hybrid zones where the two types differ at many sites (sources 9, 10); in a wild fish no leakage was seen in 10,082 offspring (source 11). In *Lacerta lepida* the two proven heteroplasmic lizards carry haplotypes 9 and 11 steps apart, called leakage plus recombination; most double peaks there were NUMTs (source 24).
+- **A one-site heteroplasmy in a wild animal** is described in a right-whale matriline: one control-region site, the new base homoplasmic in some calves within 1-2 generations (source 14b).
 - **Point heteroplasmy itself is common** (in about a quarter to a half of individuals, at detection floors of 10-15 %; sources 12, 18) and shifts strongly between mother and offspring through a germline bottleneck of roughly 7-35 units (sources 13, 14, 19); a variant at 50 % persists for about 7 generations in humans (source 13). Coding heteroplasmies are mostly synonymous or conservative (source 12).
 - **Telling heteroplasmy from a two-animal mixture**: mtDNA-only tools need a haplogroup tree and at least two diagnostic sites, and their authors say they cannot separate animals of the same maternal line (sources 15, 17). Nuclear allele-fraction methods are the principle to use (source 16), but published tools are human-only. Two unrelated conspecifics usually differ at many mitogenome sites (tuatara populations: 1.0 %, source 8), so a one-site difference points to one maternal lineage.
 - **PCR can break or fake linkage**: recombination between templates during PCR (sources 20, 21, 22) and "major front, minor back" chimeras in mtDNA mixtures (source 17); polymerase stutter mostly shortens repeats (source 23). An unamplified library of the same animal is the cleaner test of linkage.
@@ -62,52 +63,57 @@ Densmore LD, Wright JW, Brown WM. 1985. Length variation and heteroplasmy are fr
 
 ### 2. Ray & Densmore 2003: heteroplasmic tandem repeats in crocodilian control regions
 
-Ray DA, Densmore LD. 2003. Repetitive sequences in the crocodilian mitochondrial control region: poly-A sequences and heteroplasmic tandem repeats. *Molecular Biology and Evolution* 20: 1006-1013. [doi:10.1093/molbev/msg117](https://doi.org/10.1093/molbev/msg117) (Crossref-checked). Read level: full text via extract.
+Ray DA, Densmore LD. 2003. Repetitive sequences in the crocodilian mitochondrial control region: poly-A sequences and heteroplasmic tandem repeats. *Molecular Biology and Evolution* 20: 1006-1013. [doi:10.1093/molbev/msg117](https://doi.org/10.1093/molbev/msg117) (Crossref-checked). Read level: full text (PDF).
 
 **In short.** Control-region PCR products of 11 crocodilian species were cloned. In *Crocodylus moreletii* nine size classes were seen, and three animals carried more than one length class. Slipped-strand mispairing is the favoured mechanism.
 
 <details><summary>More</summary>
 
-- Quotes (as returned by the extract): "Three heteroplasmic individuals were identified, cm2664, cm2465, and cm3433." "Nine size classes ranging in size from 536 bp to 678 bp were observed." "Depending on which strand slips and is mispaired, arrays can be increased or decreased in size."
-- Controls: at least 10 colonies per individual; CsCl-purified mtDNA gave the same sequences, to exclude NUMTs (per extract).
-- Repeat units about 50-80 bp plus a poly-A tract; whole-repeat changes plus small poly-A changes. The authors argue against the illegitimate-elongation model of Buroker et al. 1990 ([doi:10.1093/genetics/124.1.157](https://doi.org/10.1093/genetics/124.1.157)) and caution that repeat number can differ between tissues (per extract).
+- Quote: "Nine size classes ranging in size from 536 bp to 678 bp were observed among the 29 *Crocodylus moreletii* sampled (table 2). Three heteroplasmic individuals were identified" (Results, p. 1010). The three carry 592/645, 593/645 and 536/678 bp.
+- Method: control-region PCR from blood, cloning, at least 10 colonies screened per animal, at least two colonies of each size sequenced. NUMT control: "Cesium chloride gradient preparations of mtDNA ... from selected animals were also used to ensure that we were not amplifying nuclear translocations of the D-loop. We obtained the same sequences in either case." (p. 1007).
+- Within one heteroplasmic animal the two clones differ by small poly-A deletions and the loss of one whole 49-bp repeat (p. 1012). Mechanism: slipped-strand mispairing; "Depending on which strand slips and is mispaired, arrays can be increased or decreased in size." (p. 1011). The authors reject the illegitimate-elongation model of Buroker et al. 1990 ([doi:10.1093/genetics/124.1.157](https://doi.org/10.1093/genetics/124.1.157)) for these repeats.
+- Only the repeat amplicon was sequenced, so a link between length class and a substitution elsewhere could not be tested.
 
 </details>
 
-⚠ Weaknesses and contradictions: cloning after PCR cannot exclude PCR-made stutter or recombinants; the extract reports a sample-size mismatch between text (19 animals) and Table 2 (29). No linkage to substitutions elsewhere.
+⚠ Weaknesses and contradictions: Methods say 19 animals, Results and Table 2 say 29 (32 haplotypes), not reconciled; only about two clones per size; no control for PCR-made recombinants or slippage; which animals had the CsCl control is not stated.
 
 <hr class="entry-sep" id="src-3">
 
 ### 3. Kaur & Ong 2011: control-region repeats in *Tomistoma*
 
-Kaur T, Ong AHK. 2011. Heteroplasmy, length, and sequence characterization of the mitochondrial control region in *Tomistoma schlegelii*. *Biochemical Genetics* 49: 562-575. [doi:10.1007/s10528-011-9431-y](https://doi.org/10.1007/s10528-011-9431-y) (PubMed record). Read level: abstract only.
+Kaur T, Ong AHK. 2011. Heteroplasmy, length, and sequence characterization of the mitochondrial control region in *Tomistoma schlegelii*. *Biochemical Genetics* 49: 562-575. [doi:10.1007/s10528-011-9431-y](https://doi.org/10.1007/s10528-011-9431-y) (PubMed record). Read level: full text (PDF; supplement not seen).
 
-**In short.** Animals differ by about 50-100 bp in a variable-number tandem repeat (104-bp core unit); only one animal was heteroplasmic; the repeat pattern passed unchanged from mother to all offspring in one family.
+**In short.** Animals differ by about 50-100 bp in a variable-number tandem repeat (104-bp unit), sized on agarose gels. One animal had two bands (2.8 and 3.1 kb); both were sequenced and showed no base substitution between them. A family of 8 animals shared one band size and a duplicated motif.
 
 <details><summary>More</summary>
 
-- Quote: "we detected length variations of approximately 50-100 bp among individuals, and only one individual showed a heteroplasmic band" (abstract).
-- Quote: "A conserved motif seen in a family unit indicated that the repeat pattern was stably inherited from the maternal parent to all offspring." (abstract)
+- Quote: "Only one individual was heteroplasmic, with bands longer (2.8 and 3.1 kb) than the homoplasmic bands." (Results, p. 565).
+- Quote: "The two heteroplasmic bands were identical in their sequence pattern, with no base substitution between the two bands." (Discussion, p. 569). Forward and reverse reads did not overlap through the repeat core, so the length difference was inferred, not read across.
+- Across animals: the heteroplasmic animal and one homoplasmic animal (TK006) share a C-to-T change in motif R3 and a 10-nt shortening of the L5 chain (p. 569). This is the nearest case on this page of a length change and a substitution travelling together, but between two animals, not on single molecules.
+- Family: one female, two males in the same pond and hatchlings of two nests all carry about 2.6 kb and a duplication "inherited in all her hatchlings from two consecutive nests" (p. 567). All family members were homoplasmic.
 
 </details>
 
-⚠ Weaknesses and contradictions: PCR band sizes only; one family.
+⚠ Weaknesses and contradictions: Methods say 29 animals, Results 30; heteroplasmy is one gel observation in one animal; maternity is inferred from the pond, without a parentage test; no NUMT, contamination or second-extraction control.
 
 <hr class="entry-sep" id="src-4">
 
 ### 4. Drosopoulou et al. 2012: loggerhead turtle mitogenome
 
-Drosopoulou E et al. 2012. *Mitochondrial DNA* 23: 1-12. [doi:10.3109/19401736.2011.637109](https://doi.org/10.3109/19401736.2011.637109). Read level: abstract only.
+Drosopoulou E et al. 2012. *Mitochondrial DNA* 23: 1-12. [doi:10.3109/19401736.2011.637109](https://doi.org/10.3109/19401736.2011.637109). Read level: full text (PDF).
 
-**In short.** Length polymorphism and heteroplasmy among and within loggerhead turtles, from a microsatellite at the 3' end of the control region.
+**In short.** A TATAT microsatellite at the 3' end of the control region varied from about 320 to 640 bp in 34 nesting females; 7 of 34 (20.6 %) showed more than one size, read as heteroplasmy.
 
 <details><summary>More</summary>
 
-- Quote: "MtDNA length polymorphism and heteroplasmy were observed among, and within, individuals due to the variable size of a microsatellite repeat residing at the 3' end of the control region." (abstract)
+- Quote: "heteroplasmy, deduced on the basis of the microsatellite size differences, was observed in a considerable number of cases (7/34, i.e. 20.6%; data not shown)." (p. 9).
+- Quote: "a significantly lower percentage of observed heteroplasmy (7%) was identified in the latter study" (p. 9), referring to Laurent et al. 1998.
+- Method: 30 cycles of Taq PCR, 1.5 % agarose gel; no sequencing, cloning or replicate of the heteroplasmic bands.
 
 </details>
 
-⚠ Weaknesses and contradictions: abstract only; none found.
+⚠ Weaknesses and contradictions: gel bands of a short-motif repeat, where PCR stutter is expected; "data not shown"; 20.6 % here against 7 % in Laurent et al. 1998, not explained.
 
 <hr class="entry-sep" id="src-5">
 
@@ -156,24 +162,24 @@ Wilkinson GS, Chapman AM. 1991. *Genetics* 128: 607-617. [doi:10.1093/genetics/1
 <details><summary>More</summary>
 
 - Quotes (abstract): "heteroplasmy is stably transmitted from mother to offspring with one exception: a heteroplasmic offspring had a homoplastic mother and sib." "The observed mutation rate per generation, mu, for length polymorphism is comparable to an independent estimate, mu = 10(-2)". "consistent with a model of concerted evolution due to unidirectional replication slippage."
-- Follow-up: Wilkinson GS, Mayer F, Kerth G, Petri B. 1997. Evolution of repeated sequence arrays in the D-loop region of bat mitochondrial DNA. *Genetics* 146: 1035-1048. [doi:10.1093/genetics/146.3.1035](https://doi.org/10.1093/genetics/146.3.1035) (Crossref-checked; not opened).
+- Follow-up, read in full (PDF): Wilkinson GS, Mayer F, Kerth G, Petri B. 1997. Evolution of repeated sequence arrays in the D-loop region of bat mitochondrial DNA. *Genetics* 146: 1035-1048. [doi:10.1093/genetics/146.3.1035](https://doi.org/10.1093/genetics/146.3.1035) (Crossref-checked). 78-85-bp repeats in 18 vespertilionine species; "Heteroplasmy ranged from 15% to 63%." (abstract), by species. Repeat number was read from PCR product size on gels, and "we assumed that heteroplasmic individuals contained equal amounts of each repeat array" (p. 1037). No mother-offspring data and no test of linkage to other variants; the mutation rate is cited from the 1991 paper.
 
 </details>
 
-⚠ Weaknesses and contradictions: mammal; abstract only.
+⚠ Weaknesses and contradictions: mammal; the 1991 paper is abstract only (scan). The 1997 paper scores heteroplasmy from gel bands and does not exclude PCR slippage on the arrays (compare source 24, Thomas et al. 1998).
 
 <hr class="entry-sep" id="src-8">
 
 ### 7b. Large mtDNA duplications in lizards (Moritz & Brown 1987; Stanton et al. 1994; Zevering et al. 1991)
 
-- Moritz C, Brown WM. 1987. *PNAS* 84: 7183-7187. [doi:10.1073/pnas.84.20.7183](https://doi.org/10.1073/pnas.84.20.7183). Abstract only. Quote: "They appear to be ephemeral; in no case is the same duplication shared by mitochondrial DNAs from closely related species." Duplications of 0.8-8.0 kb explain most mtDNA size variation (17-25 kb) in lizards; more frequent in triploids.
-- Moritz C, Brown WM. 1986. Tandem duplication of D-loop and ribosomal RNA sequences in lizard mitochondrial DNA. *Science*. [doi:10.1126/science.3018925](https://doi.org/10.1126/science.3018925) (Crossref-checked; not opened).
+- Moritz C, Brown WM. 1987. *PNAS* 84: 7183-7187. [doi:10.1073/pnas.84.20.7183](https://doi.org/10.1073/pnas.84.20.7183). Full text (PDF). 306 whiptail lizards: 43 carry mtDNA enlarged by 10 distinct tandem duplications of 0.8-8.0 kb. Duplicated and standard genomes in one animal were seen once: "the presence of L and S genomes (heteroplasmy), which appears to be rare (1/43 *Cnemidophorus*)" (p. 7187). In that *C. opatae* the long genomes were of two types differing by "the loss of 400 bp from one of the two sets of tandem repeats" (Fig. 2 legend). Small length differences in standard genomes were frequent, from copy number of a 64-bp control-region repeat (p. 7183).
+- Moritz C, Brown WM. 1986. Tandem duplication of D-loop and ribosomal RNA sequences in lizard mitochondrial DNA. *Science* 233: 1425-1427. [doi:10.1126/science.3018925](https://doi.org/10.1126/science.3018925) (Crossref-checked). Full text (PDF). A 4.8-kb duplication including the D-loop in *C. exsanguis*; no animal with two genome types is reported.
 - Stanton DJ, Daehler LL, Moritz CC, Brown WM. 1994. *Genetics* 137: 233-241. [doi:10.1093/genetics/137.1.233](https://doi.org/10.1093/genetics/137.1.233). Abstract only: duplication end points lie "within or immediately adjacent to sequences in tRNA, rRNA or protein genes".
-- Zevering CE, Moritz C, Heideman A, Sturm RA. 1991. *J Mol Evol* 33: 431-441. [doi:10.1007/BF02103135](https://doi.org/10.1007/BF02103135). Abstract only: a 5-kb addition in all 77 *Heteronotia binoei* geckos; "for one gene the functional copy was heteroplasmic for another deletion".
+- Zevering CE, Moritz C, Heideman A, Sturm RA. 1991. *J Mol Evol* 33: 431-441. [doi:10.1007/BF02103135](https://doi.org/10.1007/BF02103135). Full text (PDF). All 77 *Heteronotia binoei* geckos carry a 5-kb duplication. Length heteroplasmy of a fragment holding the control-region repeats: "a high frequency (27/77) of heteroplasmy" with up to three size classes in one animal (p. 433). Two deletions inside the duplication (470 bp; 1.0-1.4 kb) were always heteroplasmic, the larger "never present in more than about 50% of the mtDNA from any individual" (p. 438). Deletion-carrying animals cluster with restriction-site lineages, but restriction mapping of bulk DNA cannot show a deletion and a site change on one molecule.
 
-**In short.** Kilobase-scale duplications that include genes are common and short-lived in lizard mtDNA, especially in parthenogens; these are a different scale from control-region repeat arrays.
+**In short.** Kilobase-scale duplications that include genes are common and short-lived in lizard mtDNA, especially in parthenogens; length heteroplasmy of control-region repeats is frequent in *Heteronotia* (27 of 77) and minor length variation is frequent in *Cnemidophorus*.
 
-⚠ Weaknesses and contradictions: abstracts only.
+⚠ Weaknesses and contradictions: restriction fragments of bulk DNA, band intensity only; Zevering uses changing denominators (77, 63, 25 animals) without explanation; heteroplasmy for duplications is rare in *Cnemidophorus* (1/43) but deletion heteroplasmy is common in *Heteronotia*.
 
 
 ## B. Two haplotypes in one animal: point heteroplasmy, paternal leakage, recombination
@@ -203,19 +209,20 @@ Macey JR, Pabinger S, Barbieri CG et al. 2021. Evidence of two deeply divergent 
 
 ### 9. Ujvari, Dowton & Madsen 2007: mtDNA recombination in a frillneck lizard hybrid zone
 
-Ujvari B, Dowton M, Madsen T. 2007. Mitochondrial DNA recombination in a free-ranging Australian lizard. *Biology Letters* 3: 189-192. [doi:10.1098/rsbl.2006.0587](https://doi.org/10.1098/rsbl.2006.0587) (Crossref-checked). Read level: full text via extract (PMC2375962; Europe PMC and the PubMed Central XML service return no text).
+Ujvari B, Dowton M, Madsen T. 2007. Mitochondrial DNA recombination in a free-ranging Australian lizard. *Biology Letters* 3: 189-192. [doi:10.1098/rsbl.2006.0587](https://doi.org/10.1098/rsbl.2006.0587) (Crossref-checked). Read level: full text (PDF).
 
 **In short.** Two mtDNA haplotype groups of *Chlamydosaurus kingii* meet in a hybrid zone; one of 74 lizards carries a recombinant pattern, explained by paternal leakage. No heteroplasmy was detected in any animal.
 
 <details><summary>More</summary>
 
 - Abstract (PubMed): paternal leakage in hybrid zones gives "transient heteroplasmy, resulting in an increased possibility of recombination".
-- Per extract: 20 variable sites (7 in ND2, 13 in ND4); the two groups differ at 18 of them; one non-synonymous (ND2 site 4407). Recombinant lizard matches one group at all ND2 sites and the other at 11 of 13 ND4 sites; breakpoint between 3,827 and 5,131 bp; four recombination tests significant.
-- Per extract: "we did not detect any heteroplasmy among the 74 lizards analysed."
+- Table 1 lists all variable sites in the two fragments sequenced in 74 lizards, ND2 (7 sites) and ND4 (13 sites). The recombinant lizard "exhibited identical nucleotides with the Fogg Dam lizard at 11 out of 13 sites" in ND4 and was identical to the other group in ND2; breakpoint "between 3827 and 5131 bp" (p. 190).
+- Quote: "we did not detect any heteroplasmy among the 74 lizards analysed" (p. 190). Heteroplasmy was looked for only as overlapping peaks in direct Sanger sequencing.
+- Artefact check: the recombinant region was sequenced three times with different primers; if it were a mixture, overlapping peaks would be expected "at all other sites (76 bp) at which the Scotts Creek lizard exhibited differences", and none were seen (p. 190).
 
 </details>
 
-⚠ Weaknesses and contradictions: recombination inferred from one animal by software; complete mitogenomes of only three lizards. The extract's quotes and site counts are not checked against the original (source request). The two haplotypes differ at many sites, unlike a one-substitution pair.
+⚠ Weaknesses and contradictions: recombination rests on one animal and three complete mitogenomes; the paternal leakage that would make it possible was not observed; Sanger cannot see low-level mixtures. The two groups differ at many sites, unlike a one-substitution pair. Table 1 columns are scrambled in the PDF text extraction, so per-site positions were not checked.
 
 <hr class="entry-sep" id="src-11">
 
@@ -295,12 +302,12 @@ Freyer C, Cree LM, Mourier A et al. 2012. *Nature Genetics* 44: 1282-1285. [doi:
 
 <hr class="entry-sep" id="src-16">
 
-### 14b. Further sources on heteroplasmy in wild vertebrates (abstract only)
+### 14b. Further sources on heteroplasmy in wild vertebrates
 
-- Tikochinski Y, Carreras C, Tikochinski G, Vilaça ST. 2020. Green turtle. *Scientific Reports* 10: 211. [doi:10.1038/s41598-019-56918-6](https://doi.org/10.1038/s41598-019-56918-6) (Crossref-checked). Quote: "We found heteroplasmy to be widespread in all individuals analysed, with consistent signal in individuals across time and tissue." and "Significant shifts in haplotype composition were found from mother to offspring" (abstract). Open access; full text not yet read.
-- McLeod BA, White BN. 2010. North Atlantic right whale, control-region heteroplasmy over three generations. *J Hered* 101: 235-239. [doi:10.1093/jhered/esp098](https://doi.org/10.1093/jhered/esp098). Quote: "full segregation to the mutant variant within a single generation" (abstract).
+- Tikochinski Y, Carreras C, Tikochinski G, Vilaça ST. 2020. Green turtle. *Scientific Reports* 10: 211. [doi:10.1038/s41598-019-56918-6](https://doi.org/10.1038/s41598-019-56918-6) (Crossref-checked). Raw full text (PubMed Central). Amplicon of a control-region short tandem repeat (50-70 bp) plus 127 bp of flank, Illumina, 82 samples. Every turtle was heteroplasmic for the repeat, minor haplotypes at 10-40 % of reads, while "the region flanking the mtSTR had the same major haplotype and no minor haplotypes above the 1% threshold" (Results). Siblings differed more than repeat samples of one animal taken up to 14 years apart. Relevant contrast: here length heteroplasmy is common but carries no flanking substitution.
+- McLeod BA, White BN. 2010. North Atlantic right whale. *J Hered* 101: 235-239. [doi:10.1093/jhered/esp098](https://doi.org/10.1093/jhered/esp098). Full text (PDF). "A single base-pair mitochondrial control region heteroplasmy (nucleotides A and G) was identified at position 158" in 6 whales (p. 236), 5 of them in one matriline followed over 3 generations; the new base became homoplasmic in some calves within 1-2 generations. Paternal leakage was judged unlikely: the variant is absent from the known fathers and from a database of about 80 % of all animals (p. 237). Levels were not quantified (Sanger peaks, confirmed by reverse reads, other samples and 6 clones). The nearest published wild-animal case of two mt types differing at one site; it has no length difference.
 - Guo X, Liu S, Liu Y. 2006. Triploid crucian carp with a paternal recombinant mtDNA fragment of 12,759 bp. *Genetics* 172: 1745-1749. [doi:10.1534/genetics.105.049841](https://doi.org/10.1534/genetics.105.049841).
-- Stewart JB, Chinnery PF. 2015. Review. *Nat Rev Genet* 16: 530-542. [doi:10.1038/nrg3966](https://doi.org/10.1038/nrg3966). Quote: "mtDNA heteroplasmy is remarkably common." (abstract)
+- Stewart JB, Chinnery PF. 2015. Review. *Nat Rev Genet* 16: 530-542. [doi:10.1038/nrg3966](https://doi.org/10.1038/nrg3966). Full text (PDF). Human and mouse: "mtDNA heteroplasmy has been found in almost every healthy individual who has been studied, albeit at a very low level" (p. 533); a new variant can become homoplasmic within two or three generations (cows, p. 536); negative selection against harmful variants in transmission (p. 537). It does not discuss length heteroplasmy, paternal leakage or reptiles. One cited support for selection in humans (Greaves et al. 2012) appears by its title to be about somatic mutations, a possible mismatch.
 
 
 ## C. Heteroplasmy or two animals mixed? Linked variants on single molecules
@@ -430,25 +437,23 @@ Shinde D, Lai Y, Sun F, Arnheim N. 2003. *Nucleic Acids Research* 31: 974-980. [
 
 ### 24. Other sources seen at abstract level
 
-- Thomas MG, Cook CE, Miller KW, Waring MJ, Hagelberg E. 1998. Human COII-tRNA-Lys repeat: "a maternal lineage of three generations exhibiting heteroplasmy for two, three and four copies of the CCCCCTCTA motif"; PCR products depended on reaction conditions. *Phil Trans R Soc B* 353: 955-965. [doi:10.1098/rstb.1998.0260](https://doi.org/10.1098/rstb.1998.0260).
-- Miraldo A et al. 2012. *Lacerta lepida*: double peaks at lineage-diagnostic sites came from "four different numts (I-IV) co-occurring with the L3 genome, together with low levels of heteroplasmy". *Mol Ecol* 21: 1005-1018. [doi:10.1111/j.1365-294X.2011.05422.x](https://doi.org/10.1111/j.1365-294X.2011.05422.x).
+- Thomas MG, Cook CE, Miller KW, Waring MJ, Hagelberg E. 1998. *Phil Trans R Soc B* 353: 955-965. [doi:10.1098/rstb.1998.0260](https://doi.org/10.1098/rstb.1998.0260). Full text (PDF). One woman and three maternal relatives carry 2, 3 and 4 copies of the 9-bp CCCCCTCTA motif. Control: cloned plasmids with 2 and 3 copies gave single PCR products, the 4-copy plasmid gave several sizes, but less than genomic DNA, so the authors conclude real heteroplasmy "at least in part" (p. 962). The share of 4-copy molecules rose from mother to daughter (band densities). Shows that PCR alone can create length ladders from a longer array.
+- Miraldo A, Hewitt GM, Dear PH, Paulo OS, Emerson BC. 2012. *Lacerta lepida*. *Mol Ecol* 21: 1005-1018. [doi:10.1111/j.1365-294X.2011.05422.x](https://doi.org/10.1111/j.1365-294X.2011.05422.x). Full text (PDF; smPCR supplement not seen). 33 of 85 lizards showed double peaks in cytochrome b; a longer amplicon and single-molecule PCR (smPCR) showed most were four NUMTs. Two lizards were truly heteroplasmic, each with one minor smPCR molecule; their haplotypes differ by "11 mutational steps between haplotypes present in C8 and nine in C9" (p. 1016), read as paternal leakage, in C9 followed by recombination. A method model for telling NUMTs from heteroplasmy; the pairs are far from a one-site difference.
 - Rinner BP et al. 2011. Mosquitofish (*Gambusia holbrooki*): "Persistent heteroplasmy for a hyper-mutable simple sequence repeat", a stable one-third heteroplasmy kept by expansion and contraction. *Ecotoxicology* 20: 365-376. [doi:10.1007/s10646-010-0587-8](https://doi.org/10.1007/s10646-010-0587-8).
 - Broughton RE, Dowling TE. 1994. Minnow control-region 260-bp duplication with 2-3 copies and no heteroplasmy: "No standard length (single copy) genomes were found." *Genetics* 138: 179-190. [doi:10.1093/genetics/138.1.179](https://doi.org/10.1093/genetics/138.1.179).
 - Minhas BF, Beck EA, Cheng C-HC, Catchen J. 2023. Icefish PacBio reads: control-region and ND6 copy-number variants within individuals. *Sci Rep* 13: 6939. [doi:10.1038/s41598-023-34237-1](https://doi.org/10.1038/s41598-023-34237-1) (full text via extract, about 70 %; per-read copy counts given; linkage to substitutions and mixtures not tested).
 - Valdes et al. 2021. *Liolaemus* (iguanian lizards) control-region arrays of 33-77-bp units, copy number differs between species; heteroplasmy not addressed. *PeerJ* 9: e10677. [doi:10.7717/peerj.10677](https://doi.org/10.7717/peerj.10677) (full text via extract).
-- Mundy NI, Winchell CS, Woodruff DS. 1996. Loggerhead shrike: tandem repeats and heteroplasmy in the control region. *J Hered*. [doi:10.1093/oxfordjournals.jhered.a022948](https://doi.org/10.1093/oxfordjournals.jhered.a022948) (Crossref-checked; not opened).
+- Mundy NI, Winchell CS, Woodruff DS. 1996. Loggerhead shrike. *J Hered* 87: 21-26. [doi:10.1093/oxfordjournals.jhered.a022948](https://doi.org/10.1093/oxfordjournals.jhered.a022948) (Crossref-checked). Full text (PDF). A 128-bp control-region repeat present as 2 or 3 copies; 3 of 44 birds had both band sizes (2/12 and 1/16 in two mainland populations), repeatable across PCR conditions; the molecules of a heteroplasmic bird were not sequenced. Two sequenced birds (2 vs 3 copies, different sites) are "identical except for a single transition and a central portion containing tandem repeats" (p. 22), and the transition sits inside every repeat copy, so it moves with the array, not as a separate site.
 - Buroker NE et al. 1990. Sturgeon length heteroplasmy, illegitimate elongation model. *Genetics* 124: 157. [doi:10.1093/genetics/124.1.157](https://doi.org/10.1093/genetics/124.1.157) (Crossref-checked; not opened).
 
 
 ## Source requests (not opened; content not guessed)
 
-- Densmore et al. 1985 (source 1) full text: are length forms linked to base changes on the same molecules?
-- Ujvari et al. 2007 (source 9) original text: check the extract's site counts and the "no heteroplasmy" sentence.
-- Ray & Densmore 2003 (source 2): sample size (19 or 29), PCR-artefact controls, tissue statement.
+- Densmore et al. 1985 (source 1) full text: are length forms linked to base changes on the same molecules? The most important unread source (scan only).
 - Vilaça et al. 2023 (source 10): paternal share per hybrid.
-- Tikochinski et al. 2020 (source 14b): heteroplasmy levels per turtle and mother-offspring shifts (open access).
-- McLeod & White 2010 (source 14b): levels and positions.
-- Wilkinson & Chapman 1991 and Wilkinson et al. 1997 (source 7): full texts (scans).
+- Wilkinson & Chapman 1991 (source 7): full text (scan); mother-offspring data and rate.
+- Moritz C, Dowling TE, Brown WM. 1987. Evolution of animal mitochondrial DNA: relevance for population biology and systematics. *Annu Rev Ecol Syst* 18: 269-292. [doi:10.1146/annurev.ecolsys.18.1.269](https://doi.org/10.1146/annurev.ecolsys.18.1.269) (Crossref-checked; not opened): review of length variation and heteroplasmy, cited by sources 7b.
+- Ray & Densmore 2002 (*J Exp Zool* 294: 334-345), first report of the crocodilian heteroplasmic repeats; Laurent et al. 1998 (turtle microsatellite, 7 % heteroplasmy); Casane et al. 1994 (rabbit repeat heteroplasmy, mother-offspring); Petri, von Haeseler & Pääbo 1996 (sequence heteroplasmy in bats); Kvist et al. 2003 (paternal leakage, great tit): cited by the full texts above, not opened.
 - Bandelt H-J et al. 2004, artificial recombination in forensic mtDNA databases, [doi:10.1007/s00414-004-0455-2](https://doi.org/10.1007/s00414-004-0455-2) (cited by source 15; not opened).
 - A squamate population study giving the number of mitogenome differences between random individuals of one population; none found.
 - A source on PCR or HiFi slippage in repeat units of tens of bp; none found.
