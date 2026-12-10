@@ -33,7 +33,7 @@ Read level (R): F = full text through a fetch tool, A = abstract only, R- = READ
 | MitoHiFi | HiFi | read-length and contig-size cut only | contigs kept separate, no calling | none planted; 60 vs INSDC | GitHub MIT, date not checked | F |
 | mitoVGP | CLR/ONT/HiFi plus short-read polish | length cut plus BLAST | repeat-length only | 125 species, QV 41.25, NOVOPlasty comparison | GitHub, date not checked | F (66 %) |
 | Himito | HiFi, ONT | supplementary-alignment tags plus 5mC (human premise) | graph plus permutation test, 1-10 % | yes: HPRC, mixtures, HapMap cell-line mix | GitHub MIT, 193 commits | F |
-| MitoScope | HiFi, ONT | optional methylation plus NUMT profiling | yes (abstract) | SMaHT (numbers not read) | MIT, v0.6.1, active development | A + R- |
+| MitoScope | HiFi, ONT | soft-clip > 200 bp and CpG methylation > 50 % read filters | yes (baldur, Sniffles2) | yes: SMaHT HapMap six-cell-line mixture, 98 SNVs + 13 indels | MIT, v0.6.1 | F (owner's Chrome) |
 | MitSorter | ONT only | methylation sorting | no (feeds callers) | no truth set | GitHub | F |
 | MitoHPC | Illumina, human | remap to chrM plus NUMT regions, two-pass consensus | Mutect2/Mutserve, 3 % | yes: 30 synthetic sets, 43 sites at 18 % | GitHub | F |
 | mtDNA-Server 2 / Mutserve | short, human | not in abstract | SNV plus indel | Mutserve best in entries 5 and 7 | web plus code | A |
@@ -329,18 +329,22 @@ Su, Huang, Durham, ..., Garimella 2026. *Nature Communications* 17: 10668. [doi:
 
 ### 13. MitoScope (Nextflow, ONT and PacBio)
 
-Zakarian C. ... Wei 2026. MitoScope. bioRxiv [doi:10.64898/2026.04.13.718259](https://doi.org/10.64898/2026.04.13.718259) (licence cc_by_nc). Code: https://github.com/czakarian/mitoscope (MIT; v0.6.1, in active development). Read level: abstract plus GitHub README only (full text refused).
+Zakarian C. ... Wei C.-L. 2026. MitoScope: a comprehensive mitochondrial genome analysis workflow for long-read sequencing data. bioRxiv v3 [doi:10.64898/2026.04.13.718259](https://doi.org/10.64898/2026.04.13.718259) (licence cc_by_nc). Code: https://github.com/czakarian/mitoscope (MIT; v0.6.1). Read level: full text of v3 read in the owner's Chrome on 2026-12-10 (main text; supplementary tables S5 and S6 not opened). Local copy of the text: `C:\work\mito_research\source_MitoScope_biorxiv_v3_fulltext.txt`.
 
-**In short.** A Nextflow pipeline for long reads with mtDNA read selection, heteroplasmic variant calling, assembly (meta-flye), QC and optional NUMT profiling; methylation-based NUMT filtering is on by default.
+**In short.** A long-read (PacBio, ONT) pipeline for human mtDNA: reads are picked by k-mers of the human mitogenome, NUMT reads are removed by soft-clip length and CpG methylation, then variants are called with baldur, structural variants with Sniffles2, and an assembly is made with meta-flye. Its read selection is the same idea as fishread (k-mer fishing), but with human words.
 
 <details><summary>More</summary>
 
-- Validation: SMaHT benchmarking data; the abstract claims high sensitivity and precision against existing methods; the numbers were not read (source request S5). The README has no validation section.
-- NUMT profiling needs aligned input.
+- Read selection (Methods): k-mer database (k = 29, KMC3) of the human mitogenome NC_012920.1; a read is kept when it holds more than 2,500 matching k-mers; then minimap2 to the mitogenome.
+- NUMT read removal: a read is discarded when more than 200 bp of it is soft-clipped (does not align to the mitogenome) or when more than 50 % of its CpG sites are methylated (site methylated at likelihood 0.5); fold-back reads are removed too.
+- Variant calling: baldur (SNV thresholds 0.0005 / 0.0025, indel 0.1), Sniffles2 for heteroplasmic structural variants (min length 5, min support 4).
+- Truth: the SMaHT HapMap mixture of six cell lines (83.5 % HG005, 10 % HG02622, 2 % each HG02486, HG02257, HG002, 0.5 % HG00438), allele fractions 0.25-16.5 %; truth set of 98 SNVs and 13 indels; PacBio and ONT downsampled to 30x, 60x, 90x; matched Illumina and duplex sequencing as orthogonal checks.
+- Comparison: Himito, Mitorsaw (long reads) and Mutect2 mitochondria mode (short reads). For SNVs on PacBio the tools were nearly identical at matched allele-fraction thresholds; MitoScope had slightly higher sensitivity at default settings. Exact numbers are in supplementary tables S5 and S6 (not opened).
+- NUMT discovery: 7-11 non-reference NUMTs per sample in the benchmarking tissues (mean 9.5), about twice the short-read average from the 100,000 Genomes Project; 168 non-reference NUMTs in 359 long-read genomes (SeqFirst-neo).
 
 </details>
 
-⚠ Weaknesses and contradictions: preprint, numbers unread; human-centric; its methylation filter shares the premise of MitSorter.
+⚠ Weaknesses and contradictions: human only (human k-mers and human reference throughout); the methylation premise (mtDNA unmethylated) is the same as MitSorter's and the authors themselves call mtDNA methylation controversial, with PacBio calls noisier than ONT; the soft-clip rule removes NUMT reads only when the read reaches nuclear flank, so a NUMT read lying wholly inside a long NUMT is kept; preprint, not peer reviewed.
 
 <hr class="entry-sep" id="src-18">
 
@@ -569,7 +573,7 @@ Nachtigall P. et al. 2021. *Briefings in Bioinformatics*. [doi:10.1093/bib/bbaa4
 2. Himito for long reads: the only tool with NUMT filter, assembly and heteroplasmy calling together with mixture-based truth sets; MIT licence, light. Run on the same HiFi and ONT data as the long-read ReadExtend. Caveat: its NUMT filter uses human-style 5mC, so test with and without it on non-human data.
 3. MitoHiFi: the HiFi standard of Darwin Tree of Life and VGP, so a reviewer will ask for it; the Himito paper shows it degrades at 10x.
 4. A heteroplasmy-only caller for Illumina mixtures: Mutserve (best in two independent benchmarks, entries 5 and 7) or Mutect2 mitochondrial mode (used in gnomAD and MitoHPC). Both are human-reference tools and need a chrM reference of the test species; non-human use is unverified.
-5. Not recommended for now: MitoScope until its preprint numbers are read (S5); MitSorter (human 5mC premise, ONT only); Oatk and HiMT (plants).
+5. MitoScope (full text read 2026-12-10): a candidate long-read comparator next to Himito; its human-only k-mer selection would need the species' own mitogenome. Not recommended:  MitSorter (human 5mC premise, ONT only); Oatk and HiMT (plants).
 
 Design points taken from the literature: (a) planted truth at several VAF levels (entries 5, 6, 12, 21: 5, 2 and 1 %; 50 to 0.5 %; 18 %); (b) a planted NUMT as in entry 8b but computational; (c) measure false negatives from NUMT reads too (entry 25), not only false positives; (d) a two-pass own-consensus recall (entry 21).
 
@@ -596,7 +600,7 @@ These were not read; a reader must not guess what they say. Each is a request to
 - S2. Nanopore mixture benchmark, [doi:10.3389/fgene.2022.887644](https://doi.org/10.3389/fgene.2022.887644) (entry 5): authors, data accessions, whether indels were evaluated.
 - S3. Two-person mixture paper, [doi:10.3390/ijms22020935](https://doi.org/10.3390/ijms22020935) (entry 6): accession of the benchmark dataset and the polymerase effect numbers.
 - S4. Himito *Nature Communications* supplement, [doi:10.1038/s41467-026-77418-y](https://doi.org/10.1038/s41467-026-77418-y) (entry 12): NUMT filter precision and recall, accessions for the HPRC and SMaHT sets; also the last 12,533 characters of the PMC page.
-- S5. MitoScope bioRxiv full text, [doi:10.64898/2026.04.13.718259](https://doi.org/10.64898/2026.04.13.718259) (entry 13): sensitivity and precision numbers and comparators; needs the owner Chrome because the fetch tool was refused.
+- S5. MitoScope supplementary tables S5 and S6 (exact precision, sensitivity and F1 per tool); main text read (entry 13).
 - S6. Synthetic gold standard of entry 7, [doi:10.3389/fgene.2022.692257](https://doi.org/10.3389/fgene.2022.692257), and the Mutserve paper.
 - S7. Items seen in search results only and never opened: MitoFinder ([doi:10.1111/1755-0998.13160](https://doi.org/10.1111/1755-0998.13160)); Mito-SiPE (PMC9675811); MToolBox (PMID 25028726); mitoSAlt (PMIDs 39506491, 39982276, 33315859); Li et al. 2012 *Nucleic Acids Research* NUMT paper; the GATK Mutect2 mitochondria-mode documentation; mtSwirl (a *Nature* link s41586-023-06426-5 was seen; not identified).
 - S8. Full texts of NOVOPlasty, GetOrganelle and MitoZ (only abstracts read): NUMT paragraphs and any mixture tests.
