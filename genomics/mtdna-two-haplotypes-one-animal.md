@@ -155,18 +155,25 @@ Formenti G et al. 2021. Complete vertebrate mitogenomes reveal widespread repeat
 
 ### 7. Wilkinson & Chapman 1991: inheritance and rate of length heteroplasmy in bats
 
-Wilkinson GS, Chapman AM. 1991. *Genetics* 128: 607-617. [doi:10.1093/genetics/128.3.607](https://doi.org/10.1093/genetics/128.3.607). Read level: abstract only (the PubMed Central copy is a scan). Mammal; included as the key inheritance and rate reference.
+Wilkinson GS, Chapman AM. 1991. Length and sequence variation in evening bat D-loop mtDNA. *Genetics* 128: 607-617. [doi:10.1093/genetics/128.3.607](https://doi.org/10.1093/genetics/128.3.607). Read level: full text (PDF scan, OCR text; tables partly garbled). Mammal; included as the key inheritance and rate reference.
 
-**In short.** D-loop length variation in 28 % of 195 evening bats (an 81-bp unit repeated 5-8 times). Heteroplasmy passed stably from mother to offspring in 109 pairs with one exception; mutation rate about 10<sup>-2</sup> per generation; model: replication slippage.
+**In short.** 28 % of 195 evening bats (*Nycticeius humeralis*) carry two or three lengths of an 81-bp D-loop repeat (5-8 copies). Southern blots of genomic DNA show the same bands as PCR. In 109 mother-pup pairs the pup's mix closely matched the mother's (slope 0.986, r<sup>2</sup> = 0.98) with one exception, which gives about one length mutation per 109 transmissions.
 
 <details><summary>More</summary>
 
-- Quotes (abstract): "heteroplasmy is stably transmitted from mother to offspring with one exception: a heteroplasmic offspring had a homoplastic mother and sib." "The observed mutation rate per generation, mu, for length polymorphism is comparable to an independent estimate, mu = 10(-2)". "consistent with a model of concerted evolution due to unidirectional replication slippage."
+- Quote: "Southern blots using PCR products as probes on HaeIII genomic digests confirm the presence of heteroplasmy." (abstract). HaeIII cuts outside the repeat array, so the bands are not PCR products; the 64 bp of single-copy sequence next to the array matched mammalian mtDNA genes.
+- Mother-pup data: PCR band densities of 58 captive mothers and their young; repeatability within families R = 0.989; only shares above 0.05 were scored.
+- The one new mutation: a heteroplasmic pup of a homoplasmic mother. "Because each maternal repeat had a characteristic pattern of base substitutions", the authors could show that repeat 3 was duplicated and repeat 4 deleted. In five other families "both pup sequences were identical to the maternal sequence".
+- Rate: "the effective rate at which such mutations can be scored in each zygote by PCR is 1/109 = 0.0092", a lower bound because a duplication plus a deletion leaves the length unchanged.
+- Sequence variation outside the repeats is very low (Jukes-Cantor distance 0.0044 between bats, mostly a 6-8 A run), against 0.0143 inside the repeats. Only the six-repeat product of heteroplasmic bats was sequenced, so length classes were not compared for substitutions elsewhere.
+
+</details>
+
 - Follow-up, read in full (PDF): Wilkinson GS, Mayer F, Kerth G, Petri B. 1997. Evolution of repeated sequence arrays in the D-loop region of bat mitochondrial DNA. *Genetics* 146: 1035-1048. [doi:10.1093/genetics/146.3.1035](https://doi.org/10.1093/genetics/146.3.1035) (Crossref-checked). 78-85-bp repeats in 18 vespertilionine species; "Heteroplasmy ranged from 15% to 63%." (abstract), by species. Repeat number was read from PCR product size on gels, and "we assumed that heteroplasmic individuals contained equal amounts of each repeat array" (p. 1037). No mother-offspring data and no test of linkage to other variants; the mutation rate is cited from the 1991 paper.
 
 </details>
 
-⚠ Weaknesses and contradictions: mammal; the 1991 paper is abstract only (scan). The 1997 paper scores heteroplasmy from gel bands and does not exclude PCR slippage on the arrays (compare source 24, Thomas et al. 1998).
+⚠ Weaknesses and contradictions: mammal; band densities on ethidium gels; fathers not sampled. The two length forms in the mutant pup carry the same base substitutions, so length changed without a linked substitution. The 1997 paper scores heteroplasmy from gel bands and does not exclude PCR slippage on the arrays (compare source 24, Thomas et al. 1998).
 
 <hr class="entry-sep" id="src-8">
 
@@ -462,7 +469,8 @@ Judged from each paper's own methods (full texts above; Densmore 1985 not read).
 | Shrike (Mundy 1996) | PCR from alkaline-lysis mtDNA and feathers | mtDNA-enriched template | pattern repeatable across PCR conditions; ratios differ between birds | probably real |
 | Human 9-bp repeat (Thomas 1998) | PCR | not addressed | plasmid controls: PCR itself makes extra lengths from the 4-copy array, but less than seen | partly artefact, by the authors' own test |
 | Green turtle (Tikochinski 2020) | PCR amplicon, Illumina, triplicates | not addressed | synthetic repeat control read correctly in 97.2 % of reads; minor forms at 10-40 % | real at that level; stutter explains only a few % |
-| Bats (Wilkinson 1997), loggerhead (Drosopoulou 2012), *Tomistoma* (Kaur 2011) | PCR, gel band sizes | not addressed | not tested (Drosopoulou: short TATAT motif, "data not shown") | weak; stutter or NUMT not excluded. Wilkinson & Chapman 1991 (stable mother-offspring transmission) would strengthen the bat case (abstract only) |
+| Evening bat (Wilkinson & Chapman 1991) | PCR plus Southern blot of genomic DNA | maternal transmission in 109 pairs (a NUMT would come from both parents; fathers not sampled) | Southern blot shows the same bands without PCR | solid |
+| Bats (Wilkinson 1997), loggerhead (Drosopoulou 2012), *Tomistoma* (Kaur 2011) | PCR, gel band sizes | not addressed | not tested (Drosopoulou: short TATAT motif, "data not shown") | weak alone; for bats the 1991 paper above makes the phenomenon solid |
 | *Lacerta lepida* (Miraldo 2012) | PCR, clones, long amplicon, single-molecule PCR | long amplicon + smPCR: most double peaks WERE NUMTs | Taq-error filter; clone recombinants removed | the cautionary case; the 2 true heteroplasmies are well tested |
 | Sea-turtle F1 hybrids (Vilaça 2023) | long species-specific PCR; amplicon Illumina | NUMT searched in the maternal species' genome only | blanks, species controls, planted mixtures, 27 repeat PCRs | high shares real; the lowest (0.01) not safe from a paternal-genome NUMT |
 | Tuatara (Macey 2021) | WGS short and long reads, no PCR | no read joins the minor genome to nuclear DNA | no PCR | real two genomes; one-animal or mixture origin not tested |
@@ -472,7 +480,8 @@ Judged from each paper's own methods (full texts above; Densmore 1985 not read).
 ## Source requests (not opened; content not guessed)
 
 - Densmore et al. 1985 (source 1) full text: are length forms linked to base changes on the same molecules? The most important unread source (scan only).
-- Wilkinson & Chapman 1991 (source 7): full text (scan); mother-offspring data and rate.
+- Bentzen P, Leggett WC, Brown GG. 1988. Length and restriction site heteroplasmy in the mitochondrial DNA of American shad. *Genetics* 118: 509-518. [doi:10.1093/genetics/118.3.509](https://doi.org/10.1093/genetics/118.3.509) (Crossref-checked; cited by source 7; not opened): length and a restriction-site difference heteroplasmic in one fish species; are they on the same molecules?
+- Restriction-site heteroplasmy in anchovy from biparental inheritance (Mol Biol Evol 1993), [doi:10.1093/oxfordjournals.molbev.a040016](https://doi.org/10.1093/oxfordjournals.molbev.a040016) (Crossref-checked; found by search; not opened).
 - Moritz C, Dowling TE, Brown WM. 1987. Evolution of animal mitochondrial DNA: relevance for population biology and systematics. *Annu Rev Ecol Syst* 18: 269-292. [doi:10.1146/annurev.ecolsys.18.1.269](https://doi.org/10.1146/annurev.ecolsys.18.1.269) (Crossref-checked; not opened): review of length variation and heteroplasmy, cited by sources 7b.
 - Ray & Densmore 2002 (*J Exp Zool* 294: 334-345), first report of the crocodilian heteroplasmic repeats; Laurent et al. 1998 (turtle microsatellite, 7 % heteroplasmy); Casane et al. 1994 (rabbit repeat heteroplasmy, mother-offspring); Petri, von Haeseler & Pääbo 1996 (sequence heteroplasmy in bats); Kvist et al. 2003 (paternal leakage, great tit): cited by the full texts above, not opened.
 - Bandelt H-J et al. 2004, artificial recombination in forensic mtDNA databases, [doi:10.1007/s00414-004-0455-2](https://doi.org/10.1007/s00414-004-0455-2) (cited by source 15; not opened).
