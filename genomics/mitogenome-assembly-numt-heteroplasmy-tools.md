@@ -5,6 +5,7 @@ type: literature-digest
 
 > Type: literature digest. Survey made 2026-12-10. Read levels vary per source and are stated in each entry.
 > Use when the topic is: assembling a mitogenome from whole-genome reads (short reads, HiFi, CLR, ONT, low-input PCR libraries), NUMTs (nuclear copies of mitochondrial DNA), heteroplasmy (a mix of mtDNA variants inside one individual) calling, benchmarks with a known truth, choosing comparator tools for a mitogenome pipeline.
+> Related page: [Two mitochondrial haplotypes in one animal](../mtdna-two-haplotypes-one-animal/) (biology and evidence: length and point heteroplasmy, mixtures, PCR artefacts).
 
 # Mitogenome assembly, NUMTs and heteroplasmy: tools and benchmarks
 
