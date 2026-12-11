@@ -3,7 +3,7 @@ title: Large genome projects (birds, vertebrates, mammals, UK/European biodivers
 type: literature-digest
 ---
 
-> Type: literature digest, published papers only. Started 2026-12-11, 17 sources (15 read in full or as PMC author manuscript; 2 abstract only: sections 7b and 17). Each source was opened as full text (Europe PMC / PMC copy) unless the entry says otherwise; quotes are verbatim from the saved text. DOIs checked against Crossref.
+> Type: literature digest, published papers only. Started 2026-12-11, 17 sources (15 read in full or as PMC author manuscript; 2 abstract only: the 2018 preprint in section 7, and section 17). Each source was opened as full text (Europe PMC / PMC copy) unless the entry says otherwise; quotes are verbatim from the saved text. DOIs checked against Crossref.
 > Use when the topic is: planning a multi-species genome project, assembly quality standards (contig N50, QV, BUSCO), annotation without RNA, whole-genome alignment of many species, how gene loss was called across many assemblies, data release.
 > Related pages: [Finding genes across squamate genomes](squamate-gene-search-and-absence.md), [ab initio gene finders in squamates](ab-initio-gene-finders-squamates.md), [demographic inference from reptile genomes](../population-genetics/reptile-demographic-inference.md), [HiFi assembly at low coverage](hifi-assembly-low-coverage-combining-assemblers.md).
 
