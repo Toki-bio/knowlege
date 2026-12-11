@@ -164,3 +164,43 @@ Summary: sets the aims (one reference genome per eukaryotic family in 3 years, p
 </details>
 
 Weaknesses / contradictions: it is a progress and governance report, so it gives targets, not methods. "Reference quality" is used as a category without its thresholds in the text read, and the claim that low-input methods "essentially solved" metazoans is a one-line statement with a single citation; the review of Ampli-Fi style data (low-input entry, pending) is needed to see what quality those methods really deliver. Compare the VGP 2021 thresholds (section 2): the EBP and VGP numbers could differ; I did not compare them.
+
+## 9. Darwin Tree of Life (Darwin Tree of Life Project Consortium 2022)
+
+DOI 10.1073/pnas.2115642118 (*PNAS* 119, "Sequence locally, think globally: The Darwin Tree of Life Project"). Full text, PMC8797607.
+
+Summary: a regional project (Britain and Ireland, goal about 4,200 genomes, one per family first) run as one tracked pipeline from field specimen to public data: barcoding, flash-freezing, very long DNA, HiFi plus Hi-C, assembly, manual curation, annotation by Ensembl, and a short "genome note" per species. Quality-control data and metrics are public. The authors name very small specimens (too little DNA for current library inputs) as an open problem.
+
+<details><summary>Broader coverage</summary>
+
+- Identity check by barcode: "we also DNA barcode all specimens at mitochondrial, chloroplast, or ribosomal RNA loci before proceeding to genomic analysis ... this step serves to affirm identifications made in the field, and to generate a sequence tag to track specimens" (Main text, specimens section). Metadata tracking in a project database (COPO) feeds all later steps.
+- Data target. "We aim to generate 25- to 30-fold coverage in long-read and 50- to 100-fold coverage in long-range data for each species. We also generate transcriptomic data for the majority of species, for gene finding during annotation." (Main text, sequencing section.) Extraction target: "modal fragment lengths above 150 kb".
+- Small specimens: "specimens that are very small (where the total number of cells, and thus the total mass of DNA available from one specimen, is below current sequencing library input requirements)" are named as a particular challenge (same paragraph).
+- Why the approach is feasible: "The Pacific Biosciences high-fidelity (HiFi) or circular consensus mode produces 15- to 20-kb reads of similar accuracy to standard Illumina short reads"; "Long, high-quality reads span and resolve most repeat elements, and the contiguity of primary assemblies from individual specimens is tens to thousands of times that of short-read equivalents ... judicious, evidence-driven curation corrects remaining errors" (Main text, "time is now" paragraphs).
+- Contaminants and organelles: "Many organisms will have expected or unexpected fellow travelers, such as parasites, intracellular symbionts, and other microbiota. If detected, we separate the data derived from these cobionts for independent assembly. Data for organellar genomes (mitochondrial and plastid) are also separated and assembled." (Main text, assembly paragraph.)
+- Haplotypes: "Currently, we curate only a primary haplotype for each sequence, but also identify the sequences corresponding to secondary haplotype, necessarily less-well assembled. Both primary and secondary haplotypes, and all raw data, are submitted to the European Nucleotide Archive."
+- Annotation: Ensembl "Using transcriptome data" (text cut off in my extraction; read the paragraph before reuse).
+- Release and credit: "We are releasing assemblies as we generate them. These assemblies carry no embargo ... each genome will be accompanied by a genome note: a short, definitive publication announcing the availability of the genome and reporting the key specimen metadata and assembly metrics". QC data public at tolqc.cog.sanger.ac.uk.
+- Progress at writing: collected specimens for over 3,000 species, 1,864 shipped (Main text, progress paragraph).
+</details>
+
+Weaknesses / contradictions: it is a project description; assembly and curation methods are referenced, not shown (curation: Howe et al. 2021 GigaScience, listed in the references, not opened). Needs fresh-frozen specimens and RNA, which museum tissue cannot supply; the paper says nothing on how to treat low-input samples beyond naming them a challenge. It curates one haplotype only, which differs from VGP's trio approach (section 2) and from Zoonomia's no-curation approach (section 3).
+
+## 10. Low input without amplification: one mosquito, 100 ng, PacBio (Kingan et al. 2019)
+
+DOI 10.3390/genes10010062 (*Genes* 10, "A High-Quality De novo Genome Assembly from a Single Mosquito Using PacBio Sequencing"). Full text, PMC6357164. This is the paper the EBP 2022 report (section 8) cites for "new low-DNA input methods".
+
+Summary: one *Anopheles coluzzii* female (genome about 266 Mb), 100 ng of unsheared high-molecular-weight DNA, a trimmed SMRTbell protocol with no shearing and a simplified clean-up, **no PCR**, 3 SMRT cells (about 48x subread coverage), FALCON-Unzip assembly. Result: contig N50 3.5 Mb, BUSCO (diptera) 98 % complete. Curation was needed: a bacterial genome, a chimeric contig, extra mitochondrial copies and duplicated haplotypes were removed.
+
+<details><summary>Broader coverage</summary>
+
+- Protocol. "the sequencing library preparation protocol was modified to exclude an initial shearing step, which facilitated the use of lower input amounts, as shearing and clean up steps typically lead to loss of DNA material. ... the final clean up step was simplified to just two AMPure purification steps ... resulting in a final library with a size distribution peak around 15 kb" (Results 3.1). Methods 2.2: "100 ng of the genomic DNA was carried into the first enzymatic reaction". Yield: "The overall library yield was 59%".
+- Depth needed. Methods: "A single subread per zero-mode waveguide (ZMW) was used for a total of 12.8 Gb of sequence from three SMRT Cells, or ~48-fold coverage of the ~266 Mb genome." Results: "while a single SMRT Cell was insufficient to result in high-quality assembly, data from two SMRT Cells generated a highly contiguous assembly of the correct genome size."
+- Result. "the resulting primary de novo assembly consisted of 372 contigs totaling 266 Mb in length, with half of the assembly in contigs (contig N50) of 3.5 Mb or longer"; haplotype-separated 29 % of the genome (Results 3.2).
+- Curation steps listed: one contig "a complete 4.24 Mb bacterial genome, closely related to *Elizabethkingia anophelis*"; two contigs of mitochondrial origin; "one large potential heterozygous interchromosomal rearrangement between 2L and 3R ... not supported by any subreads mapping across the breakpoint" (a chimeric contig that was split); "165 primary contigs totalling 10.6 Mb as likely alternate haplotypes" moved by Purge Haplotigs (Methods and Results 3.2). After curation "206 contigs totaling 251 Mb with contig N50 of 3.47 Mb".
+- Completeness: "98% of the ~2800 genes were complete and >95% occurred as single copies"; the earlier Sanger assembly had 87.5 %; duplicated BUSCO "reduced from 3.9% to 2.4% after curation. Additional analyses are required to distinguish true gene duplication events from incomplete purging of duplicated haplotypes". Gene-set check: 14,972 alignments (99.5 %) of the related species' gene set.
+- Admitted requirement: "the starting high-molecular weight DNA should contain fragments at greater than ~20 kb on average, and without the significant presence of short (smaller than ~5 kb) DNA fragments. Further research into suitable DNA extraction, storage and transportation methodologies is needed" (Discussion).
+- Release: NCBI BioProject PRJNA508774.
+</details>
+
+Weaknesses / contradictions: one individual of a small, compact genome, from a colony (so low heterozygosity); not transferable by itself to a 1-2 Gb genome or to degraded museum DNA, which the authors say need further research. It is low-input but not PCR-amplified, so it says nothing about amplification bias, chimeras or coverage dropouts in amplified libraries; see the amplified-library page [HiFi amplified library adapters](hifi-amplified-library-adapters.md) and the entries to be added from the Ampli-Fi literature. EBP 2022 (section 8) says low-input methods "have essentially solved the problem for most metazoans"; this one study with one mosquito is the evidence cited there for that sentence (the citation is by number in the reference list I read).
