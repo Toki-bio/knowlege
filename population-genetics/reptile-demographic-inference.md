@@ -23,7 +23,7 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (18)</h2>
+<h2 id="index-of-works">Index of works (19)</h2>
 <p class="lit-index-sec">1. Squamates analysed with PSMC (one animal per species)</p>
 <ol><li value="1"><a href="#src-1">Christmas Island skink &amp; gecko 2025 - Genomes of two Extinct-in-the-Wild reptiles</a></li><li value="2"><a href="#src-2">Perry et al. 2018 - Molecular adaptations ... and insight into amniote genome diversity from the garter snake genome</a></li><li value="3"><a href="#src-3">Gemmell et al. 2020 - The tuatara genome reveals ancient features of amniote evolution</a></li><li value="4"><a href="#src-4">Seven squamate PSMC papers with borrowed or phylogenetic rates (2022-2026): beaded lizard, earless monitor, crocodile lizard, wall gecko, brush lizard, crested gecko, vipers</a></li><li value="5"><a href="#src-5">Sea snakes Hydrophis 2025 - PSMC with pseudo-diploids</a></li><li value="6"><a href="#src-6">Brown treesnake 2026 - Genomic structural variation rescues a classic invader</a></li></ol>
 <p class="lit-index-sec">2. Squamates analysed with several animals (MSMC, SMC++, Stairway plot, GONE2)</p>
@@ -31,11 +31,11 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 <p class="lit-index-sec">3. Turtles and tortoises</p>
 <ol><li value="10"><a href="#src-10">Sea turtles (2022-2025). PSMC, MSMC2 and hPSMC</a></li><li value="11"><a href="#src-11">Chelonian PSMC surveys (2019-2026). 12 chelonians, 22 terrapins and tortoises, giant tortoises</a></li><li value="12"><a href="#src-12">Spotted turtle 2026 - PSMC from HiFi reads, two assemblies</a></li><li value="13"><a href="#src-13">Testudo graeca &amp; Rio Grande cooter 2024 - MSMC2 and Stairway plot</a></li></ol>
 <p class="lit-index-sec">4. Crocodilians</p>
-<ol><li value="14"><a href="#src-14">Chinese alligator, true crocodiles, gharial (2023-2026). MSMC, MSMC2, PSMC, GONE2</a></li></ol>
+<ol><li value="14"><a href="#src-14">Chinese alligator, true crocodiles, gharial (2023-2026). MSMC, MSMC2, PSMC, GONE2</a></li><li value="15"><a href="#src-15">Green et al. 2014, Science: where the 7.9e-9 crocodilian rate comes from</a></li></ol>
 <p class="lit-index-sec">5. Mutation rates and generation-time scaling</p>
-<ol><li value="15"><a href="#src-15">Bergeron et al. 2023 - Evolution of the germline mutation rate across vertebrates</a></li><li value="16"><a href="#src-16">Hilgers et al. 2025 - Avoidable false PSMC population size peaks occur across numerous studies</a></li><li value="17"><a href="#src-17">PSMC-FAC 2026 - Low-coverage false-negative correction</a></li></ol>
-<p class="lit-index-sec">6. Hybrid PSMC (hPSMC): split-time inference, with reptile use and stated limits</p>
-<ol><li value="18"><a href="#src-18">Cahill et al. 2016 - hPSMC, the method (abstract only), and its sea-turtle and dolphin uses</a></li></ol>
+<ol><li value="16"><a href="#src-16">Bergeron et al. 2023 - Evolution of the germline mutation rate across vertebrates</a></li><li value="17"><a href="#src-17">Hilgers et al. 2025 - Avoidable false PSMC population size peaks occur across numerous studies</a></li><li value="18"><a href="#src-18">PSMC-FAC 2026 - Low-coverage false-negative correction</a></li></ol>
+<p class="lit-index-sec">5b. Hybrid PSMC (hPSMC): split-time inference</p>
+<ol><li value="19"><a href="#src-19">Cahill et al. 2016 - and its uses: hybrid PSMC for divergence times, with the saturation limit</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -181,11 +181,12 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 - Rattlesnakes: 181 animals, new long-read plus Hi-C reference; "demographic histories ... using ... SMC++"; sex chromosomes treated as a separate speciation barrier. mu and g were not extracted (supplement).
 - Golden lancehead: "mutation rate of 1.25 x 10^-8 per site per generation and a generation time of 2 years" from other Bothrops and snake studies; "We excluded the sex chromosome from this analysis to avoid bias in the demographic inference".
+- Round-tailed horned lizard (*Phrynosoma modestum*, PMC13554808): 26 animals, Illumina NovaSeq 150 bp pairs at about 10x, mapped to the *P. platyrhinos* reference. SMC++ was **not** used to report a population-size history: it only supplied the demographic model that pyrho needs to estimate recombination rates ("We estimated demographic history with SMC++ v1.15.2 ... with five individuals randomly selected from a single clade of the North population to avoid potential Wahlund effects that could bias recombination rate estimates"). No SMC++ curve is shown in the main text. Recombination rates were scaled with 7.7e-10 "substitutions per site per year" (Perry et al. 2018). Population sizes and split times come from BPP (MSC-M) on 4,961 UCE loci: North and South lineages split about 7 Ma (6.23-10.38 Ma depending on the assumed 12-20 Ma *P. modestum*-*P. douglasii* split), with present sizes "similar and larger than the ancestral size" (Table S4, supplement).
 - Keelback: g = 3 years; "Given the absence of species-specific mutation rate reports ... we adopted the mutation rate of Hydrophis curtus (Peng et al. 2020), namely 4.71 x 10^-9 per site per year" (unit as printed; probably per generation, not checked).
 
 </details>
 
-*Weaknesses.* The keelback value is 6x the Perry rate if truly per year; Peng et al. 2020 was not opened.
+*Weaknesses.* The keelback value is 6x the Perry rate if truly per year; Peng et al. 2020 was not opened. The horned-lizard paper gives no reason for choosing SMC++ over PSMC; its use (several unphased animals from one clade, as input to pyrho) is the only stated purpose. Its BPP population sizes (Table S4) are in a supplement that could not be fetched by script (source request).
 
 <hr class="entry-sep" id="src-9">
 
@@ -293,6 +294,7 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 *Weaknesses.* All three depend on one crocodilian value (Green et al. 2014), not opened here.
 
+<hr class="entry-sep" id="src-15">
 
 ### Green et al. 2014, Science: where the 7.9e-9 crocodilian rate comes from
 
@@ -315,7 +317,7 @@ Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evo
 
 ## 5. Mutation rates and generation-time scaling
 
-<hr class="entry-sep" id="src-15">
+<hr class="entry-sep" id="src-16">
 
 ### Bergeron et al. (2023). Evolution of the germline mutation rate across vertebrates. Nature
 
@@ -331,7 +333,7 @@ Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evo
 
 *Weaknesses.* The 6 reptile species are in Supplementary Table 1, not opened here; their generation times differ widely, so the mean of per-generation rates is not a squamate rate.
 
-<hr class="entry-sep" id="src-16">
+<hr class="entry-sep" id="src-17">
 
 ### Hilgers et al. (2025). Avoidable false PSMC population size peaks occur across numerous studies. Current Biology
 
@@ -347,7 +349,7 @@ Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evo
 
 *Weaknesses.* Only the abstract was read; the settings are not quoted from the full text.
 
-<hr class="entry-sep" id="src-17">
+<hr class="entry-sep" id="src-18">
 
 ### PSMC-FAC (2026). Low-coverage false-negative correction. Biology
 
@@ -355,7 +357,7 @@ Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evo
 
 ## 5b. Hybrid PSMC (hPSMC): split-time inference
 
-<hr class="entry-sep" id="src-18">
+<hr class="entry-sep" id="src-19">
 
 ### Cahill et al. (2016) and its uses: hybrid PSMC for divergence times, with the saturation limit
 
