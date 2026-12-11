@@ -3,7 +3,7 @@ title: Large genome projects (birds, vertebrates, mammals, UK/European biodivers
 type: literature-digest
 ---
 
-> Type: literature digest, published papers only. Started 2026-12-11. Each source was opened as full text (Europe PMC / PMC copy) unless the entry says otherwise; quotes are verbatim from the saved text. DOIs checked against Crossref.
+> Type: literature digest, published papers only. Started 2026-12-11, 17 sources (15 read in full or as PMC author manuscript; 2 abstract only: sections 7b and 17). Each source was opened as full text (Europe PMC / PMC copy) unless the entry says otherwise; quotes are verbatim from the saved text. DOIs checked against Crossref.
 > Use when the topic is: planning a multi-species genome project, assembly quality standards (contig N50, QV, BUSCO), annotation without RNA, whole-genome alignment of many species, how gene loss was called across many assemblies, data release.
 > Related pages: [Finding genes across squamate genomes](squamate-gene-search-and-absence.md), [ab initio gene finders in squamates](ab-initio-gene-finders-squamates.md), [demographic inference from reptile genomes](../population-genetics/reptile-demographic-inference.md), [HiFi assembly at low coverage](hifi-assembly-low-coverage-combining-assemblers.md).
 
@@ -153,7 +153,7 @@ Summary: sets the aims (one reference genome per eukaryotic family in 3 years, p
 
 <details><summary>Broader coverage</summary>
 
-- Role of the standards. "A critical role of the EBP organization is to: develop and promote standards for the scalable production of reference-quality genomes; dissemination of best practices; coordination of sequencing, annotation, data analysis, and training activities; public accessibility of data" (Main text, EBP organisation section). I could not find the numeric reference-quality definition (contig/scaffold N50, QV) in the main text I read; it sits in the SI or the EBP standards document (source request). The VGP table (section 2) gives a numeric version.
+- Role of the standards. "A critical role of the EBP organization is to: develop and promote standards for the scalable production of reference-quality genomes; dissemination of best practices; coordination of sequencing, annotation, data analysis, and training activities; public accessibility of data" (Main text, EBP organisation section). I could not find the numeric reference-quality definition (contig/scaffold N50, QV) in the main text I read; it sits in the SI or the EBP standards document (source request). The ERGA pilot paper (section 16) names the minimum as "6.C.Q40" and a vertebrate proxy "6.7.Q40". The VGP table (section 2) gives a numeric version.
 - State of public assemblies. "A majority (63.1%) of the assemblies falls into the short-read draft category, with contig N50 < 100 kb and scaffold N50 < 10 Mb." "The number of reference-quality chromosome-scale assemblies of unique species representing taxonomic families nearly tripled since 2018, from 210 to 583." (Main text, "state of eukaryotic genomics".)
 - Output of affiliated projects: "1,719 eukaryotic species ... Of these, 316 are reference-quality genomes ... Thus, in the start-up phase, EBP-affiliated projects have sequenced ~2% of extant eukaryotic families to reference-level quality." (Main text.) Affiliated projects named include the Darwin Tree of Life, VGP, B10K.
 - Throughput: "the EBP network-of-networks will need to produce nine genomes per day, 365 d/y"; Phase II "from 9 per day to 123 per day".
@@ -300,3 +300,31 @@ Summary: repeat content of 66 squamates, from 12 genome assemblies and low-cover
 </details>
 
 Weaknesses / contradictions: only 12 assemblies, so most results rest on reads, and low-coverage unassembled reads cannot place repeats near genes; the GBE 2024 study (section 14) later used 113 assemblies for CR1. Microsatellite counts depend on the assembler and read length: the paper's check (Supplementary Fig. 1) is not shown in the text I read.
+
+## 16. ERGA pilot: 98 European species, QC against the EBP standard (McCartney et al. 2024)
+
+DOI 10.1038/s44185-024-00054-6 (*npj Biodiversity* 3, "The European Reference Genome Atlas: piloting a decentralised approach to equitable biodiversity genomics"). Full text, PMC11408602.
+
+Summary: a pilot of 98 species from 33 countries, produced by many labs and sequencing centres under shared rules: sample and metadata standards (DToL-based), vouchering, HiFi or ONT assembly workflows, a three-step check (QC metrics, internal peer review, manual curation), and optional annotation by the team or by Ensembl. It reports how many assemblies met the EBP standard (6.C.Q40 as the minimum) and where they fell short, including a snake.
+
+<details><summary>Broader coverage</summary>
+
+- Rule for a "reference genome". "A requirement for becoming an ERGA reference genome was that the genome assembly reached, at minimum, the EBP standard for assembly quality ... we developed assembly guidelines with workflows tailored for both ONT and HiFi-based genome assemblies. The use of these workflows was not mandatory, and any assembly workflow would be accepted if the resulting assembly met the appropriate assembly quality." (Results, "Genome assembly and annotation".) Each team reported "a contaminant assessment, K-mer metrics, Hi-C map and graph production, gene prediction analyses, and a set of summary statistics", then internal peer review, then manual curation.
+- Result against the standard. "From the 30 reference genome assemblies with a 'Curated' or 'Pre-curation' status, we found 14 cases where the assemblies do not meet the quality standard 6.C.Q40 EBP standard criteria ... both fall short in terms of contig contiguity (N50 < 1 Mbp)"; "a minimum criteria set for vertebrates but that cannot be applied to taxa with chromosome length N50 less than 10 Mbp" (Results). Five genomes had more than 1,000 gaps per Gbp, one of them the snake *Vipera ursinii rakosiensis* (Results).
+- QV caveat, a point that applies to HiFi-only data. "the average quality value (QV) for HiFi-based assemblies was 61, while for ONT-based it was 38 ... in the case of ONT-based assemblies K-mers were derived from orthogonal Illumina reads from the same individual, whereas in the case of Hifi assemblies the K-mers were derived from the same data used to generate the genome assembly, likely inflating QV estimation due to data-interdependence. Further research is warranted on how to mitigate this issue." (Results.)
+- K-mer completeness: "Eleven species showed K-mer completeness below 90%"; "pseudohaploid assemblies ... of heterozygous genomes tend to have lower K-mer completeness" (Results).
+- BUSCO: low values for some taxa explained by under-representation in the BUSCO database (a sponge, an acanthocephalan-type animal phylum) (Results).
+- Annotation. "Although annotation was not mandatory, we produced sequencing data to support annotation data for 81 species (66 with RNA-Seq data, and 15 IsoSeq data) ... seven genome teams reported that they have a finalised annotation." Ensembl was the default "gold standard annotation" route (Results).
+- Samples: sample requirements per data type (long reads, Hi-C, RNA) were formalised; "both voucher specimen(s) and cryopreserved specimen(s)" recommended, with physical and digital e-vouchers (Results, vouchering). Metadata via the DToL schema and the COPO broker.
+- Context figure: "INSDC has genome-wide DNA sequence information for just 6480 eukaryotic species (about 0.43% of described species) of which over 63% (4082) are short-read based (draft quality)" (Introduction), same figures as the EBP report (section 8).
+</details>
+
+Weaknesses / contradictions: the numbers are for 30 assemblies at "curated or pre-curation" status, not the 98 species, so success rate is not stated for the whole pilot (I found no such overall figure in the text read). The HiFi QV of 61 versus ONT 38 compares different k-mer sources; the authors flag this themselves. The VGP 2021 thresholds (section 2: Q40 and 6.7) and the EBP "6.C.Q40" differ in notation; I did not find a table that reconciles them. Curated numbers on the snake are not given in the text read.
+
+## 17. VGP Phase I (Formenti et al. 2026 preprint; abstract only)
+
+DOI 10.64898/2026.06.24.732306 (bioRxiv, "The Vertebrate Genomes Project Phase I: A global reference genome resource"). **Abstract only**, from the bioRxiv API; the full text was blocked (Cloudflare page) and was not opened.
+
+Summary (abstract): "reference genomes for ~95% of vertebrate orders ... totaling 816 species and 1.6 trillion base pairs of main haplotype sequence ... assembled and annotated over an 8-year period (2018-2026) of rapid advances in genome sequencing, assembly, and annotation methods". A 579-species subset was used for comparative analyses: "reconstruct the genome of the last common ancestor of all vertebrates 500 million years ago, identify diverse modes of sex chromosome evolution, reveal clade-specific three-dimensional genome architecture, discover methylated epigenetic landscapes ... provide a framework for studying gene and pseudogene evolution". A third of the subset concerns threatened species ("Approximately a quarter ... Vulnerable to Critically Endangered").
+
+Weaknesses: nothing on methods or quality metrics can be checked from the abstract. Source request: full text, in particular the assembly-pipeline versions and the quality table, and what it says about reptiles.
