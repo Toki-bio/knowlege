@@ -11,12 +11,13 @@ A digest of the published fossil calibrations used to date trees of lepidosaurs 
 
 **Abbreviations.** MRCA = most recent common ancestor; Ma = million years ago; Myr = million years; MCMCtree = the Bayesian dating program of the PAML package (phylogenetic analysis by maximum likelihood); BEAST = Bayesian evolutionary analysis by sampling trees; r8s = penalized-likelihood dating program; soft maximum = an upper bound that the prior may exceed with a small probability (usually 2.5 %); hard minimum = a lower bound the age may not go below.
 
-**Main findings in five lines.**
+**Main findings in six lines.**
 1. Benton et al. 2015 bound the deep nodes: crown Diapsida 255.9-295.9, Lepidosauria 238-252.7, crown Squamata 168.9-209.5 Ma. It gives no node inside Squamata.
 2. Jones et al. 2013 give 14 minimum-only calibrations, 12 of them inside Lepidosauria (gekkotans, xantusiids, amphisbaenians, anguimorphs, chameleons, agamids, pleurodontans). They have no maxima and no node inside snakes.
 3. Head 2015 gives ten snake nodes: the snake total clade, crown Alethinophidia (93.9-100.5 Ma), and boid and pythonid nodes. Most of the boid and pythonid nodes have a minimum only.
 4. Head's soft maximum for the snake total clade (~113 Ma) cannot be combined with an anguimorph minimum of about 145-148 Ma (*Dorsetisaurus*, used by Jones) when Anguimorpha is in the snakes' sister clade. Head says so himself. That is the topology of molecular trees.
-5. The tuatara genome paper (Gemmell et al. 2020) used Head's snake-total-clade bounds for the python-cobra node. That node is inside crown Serpentes, where Head says his record does not calibrate.
+5. Head, Mahlow and Müller 2016 add ten caenophidian nodes: Caenophidia 66-72.1 Ma, Colubroidea 50.5-72.1 Ma, (Colubridae + Elapoidea) at least 30.9 Ma, and younger nodes in *Acrochordus*, vipers, elapids and colubrids.
+6. The tuatara genome paper (Gemmell et al. 2020) used Head's snake-total-clade bounds for the python-cobra node. That node is inside crown Serpentes, where Head says his record does not calibrate.
 
 **How to read the entries.** "Read in full" means I opened the whole text (PDF or PubMed Central (PMC) full text) and checked every number and quote against it. Page numbers are the printed pages for Head 2015 and the PDF pages of the extracted text for Benton 2015.
 
@@ -24,13 +25,13 @@ A digest of the published fossil calibrations used to date trees of lepidosaurs 
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (4)</h2>
+<h2 id="index-of-works">Index of works (5)</h2>
 <p class="lit-index-sec">1. Deep nodes (amniotes, reptiles, lepidosaurs, crown squamates)</p>
 <ol><li value="1"><a href="#src-1">Benton et al. 2015 - Constraints on the timescale of animal evolutionary history</a></li><li value="2"><a href="#src-2">Jones et al. 2013 - Integration of molecules and new fossils supports a Triassic origin for Lepidosauria (lizards, snakes, and tuatara)</a></li></ol>
 <p class="lit-index-sec">2. Snakes</p>
-<ol><li value="3"><a href="#src-3">Head 2015 - Fossil calibration dates for molecular phylogenetic analysis of snakes 1: Serpentes, Alethinophidia, Boidae, Pythonidae</a></li></ol>
+<ol><li value="3"><a href="#src-3">Head 2015 - Fossil calibration dates for molecular phylogenetic analysis of snakes 1: Serpentes, Alethinophidia, Boidae, Pythonidae</a></li><li value="4"><a href="#src-4">Head et al. 2016 - Fossil calibration dates for molecular phylogenetic analysis of snakes 2: Caenophidia, Colubroidea, Elapoidea, Colubridae</a></li></ol>
 <p class="lit-index-sec">3. How a genome paper applied these calibrations</p>
-<ol><li value="4"><a href="#src-4">Gemmell et al. 2020 - The tuatara genome reveals ancient features of amniote evolution</a></li></ol>
+<ol><li value="5"><a href="#src-5">Gemmell et al. 2020 - The tuatara genome reveals ancient features of amniote evolution</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -148,13 +149,48 @@ A digest of the published fossil calibrations used to date trees of lepidosaurs 
 *Weaknesses and contradictions.*
 - Node 1's soft maximum (~113 Ma) contradicts Jones et al. 2013 CN5 (DOI [10.1186/1471-2148-13-208](https://doi.org/10.1186/1471-2148-13-208), minimum 148 Ma from *Dorsetisaurus* on snakes plus anguimorphs). The two fall on the same node whenever Anguimorpha is in the snakes' sister clade. That is the case in Jones's tree and in molecular trees where Iguania and Anguimorpha group together. Head states the problem himself (quote above). In such trees the node-1 maximum should not be used.
 - Node 2 depends on *Haasiophis* being a crown alethinophidian. Head notes the alternative stem-snake placement, under which node 2 has no calibration.
-- There is no calibration for crown Serpentes (blind snakes vs all others) and none for Caenophidia in this part.
+- There is no calibration for crown Serpentes (blind snakes vs all others). Caenophidia is covered in part 2 (Head, Mahlow, Müller 2016, next entry).
 - Gemmell et al. 2020 (DOI [10.1038/s41586-020-2561-9](https://doi.org/10.1038/s41586-020-2561-9)) used node 1's bounds for a node inside crown Serpentes (see the next entry).
 
+<hr class="entry-sep" id="src-4">
+
+### Head, Mahlow, Müller (2016). Fossil calibration dates for molecular phylogenetic analysis of snakes 2: Caenophidia, Colubroidea, Elapoidea, Colubridae. Palaeontologia Electronica 19.2.2FC
+
+*Summary.* The second part of Head's series: ten calibrations for caenophidian snakes (acrochordids, vipers, colubrids, elapids and relatives). Each rests on vertebrae or skulls diagnosed by characters, not by general resemblance, so only ten nodes could be justified. The topology used is Pyron et al. 2013a. Calibration entries read in full (pages 3-11). **Source:** DOI [10.26879/625](https://doi.org/10.26879/625) (Crossref checked); open access, palaeo-electronica.org.
+
+<details markdown="1">
+<summary>Details</summary>
+
+| # | node calibrated (shortened) | fossil | minimum (Ma) | maximum (Ma) | page |
+|---|---|---|---|---|---|
+| 1 | total clade Caenophidia vs nearest crown sister, Booidea | *Krebsophis thobanus*, Wadi Milk Formation, Sudan | 66 | 72.1 | 3-4 |
+| 2 | total clade Colubroidea vs (*Acrochordus* + Xenodermatidae) | *Procerophis sahnii*, Cambay Formation, India | 50.5 | 72.1 | 4 |
+| 3 | *Acrochordus javanicus* vs (*A. arafurae* + *A. granulatus*) | *Acrochordus dehmi* | 18.05 | 23.03 | 5 |
+| 4 | Crotalinae vs Viperinae | "*Vipera aspis* complex" | 20.0 | 23.8 | 5 |
+| 5 | total clade (Colubridae + Elapoidea) | *Coluber cadurci* | 30.9 | indeterminate | 6-7 |
+| 6 | *Naja* vs *Haemachatus* | *Naja romani* | 17.0 | indeterminate | 7 |
+| 7 | *Laticauda* vs Oxyuraninae | *Incongruelaps iteratus* | ~10 | indeterminate | 8-9 |
+| 8 | *Bungarus bungaroides*, *B. flaviceps* and the *B. fasciatus* clade | *Bungarus* sp. | 10.215 | indeterminate | 9 |
+| 9 | clade subtended by *Heterodon* and *Farancia* | *Paleheterodon tiheni* | ~12.08 | indeterminate | 9 |
+| 10 | *Pantherophis* vs *Pituophis* | *Pantherophis* | 11.93 | indeterminate | 11 |
+
+- Node 1, why Maastrichtian (p. 3-4): the Wadi Milk Formation was dated as Cenomanian from pollen and fish. The authors argue that its snake fauna fits a Maastrichtian age; otherwise several snake groups would need a range extension of "at least 20 million years".
+- Node 1, what it calibrates (p. 4): russellophiids lack the vertebral traits of crown Caenophidia, so the fossil record of the clade "can only calibrate the caenophidian total clade".
+- Node 2, the topology (p. 5): the *Acrochordus* record also constrains Xenodermatidae following Pyron et al. 2013a. However, "xenodermatids are more closely related to colubroids than Acrochordus in the topology of Pyron et al. (2013b)".
+- Node 5 (p. 7): *Coluber cadurci* "provides a calibration for the total clade of (Colubridae+Elapoidea) but cannot constrain divergences within the clade".
+- Maxima: nodes 1-4 print "Maximum Age" rather than the "Soft Maximum Age" heading used elsewhere in the series. The paper does not say whether these are meant as hard bounds.
+
+</details>
+
+*Weaknesses and contradictions.*
+- Node 1's age depends on re-dating the Wadi Milk fauna from Cenomanian (about 94-100 Ma) to Maastrichtian. The authors base this on how the snake fauna compares with faunas elsewhere and on the age of a neighbouring formation, not on a direct date. If the Cenomanian age is right, *Krebsophis* would be Cenomanian (about 94-100 Ma), far older than the 66-72.1 Ma bounds.
+- Nodes 1 and 2 share the same maximum, 72.1 Ma. In a dating run the Colubroidea node is then bounded only by the Caenophidia bound, so it cannot exceed it.
+- Node 2 is defined against (*Acrochordus* + Xenodermatidae), which is not a clade in Pyron et al. 2013b. The authors say so themselves (quote above).
+- Head 2015 (DOI [10.26879/487](https://doi.org/10.26879/487), p. 11) said Booidea "can be calibrated to no younger than Maastrichtian based on the oldest record of Caenophidia". That matches node 1 here, so the two parts agree.
 
 ## 3. How a genome paper applied these calibrations
 
-<hr class="entry-sep" id="src-4">
+<hr class="entry-sep" id="src-5">
 
 ### Gemmell et al. (2020). The tuatara genome reveals ancient features of amniote evolution. Nature 584:403-409 (dating part only)
 
@@ -187,8 +223,7 @@ A digest of the published fossil calibrations used to date trees of lepidosaurs 
 
 
 ## Source requests (not opened; I do not guess their content)
-1. Head, snake calibrations part 2 (Caenophidia), announced in Head 2015: not searched for yet.
-2. Burbrink et al. 2020 calibration table (Dryad, DOI [10.5061/dryad.sm6jb0p](https://doi.org/10.5061/dryad.sm6jb0p) (DataCite checked), file `Table_S2_Calibration_points_for_Squamata_phylogeny.xlsx`): blocked to automatic download.
-3. Zheng and Wiens 2016, DOI [10.1016/j.ympev.2015.10.009](https://doi.org/10.1016/j.ympev.2015.10.009): paywalled calibration appendix.
-4. Title et al. 2024, calibration list in Data S1 inside the data archive, DOI [10.5061/dryad.p5hqbzkvb](https://doi.org/10.5061/dryad.p5hqbzkvb) (DataCite checked; about 2 GB).
-5. Jones et al. 2013, Additional file 1 (justification of each fossil).
+1. Burbrink et al. 2020 calibration table (Dryad, DOI [10.5061/dryad.sm6jb0p](https://doi.org/10.5061/dryad.sm6jb0p) (DataCite checked), file `Table_S2_Calibration_points_for_Squamata_phylogeny.xlsx`): blocked to automatic download.
+2. Zheng and Wiens 2016, DOI [10.1016/j.ympev.2015.10.009](https://doi.org/10.1016/j.ympev.2015.10.009): paywalled calibration appendix.
+3. Title et al. 2024, calibration list in Data S1 inside the data archive, DOI [10.5061/dryad.p5hqbzkvb](https://doi.org/10.5061/dryad.p5hqbzkvb) (DataCite checked; about 2 GB).
+4. Jones et al. 2013, Additional file 1 (justification of each fossil).
