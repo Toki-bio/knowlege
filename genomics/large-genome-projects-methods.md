@@ -245,3 +245,58 @@ Summary: the standard format of a DToL "genome note": specimen and barcode, DNA 
 </details>
 
 Weaknesses / contradictions: these are data notes, not method comparisons: they show an amplified library working for a small insect (about 0.6 Gb genome), with Hi-C, so they do not show what PCR bias costs. Section 11 shows that for larger genomes the same A/B protocol lost regions; a 0.6 Gb genome is at the protocol's recommended size limit ("500 Mb" in section 11). Metrics not extracted; do not quote QV or N50 from this entry.
+
+## 13. The state of squamate genomics, 2023 (Gable et al. 2023, review with its own analysis)
+
+DOI 10.3390/genes14071387 (*Genes* 14, "The State of Squamate Genomics: Past, Present, and Future of Genome Research in the Most Speciose Terrestrial Vertebrate Order"). Full text, PMC10379679.
+
+Summary: counts the squamate genomes then public, shows where the taxonomic holes are, relates assembly metrics to gene content and repeat content, and argues for a squamate consortium like the bird and mammal ones. No squamate project of B10K/Zoonomia size existed at the time of writing, according to the authors.
+
+<details><summary>Broader coverage</summary>
+
+- Count and gaps. "At the beginning of 2023 there were 83 squamate species with available genomes on NCBI, representing ~0.75% of living species ... Several squamate families were completely absent from the whole genome databases (i.e., all of Dibamidae, Amphisbaenidae and several families of Scolecophidia). There is a relative overabundance of genomes available for some snake families, such as Viperidae" (Results, "taxonomic distribution and quality"). Also: "a few key squamate lineages were still lacking high-quality genome sequences in early 2023, including members of the dibamids, scolecophidians ..., amphisbaenians, and most acrodont iguanian groups" and "a genomic Age of Reptiles has yet to truly begin" (Introduction). An amphisbaenid genome "became available on NCBI via the Vertebrate Genomes Project" by June 2023.
+- What predicts gene content. "N50 was highly predictive of gene content as measured by the proportion of found single-copy BUSCOs (p = 1.8x10-11; R2 = 0.4). N50 was also predictive of interspersed repeat content (R2 = 0.25) ... Our analysis suggests that N50, particularly for contigs, should be a prioritized metric in order to maximize detection of both coding and noncoding regions of the squamate genome." (Results, 91 public genomes, April 2023.)
+- Project advice. "When planning a squamate genome project ... it may be best to initially focus on quality contig assembly from long reads for initial analysis to maximize genic coverage followed by the possibility of acquiring scaffolding libraries (i.e., Hi-C)" (Results, same section).
+- Repeats and assembly quality. They ran RepeatModeler2 plus RepeatMasker on 91 assemblies; "considerable variation in TE content ... a relative overabundance of SINEs in the genomes of all geckos analyzed"; and "long reads increased TE insert detection by 26-57%" even in model-organism assemblies (Results, TE section; the 26-57 % is cited from another study).
+- Phylogenomics from genomes: they searched 91 genomes plus human, chicken, alligator, tuatara for 7,453 single-copy sauropsid orthologs with BUSCO v5, and report "much disagreement among gene genealogies for squamates" (Results, phylogenomics).
+- Call for a consortium: "we assert that squamates deserve a genome consortium on par with Zoonomia for mammals and the Avian Phylogenomics Consortium for birds, in order to coordinate the genome sequencing, assembly, and whole genome alignment for a large number of species representing a majority of squamate families" (Conclusion).
+- Sex chromosomes: "Reference genomes submitted to public databases (e.g., NCBI) typically do not include either sex chromosome" (Results, sex determination).
+- Data: assembly metadata and alignments at doi.org/10.5281/zenodo.7992533.
+</details>
+
+Weaknesses / contradictions: the regressions use public assemblies of very different type (Sanger, Illumina, long read), so N50 may stand in for sequencing technology rather than act as a cause; R2 values are modest (0.25-0.4). Counts are for 2023; later work (section 14) shows 113 assemblies by 2024. Compare B10K (section 1): there contig N50 of 43 kb gave 95.8 % completeness (BUSCO), whereas here low N50 predicts lower BUSCO; the bird result is of a single clade with a uniform pipeline.
+
+## 14. CR1 retrotransposons across 113 squamate genomes (GBE 2024)
+
+DOI 10.1093/gbe/evae157 (*Genome Biology and Evolution* 16, "Differential Conservation and Loss of Chicken Repeat 1 (CR1) Retrotransposons in Squamates Reveal Lineage-Specific Genome Dynamics Across Reptiles"). Full text, PMC11303007.
+
+Summary: the largest public squamate comparison of repeats I found: 113 squamate assemblies (59 snakes) plus tuatara, 30 turtles, 200 birds, 4 crocodilians, all downloaded from NCBI, Genome Warehouse and DNA Zoo. Repeats made de novo per genome (RepeatModeler2 + RepeatMasker); species tree from 7,453 BUSCO sauropsid genes; CR1 copy number traced by ancestral-state reconstruction. For genes they used lift-over of the closest relative's annotation and kept only proteomes above 80 % complete BUSCO.
+
+<details><summary>Broader coverage</summary>
+
+- Sampling. "We identified and annotated repeats in genome assemblies for 113 squamate species representing seven major clades (Iguania, n = 17; Anguimorpha, n = 8; Serpentes, n = 59; Lacertoidea, n = 15; Scincoidea, n = 4; Gekkota, n = 9; Dibamia, n = 1)" (Results). "For species with multiple assemblies available, the representative genome was chosen based on highest contig N50 (following Bradnam et al. 2013)." (Methods, genome collection.)
+- Repeats per genome. "We identified repetitive elements in each genome assembly using the de novo repeat finder RepeatModeler2.0 ... species-specific repeat libraries ... We then used RepeatMasker4.1 to query each species-specific repeat library" (Methods, "De Novo Repeat Annotation").
+- Species tree and completeness filter. "We extracted nucleotide sequences of 7,453 high-confidence single-copy sauropsid orthologs using ... BUSCO v. 5.4.4 (OrthoDB v10)"; "Two squamate genomes were excluded from species tree inference due to low genome completeness" (Methods).
+- Annotation without a project-wide gene set. "protein sets for 20 squamate species available from RefSeq, Genome Warehouse, and Zenodo ... For the remaining 91 species without publicly available gene annotations, we generated annotation files using Liftoff v1.6.3 ... with the annotation of each species' closest relative ... measured proteome completeness via BUSCO ... (OrthoDB v10 sauropsida database) in protein mode. We filtered all squamate proteomes by percent of complete BUSCOs > 80%, resulting in 30 accepted squamate genome annotations." (Methods, CR1 genomic distribution.) So 61 of 91 lifted annotations failed the 80 % protein-mode BUSCO test.
+- Main finding in the abstract: squamate genomes show "as much variation in TE abundance and activity as they do in species and phenotypes. Despite this high TE activity, squamate genomes are remarkably uniform in size" and CR1 "is the dominant TE in most reptiles" (Abstract).
+- Data: NCBI PRJNA1073866 and PRJNA1073867, Zenodo doi.org/10.5281/zenodo.10521011.
+</details>
+
+Weaknesses / contradictions: assemblies are of mixed technology and quality (the authors pick the highest contig N50 per species but do not model quality as a covariate in the text I read), and repeat copy numbers depend on assembly quality (Gable et al. 2023, section 13: "Genome assembly quality can greatly affect the estimation of genomic repeats"). Lifted annotations were accepted only when protein-mode BUSCO was above 80 %, which means exon-level analyses cover 30 of 111 species. I did not find whether PCR-amplified libraries were among the assemblies.
+
+## 15. Repeats of 66 squamates from assemblies and low-coverage reads (Pasquesi et al. 2018)
+
+DOI 10.1038/s41467-018-05279-1 (*Nature Communications* 9, "Squamate reptiles challenge paradigms of genomic repeat element evolution set by birds and mammals"). Full text, PMC6050309.
+
+Summary: repeat content of 66 squamates, from 12 genome assemblies and low-coverage unassembled shotgun reads of 54 more species. Squamates vary much more in repeat content than birds or mammals. Snakes have the highest microsatellite content of any vertebrate studied then, partly seeded by CR1-type LINEs. BovB LINEs moved horizontally between lineages.
+
+<details><summary>Broader coverage</summary>
+
+- Design. "Our analyses of genomic repeat content were based on the assemblies of 12 squamate genomes (including 1 new and 11 published assemblies), and low-coverage, unassembled genomic shotgun read datasets obtained from 54 squamate species." Method check: "Previous studies have shown that genomic repeat content estimated from unassembled shotgun genomic datasets are similar to estimates derived from assembled genomes. We confirmed this by comparing repeat annotations from assembled and unassembled genome data from the same species, and also confirmed that repeat estimates derived from unassembled genomic shotgun datasets are effectively independent of the amount of sequence data obtained." (Results, first section, Supplementary Fig. 1.)
+- Microsatellites. "genomic SSR content in some snake species is the highest of any previously studied vertebrate (e.g., 14% according to RepeatMasker estimates in *Coniophanes fissidens*)" (Results, "Unparalleled microsatellite abundance").
+- Seeding test: surveyed the regions next to the two most expanded motifs (AATAG, ATAG) "in eight complete reptile genome assemblies" and found support for CR1-L3 LINEs seeding them (Results).
+- Link to population size: tested whether LINE abundance, age and truncation (3':5' read depth ratio) correlate with effective population size Ne (Results, last analysis).
+- GC: "significant relationships between GC content and total TE content, as well as GC and total microsatellite content, in lizards and colubroid snakes" (Results).
+</details>
+
+Weaknesses / contradictions: only 12 assemblies, so most results rest on reads, and low-coverage unassembled reads cannot place repeats near genes; the GBE 2024 study (section 14) later used 113 assemblies for CR1. Microsatellite counts depend on the assembler and read length: the paper's check (Supplementary Fig. 1) is not shown in the text I read.
