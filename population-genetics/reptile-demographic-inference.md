@@ -23,7 +23,7 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 
 <!-- lit-index:start -->
 <nav class="lit-index" markdown="0">
-<h2 id="index-of-works">Index of works (17)</h2>
+<h2 id="index-of-works">Index of works (18)</h2>
 <p class="lit-index-sec">1. Squamates analysed with PSMC (one animal per species)</p>
 <ol><li value="1"><a href="#src-1">Christmas Island skink &amp; gecko 2025 - Genomes of two Extinct-in-the-Wild reptiles</a></li><li value="2"><a href="#src-2">Perry et al. 2018 - Molecular adaptations ... and insight into amniote genome diversity from the garter snake genome</a></li><li value="3"><a href="#src-3">Gemmell et al. 2020 - The tuatara genome reveals ancient features of amniote evolution</a></li><li value="4"><a href="#src-4">Seven squamate PSMC papers with borrowed or phylogenetic rates (2022-2026): beaded lizard, earless monitor, crocodile lizard, wall gecko, brush lizard, crested gecko, vipers</a></li><li value="5"><a href="#src-5">Sea snakes Hydrophis 2025 - PSMC with pseudo-diploids</a></li><li value="6"><a href="#src-6">Brown treesnake 2026 - Genomic structural variation rescues a classic invader</a></li></ol>
 <p class="lit-index-sec">2. Squamates analysed with several animals (MSMC, SMC++, Stairway plot, GONE2)</p>
@@ -34,6 +34,8 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 <ol><li value="14"><a href="#src-14">Chinese alligator, true crocodiles, gharial (2023-2026). MSMC, MSMC2, PSMC, GONE2</a></li></ol>
 <p class="lit-index-sec">5. Mutation rates and generation-time scaling</p>
 <ol><li value="15"><a href="#src-15">Bergeron et al. 2023 - Evolution of the germline mutation rate across vertebrates</a></li><li value="16"><a href="#src-16">Hilgers et al. 2025 - Avoidable false PSMC population size peaks occur across numerous studies</a></li><li value="17"><a href="#src-17">PSMC-FAC 2026 - Low-coverage false-negative correction</a></li></ol>
+<p class="lit-index-sec">6. Hybrid PSMC (hPSMC): split-time inference, with reptile use and stated limits</p>
+<ol><li value="18"><a href="#src-18">Cahill et al. 2016 - hPSMC, the method (abstract only), and its sea-turtle and dolphin uses</a></li></ol>
 </nav>
 <!-- lit-index:end -->
 
@@ -348,6 +350,32 @@ Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evo
 
 *Summary.* PSMC is "highly sensitive to sequencing coverage, with low coverage producing systematic underestimation of heterozygosity", and an automated false-negative-rate correction is proposed. **Source:** DOI 10.3390/biology15080631; open, PMC13113865. Species set not extracted.
 
+## 5b. Hybrid PSMC (hPSMC): split-time inference
+
+<hr class="entry-sep" id="src-18">
+
+### Cahill et al. (2016) and its uses: hybrid PSMC for divergence times, with the saturation limit
+
+*Summary.* hPSMC runs PSMC on an artificial "hybrid" genome built from one haploid genome of each of two lineages. The hybrid cannot coalesce more recently than the split, so the inferred population size rises steeply at the split. The date is read by comparing the curve with PSMC runs on simulated splits of known age, not from the rise itself. In reptiles it has been published once (sea turtles). **Sources:** Cahill JA, Soares AER, Green RE, Shapiro B. 2016. Philos Trans R Soc B 371:20150138, DOI 10.1098/rstb.2015.0138 (Crossref/Europe PMC record checked; **abstract only**, full text not served by PMC XML or the publisher); toolkit README, github.com/jacahill/hPSMC (read); sea turtles, Vilaca et al. 2022 Mol Ecol, DOI 10.1111/mec.16113 (PMC9292604, full text read); toothed whales, Westbury et al., bioRxiv DOI 10.1101/2020.10.23.352286 (published version listed by bioRxiv as DOI 10.1111/mec.17069; **abstract only**).
+
+<details markdown="1">
+<summary>Broader coverage</summary>
+
+- **Method paper (abstract).** "PSMC plots generated using artificial hybrid genomes show rapid increases in effective population size at the time when the two parent lineages diverge"; "even without high coverage or phased input data, PSMC can detect the end of significant gene flow between populations by comparing the PSMC output from artificial hybrids to the output of simulations with known demographic histories". Applied to great apes and *Ursus* bears; the authors suggest "up to one million years of continued gene flow between chimpanzees and bonobos". The simulated divergence range and stated limits are in the full text, which was not read.
+- **Toolkit README.** The divergence estimate is "the range of values for divergence time that intersect your hPSMC plot between 1.5 and 10 times pre-divergence Ne", given as "the narrowest range of inconsistent simulations surrounding the consistent simulations". "A purely visual interpreation of hPSMC output plots is susceptible to user bias and not replicable." "The very high basequality threshold -Q60 is useful for minimizing the impact of sequencing error." The option flags for bin size, mutation rate and generation time "are silently failing" (edit the defaults in the scripts). The bin flag appears as `-b10`.
+- **Sea turtles (full text).** hPSMC on pairs of Cheloniidae and the green turtle, Illumina data, "bin interval of 10 bp to account for possible saturation" and "4 + 25*2 + 4 + 6" atomic intervals; scaling with 7.9e-9 per site per generation (Green et al. 2014) and each pair's mean generation time. Result: gene flow "ceased 10-14 Ma" (hawksbill/loggerhead), 7-10 Ma (hawksbill/olive ridley), 9-12 Ma (loggerhead/olive ridley), and 25-46 Ma for pairs with the green turtle. Results "did not change" when reads were mapped to a second reference (leatherback).
+- **Toothed whales (abstract).** Demographic analyses "provided evidence that introgressive gene flow has likely ceased between all species pairs tested"; the details were not read.
+- **Arithmetic on saturation (mine, not from a paper).** The chance that a bin of b bases differs in a hybrid at per-site divergence d is about 1 - exp(-b d). At d = 2.2 % this is 0.89 for 100 bp, 0.36 for 20 bp and 0.20 for 10 bp; at d = 1 % it is 0.63 for 100 bp. Pairwise divergence per Myr is twice the per-year substitution rate, so a given divergence ceiling in per-site terms translates to very different ages for slow (turtle) and fast (squamate) clocks.
+
+</details>
+
+*Weaknesses and contradictions.*
+- No paper found states a maximum divergence for hPSMC in per-site terms; the 10-bp bin in the turtle paper is justified only as a guard against saturation. The saturation arithmetic above is not a published limit.
+- The turtle hPSMC dates (7-14 Ma within Carettini) are far younger than the nuclear phylogeny dates of the same paper; the authors read this as gene flow continuing after the split. The README's own words ("end of gene flow", range of simulations) mean hPSMC gives a lower bound on the split when gene flow was absent or when the curve is hard to resolve; a reviewer comment on the dolphin preprint raised the same possible downward bias (reported by a search result, not verified).
+- The scaling uses a crocodilian mutation rate (Green et al. 2014) for turtles, which is itself phylogenetic (see the Green et al. 2014 entry above); the dates scale linearly with it.
+- Cahill et al. used a visual-versus-simulation comparison; the README warns that visual reading is not replicable, and its flags fail silently.
+- No hPSMC paper on squamates, birds or fishes was found in this search (searched 2026-12-11; coverage limited to web and Europe PMC/bioRxiv metadata).
+
 ## 6. Pitfalls reported in reptile papers, with the paper that reported each
 
 - **Sex chromosomes:** ZW Komodo dragon (Z at half coverage in females); XY skink at half coverage on a 15 Mb contig; Z excluded for GONE2 and SMC++ (brown treesnake, lancehead); crocodilians and the European pond turtle lack differentiated sex chromosomes.
@@ -383,7 +411,7 @@ Green RE et al. 2014. Three crocodilian genomes reveal ancestral patterns of evo
 
 ## Source requests (not opened; no guess made)
 
-Bergeron et al. 2023 Supplementary Table 1; Kishida et al. 2021; Peng et al. 2020; Ochoa and Gibbs 2021 (DOI 10.1111/mec.16147); Shaffer et al. 2013; the references behind 2.4e-9 and 1.25e-8; reference 53 of the Testudo graeca paper; full text of Hilgers et al. 2025.
+Bergeron et al. 2023 Supplementary Table 1; Kishida et al. 2021; Peng et al. 2020; Ochoa and Gibbs 2021 (DOI 10.1111/mec.16147); Shaffer et al. 2013; the references behind 2.4e-9 and 1.25e-8; reference 53 of the Testudo graeca paper; full text of Hilgers et al. 2025; full text of Cahill et al. 2016 (DOI 10.1098/rstb.2015.0138) and of the Westbury et al. toothed-whale paper (DOI 10.1111/mec.17069).
 
 ## Not found
 
