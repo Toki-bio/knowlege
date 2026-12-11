@@ -12,6 +12,7 @@ Method pages: [Finding repeated exact matches fast and masking them (DNA, text, 
 ## Literature digests
 
 Catalogues of published papers, with verbatim quotes, DOIs and a note on whether each paper was read in full or as abstract only.
+- [Mourning gecko (*Lepidodactylus lugubris*): diploid and triploid clones, hybrid origin](genomics/lepidodactylus-lugubris-ploidy/) — parthenogenetic clone complex (3n = 66 triploids, *L. moestus* maternal ancestor, new triploids from diploid clone × male), what this means for genome ploidy checks, demography and duplicated BUSCOs; 8 sources, abstract only, one contradiction marked (compiled 2026-12-11).
 
 - [Large genome projects: B10K, VGP, Zoonomia, DNA Zoo, Bat1K, DToL, EBP/ERGA, squamate projects](genomics/large-genome-projects-methods/) — what each sequenced, how assemblies were checked, how genes were annotated and what was compared; per source quotes, DOIs, weaknesses (started 2026-12-11).
 - [Demographic inference from reptile genomes (PSMC, MSMC, SMC++ and others)](population-genetics/reptile-demographic-inference/) — 41 reptile genome papers (squamates, turtles, crocodilians, tuatara): which method, data, mutation rate and generation time each used and where the rate came from; HiFi recipes (Christmas Island skink and gecko, spotted turtle), pitfalls (sex chromosomes, unmasked references, contiguity, false recent peaks), table of squamate rates in use; no PSMC study of parthenogenetic squamates found; Hilgers 2025 abstract only; source requests listed (compiled 2026-12-10).
