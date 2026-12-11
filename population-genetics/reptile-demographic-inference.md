@@ -87,11 +87,14 @@ A catalogue of published reptile genome papers (squamates first, then turtles, c
 <summary>Details</summary>
 
 - "Pairwise sequential Markovian coalescent plot of the demographic history of tuatara using a mutation rate of 1.4 x 10^-8 substitutions per site per generation and a generation time of 30 years" (Fig. 3c legend).
-- Extended Data Fig. 9: substitution rates at 4D sites by clade (r8s, fossil constraints): squamates (n = 13) median 0.00175 in one panel and 0.00178 in the other; tuatara 0.00157-0.00159; turtles about 0.00140; crocodilians starting 0.00128. The legend does not print units in the sentence retrieved; the Christmas Island paper reads the squamate median as per site per year.
+- Extended Data Fig. 9: substitution rates at 4D sites by clade, from r8s penalized likelihood. Squamates (n = 13) have a median of 0.00178 with fossil constraints and 0.00175 with TimeTree ages. Tuatara is 0.00157-0.00159, turtles about 0.00140, and crocodilians from 0.00128.
+- Units: the Supplementary Information (section 14.5) says the rates are "substitution per site per million years". So the squamate median 0.00175 per Myr equals 1.75e-9 per site per year, which matches how the Christmas Island paper reads it.
+- PSMC settings (SI 18.1): N = 25, t = 5, rho = 1, p = 4+25*2+4+6, with 100 bootstraps. Plots were scaled with mu = 1.4e-8 and 2e-8 per generation and g = 20 or 30 years.
+- Stated source of mu (SI 18.1): "based on the divergence time between Anolis and tuatara and substitutions per site per generation obtained from our analysis of 4-fold degenerate sites".
 
 </details>
 
-*Weaknesses.* The source of the tuatara 1.4e-8 per generation is not stated in the sentence found. Units of the clade rates were not read in the retrieved text.
+*Weaknesses.* The stated source of mu does not reproduce from the paper's own tuatara rate. That rate is 0.00159 per site per Myr, and 0.00159 per Myr × 30 years = 4.8e-8 per generation, not 1.4e-8. This is a digest check, not the paper's own number. The TimeTree analysis fixed Lepidosauria at 252 My, so the about 251 My Lepidosauria age from the fossil set comes from a fixed root and amniote age. It is not an independent estimate. Read in full 2026-12-11 (main text and 179-page SI).
 
 <hr class="entry-sep" id="src-4">
 
