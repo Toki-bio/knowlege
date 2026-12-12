@@ -299,3 +299,7 @@ replaced by N, so short and impure arrays are still found. `MODE=full` runs plai
   settled rows would avoid this.
 - Speed: no gain on this genome. The patched TRF does not stall on any hedgehog array, so masking 2.7 Mb removes only 5 % of
   TRF's time. The pre-pass can only pay off on a genome where patched TRF is still slow on long arrays; not tested.
+
+### Known miss: long units with a period estimate a few bp off (found 2026-12-12)
+On a real 55-kb array from genome set R (TRF period 853 and 1,707, 32.5 copies, 96 % match, under the 2,000-bp limit) xrep2 called nothing with default settings; with `-F 0.3` it called the array as period 842, ident 0.64. Cause: `unit_match` (xrep2.c line 215) searches shifts p +- min(tolf(p)+3, 10), so with p = 842 it tried 832-852, while the copies lie 845-861 apart (unit lengths drift by a few bp). Measured on the array: best shift per 32-bp window within 845-861 gives 100 % passing windows, mean identity 0.96 (= TRF); a fixed shift of 853 gives 35 %, 842 gives 1 %. Changing -d, -s, -u or --pmin did not help.
+Proposed fix, not yet implemented or tested: drop the 10-bp cap (shift range ~2 % of p), report the median per-window best shift as the period, keep -F 0.6. Acceptance tests: the planted toy (tandem precision 1.000), the hedgehog 3-chromosome comparison with patched TRF (recall 0.640 / precision 0.848 now), the SINE-bridging check, run time.
