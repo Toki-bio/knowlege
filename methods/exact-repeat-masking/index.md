@@ -299,6 +299,7 @@ replaced by N, so short and impure arrays are still found. `MODE=full` runs plai
 - The one array lost: NC_080167.1:6,395,314-6,406,723, TRF period 1,906, 5.8 copies, 73 % match. xrep2 settled only its
   near-exact first 5.4 kb (2.8 units, ident 0.99), and TRF no longer sees the diverged rest. A minimum of units for
   settled rows would avoid this.
+- Rerun with settled rows required to have >= 5 units (`SET_MINUNITS=5`, in the script since 9e154ae) and the default xrep2 of 2026-12-12 (therioserver:/home/toki/tmp/xreptrf/eeu_b_u5/, log ../run_u5.log): 241 rows settled (2.65 Mb, none under 5 units); plain TRF tandem bp kept 103,670,800 of 103,681,654 (99.99 %), 1,248 bp outside it; all 3,774 arrays of period >= 80 and >= 5 copies covered >= 90 %; the lost array NC_080167.1:6,395,314-6,406,723 is now reported by TRF (period 1,906, 5.8 copies, 73 %); records with nothing settled byte-identical to plain TRF (md5); TRF CPU 6,499 s vs 6,834 s; xrep2 19.2 s.
 - Speed: no gain on this genome. The patched TRF does not stall on any hedgehog array, so masking 2.7 Mb removes only 5 % of
   TRF's time. The pre-pass can only pay off on a genome where patched TRF is still slow on long arrays; not tested.
 
