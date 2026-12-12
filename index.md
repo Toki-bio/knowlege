@@ -7,7 +7,7 @@ Durable, readable write-ups worth keeping — mostly distilled from AI chat disc
 
 Program source digests (BLAST, BLAT, BWA, minimap2, ssearch36, HitSV, SINEderella, sear2k and others) are collected on the [Program digests](programs/) page.
 
-Method pages: [Finding repeated exact matches fast and masking them (DNA, text, logs)](methods/exact-repeat-masking/) — survey of k-mer, suffix-array, DUST and chunking methods, a 110-line tested tool `xrep`, recall and precision on 100 MB of planted repeats (2026-12-09).
+Method pages: [TE annotation pipelines read from source: EarlGrey, RepeatModeler2, RepeatMasker, HiTE, AnnoSINE2](methods/te-annotation-pipelines-code-digest/) — code-level digest of each pipeline and its defensive tricks, compared with SINEderella (2026-08, moved here 2026-12-12). [Finding repeated exact matches fast and masking them (DNA, text, logs)](methods/exact-repeat-masking/) — survey of k-mer, suffix-array, DUST and chunking methods, a 110-line tested tool `xrep`, recall and precision on 100 MB of planted repeats (2026-12-09).
 
 ## Literature digests
 
