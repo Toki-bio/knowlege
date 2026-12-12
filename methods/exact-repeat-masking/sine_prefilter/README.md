@@ -89,3 +89,26 @@ copies without an assigned sim_ratio (recall 0.863 there) or below 0.5 (0.967).
 save at most about 2x of the alignment work, not 10x, and the copies it loses are set by the seed (no 12-mer), not by the
 clustering. The same 2x is what `sear --mode fast` already gives (fasta36 round 1 + ssearch36 rescue, branch fast-mode,
 `projects/sine-search-strategy.md` section 8.5).
+
+## minimap2 and LAST on one hedgehog chromosome (2026-12-13)
+
+`mm_last_test.sh`, log `mm_last_chr.log` (therioserver:/home/toki/tmp/sine_mm/full/). Chromosome NC_080169.1 (127 Mb), the
+same 63,675 windows of 2.5 kb (500-bp overlap) for every tool, 16 threads. One acceptance rule for every tool: identity
+>= 65 % and >= 0.8 of the consensus length, hits of one consensus and strand merged within 50 bp (rule B). Recall = share of
+the 72,128 sear copies on the chromosome that the ssearch36 rerun itself finds (T2), copy >= 80 % covered. (The other 1,871
+of the 73,999 sear copies get only short partial hits in one pass with this rule; they are a ceiling for every tool.)
+
+| tool | time | recall | sim >= 0.8 | 0.6-0.8 | 0.5-0.6 | < 0.5 | unassigned |
+|---|---|---|---|---|---|---|---|
+| ssearch36 (sear's command; control) | 139 s | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+| fasta36 ktup 6 (round 1 of `sear --mode fast`) | 9.8 s | 0.923 | 0.999 | 0.991 | 0.963 | 0.917 | 0.745 |
+| LAST, consensuses indexed (`-m 1000 -D 1e9`) | 1,554 s | 0.726 | 0.989 | 0.896 | 0.827 | 0.671 | 0.291 |
+| LAST, chromosome indexed (2026-10 settings) | 23 s index + 3.9 s | 0.678 | 0.984 | 0.859 | 0.783 | 0.601 | 0.228 |
+| minimap2, roles swapped, k9 w1 (best 2026-10 setting) | 6.0 s | 0.573 | 0.982 | 0.848 | 0.640 | 0.305 | 0.135 |
+| minimap2 `-x sr -k 13 -w 5 -N 50` (as Qwen proposed) | 3.3 s | 0.0001 | 0.001 | 0 | 0 | 0 | 0 |
+
+**Reading:** minimap2 and LAST find the young copies (sim >= 0.8: 98-99 %) but lose most of the old ones, so on this genome
+they reach 57-73 % of what ssearch36 finds; Qwen's expected ">= 99 % recall" fails. LAST with the consensuses indexed is
+11x slower than ssearch36. fasta36 is 14x faster than ssearch36 here but keeps only 92 % (75 % of the unassigned copies), much
+less than on *D. valentini* (99.7 %, `projects/sine-search-strategy.md`): the hedgehog has far more old copies. That is
+why `sear --mode fast` adds an ssearch36 rescue round; its gain on the hedgehog was not measured here.

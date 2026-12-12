@@ -1,0 +1,50 @@
+versions: fasta3 fasta3-36.3.8-hec16e2b_7
+fasta3-36.3.8-hec16e2b_7.tar.bz2 | minimap2 2.31-r1302 | lastal 1654
+chromosome NC@U@080169.1 length 127350028
+windows 63675
+truth copies on NC@U@080169.1: 73999
+TIME ssearch36 138.9 s
+TIME fasta36_k6 9.8 s
+TIME minimap2_swap_k9w1 6.0 s
+TIME minimap2_sr_qwen 3.3 s
+TIME lastdb_chr 23.2 s
+TIME lastal_chr 3.9 s
+TIME lastdb_cons 0.0 s
+TIME lastal_cons 1553.6 s
+
+== recall (copy >= 80 % covered by accepted loci), by sim_ratio bin. T1 = all 73999 sear copies on NC@U@080169.1;
+   T2 = the 72128 of them the ssearch36 rerun finds (rule B). extra = accepted loci touching no sear copy
+LAST_chr_indexed     A T1 loci 58253 extra 706 | all 0.6562 | >=0.8 0.9805 (n 4962) | 0.6-0.8 0.8521 (n 26196) | 0.5-0.6 0.7647 (n 13038) | <0.5 0.5785 (n 14276) | unassigned 0.2023 (n 15527)
+LAST_chr_indexed     A T2 | all 0.6723 | >=0.8 0.9808 (n 4960) | 0.6-0.8 0.8554 (n 26085) | 0.5-0.6 0.7771 (n 12815) | <0.5 0.5922 (n 13887) | unassigned 0.2176 (n 14381)
+LAST_chr_indexed     B T1 loci 56425 extra 685 | all 0.6620 | >=0.8 0.9833 (n 4962) | 0.6-0.8 0.8552 (n 26196) | 0.5-0.6 0.7703 (n 13038) | <0.5 0.5866 (n 14276) | unassigned 0.2120 (n 15527)
+LAST_chr_indexed     B T2 | all 0.6783 | >=0.8 0.9837 (n 4960) | 0.6-0.8 0.8586 (n 26085) | 0.5-0.6 0.7828 (n 12815) | <0.5 0.6005 (n 13887) | unassigned 0.2279 (n 14381)
+LAST_cons_indexed    A T1 loci 60807 extra 793 | all 0.6952 | >=0.8 0.9853 (n 4962) | 0.6-0.8 0.8867 (n 26196) | 0.5-0.6 0.8035 (n 13038) | <0.5 0.6360 (n 14276) | unassigned 0.2429 (n 15527)
+LAST_cons_indexed    A T2 | all 0.7122 | >=0.8 0.9857 (n 4960) | 0.6-0.8 0.8901 (n 26085) | 0.5-0.6 0.8165 (n 12815) | <0.5 0.6512 (n 13887) | unassigned 0.2612 (n 14381)
+LAST_cons_indexed    B T1 loci 57973 extra 784 | all 0.7090 | >=0.8 0.9883 (n 4962) | 0.6-0.8 0.8929 (n 26196) | 0.5-0.6 0.8139 (n 13038) | <0.5 0.6556 (n 14276) | unassigned 0.2705 (n 15527)
+LAST_cons_indexed    B T2 | all 0.7263 | >=0.8 0.9887 (n 4960) | 0.6-0.8 0.8963 (n 26085) | 0.5-0.6 0.8270 (n 12815) | <0.5 0.6713 (n 13887) | unassigned 0.2909 (n 14381)
+fasta36_k6           A T1 loci 68522 extra 2014 | all 0.8122 | >=0.8 0.9915 (n 4962) | 0.6-0.8 0.9567 (n 26196) | 0.5-0.6 0.8169 (n 13038) | <0.5 0.7599 (n 14276) | unassigned 0.5553 (n 15527)
+fasta36_k6           A T2 | all 0.8330 | >=0.8 0.9919 (n 4960) | 0.6-0.8 0.9607 (n 26085) | 0.5-0.6 0.8308 (n 12815) | <0.5 0.7808 (n 13887) | unassigned 0.5988 (n 14381)
+fasta36_k6           B T1 loci 66715 extra 2786 | all 0.9002 | >=0.8 0.9984 (n 4962) | 0.6-0.8 0.9866 (n 26196) | 0.5-0.6 0.9472 (n 13038) | <0.5 0.8923 (n 14276) | unassigned 0.6910 (n 15527)
+fasta36_k6           B T2 | all 0.9231 | >=0.8 0.9988 (n 4960) | 0.6-0.8 0.9907 (n 26085) | 0.5-0.6 0.9632 (n 12815) | <0.5 0.9167 (n 13887) | unassigned 0.7446 (n 14381)
+minimap2_sr_qwen     A T1 loci 5 extra 0 | all 0.0001 | >=0.8 0.0008 (n 4962) | 0.6-0.8 0.0000 (n 26196) | 0.5-0.6 0.0000 (n 13038) | <0.5 0.0000 (n 14276) | unassigned 0.0000 (n 15527)
+minimap2_sr_qwen     A T2 | all 0.0001 | >=0.8 0.0008 (n 4960) | 0.6-0.8 0.0000 (n 26085) | 0.5-0.6 0.0000 (n 12815) | <0.5 0.0000 (n 13887) | unassigned 0.0000 (n 14381)
+minimap2_sr_qwen     B T1 loci 5 extra 0 | all 0.0001 | >=0.8 0.0008 (n 4962) | 0.6-0.8 0.0000 (n 26196) | 0.5-0.6 0.0000 (n 13038) | <0.5 0.0000 (n 14276) | unassigned 0.0000 (n 15527)
+minimap2_sr_qwen     B T2 | all 0.0001 | >=0.8 0.0008 (n 4960) | 0.6-0.8 0.0000 (n 26085) | 0.5-0.6 0.0000 (n 12815) | <0.5 0.0000 (n 13887) | unassigned 0.0000 (n 14381)
+minimap2_swap_k9w1   A T1 loci 50310 extra 309 | all 0.5504 | >=0.8 0.9782 (n 4962) | 0.6-0.8 0.8363 (n 26196) | 0.5-0.6 0.6173 (n 13038) | <0.5 0.2857 (n 14276) | unassigned 0.1186 (n 15527)
+minimap2_swap_k9w1   A T2 | all 0.5646 | >=0.8 0.9786 (n 4960) | 0.6-0.8 0.8399 (n 26085) | 0.5-0.6 0.6278 (n 12815) | <0.5 0.2937 (n 13887) | unassigned 0.1279 (n 14381)
+minimap2_swap_k9w1   B T1 loci 49121 extra 380 | all 0.5589 | >=0.8 0.9815 (n 4962) | 0.6-0.8 0.8441 (n 26196) | 0.5-0.6 0.6290 (n 13038) | <0.5 0.2969 (n 14276) | unassigned 0.1249 (n 15527)
+minimap2_swap_k9w1   B T2 | all 0.5733 | >=0.8 0.9819 (n 4960) | 0.6-0.8 0.8477 (n 26085) | 0.5-0.6 0.6397 (n 12815) | <0.5 0.3051 (n 13887) | unassigned 0.1346 (n 14381)
+ssearch36            A T1 loci 77613 extra 6232 | all 0.9649 | >=0.8 0.9964 (n 4962) | 0.6-0.8 0.9915 (n 26196) | 0.5-0.6 0.9732 (n 13038) | <0.5 0.9587 (n 14276) | unassigned 0.9088 (n 15527)
+ssearch36            A T2 | all 0.9899 | >=0.8 0.9968 (n 4960) | 0.6-0.8 0.9957 (n 26085) | 0.5-0.6 0.9901 (n 12815) | <0.5 0.9855 (n 13887) | unassigned 0.9812 (n 14381)
+ssearch36            B T1 loci 72969 extra 6532 | all 0.9747 | >=0.8 0.9996 (n 4962) | 0.6-0.8 0.9958 (n 26196) | 0.5-0.6 0.9829 (n 13038) | <0.5 0.9728 (n 14276) | unassigned 0.9262 (n 15527)
+ssearch36            B T2 | all 1.0000 | >=0.8 1.0000 (n 4960) | 0.6-0.8 1.0000 (n 26085) | 0.5-0.6 1.0000 (n 12815) | <0.5 1.0000 (n 13887) | unassigned 1.0000 (n 14381)
+
+TIME ssearch36 138.9 s
+TIME fasta36_k6 9.8 s
+TIME minimap2_swap_k9w1 6.0 s
+TIME minimap2_sr_qwen 3.3 s
+TIME lastdb_chr 23.2 s
+TIME lastal_chr 3.9 s
+TIME lastdb_cons 0.0 s
+TIME lastal_cons 1553.6 s
+DONE Sun Dec 13 00:40:13 MSK 2026
