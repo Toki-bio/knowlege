@@ -54,3 +54,12 @@ Time per genome pass, one thread (6 passes ran together on a loaded 128-core ser
 - **Where a gain could come from (not tested):** work per copy instead of per window, i.e. ssearch36 only on clusters of hits plus
   flanks (the copy bases plus flanks, a fraction of the 2.7 Gb; not measured), or calling young copies from the word hits alone without any
   alignment. A genome with sparser SINEs would also gain more from a window filter.
+
+## Outside reviews of the handoff (2026-12-13)
+
+- ChatGPT: arithmetic and the four references check out; advice = cluster hits on the query diagonal, keep single-hit candidates, treat the ~4 % of copies with no 12-mer hit separately (LAST / nhmmer), test against planted truth. Its Test 1 is `kclust.c` + `cluster_test.sh` (running).
+- Qwen (second reply, on this handoff): agrees on the diagonal clustering, spaced seeds and a planted-truth test with a shuffled-genome control. Points that do not hold:
+  - "SIMD alignment is 10-50x faster than ssearch36": ssearch36 is already SIMD Smith-Waterman; any gain comes from aligning fewer bases, not a faster aligner.
+  - "the 61 % of empty windows passed is a feature": it means a window filter removes only about 10 % of windows (25 % empty x 39 % rejected), which is why window filtering is dropped.
+  - "k = 10 with at least 2 hits recovers the old copies": at 65 % identity on ~150 aligned bases, P(at least one 12-mer) = 0.54 and P(at least two 10-mers) = 0.57 (Poisson), so no real gain.
+  - The suggested `minimap2 -x sr ... -N 50 genome.fa queries.fa` maps 8 consensuses onto the genome: -N caps each query at 50 secondary hits (here 1.79 M copies), and the default -f drops the most frequent minimizers, which are the SINE ones. A fair minimap2 or LAST test indexes the consensuses and streams the genome as the query.
