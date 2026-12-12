@@ -370,3 +370,19 @@ Reading: on the independent genome the rule removes most of xrep2c's unconfirmed
 | recall J853 / J1700 | 0.230 / 0.711 | 0.947 / 0.638 | same as xrep2c |
 
 Arrays xrep2 misses or truncates and xrep2c recovers: J853 n10 (0 -> 0.93 of the array), W1700 n10 r0.02 (0 -> 0.86), W1000 n10 r0.02 (0.80 -> 1.00), W500 n10 r0.005 (0.56 -> 1.00). One loss: J1700 n10 0.92 -> 0.83 (period 1730 vs 1733, fewer units). J1700 n3 is missed by all three. xrep2d = xrep2c on every planted array: all of them have identity >= 0.80 when called, so this toy tests the period re-estimate, not the threshold.
+
+#### Third genome: mouse haploid T2T (GCA_050437135.1), 2026-12-12 (`xrep2_tests/mouse_test.sh`, Monsoon job 34719027, monsoon:/scratch/sk4386/xrep2d_mouse/run_34719027.log)
+`-I 0` == xrep2c (cmp). Tandem bp: xrep2 257,585,216; xrep2c 257,977,563; xrep2d 257,726,052. Wall time 21.7 / 22.3 / 22.3 s (32 threads).
+New rows vs xrep2: xrep2c 84 (29 TRF-confirmed, 35 %); xrep2d keeps 23 (16 confirmed, 70 %); dropped 61 (13 confirmed, 21 %); control old p >= 400 rows 12/21 (57 %).
+
+xrep2c new rows by identity, confirmed / all, and the same pooled over hedgehog + jerboa + mouse (old-row control in brackets):
+
+| identity | mouse | pooled, 3 genomes | pooled control |
+|---|---|---|---|
+| < 0.70 | 1/29 | 9/120 (8 %) | 5/29 |
+| 0.70-0.74 | 4/21 | 6/36 (17 %) | 18/23 |
+| 0.75-0.79 | 5/7 | 9/19 (47 %) | 14/16 |
+| 0.80-0.84 | 8/11 | 17/28 (61 %) | 25/28 |
+| >= 0.85 | 11/16 | 27/36 (75 %) | 28/31 |
+
+Reading: over three genomes the confirmation rate of re-estimate-only rows rises with identity, with the step between 0.70-0.74 (17 %) and 0.75-0.79 (47 %); a cut at 0.75 would keep 19 more rows at about half confirmed, a cut at 0.80 keeps rows confirmed about 2 in 3. At every identity the new rows confirm less often than old rows of the same identity, so identity alone does not make a re-estimated call as trustworthy as a first-pass call. The hedgehog numbers (where 0.80 was chosen) dominate the 0.80+ bins; jerboa + mouse alone: 0.75-0.79 7/11, 0.80-0.84 10/16, >= 0.85 12/17.
