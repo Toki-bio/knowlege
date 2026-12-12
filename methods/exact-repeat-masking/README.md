@@ -135,6 +135,7 @@ and also for logs, tables and other text.
 | DUST / sdust | low-complexity stretches | DUST finds no copies of complex units (0 of the planted satellite and dispersed copies); xrep2 is not a low-complexity finder. |
 | WindowMasker | high-copy sequence by word statistics, reusable counts file | WindowMasker needs many copies to call a word repeated and has no tandem rows; xrep2 finds two-copy repeats and labels arrays with their period. |
 | Jellyfish, KMC | exact word counts | xrep2 keeps the positions and writes intervals; counters need a second tool for that. |
+| GenMap (`-K 32 -E 0`, FM index) | exact k-mer frequency per position | Same mask by construction: on hedgehog chromosome NC_080169.1 (127 Mb) xrep2 `--no-tandem` 40,020,361 bp, all inside GenMap's 40,020,777 bp; identical recall on every dispersed toy family. xrep2 2.9 s / 3.4 GB (8 threads) against GenMap 41.6 s / 0.8 GB (index + map). GenMap has no tandem rows. Not yet measured on a whole genome. Source: `agent_report_xrep_vs_tools.md` (2026-12-13). |
 | RepeatModeler + RepeatMasker | classified, diverged transposable elements | xrep2 finds only exact or near-exact words: a family 10 % diverged is found at 0.41 recall. It is library-free and needs no classification. |
 
 **Known limits:**
