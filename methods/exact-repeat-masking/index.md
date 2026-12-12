@@ -386,3 +386,10 @@ xrep2c new rows by identity, confirmed / all, and the same pooled over hedgehog 
 | >= 0.85 | 11/16 | 27/36 (75 %) | 28/31 |
 
 Reading: over three genomes the confirmation rate of re-estimate-only rows rises with identity, with the step between 0.70-0.74 (17 %) and 0.75-0.79 (47 %); a cut at 0.75 would keep 19 more rows at about half confirmed, a cut at 0.80 keeps rows confirmed about 2 in 3. At every identity the new rows confirm less often than old rows of the same identity, so identity alone does not make a re-estimated call as trustworthy as a first-pass call. The hedgehog numbers (where 0.80 was chosen) dominate the 0.80+ bins; jerboa + mouse alone: 0.75-0.79 7/11, 0.80-0.84 10/16, >= 0.85 12/17.
+
+#### Fourth genome: human T2T-CHM13v2.0 (UCSC hs1), 2026-12-12 (`xrep2_tests/human_test.sh`, Monsoon job 34719263, monsoon:/scratch/sk4386/xrep2d_human/run_34719263.log; genome monsoon:/scratch/sk4386/alu_audit/data/hs1.fa)
+Owner 2026-12-12: keep `-I 0.80` as the default. `-I 0` == xrep2c (cmp). Tandem bp: xrep2 202,231,565; xrep2c 202,355,617; xrep2d 202,263,740; rows of period >= 400: 353 / 382 / 349. Wall time 25.6 / 27.0 / 27.7 s.
+New rows vs xrep2: xrep2c 43 (11 TRF-confirmed); xrep2d keeps 10 (7 confirmed, 70 %); dropped 33 (4 confirmed); control old p >= 400 rows 6/18 (33 %). xrep2c new rows by identity: < 0.70 2/31; 0.70-0.74 1/1; 0.75-0.79 1/1; 0.80-0.84 2/4; >= 0.85 5/6.
+
+Pooled over hedgehog, jerboa, mouse and human (xrep2c new rows, confirmed / all; old-row control in brackets): < 0.70 11/151 (5/37); 0.70-0.74 7/37 (18/23); 0.75-0.79 10/20 (14/17); 0.80-0.84 19/32 (28/33); >= 0.85 32/42 (31/35). xrep2d over the four genomes: kept 68 new rows, 47 confirmed (69 %); dropped 214, 32 confirmed (15 %).
+Human has few period >= 400 rows: centromeric alpha-satellite is called at its monomer period, and higher-order units above 2 kb are beyond the default `-d`.
