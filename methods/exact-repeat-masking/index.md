@@ -359,3 +359,14 @@ New rows (no overlap with any xrep2 row), patched TRF check as above (row +- 2 k
 Jerboa, xrep2c new rows by identity (confirmed / all): < 0.70 4/34; 0.70-0.74 0/3; 0.75-0.79 2/4; 0.80-0.84 2/5; >= 0.85 1/1. Control by identity: 1/8; 2/3; 3/3; 0/1; 8/9.
 
 Reading: on the independent genome the rule removes most of xrep2c's unconfirmed additions (41 rows dropped, 6 of them TRF-confirmed), and what it keeps is small (6 rows, 46 kb). The kept rows confirm at 50 %, below the old rows of the same identity (8/10 at >= 0.80), but n = 6 is too small to set a threshold; no threshold between 0.70 and 0.85 is supported or refuted by the jerboa numbers. xrep2d gives about the same total as xrep2 (hedgehog -7 kb: rows that passed with the old period and fail after the re-estimate, also present in xrep2c) and keeps the long-unit fix. xrep2 stays the default; xrep2d is the candidate.
+
+#### Drift arrays: planted long units that change along the array (2026-12-12; `xrep2_tests/gen3.py`, `drift_test.sh`, run therioserver:/home/toki/tmp/xrep2d/drift/, log ../drift.log)
+`gen3.py` = `gen2.py` with a seeded background (gen2 used `os.urandom`; two gen3 runs with the same seed are byte-identical) plus 28 drift arrays: **W** = random walk, unit i+1 = unit i mutated at rate 0.005, 0.01 or 0.02 per unit step (substitutions + 1-3 bp indels, so the unit length drifts too), periods 500, 853, 1000, 1700, 3 or 10 units; **J** = one consensus, each unit with 2 % substitutions and one random indel of 0-3 % of the unit, periods 853 and 1700, 3 or 10 units. Toy 100 Mb, seed 1.
+
+| | xrep2 | xrep2c | xrep2d |
+|---|---|---|---|
+| tandem precision (whole toy) | 0.999 | 1.000 | 1.000 |
+| recall W500 / W853 / W1000 / W1700 | 0.885 / 1.000 / 0.928 / 0.740 | 0.998 / 1.000 / 0.999 / 0.965 | same as xrep2c |
+| recall J853 / J1700 | 0.230 / 0.711 | 0.947 / 0.638 | same as xrep2c |
+
+Arrays xrep2 misses or truncates and xrep2c recovers: J853 n10 (0 -> 0.93 of the array), W1700 n10 r0.02 (0 -> 0.86), W1000 n10 r0.02 (0.80 -> 1.00), W500 n10 r0.005 (0.56 -> 1.00). One loss: J1700 n10 0.92 -> 0.83 (period 1730 vs 1733, fewer units). J1700 n3 is missed by all three. xrep2d = xrep2c on every planted array: all of them have identity >= 0.80 when called, so this toy tests the period re-estimate, not the threshold.
