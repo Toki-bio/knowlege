@@ -1,0 +1,56 @@
+# Exact query-word prefilter for SINE search: recall on the hedgehog genome (2026-12-12)
+
+**Question.** Can exact matches of words from SINE consensuses (as in xrep) find SINE copies fast enough and completely enough
+to replace or prefilter an ssearch36 search?
+
+**Data.** Hedgehog *Erinaceus europaeus* mEriEur2.1 genome (2.72 Gb, 1,174 records) and the 8 SINE consensuses of one
+SINEderella run of it (therioserver:/home/toki/sine_runs/Eeu/bank11c/run_20261209_175858). Truth: all 1,794,521 copies that run found
+with ssearch36 (`step2/step2_output/loci_verdict.tsv`, every verdict). Divergence proxy: `sim_ratio` from `sim_scores.tsv`, the copy's
+Smith-Waterman score against its consensus divided by the consensus's self-score (SINEderella MANUAL.md, "Stage 0b"), so it falls with
+divergence **and** with truncation. 354,040 copies have no `sim_ratio` (not assigned to a subfamily).
+
+**Method.** `kscan.c` (this folder): every k-mer of the consensuses, both strands, is a query word; one pass over the genome marks each
+position whose k-mer is a query word; it reports the number of such hits inside each copy and in each non-overlapping 2.5-kb window.
+k = 12, 14, 16, 20, 24, 32. Script `prefilter_test.sh`, log `test.log`, tables `recall_by_sim.tsv`, `windows.tsv`; run on therioserver
+in /home/toki/tmp/sine_prefilter/.
+
+**Control.** One consensus planted in 200 kb of random sequence at 0, 5, 10, 20 and 30 % substitutions: the exact copy gives
+length - k + 1 hits at every k (148 / 144 / 128 at k = 12 / 16 / 32); hits fall with divergence (k = 12: 148, 73, 32, 10, 2; k = 32:
+128, 0, 0, 0, 0); random windows get 0.25 hits per 2.5 kb at k = 12, 0 at k = 16.
+
+## Copies found (share with at least 1 / 3 hits)
+
+| sim_ratio | copies | k = 12 | k = 16 | k = 20 | k = 24 | k = 32 |
+|---|---|---|---|---|---|---|
+| >= 0.9 | 20,477 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
+| 0.8-0.9 | 102,232 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 0.999 | 0.994 / 0.989 | 0.942 / 0.923 |
+| 0.7-0.8 | 300,292 | 1.000 / 1.000 | 0.998 / 0.995 | 0.977 / 0.957 | 0.899 / 0.848 | 0.640 / 0.578 |
+| 0.6-0.7 | 355,612 | 1.000 / 0.999 | 0.976 / 0.946 | 0.863 / 0.796 | 0.675 / 0.580 | 0.352 / 0.297 |
+| 0.5-0.6 | 322,154 | 0.996 / 0.986 | 0.899 / 0.821 | 0.684 / 0.586 | 0.451 / 0.345 | 0.174 / 0.141 |
+| < 0.5 | 339,714 | 0.958 / 0.897 | 0.696 / 0.569 | 0.410 / 0.314 | 0.207 / 0.135 | 0.055 / 0.042 |
+| not assigned | 354,040 | 0.824 / 0.690 | 0.474 / 0.371 | 0.272 / 0.213 | 0.133 / 0.081 | 0.031 / 0.023 |
+| all | 1,794,521 | 0.957 / 0.916 | 0.816 / 0.751 | 0.657 / 0.593 | 0.499 / 0.428 | 0.290 / 0.257 |
+
+Time per genome pass, one thread (6 passes ran together on a loaded 128-core server): 57 s at k = 12 to 107 s at k = 32; 0.6 GB RAM.
+
+## Windows a prefilter would pass (2.5 kb, non-overlapping; 1,088,862 windows, 814,936 = 75 % contain a copy)
+
+| k, hits | windows passed | windows with a copy passed | windows without a copy passed |
+|---|---|---|---|
+| 12, >= 3 | 89.5 % | 99.0 % | 61 % |
+| 16, >= 3 | 73.7 % | 91.2 % | 22 % |
+| 20, >= 3 | 63.5 % | 81.2 % | 11 % |
+| 32, >= 3 | 34.5 % | 45.7 % | 1.3 % |
+
+## Reading
+
+- **Recall.** k = 12 finds 96 % of all copies (100 % down to sim_ratio 0.6, 96 % below 0.5); k = 32 finds 29 % (94 % of copies with
+  sim_ratio 0.8-0.9, 64 % at 0.7-0.8). So exact 32-mers only work for young copies, as expected; k = 12 reaches almost every copy
+  ssearch36 found here.
+- **No saving as a window prefilter on this genome.** Three quarters of all 2.5-kb windows already hold a copy, so a window filter that
+  keeps the copies keeps 90 % of the genome (k = 12) and a filter that removes much loses copies (k = 32: half the copy windows lost).
+  "Windows without a copy" pass far more often than random sequence predicts (61 % against about 0.2 % expected from the random-sequence rate of 0.25 hits per window at k = 12, >= 3 hits),
+  most likely because they hold SINE fragments below the ssearch36 cut or related repeats; not checked.
+- **Where a gain could come from (not tested):** work per copy instead of per window, i.e. ssearch36 only on clusters of hits plus
+  flanks (the copy bases plus flanks, a fraction of the 2.7 Gb; not measured), or calling young copies from the word hits alone without any
+  alignment. A genome with sparser SINEs would also gain more from a window filter.

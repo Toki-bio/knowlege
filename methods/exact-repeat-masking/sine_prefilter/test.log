@@ -1,0 +1,105 @@
+== toy control: copies of the first consensus at 0/5/10/20/30 % substitutions (expect hits falling with divergence, 0 % = len-K+1)
+k=12: copy_d0:148 copy_d5:73 copy_d10:32 copy_d20:10 copy_d30:2  | random windows hits: 0.25 per window
+k=16: copy_d0:144 copy_d5:47 copy_d10:12 copy_d20:3 copy_d30:0  | random windows hits: 0.00 per window
+k=32: copy_d0:128 copy_d5:0 copy_d10:0 copy_d20:0 copy_d30:0  | random windows hits: 0.00 per window
+copies 1794521; genome records 1174
+K=12 query k-mers 1687, distinct canonical 1205
+copies 1794521
+copies written 1794521 of 1794521
+k=12 wall=57.01 s rss=618752 kb
+K=14 query k-mers 1671, distinct canonical 1242
+copies 1794521
+copies written 1794521 of 1794521
+k=14 wall=60.19 s rss=618732 kb
+K=16 query k-mers 1655, distinct canonical 1256
+copies 1794521
+copies written 1794521 of 1794521
+k=16 wall=67.94 s rss=618740 kb
+K=20 query k-mers 1623, distinct canonical 1270
+copies 1794521
+copies written 1794521 of 1794521
+k=20 wall=84.81 s rss=618740 kb
+K=24 query k-mers 1591, distinct canonical 1273
+copies 1794521
+copies written 1794521 of 1794521
+k=24 wall=91.48 s rss=618740 kb
+K=32 query k-mers 1527, distinct canonical 1254
+copies 1794521
+copies written 1794521 of 1794521
+k=32 wall=107.04 s rss=618740 kb
+== recall of copies by sim_ratio bin: share of copies with >= 1 / 2 / 3 / 5 exact query-word hits
+k	sim_bin	copies	ge1	ge2	ge3	ge5
+k=12	a>=0.9	20477	1.000	1.000	1.000	1.000
+k=12	all	1794521	0.957	0.937	0.916	0.878
+k=12	b0.8-0.9	102232	1.000	1.000	1.000	1.000
+k=12	c0.7-0.8	300292	1.000	1.000	1.000	1.000
+k=12	d0.6-0.7	355612	1.000	1.000	0.999	0.997
+k=12	e0.5-0.6	322154	0.996	0.992	0.986	0.968
+k=12	f<0.5	339714	0.958	0.930	0.897	0.824
+k=12	g_unassigned	354040	0.824	0.754	0.690	0.584
+k=14	a>=0.9	20477	1.000	1.000	1.000	1.000
+k=14	all	1794521	0.893	0.863	0.836	0.787
+k=14	b0.8-0.9	102232	1.000	1.000	1.000	1.000
+k=14	c0.7-0.8	300292	1.000	1.000	0.999	0.999
+k=14	d0.6-0.7	355612	0.996	0.992	0.986	0.972
+k=14	e0.5-0.6	322154	0.968	0.948	0.925	0.873
+k=14	f<0.5	339714	0.852	0.791	0.736	0.636
+k=14	g_unassigned	354040	0.633	0.562	0.504	0.415
+k=16	a>=0.9	20477	1.000	1.000	1.000	1.000
+k=16	all	1794521	0.816	0.782	0.751	0.696
+k=16	b0.8-0.9	102232	1.000	1.000	1.000	1.000
+k=16	c0.7-0.8	300292	0.998	0.997	0.995	0.990
+k=16	d0.6-0.7	355612	0.976	0.963	0.946	0.909
+k=16	e0.5-0.6	322154	0.899	0.860	0.821	0.745
+k=16	f<0.5	339714	0.696	0.629	0.569	0.466
+k=16	g_unassigned	354040	0.474	0.417	0.371	0.304
+k=20	a>=0.9	20477	1.000	1.000	1.000	1.000
+k=20	all	1794521	0.657	0.623	0.593	0.533
+k=20	b0.8-0.9	102232	1.000	0.999	0.999	0.997
+k=20	c0.7-0.8	300292	0.977	0.968	0.957	0.927
+k=20	d0.6-0.7	355612	0.863	0.830	0.796	0.719
+k=20	e0.5-0.6	322154	0.684	0.633	0.586	0.495
+k=20	f<0.5	339714	0.410	0.358	0.314	0.239
+k=20	g_unassigned	354040	0.272	0.238	0.213	0.167
+k=24	a>=0.9	20477	1.000	1.000	1.000	1.000
+k=24	all	1794521	0.499	0.460	0.428	0.384
+k=24	b0.8-0.9	102232	0.994	0.992	0.989	0.983
+k=24	c0.7-0.8	300292	0.899	0.874	0.848	0.801
+k=24	d0.6-0.7	355612	0.675	0.627	0.580	0.509
+k=24	e0.5-0.6	322154	0.451	0.394	0.345	0.282
+k=24	f<0.5	339714	0.207	0.164	0.135	0.101
+k=24	g_unassigned	354040	0.133	0.100	0.081	0.060
+k=32	a>=0.9	20477	1.000	1.000	1.000	0.999
+k=32	all	1794521	0.290	0.274	0.257	0.226
+k=32	b0.8-0.9	102232	0.942	0.934	0.923	0.900
+k=32	c0.7-0.8	300292	0.640	0.612	0.578	0.517
+k=32	d0.6-0.7	355612	0.352	0.326	0.297	0.247
+k=32	e0.5-0.6	322154	0.174	0.158	0.141	0.110
+k=32	f<0.5	339714	0.055	0.048	0.042	0.029
+k=32	g_unassigned	354040	0.031	0.027	0.023	0.015
+== windows (2.5 kb, non-overlapping): share passed at >= 1/2/3/5 hits; window recall = passed among windows with a copy; empty passed = windows with no copy that pass
+k=12	>=1	windows 1088862	with_copy 814936	passed 0.946	window_recall 0.997	empty_passed 217720 (0.7948 of empty)
+k=12	>=2	windows 1088862	with_copy 814936	passed 0.918	window_recall 0.994	empty_passed 189941 (0.6934 of empty)
+k=12	>=3	windows 1088862	with_copy 814936	passed 0.895	window_recall 0.990	empty_passed 167319 (0.6108 of empty)
+k=12	>=5	windows 1088862	with_copy 814936	passed 0.855	window_recall 0.981	empty_passed 131537 (0.4802 of empty)
+k=14	>=1	windows 1088862	with_copy 814936	passed 0.852	window_recall 0.977	empty_passed 131081 (0.4785 of empty)
+k=14	>=2	windows 1088862	with_copy 814936	passed 0.824	window_recall 0.966	empty_passed 109687 (0.4004 of empty)
+k=14	>=3	windows 1088862	with_copy 814936	passed 0.803	window_recall 0.956	empty_passed 94557 (0.3452 of empty)
+k=14	>=5	windows 1088862	with_copy 814936	passed 0.771	window_recall 0.937	empty_passed 75858 (0.2769 of empty)
+k=16	>=1	windows 1088862	with_copy 814936	passed 0.782	window_recall 0.942	empty_passed 83977 (0.3066 of empty)
+k=16	>=2	windows 1088862	with_copy 814936	passed 0.757	window_recall 0.927	empty_passed 68630 (0.2505 of empty)
+k=16	>=3	windows 1088862	with_copy 814936	passed 0.737	window_recall 0.912	empty_passed 59656 (0.2178 of empty)
+k=16	>=5	windows 1088862	with_copy 814936	passed 0.706	window_recall 0.885	empty_passed 46891 (0.1712 of empty)
+k=20	>=1	windows 1088862	with_copy 814936	passed 0.676	window_recall 0.854	empty_passed 40967 (0.1496 of empty)
+k=20	>=2	windows 1088862	with_copy 814936	passed 0.657	window_recall 0.832	empty_passed 37187 (0.1358 of empty)
+k=20	>=3	windows 1088862	with_copy 814936	passed 0.635	window_recall 0.812	empty_passed 29741 (0.1086 of empty)
+k=20	>=5	windows 1088862	with_copy 814936	passed 0.598	window_recall 0.771	empty_passed 22485 (0.0821 of empty)
+k=24	>=1	windows 1088862	with_copy 814936	passed 0.557	window_recall 0.726	empty_passed 15089 (0.0551 of empty)
+k=24	>=2	windows 1088862	with_copy 814936	passed 0.525	window_recall 0.688	empty_passed 10763 (0.0393 of empty)
+k=24	>=3	windows 1088862	with_copy 814936	passed 0.501	window_recall 0.658	empty_passed 9048 (0.0330 of empty)
+k=24	>=5	windows 1088862	with_copy 814936	passed 0.467	window_recall 0.615	empty_passed 6973 (0.0255 of empty)
+k=32	>=1	windows 1088862	with_copy 814936	passed 0.377	window_recall 0.498	empty_passed 4402 (0.0161 of empty)
+k=32	>=2	windows 1088862	with_copy 814936	passed 0.362	window_recall 0.478	empty_passed 4002 (0.0146 of empty)
+k=32	>=3	windows 1088862	with_copy 814936	passed 0.345	window_recall 0.457	empty_passed 3625 (0.0132 of empty)
+k=32	>=5	windows 1088862	with_copy 814936	passed 0.313	window_recall 0.415	empty_passed 2966 (0.0108 of empty)
+DONE Sat Dec 12 21:54:04 MSK 2026

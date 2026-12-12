@@ -132,6 +132,9 @@ NCBI soft-mask). It does find nearly all satellite arrays (90.6 % of TRF bases),
 a real satellite differ by more than one base per 32, so a 32-mer rarely recurs inside the same array within 2 kb; it recurs
 in other arrays. The 9.4 % not covered are arrays whose units share no exact 32-mer anywhere.
 
+## Spin-off: exact query-word prefilter for SINE search (2026-12-12)
+Recall of exact consensus-word hits against 1.79 M hedgehog SINE copies found by ssearch36, k = 12-32: [sine_prefilter/README.md](sine_prefilter/README.md). k = 12 finds 96 % of copies, k = 32 29 %; as a 2.5-kb window filter it saves little on this genome because 75 % of windows hold a copy.
+
 ## Source walkthrough: what to change for DNA (from reading xrep.c, 79 lines)
 
 - Memory: the table has one slot per WINDOW (next power of two above 1.5 x windows), not per distinct k-mer. A first pass
