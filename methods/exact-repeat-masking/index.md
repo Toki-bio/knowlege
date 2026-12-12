@@ -303,3 +303,21 @@ replaced by N, so short and impure arrays are still found. `MODE=full` runs plai
 ### Known miss: long units with a period estimate a few bp off (found 2026-12-12)
 On a real 55-kb array from genome set R (TRF period 853 and 1,707, 32.5 copies, 96 % match, under the 2,000-bp limit) xrep2 called nothing with default settings; with `-F 0.3` it called the array as period 842, ident 0.64. Cause: `unit_match` (xrep2.c line 215) searches shifts p +- min(tolf(p)+3, 10), so with p = 842 it tried 832-852, while the copies lie 845-861 apart (unit lengths drift by a few bp). Measured on the array: best shift per 32-bp window within 845-861 gives 100 % passing windows, mean identity 0.96 (= TRF); a fixed shift of 853 gives 35 %, 842 gives 1 %. Changing -d, -s, -u or --pmin did not help.
 Proposed fix, not yet implemented or tested: drop the 10-bp cap (shift range ~2 % of p), report the median per-window best shift as the period, keep -F 0.6. Acceptance tests: the planted toy (tandem precision 1.000), the hedgehog 3-chromosome comparison with patched TRF (recall 0.640 / precision 0.848 now), the SINE-bridging check, run time.
+
+### xrep2c: period re-estimate for long units (2026-12-12; tested, NOT yet adopted as the default)
+Two candidate fixes for the miss above, each as a separate file next to the unchanged `xrep2.c`; tests in `xrep2_tests/xrep2b_test.sh` and `xrep2c_test.sh` (therioserver:/home/toki/tmp/xrep2b/ and /home/toki/tmp/xrep2c/, logs `test.log`). Control in both: `xrep2.c` rebuilt there gives output identical to the installed binary; the new version gives identical output on 1 and 8 threads.
+
+- `xrep2b.c` (REJECTED): self-check shift range p +- (tolf(p)+3) without the 10-bp cap, period = median best shift. It found the missed array, but on the hedgehog genome it added 3.44 Mb of new rows, all of period >= 400, with mean identity 0.57-0.64 (old rows of the same periods 0.77-0.78); on the 3 TRF chromosomes only 6.6 kb of 83 kb new-only bases were inside TRF rows (inside-TRF 0.848 -> 0.832), and SINE copies inside arrays rose from 97 to 108. A wide shift range lets random 32-bp windows reach 50 % identity by chance.
+- `xrep2c.c` (passes): only for p >= 400, a first pass searches p +- (tolf(p)+3) per window just to re-estimate the period (median best shift of windows >= 50 % identical, needs >= 3); the self-check that decides the call is the unchanged narrow one, around the new period. Below 400 the output is identical to xrep2 by construction.
+
+| test | xrep2 | xrep2c |
+|---|---|---|
+| planted toy: tandem precision | 1.000 | 1.000 |
+| planted toy: called period of the 1000-bp arrays (5 / 10 / 20 % divergence) | 1009 / 1013 / 1019 | 1002 / 1007 / 1011 |
+| hedgehog genome, tandem bp | 77.91 Mb | 78.10 Mb (new-only 0.35 Mb, old-only 0.16 Mb) |
+| hedgehog 3 chromosomes vs patched TRF: recall / inside TRF | 0.640 / 0.848 | 0.640 / 0.847 (new-only 5.5 kb, none inside TRF) |
+| SINE copies inside >= 5-unit arrays, period >= 20 (bridging check) | 97 | 97 |
+| real 55-kb array of set R (TRF period 853/1,707): contig covered | 6.1 % | 62.1 % (97 % of it inside TRF rows; period 853) |
+| wall time, hedgehog genome, 32 threads | 17.0 s | 19.0 s |
+
+Open: the small new-only set outside TRF on the hedgehog genome (0.35 Mb) was not inspected.
