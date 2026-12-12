@@ -63,3 +63,29 @@ Time per genome pass, one thread (6 passes ran together on a loaded 128-core ser
   - "the 61 % of empty windows passed is a feature": it means a window filter removes only about 10 % of windows (25 % empty x 39 % rejected), which is why window filtering is dropped.
   - "k = 10 with at least 2 hits recovers the old copies": at 65 % identity on ~150 aligned bases, P(at least one 12-mer) = 0.54 and P(at least two 10-mers) = 0.57 (Poisson), so no real gain.
   - The suggested `minimap2 -x sr ... -N 50 genome.fa queries.fa` maps 8 consensuses onto the genome: -N caps each query at 50 secondary hits (here 1.79 M copies), and the default -f drops the most frequent minimizers, which are the SINE ones. A fair minimap2 or LAST test indexes the consensuses and streams the genome as the query.
+
+## Test 1: chain the 12-mer hits along the query diagonal (2026-12-13)
+
+`kclust.c` chains exact 12-mer hits of one consensus and strand that stay on the same query diagonal (within the band) and
+stretches each chain to the full consensus length; `cluster_test.sh` merges the candidates (plus a flank) and asks how many
+of the 1,794,521 ssearch36 copies are at least 80 % covered. Log: `cluster.log` (from therioserver:/home/toki/tmp/sine_prefilter/).
+
+- Toy control: copies planted at 0, 5, 10 and 20 % came back as exact full-length candidates of the right consensus and
+  strand (148, 71, 32, 9 hits); the 30 % copy was missed; about 25 single-hit chance clusters per 200 kb.
+- Hedgehog: 212.8 M hits, 16.0 M chains (band 15), 94 s and 1.2 GB on one thread. Band 15 and 40 give the same coverage.
+
+| single-hit chains | flank | candidate bases | share of genome | copies >= 80 % covered | missed |
+|---|---|---|---|---|---|
+| kept | 0 | 1,015 Mb | 37.3 % | 0.952 | 86,952 |
+| kept | 50 | 1,251 Mb | 46.0 % | 0.966 | 60,973 |
+| kept | 100 | 1,444 Mb | 53.1 % | 0.974 | 47,114 |
+| dropped | 50 | 1,015 Mb | 37.3 % | 0.941 | 106,333 |
+| dropped | 100 | 1,187 Mb | 43.6 % | 0.952 | 86,888 |
+
+Of the 60,973 copies missed at flank 50, 58,157 (95 %) contain no exact 12-mer of their consensus at all; most misses are
+copies without an assigned sim_ratio (recall 0.863 there) or below 0.5 (0.967).
+
+**Reading:** on this dense genome a 12-mer prefilter must keep about half of the genome to reach 97 % of the copies, so it can
+save at most about 2x of the alignment work, not 10x, and the copies it loses are set by the seed (no 12-mer), not by the
+clustering. The same 2x is what `sear --mode fast` already gives (fasta36 round 1 + ssearch36 rescue, branch fast-mode,
+`projects/sine-search-strategy.md` section 8.5).

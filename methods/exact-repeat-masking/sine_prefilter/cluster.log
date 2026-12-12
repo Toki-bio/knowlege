@@ -1,0 +1,94 @@
+== toy control (planted copies of consensus 1 at 0/5/10/20/30 %): clusters
+toy	6538	6680	e1-3	+	2	6541	6542
+toy	17642	17838	e2-1	+	1	17669	17669
+toy	18416	18765	e2-3longB	-	1	18570	18570
+toy	18480	18761	e2-4long	-	1	18570	18570
+toy	18489	18765	e2-3longA	-	1	18570	18570
+toy	18559	18756	e2-4	-	1	18570	18570
+toy	19875	20151	e2-3longA	+	4	20130	20133
+toy	19962	20243	e2-4long	+	2	20098	20099
+toy	19967	20164	e2-4	+	2	20098	20099
+toy	19982	20157	e1-2	+	1	20133	20133
+toy	20000	20159	e1-1	+	148	20000	20147
+toy	20001	20350	e2-3longB	+	2	20011	20012
+toy	20005	20157	e1-3	+	43	20018	20132
+toy	41503	41678	e1-2	-	1	41630	41630
+toy	45322	45598	e2-3longA	+	1	45567	45567
+toy	49875	50151	e2-3longA	+	4	50130	50133
+toy	49962	50243	e2-4long	+	2	50098	50099
+toy	49967	50164	e2-4	+	2	50098	50099
+toy	49982	50161	e1-2	+	3	50119	50133
+toy	50000	50159	e1-1	+	71	50000	50133
+toy	50001	50350	e2-3longB	+	2	50011	50012
+toy	50005	50157	e1-3	+	20	50026	50132
+toy	54538	54697	e1-1	+	1	54583	54583
+toy	54543	54685	e1-3	+	1	54583	54583
+toy	58370	58512	e1-3	+	1	58456	58456
+toy	66410	66607	e2-4	-	1	66545	66545
+toy	79875	80151	e2-3longA	+	4	80130	80133
+toy	79982	80157	e1-2	+	1	80133	80133
+toy	80000	80159	e1-1	+	32	80016	80134
+toy	80005	80157	e1-3	+	10	80018	80132
+toy	91085	91281	e2-1	+	2	91099	91100
+toy	107577	107853	e2-3longA	+	1	107634	107634
+toy	107577	107926	e2-3longB	+	1	107634	107634
+toy	109981	110166	e1-2	+	6	110101	110101
+toy	110000	110159	e1-1	+	9	110059	110104
+toy	110006	110148	e1-3	+	1	110101	110101
+toy	139912	140087	e1-2	-	2	140038	140039
+toy	148837	149118	e2-4long	-	1	148964	148964
+toy	148913	149109	e2-1	-	1	148964	148964
+toy	148916	149113	e2-4	-	1	148964	148964
+toy	158686	159035	e2-3longB	-	2	159015	159016
+toy	158754	159035	e2-4long	-	1	159016	159016
+toy	158838	159035	e2-4	-	1	159016	159016
+toy	166085	166434	e2-3longB	-	1	166228	166228
+toy	166158	166434	e2-3longA	-	1	166228	166228
+toy	166744	166903	e1-1	+	1	166858	166858
+toy	186101	186377	e2-3longA	+	1	186211	186211
+toy	186101	186450	e2-3longB	+	1	186211	186211
+toy	195969	196165	e2-1	-	1	196125	196125
+planted:
+toy	20000	20159	copy_d0
+toy	50000	50159	copy_d5
+toy	80000	80159	copy_d10
+toy	110000	110159	copy_d20
+toy	140000	140159	copy_d30
+K=12 queries 8 words 1687
+hits 212776722 clusters 16031997
+kclust k12 band 15: wall=94.01 s rss=1192808 kb
+== band 15: clusters by number of hits
+clusters 16031997
+  hits >10 4761974
+  hits 4-10 3871805
+  hits 2-3 3404171
+  hits 1 3994047
+band 15 min_hits 1 flank 0: candidate bases 1015 Mb (37.3 % of genome); copies >= 80 % covered: 0.6-0.8 0.9971 (1888) unassigned 0.8192 (64017) <0.5 0.9485 (17507) 0.5-0.6 0.9892 (3470) >=0.8 0.9994 (70) all 0.9515 (86952)
+band 15 min_hits 1 flank 50: candidate bases 1251 Mb (46.0 % of genome); copies >= 80 % covered: 0.6-0.8 0.9997 (228) unassigned 0.8632 (48422) <0.5 0.9669 (11242) 0.5-0.6 0.9967 (1066) >=0.8 0.9999 (15) all 0.9660 (60973)
+   missed copies (< 80 % covered) by exact 12-mer hits inside the copy (from the kscan run):
+      1-2 hits 1259
+      no 12-mer hit 58157
+      3+ hits 1557
+      covered fraction 0.5-0.8 11654
+      covered fraction 0-0.5 19069
+      covered fraction 0 30250
+band 15 min_hits 1 flank 100: candidate bases 1444 Mb (53.1 % of genome); copies >= 80 % covered: 0.6-0.8 0.9999 (71) unassigned 0.8936 (37659) <0.5 0.9746 (8633) 0.5-0.6 0.9977 (749) >=0.8 1.0000 (2) all 0.9737 (47114)
+band 15 min_hits 2 flank 0: candidate bases 811 Mb (29.8 % of genome); copies >= 80 % covered: 0.6-0.8 0.9912 (5767) unassigned 0.7207 (98866) <0.5 0.9020 (33305) 0.5-0.6 0.9737 (8465) >=0.8 0.9989 (134) all 0.9183 (146537)
+band 15 min_hits 2 flank 50: candidate bases 1015 Mb (37.3 % of genome); copies >= 80 % covered: 0.6-0.8 0.9990 (674) unassigned 0.7744 (79868) <0.5 0.9329 (22778) 0.5-0.6 0.9908 (2976) >=0.8 0.9997 (37) all 0.9407 (106333)
+band 15 min_hits 2 flank 100: candidate bases 1187 Mb (43.6 % of genome); copies >= 80 % covered: 0.6-0.8 0.9996 (245) unassigned 0.8135 (66013) <0.5 0.9459 (18370) 0.5-0.6 0.9930 (2253) >=0.8 0.9999 (7) all 0.9516 (86888)
+K=12 queries 8 words 1687
+hits 212776722 clusters 14506666
+kclust k12 band 40: wall=92.83 s rss=1188304 kb
+== band 40: clusters by number of hits
+clusters 14506666
+  hits >10 4646977
+  hits 4-10 3476991
+  hits 2-3 3023966
+  hits 1 3358732
+band 40 min_hits 1 flank 0: candidate bases 1015 Mb (37.3 % of genome); copies >= 80 % covered: 0.6-0.8 0.9971 (1888) unassigned 0.8192 (64017) <0.5 0.9485 (17507) 0.5-0.6 0.9892 (3470) >=0.8 0.9994 (70) all 0.9515 (86952)
+band 40 min_hits 1 flank 50: candidate bases 1251 Mb (46.0 % of genome); copies >= 80 % covered: 0.6-0.8 0.9997 (228) unassigned 0.8632 (48422) <0.5 0.9669 (11242) 0.5-0.6 0.9967 (1066) >=0.8 0.9999 (15) all 0.9660 (60973)
+band 40 min_hits 1 flank 100: candidate bases 1444 Mb (53.1 % of genome); copies >= 80 % covered: 0.6-0.8 0.9999 (71) unassigned 0.8936 (37659) <0.5 0.9746 (8633) 0.5-0.6 0.9977 (749) >=0.8 1.0000 (2) all 0.9737 (47114)
+band 40 min_hits 2 flank 0: candidate bases 818 Mb (30.0 % of genome); copies >= 80 % covered: 0.6-0.8 0.9915 (5571) unassigned 0.7245 (97550) <0.5 0.9040 (32627) 0.5-0.6 0.9745 (8202) >=0.8 0.9990 (124) all 0.9197 (144074)
+band 40 min_hits 2 flank 50: candidate bases 1021 Mb (37.5 % of genome); copies >= 80 % covered: 0.6-0.8 0.9990 (647) unassigned 0.7774 (78815) <0.5 0.9340 (22411) 0.5-0.6 0.9910 (2904) >=0.8 0.9997 (33) all 0.9416 (104810)
+band 40 min_hits 2 flank 100: candidate bases 1193 Mb (43.8 % of genome); copies >= 80 % covered: 0.6-0.8 0.9996 (232) unassigned 0.8163 (65050) <0.5 0.9469 (18031) 0.5-0.6 0.9932 (2199) >=0.8 0.9999 (7) all 0.9523 (85519)
+DONE Sat Dec 12 22:19:08 MSK 2026
