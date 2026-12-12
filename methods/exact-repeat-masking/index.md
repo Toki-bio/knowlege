@@ -335,3 +335,27 @@ Patched TRF (`2 7 7 80 10 50 2000`) on each new row +- 2 kb, "confirmed" = TRF r
 | >= 0.85 | 15 / 19 | 13 / 14 |
 
 The real 853-bp array that motivated xrep2c is called with ident 0.88, frac 0.85. Candidate rule (not implemented): a call that exists only because the period was re-estimated is kept only if ident >= 0.80; on these numbers it keeps 31 new rows (22 confirmed) and drops 77 (8 confirmed). The threshold was read off this same table, so it needs a check on another genome before adoption.
+
+#### xrep2d: the ident >= 0.80 rule, tested (2026-12-12; `xrep2d.c`, test `xrep2_tests/xrep2d_test.sh`, run therioserver:/home/toki/tmp/xrep2d/, log test.log)
+`xrep2d` = `xrep2c` plus one rule: a call that fails with the first period estimate and passes only after the re-estimate (period >= 400) is kept only if its identity is >= `-I` (default 0.80). `-I 0` gives output identical to `xrep2c` (checked by `cmp` on the toy, the hedgehog and the jerboa genomes); 1 thread == 8 threads on the toy.
+
+| test | xrep2 | xrep2c | xrep2d |
+|---|---|---|---|
+| toy tandem precision | 1.000 | 1.000 | 1.000 |
+| toy P1000 periods (d5/d10/d20) | 1009/1013/1019 | 1002/1007/1011 | 1002/1007/1011 |
+| hedgehog genome tandem bp | 77,905,167 | 78,096,024 | 77,898,086 |
+| hedgehog 3 chr: recall of TRF / share inside TRF | 0.640 / 0.848 | 0.640 / 0.847 | 0.640 / 0.848 |
+| set R 853-bp array contig: share called | 6.1 % | 62.1 % | 62.1 % |
+| SINE copies inside >= 5-unit arrays (bridging control) | 97 | 97 | 97 |
+| wall time, hedgehog / jerboa, 32 threads (s) | 16.9 / 16.4 | 19.0 / 18.2 | 19.7 / 19.0 |
+
+New rows (no overlap with any xrep2 row), patched TRF check as above (row +- 2 kb, confirmed = TRF rows of >= 2 copies cover >= 50 % of the row). The control is every 20th xrep2 row of period >= 400 in xrep2 output order (a different sample from the table above, which sampled sorted rows: 64/82 = 78 % here, 57/82 there).
+
+| genome | xrep2c new rows: confirmed / all | xrep2d new rows: confirmed / all | dropped by the rule: confirmed / all | control old p >= 400 rows |
+|---|---|---|---|---|
+| hedgehog mEriEur2.1 (where 0.80 was read off) | 30 / 108 (28 %) | 21 / 29 (72 %) | 9 / 79 | 64 / 82 (78 %) |
+| jerboa *Jaculus jaculus* mJacJac1 (GCF_020740685.1, independent) | 9 / 47 (19 %) | 3 / 6 (50 %) | 6 / 41 | 14 / 24 (58 %) |
+
+Jerboa, xrep2c new rows by identity (confirmed / all): < 0.70 4/34; 0.70-0.74 0/3; 0.75-0.79 2/4; 0.80-0.84 2/5; >= 0.85 1/1. Control by identity: 1/8; 2/3; 3/3; 0/1; 8/9.
+
+Reading: on the independent genome the rule removes most of xrep2c's unconfirmed additions (41 rows dropped, 6 of them TRF-confirmed), and what it keeps is small (6 rows, 46 kb). The kept rows confirm at 50 %, below the old rows of the same identity (8/10 at >= 0.80), but n = 6 is too small to set a threshold; no threshold between 0.70 and 0.85 is supported or refuted by the jerboa numbers. xrep2d gives about the same total as xrep2 (hedgehog -7 kb: rows that passed with the old period and fail after the re-estimate, also present in xrep2c) and keeps the long-unit fix. xrep2 stays the default; xrep2d is the candidate.
