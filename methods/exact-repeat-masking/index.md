@@ -281,7 +281,7 @@ stops before the SINE. Rows with frac well below 1 should be treated as "array n
 Evidence: Toki-bio/Tal eri/LOG.md, 2026-12-10, and eri/runs/eeu_bank11/alignments/xrep_arrays/.
 
 ## xrep2 then patched TRF, one step (`xrep_trf.sh`, owner's design B, 2026-12-10)
-xrep2 `--tandem-only` finds arrays; rows >= 5,000 bp with ident >= 0.90 and frac >= 0.99 are "settled" and reported from
+xrep2 `--tandem-only` finds arrays; rows >= 5,000 bp with ident >= 0.90, frac >= 0.99 and >= 5 units are "settled" and reported from
 xrep2 (period, units, first unit); patched TRF (`2 7 7 80 10 50 2000`) then scans every record with the settled rows
 replaced by N, so short and impure arrays are still found. `MODE=full` runs plain TRF for comparison;
 `xrep_trf_compare.sh` compares the two. Run: therioserver:/home/toki/tmp/xreptrf/ (EEU_pri.fa, 32 jobs, load 0.5-9).
