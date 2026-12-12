@@ -150,6 +150,8 @@ in other arrays. The 9.4 % not covered are arrays whose units share no exact 32-
 
 ## xrep v2 (`xrep2.c`, 2026-12-10): threads, low memory, real tandem arrays
 
+> Since 2026-12-12 `xrep2.c` is the former xrep2d (period re-estimate for periods >= 400 + identity >= 0.80 rule, option `-I`); the version this section describes is kept as `xrep2_orig.c`. See "xrep2d becomes the default" at the end.
+
 Build: `gcc -O2 -pthread -o xrep2 xrep2.c -lpthread -lm` (`-lm` is needed: without it the link fails on `sqrt`).
 
 Independent check (main session, 2026-12-10; therioserver:/home/toki/tmp/xrep2_mycheck/): 300 kb random toy with a 300-bp copy,
@@ -393,3 +395,9 @@ New rows vs xrep2: xrep2c 43 (11 TRF-confirmed); xrep2d keeps 10 (7 confirmed, 7
 
 Pooled over hedgehog, jerboa, mouse and human (xrep2c new rows, confirmed / all; old-row control in brackets): < 0.70 11/151 (5/37); 0.70-0.74 7/37 (18/23); 0.75-0.79 10/20 (14/17); 0.80-0.84 19/32 (28/33); >= 0.85 32/42 (31/35). xrep2d over the four genomes: kept 68 new rows, 47 confirmed (69 %); dropped 214, 32 confirmed (15 %).
 Human has few period >= 400 rows: centromeric alpha-satellite is called at its monomer period, and higher-order units above 2 kb are beyond the default `-d`.
+
+#### xrep2d becomes the default xrep2 (owner 2026-12-12: "make xrep2d the default xrep2")
+- Repository: `xrep2.c` = former `xrep2d.c` (header updated; usage text now lists `-I`); former `xrep2.c` kept as `xrep2_orig.c`; `xrep2c.c`, `xrep2b.c` kept for the record. Test scripts dated 2026-12-12 that name `xrep2d.c` refer to this file.
+- therioserver:/home/toki/tmp/xrep2/xrep2 rebuilt from it (old binary kept as `xrep2_orig` in the same folder); output == the tested xrep2d binary on the planted toy (cmp). `xrep_trf.sh` uses this path by default.
+- monsoon:/scratch/sk4386/xrep_amp/xrep2 rebuilt the same way (old binary `xrep2_orig`, old source `xrep2_orig.c`); output == the tested xrep2d binary on the first 3 Mb of CHM13 (cmp).
+- What changes for users: only tandem rows of period >= 400 (on the four test genomes 4-60 rows per genome more or fewer, tandem bp within +0.1 %); the k-mer (`disp`) mask and all shorter-period rows are as before. Results made earlier with the old binary are not rerun.

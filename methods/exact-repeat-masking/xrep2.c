@@ -1,4 +1,11 @@
-/* xrep2: exact repeated k-mer masker + tandem-array finder, multithreaded, low memory.  (v1 = xrep.c, kept)
+/* xrep2, default version since 2026-12-12 (owner: "make xrep2d the default xrep2"); this file was xrep2d.c. The previous
+   xrep2 is kept as xrep2_orig.c; xrep2c.c (re-estimate without the identity rule) and xrep2b.c (rejected) are kept for the record.
+   xrep2d (2026-12-12, from xrep2c): a call that exists only because of the period re-estimate (xrep2's own check at
+   the chain period fails) is kept only if ident >= -I (default 0.80; read off the hedgehog new-only calls, then checked on
+   jerboa, mouse T2T and human CHM13: over the four genomes kept 68 new rows, 69 % TRF-confirmed; dropped 214, 15 %).
+   xrep2c (2026-12-12, from xrep2): for periods >= 400 the period is re-estimated (wide shift search, median best shift)
+   before the unchanged narrow self-check; below 400 the output is identical to xrep2.
+   xrep2: exact repeated k-mer masker + tandem-array finder, multithreaded, low memory.  (v1 = xrep.c, kept)
 
    Output (stdout), one row per interval, BED-like, 0-based half-open, coordinates inside each record:
      name  start  end  kind  count  period  ident  frac
@@ -58,7 +65,7 @@ typedef uint64_t u64; typedef uint32_t u32;
 /* ---------- options ---------- */
 static int K=32, T=2, NTH=1, DNA=1, CANON=1, TANDEM=1, TONLY=0, S=12, PBITS=-1;
 static long GAP=0, DMAX=2000, MINLEN=0, PMIN=1, PMAX=0, CHUNK=1<<20;
-static double UMIN=2.0, MEMGB=4.0, MINFR=0.6;
+static double UMIN=2.0, MEMGB=4.0, MINFR=0.6, REIDENT=0.80;  /* xrep2d: REIDENT, option -I */
 static const u32 MINHITS=3;   /* a tandem chain needs >= 3 seed hits */
 static const char *NAME="seq";
 
@@ -211,6 +218,20 @@ typedef struct {u64 s,e; double units; u32 p; double id,fr;} arr_t;
    id = their mean best identity. A same-strand series of dispersed copies with spacers (chains bridge the spacers)
    fails here: spacer windows match nothing one period away. Returns 0 if no window matches. */
 #define WIN 32
+static int cmp_long(const void*x,const void*y){ long a=*(const long*)x,b=*(const long*)y; return (a>b)-(a<b); }
+/* xrep2c: for p >= 400 the chain period can be off by more than the 10-bp check range (a real 853-bp array was called
+   842 and lost). Pass 1 searches p +- (tolf(p)+3) per window only to re-estimate the period (median best shift of the
+   windows >= 50 % identical); pass 2 is the unchanged narrow check around that period. A wide range in the check itself
+   (xrep2b) let random windows pass by chance (hedgehog: +3.4 Mb of p >= 400 rows, 8 % inside TRF). */
+static u32 refine_period(const unsigned char*s,u64 L,u64 gs,u64 ge,u32 p){
+  u64 len=ge-gs; int w=len<WIN?(int)len:WIN; long nw=(long)(len/w); long t=tolf(p)+3; long nb=0;
+  long*bs=malloc((nw?nw:1)*sizeof(long));
+  for(long k=0;k<nw;k++){ u64 x=gs+(u64)k*w; int best=0; long bsh=p;
+    for(long dl=-t;dl<=t;dl++){ long sh=(long)p+dl; if(sh<1||x+sh+w>L) continue; u64 y=x+sh;
+      int m=0; for(int j=0;j<w;j++){ int a=code[s[x+j]]; m+=(a<4&&a==code[s[y+j]]); } if(m>best){ best=m; bsh=sh; } }
+    if(best*2>=w) bs[nb++]=bsh; }
+  u32 r=p; if(nb>=3){ qsort(bs,nb,sizeof(long),cmp_long); r=(u32)bs[nb/2]; }
+  free(bs); return r; }
 static int unit_match(const unsigned char*s,u64 L,u64*gs,u64*ge,u32 p,double*id,double*fr){
   u64 len=*ge-*gs; int w=len<WIN?(int)len:WIN; long nw=(long)(len/w); long t=tolf(p)+3; if(t>10) t=10;
   long f=-1,l=-1,npass=0; double sum=0; double*sc=malloc(nw*sizeof(double));
@@ -275,8 +296,14 @@ static void assemble(int r){
     for(long i=0;i<q;){ u64 gs=v[i].i0-v[i].d, ge=v[i].i1+S; long j=i+1;
       while(j<q&&v[j].i0-v[j].d<ge+2*(u64)S){ /* small gap allowed: indels split short-period chains */ if(v[j].i1+S>ge) ge=v[j].i1+S; j++; }
       u32 p=pick_period(v+i,j-i); double id=0,fr=0;
+      /* xrep2d: a call that passes only after the period re-estimate (the xrep2 check at the chain period fails) must have
+         ident >= REIDENT (0.80). Calls that xrep2 already makes keep xrep2c's refined period and are not filtered. */
+      int reonly=0;
+      if(p>=400){ u64 g0=gs, e0=ge; double i0=0,f0=0;
+        int old_ok=(p<=(u32)PMAX && unit_match(sq,recs[r].len,&g0,&e0,p,&i0,&f0) && (double)(e0-g0)/p>=UMIN && f0>=MINFR && (long)(e0-g0)>=MINLEN);
+        u32 pr=refine_period(sq,recs[r].len,gs,ge,p); if(!old_ok) reonly=1; p=pr; }
       if(p>=(u32)PMIN&&p<=(u32)PMAX&&unit_match(sq,recs[r].len,&gs,&ge,p,&id,&fr)){ double un=(double)(ge-gs)/p;
-        if(un>=UMIN&&fr>=MINFR&&(long)(ge-gs)>=MINLEN){
+        if(un>=UMIN&&fr>=MINFR&&(long)(ge-gs)>=MINLEN&&(!reonly||id>=REIDENT)){
           if(na==ca){ca=ca?ca*2:1024;arr=realloc(arr,ca*sizeof(arr_t));} arr[na++]=(arr_t){gs,ge,un,p,id,fr}; } }
       i=j; }
     free(v); }
@@ -304,6 +331,7 @@ static void usage(void){ fprintf(stderr,
   "  -s S       tandem seed length 6..14 (12)                  -d D   max tandem period / seed distance (2000)\n"
   "  -u U       min units for a tandem array (2.0)             --pmin P, --pmax P   period range (1..D)\n"
   "  -F F       min share of array windows matching one period away (0.6)\n"
+  "  -I I       min identity for a period >= 400 call that passes only after the period re-estimate (0.80)\n"
   "  --tandem-only   only tandem rows (no counting pass)        --no-tandem   only the k-mer mask (kind disp)\n"
   "  -p N       threads (1)      -M GB  RAM per counting round (4)      -P N  force 2^N parts\n"
   "  -c N       chunk size in bases (1048576); output depends on -c, never on -p\n"
@@ -320,7 +348,7 @@ int main(int argc,char**argv){
     const char*v=argv[i][2]?argv[i]+2:(i+1<argc?argv[++i]:"");
     switch(o){case 'k':K=atoi(v);break;case 't':T=atoi(v);break;case 'g':GAP=atol(v);break;case 'd':DMAX=atol(v);break;
       case 's':S=atoi(v);break;case 'u':UMIN=atof(v);break;case 'F':MINFR=atof(v);break;case 'm':MINLEN=atol(v);break;case 'p':NTH=atoi(v);break;
-      case 'M':MEMGB=atof(v);break;case 'P':PBITS=atoi(v);break;case 'c':CHUNK=atol(v);break;
+      case 'M':MEMGB=atof(v);break;case 'I':REIDENT=atof(v);break;case 'P':PBITS=atoi(v);break;case 'c':CHUNK=atol(v);break;
       case 'n':NAME=v;break;case 'a':apply=v;break;case 'f':fill=atoi(v);break;default:usage();}
   }
   if(i>=argc) usage();
