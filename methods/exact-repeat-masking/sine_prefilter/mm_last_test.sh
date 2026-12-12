@@ -21,14 +21,16 @@ echo "versions: fasta3 $(ls -d /home/toki/miniforge3/pkgs/fasta3-* | awk -F/ '{p
 
 samtools faidx $G "$CHR" > chr.fa; samtools faidx chr.fa; samtools faidx $Q
 CL=$(awk '{print $2}' chr.fa.fai); echo "chromosome $CHR length $CL"
+printf "%s\t%s\n" "$CHR" "$CL" > chr.sizes
 # windows 2500 bp, step 2000; name = chr:offset (0-based)
-awk -v c="$CHR" '/^>/{next}{s=s $0}END{n=length(s); for(o=0;o<n;o+=2000){printf ">%s:%d\n%s\n", c, o, substr(s,o+1,2500); if(o+2500>=n) break}}' chr.fa > win.fa
+# windows via bedtools (an awk string of the whole chromosome is quadratic in mawk: stalled 1 h 43 min on 127 Mb)
+bedtools makewindows -g chr.sizes -w 2500 -s 2000 | awk -F"\t" "\$3-\$2>=100" > win.bed
+bedtools getfasta -fi chr.fa -bed win.bed | awk '/^>/{split(substr($0,2),a,":"); split(a[2],b,"-"); print ">" a[1] ":" b[1]; next} {print}' > win.fa
 awk '/^>/{n++}END{print "windows", n}' win.fa
 # split windows in pieces of 20,000 (ssearch36 lists only ~50,000 library sequences per query)
 awk '/^>/{if(n%20000==0){f=sprintf("wpart%02d.fa", n/20000)} n++} {print > f}' win.fa
 awk -F'\t' -v c="$CHR" 'BEGIN{OFS="\t"} $1==c{print $1,$2,$3,$4}' /home/toki/tmp/sine_prefilter/copies.tsv | sort -k2,2n > truth.bed
 echo "truth copies on $CHR: $(awk 'END{print NR}' truth.bed)"
-printf "%s\t%s\n" "$CHR" "$CL" > chr.sizes
 
 tm() { local name=$1; shift; local t0=$(date +%s.%N); "$@"; local t1=$(date +%s.%N); awk -v n="$name" -v a=$t0 -v b=$t1 'BEGIN{printf "TIME %s %.1f s\n", n, b-a}' | tee -a times.txt; }
 
