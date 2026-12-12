@@ -321,3 +321,17 @@ Two candidate fixes for the miss above, each as a separate file next to the unch
 | wall time, hedgehog genome, 32 threads | 17.0 s | 19.0 s |
 
 Open: the small new-only set outside TRF on the hedgehog genome (0.35 Mb) was not inspected.
+
+#### xrep2c new-only calls checked (2026-12-12; therioserver:/home/toki/tmp/xrep2c/newonly/, script newonly_check.sh, log ../newonly.log)
+Hedgehog genome, tandem bp present in xrep2c but not xrep2: 346,470 bp = 108 entirely new rows (290,282 bp; all period >= 400, mean 2.7 units) + 56,188 bp in 262 old rows whose span shifted (period unchanged +- 5 %).
+Patched TRF (`2 7 7 80 10 50 2000`) on each new row +- 2 kb, "confirmed" = TRF rows of >= 2 copies cover >= 50 % of the row: 30 of 108 new rows (28 %), all with the same period (x1, x2 or x1/2). Control, same test on 82 old xrep2 rows of period >= 400 (every 20th): 57 (70 %).
+
+| row identity (xrep2 `ident`) | new rows: confirmed / all | old p >= 400 control: confirmed / all |
+|---|---|---|
+| < 0.70 | 4 / 57 | 4 / 19 |
+| 0.70-0.74 | 2 / 12 | 15 / 19 |
+| 0.75-0.79 | 2 / 8 | 7 / 9 |
+| 0.80-0.84 | 7 / 12 | 18 / 21 |
+| >= 0.85 | 15 / 19 | 13 / 14 |
+
+The real 853-bp array that motivated xrep2c is called with ident 0.88, frac 0.85. Candidate rule (not implemented): a call that exists only because the period was re-estimated is kept only if ident >= 0.80; on these numbers it keeps 31 new rows (22 confirmed) and drops 77 (8 confirmed). The threshold was read off this same table, so it needs a check on another genome before adoption.
