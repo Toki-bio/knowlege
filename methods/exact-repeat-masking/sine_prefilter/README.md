@@ -228,3 +228,18 @@ digest (`ssearch36-fasta36`, genome-scan-behaviour.md section 5, gate 2): after 
 reported only above `repeat_thresh`, which is set from `e_cut_r` and grows with the window length. Weaker second copies in
 long windows are cut, and short windows keep them. So the production search misses about 2 % of the loci per chromosome
 that it would accept, and 1-kb windows find them while running 1.6-1.9x faster.
+
+## Correction (2026-12-13): the real sear does not show the window effect
+
+The "Shorter windows against sear's real geometry" section above was measured with plain ssearch36 (all 8 consensuses in
+one call, my acceptance rules, no sear cut). The real `sear` (SINEderella branch `sear-window-size`,
+`docs/WINDOW_SIZE.md`) does not reproduce two of its claims:
+
+- **The extra copies:** with the per-query cut held equal, 1-kb windows reproduce sear's 3-kb loci to 99.99 % and add only
+  21. The earlier figure was +1,824.
+- **The cause:** I attributed the extra copies to ssearch36's `repeat_thresh` gate. A looser `e_cut_r` in 3-kb windows
+  (`-E "1e-6 0.1"`) recovers none of them, so that explanation does not hold for sear, and the source of the extra loci in
+  the plain test is not established.
+
+What holds: 1-kb windows are 1.6x faster with the same loci. sear's per-query cut is unstable: it moves 2-6 bits with
+the window size and with the genome region that the 2,000 shuffled windows come from, and 2 bits moved one family by 5 %.
