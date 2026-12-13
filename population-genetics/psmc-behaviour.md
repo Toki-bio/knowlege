@@ -62,3 +62,5 @@ without them it uses depth >= 3 and no maximum.
   and short scaffolds.
 - "Adding FP also breaks long recent segments and decreases the number of recent recombinations, which has a similar
   effect to increased recent population sizes." (Li & Durbin, supplement 1.2)
+
+**Interactive toy** (flat true history, damage the data and watch the curve): <https://toki-bio.github.io/zooinformatics_course/lessons/04-demography/#s03-br-h>
