@@ -417,6 +417,11 @@ regular ones (99.997 %). On a 3 Mbp mini genome every path was exercised
 (regular, fast, both with `--minus`, a query fasta36 finds nothing for): regular
 output unchanged, fast covers every regular locus.
 
+**2026-12-13, hedgehog chromosome NC_080169.1 (dense SINEs): fast mode fails there.** It kept 92.4 % of the regular loci:
+the `-z 1` rescue round returns almost nothing on windows full of the query family (0 hits where `-z 11` accepts
+1,521). With the rescue at `-z 11` it keeps 98.2 % at the same time as regular mode (204 s vs 209 s). Details:
+`methods/exact-repeat-masking/sine_prefilter/README.md`, section "`sear --mode fast` on the same hedgehog chromosome".
+
 Flag: `sear --mode fast` (or `SEAR_MODE=fast`), one `case` at the top of
 the round loop choosing `prog`, `ktup`, `z` and the awk length test. Later
 rounds in `fast` mode are plain ssearch36, so `DO_MINUS` rounds 3+ behave
