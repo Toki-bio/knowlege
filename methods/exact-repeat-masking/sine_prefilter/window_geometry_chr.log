@@ -34,3 +34,6 @@ DONE Sun Dec 13 09:08:42 MSK 2026
 new: 1608 loci, 1608 with any hit, 700 pass one-HSP rule A
 ctrl: 1608 loci, 1608 with any hit, 833 pass one-HSP rule A
 535M	/home/toki/tmp/sine_win
+#### rule B applied to the locus-alone searches (awk on new.tab / ctrl.tab, run by hand 2026-12-13):
+new: 1608 loci, 1608 with hits, 1420 pass rule B alone
+ctrl: 1608 loci, 1608 with hits, 1607 pass rule B alone
