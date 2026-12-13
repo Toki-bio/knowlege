@@ -51,7 +51,7 @@ Full record with every number: `docs/WINDOW_SIZE.md` in the SINEderella reposito
   exactly at the cut flip.
   - On the whole genome, 2,594 of the 2,631 loci lost for e1-1 sit exactly at its cut.
   - The same happens in the shorter last window of every contig.
-- **Rounding the cut up to a whole bit:** 99.995 % of loci kept, but 0.28 % of loci lost overall.
+- **Rounding the cut up to a whole bit:** 99.995 % of the 3-kb loci are then also found with 1-kb windows, but the higher cut itself drops 0.28 % of all loci (5,184 merged loci on the whole genome).
 - **Cut on the raw Smith-Waterman score instead** (option `SEAR_CUT_SCORE=raw`):
   - ssearch36 36.3.8g prints no raw score (`-m 8CBr` adds nothing). sear recomputes it from the BTOP string (`-m 8CB`):
     5 x matches - 4 x mismatches - (12 + 3 x gap length) per gap.
