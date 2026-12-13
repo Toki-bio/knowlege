@@ -1,0 +1,63 @@
+chromosome NW@U@026647136.1 2273710 bp; truth copies 824
+TIME w2500s2000 3.2 s (1137 windows, 3 Mb searched)
+  alignment rows: 17145
+  rule A loci: 1333
+  rule B loci: 1278
+TIME w1000s700 2.1 s (3249 windows, 3 Mb searched)
+  alignment rows: 20618
+  rule A loci: 1333
+  rule B loci: 1289
+TIME w1000s500 2.7 s (4548 windows, 5 Mb searched)
+  alignment rows: 28148
+  rule A loci: 1330
+  rule B loci: 1293
+T1 by 2.5 kb B: 808 of 824 (0.9806)
+T2 (808) by w1000s700 A: 798 of 808 (0.9876)
+2.5-kb A loci kept by w1000s700: 1332 of 1333 (0.9992)
+w1000s700 A loci kept by 2.5 kb: 1328 of 1333 (0.9962)
+T2 (808) by w1000s700 B: 808 of 808 (1.0000)
+2.5-kb B loci kept by w1000s700: 1265 of 1278 (0.9898)
+w1000s700 B loci kept by 2.5 kb: 1257 of 1289 (0.9752)
+T2 (808) by w1000s500 A: 798 of 808 (0.9876)
+2.5-kb A loci kept by w1000s500: 1332 of 1333 (0.9992)
+w1000s500 A loci kept by 2.5 kb: 1324 of 1330 (0.9955)
+T2 (808) by w1000s500 B: 807 of 808 (0.9988)
+2.5-kb B loci kept by w1000s500: 1271 of 1278 (0.9945)
+w1000s500 B loci kept by 2.5 kb: 1260 of 1293 (0.9745)
+
+TIME w2500s2000 3.2 s (1137 windows, 3 Mb searched)
+TIME w1000s700 2.1 s (3249 windows, 3 Mb searched)
+TIME w1000s500 2.7 s (4548 windows, 5 Mb searched)
+DONE Sun Dec 13 08:47:27 MSK 2026
+== full
+chromosome NC@U@080169.1 127350028 bp; truth copies 73999
+TIME w2500s2000 139.0 s (63675 windows, 159 Mb searched)
+  alignment rows: 810948
+  rule A loci: 77613
+  rule B loci: 72969
+TIME w1000s700 94.1 s (181929 windows, 182 Mb searched)
+  alignment rows: 1024544
+  rule A loci: 78256
+  rule B loci: 73740
+TIME w1000s500 131.3 s (254700 windows, 255 Mb searched)
+  alignment rows: 1432477
+  rule A loci: 78298
+  rule B loci: 73871
+T1 by 2.5 kb B: 72128 of 73999 (0.9747)
+T2 (72128) by w1000s700 A: 71398 of 72128 (0.9899)
+2.5-kb A loci kept by w1000s700: 77581 of 77613 (0.9996)
+w1000s700 A loci kept by 2.5 kb: 77381 of 78256 (0.9888)
+T2 (72128) by w1000s700 B: 72122 of 72128 (0.9999)
+2.5-kb B loci kept by w1000s700: 72843 of 72969 (0.9983)
+w1000s700 B loci kept by 2.5 kb: 72132 of 73740 (0.9782)
+T2 (72128) by w1000s500 A: 71404 of 72128 (0.9900)
+2.5-kb A loci kept by w1000s500: 77606 of 77613 (0.9999)
+w1000s500 A loci kept by 2.5 kb: 77355 of 78298 (0.9880)
+T2 (72128) by w1000s500 B: 72126 of 72128 (1.0000)
+2.5-kb B loci kept by w1000s500: 72953 of 72969 (0.9998)
+w1000s500 B loci kept by 2.5 kb: 72154 of 73871 (0.9768)
+
+TIME w2500s2000 139.0 s (63675 windows, 159 Mb searched)
+TIME w1000s700 94.1 s (181929 windows, 182 Mb searched)
+TIME w1000s500 131.3 s (254700 windows, 255 Mb searched)
+DONE Sun Dec 13 08:54:09 MSK 2026

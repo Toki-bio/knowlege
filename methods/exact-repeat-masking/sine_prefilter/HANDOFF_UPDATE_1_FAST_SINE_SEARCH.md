@@ -33,8 +33,8 @@ Folder: https://github.com/Toki-bio/knowlege/tree/main/methods/exact-repeat-mask
 | minimap2, consensuses indexed, `-k 9 -w 1 -c -N 50 -p 0.1 -n 1 -m 20 -s 30` | 6.0 s | 0.573 | 0.982 | 0.848 | 0.640 | 0.305 | 0.135 |
 | minimap2 `-x sr -k 13 -w 5 -N 50 -c genome queries` (as proposed) | 3.3 s | 0.0001 | 0.001 | 0 | 0 | 0 | 0 |
 
-The `-x sr` command maps the 8 consensuses onto the genome: `-N 50` caps each query at 50 secondary hits (the chromosome
-holds about 74,000 copies), and the default `-f` drops the most frequent minimizers, which are the SINE ones.
+The `-x sr` command maps the 8 consensuses onto the genome, and the `sr` preset never prints secondary alignments
+(whatever `-N` says), so each consensus gives about one alignment: 0.0001 x 72,128 is about 7 copies.
 
 ### 2b. Exact 12-mer hits chained on the query diagonal (`kclust.c`, `cluster_test.sh`, `cluster.log`; whole genome)
 

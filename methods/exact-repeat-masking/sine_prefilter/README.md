@@ -62,7 +62,7 @@ Time per genome pass, one thread (6 passes ran together on a loaded 128-core ser
   - "SIMD alignment is 10-50x faster than ssearch36": ssearch36 is already SIMD Smith-Waterman; any gain comes from aligning fewer bases, not a faster aligner.
   - "the 61 % of empty windows passed is a feature": it means a window filter removes only about 10 % of windows (25 % empty x 39 % rejected), which is why window filtering is dropped.
   - "k = 10 with at least 2 hits recovers the old copies": at 65 % identity on ~150 aligned bases, P(at least one 12-mer) = 0.54 and P(at least two 10-mers) = 0.57 (Poisson), so no real gain.
-  - The suggested `minimap2 -x sr ... -N 50 genome.fa queries.fa` maps 8 consensuses onto the genome: -N caps each query at 50 secondary hits (here 1.79 M copies), and the default -f drops the most frequent minimizers, which are the SINE ones. A fair minimap2 or LAST test indexes the consensuses and streams the genome as the query.
+  - The suggested `minimap2 -x sr ... -N 50 genome.fa queries.fa` maps 8 consensuses onto the genome. Corrected 2026-12-13 after Qwen's second reply: the `sr` preset sets `NO_PRINT_2ND` (secondaries are never printed, whatever `-N`) and fixes `mid_occ` = 1000, so each consensus yields about one alignment (0.0001 x 72,128 = 7 copies). A fair minimap2 or LAST test indexes the consensuses and streams the genome as the query.
 
 ## Test 1: chain the 12-mer hits along the query diagonal (2026-12-13)
 
@@ -155,3 +155,38 @@ cost is in the 810,948 alignments, about 1.6 per window and consensus, and the p
 alignments per window. ssearch36 already uses Farrar's striped SSE2 kernel with 8-bit lanes and a 16-bit fallback; it has
 no AVX2 path. What could cut the 93 %: re-align only a small box around each hit (the score pass gives the end; a reverse
 pass gives the start), or use shorter windows (1 kb was 20 % faster than 2.5 kb on *D. valentini*, with the same loci). Not tested.
+
+## Shorter windows on the same chromosome (2026-12-13)
+
+`window_size_test.sh`, log `window_size_chr.log` (therioserver:/home/toki/tmp/sine_win/full/). The same ssearch36 command,
+8 consensuses per call, 16 threads, and the same rules A and B as above. Only the window geometry changes. Smoke test on
+NW_026647136.1: all 808 T2 copies were found with 1-kb / 300-bp windows.
+
+| windows | time | Mb searched | alignment rows | loci (rule B) | T2 (72,128) recall, rule B | 2.5-kb loci kept |
+|---|---|---|---|---|---|---|
+| 2.5 kb, 500-bp overlap (now) | 139.0 s | 159 | 810,948 | 72,969 | 1 (defines T2) | 1 |
+| 1 kb, 300-bp overlap | 94.1 s | 182 | 1,024,544 | 73,740 | 0.9999 (6 lost) | 0.9983 (126 lost) |
+| 1 kb, 500-bp overlap | 131.3 s | 255 | 1,432,477 | 73,871 | 1.0000 (2 lost) | 0.9998 (16 lost) |
+
+**Reading:** with 1-kb windows and 300-bp overlap the search runs 1.48x faster. They keep 99.99 % of T2 and 99.83 % of the
+2.5-kb loci, and add 1,608 loci the 2.5-kb run does not report (not checked yet). The 300-bp overlap is shorter than the
+longest consensus (349 bp), so the 126 lost loci are probably copies cut at a window edge; not traced. With a 500-bp
+overlap nothing is lost, but the window bank grows to 2x the chromosome and the gain is gone. Note that the real `sear` sets
+its overlap from the query length (log: "Query length = 159 bp, overlap = 127 bp"); this test used fixed geometry.
+
+## Qwen's reply to update 1 (2026-12-13), checked against our files
+
+- **Right:** the `-x sr` row is a preset artefact (`sr` never prints secondaries; minimap2 digest, parameters-and-presets.md),
+  and our earlier explanation was wrong (corrected above and in the handoff). The pigeonhole argument is right, and so is
+  the warning that `sim_ratio` mixes coverage with identity. So is the advice to re-align only the accepted hits
+  instead of the whole window.
+- **Does not hold:**
+  - "fasta36 used the library-fitted statistics": it ran with `-z 3` (`mm_last_test.sh`).
+  - "ktup 4 should reach 0.98-0.99": on *D. valentini* ktup 1-6 gave the same recall, because the loss is in fasta36's
+    width-16 banded alignment, not the seed (`projects/sine-search-strategy.md` 7.1). Not tested on the hedgehog.
+  - "the scan runs at 4.6 GCUPS, 10x below a striped kernel": the score-only scan takes 10.3 s of the 139 s; the rest is
+    re-alignment (section above).
+  - "use 20-kb windows": the time grows with window size, because each hit re-aligns its whole window (10 kb was 2.3x
+    slower than 2.5 kb on *D. valentini*; 1 kb is 1.48x faster here).
+- **Untested and cheap:** the share of transitions in the oldest copies, which decides whether RY (purine/pyrimidine)
+  seeds could work; re-binning recall by identity and coverage instead of `sim_ratio`.
