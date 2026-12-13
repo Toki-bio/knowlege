@@ -203,3 +203,28 @@ It agrees with section 3 of the handoff and adds only proposals; there are no ne
   as far as its candidate regions are shorter than the windows. That is the same lever as shorter windows (1 kb: 1.48x).
 - **The two-tier validation plan** (stratified recall, audits of skipped regions, spike-ins, downstream stability) is generic
   and agrees with ChatGPT's.
+
+## Shorter windows against sear's real geometry, and what the extra loci are (2026-12-13)
+
+Correction to the section above: the real `sear` cuts the genome into **3-kb windows with 1-kb overlap** (`seqkit sliding -s 2000
+-W 3000`, sear b9228fc line 421; the handoffs said 2.5-3 kb). The "overlap = 127 bp" in its log is the 0.8 x length rule,
+not a window overlap. Same test (`window_size_test.sh`, `VARS="3000:2000 1000:600 1000:700"`), log `window_geometry_chr.log`:
+
+| windows | time | loci (rule B) | 3-kb loci kept | loci not in the 3-kb set |
+|---|---|---|---|---|
+| 3 kb, 1-kb overlap (sear) | 190.2 s | 72,881 | 1 | – |
+| 1 kb, 400-bp overlap | 116.3 s | 73,779 | 0.9989 (77 lost) | 1,824 |
+| 1 kb, 300-bp overlap | 99.4 s | 73,740 | 0.9984 (114 lost) | 1,796 |
+
+**The loci lost with 1-kb windows** (traced for 1 kb/300 bp against 2.5 kb, 126 loci): only 6 of the 126 do not fit inside
+one 1-kb window, so edge cutting is not the main cause. 123 have raw hits in the 1-kb run, and 102 have a hit of >= 0.8
+length; the two runs drew the alignment ends differently. Not traced further.
+
+**The extra loci are mostly real copies the long windows drop** (`new_loci_check.sh`, log section in
+`window_geometry_chr.log`). Each of the 1,608 loci the 1-kb run adds to the 2.5-kb run was searched alone (+-50 bp) with the
+same command: 1,420 (88 %) pass rule B, against 1,607 of 1,608 random loci found by both runs (control). 765 have >= 80 %
+identity. They sit in crowded windows (median 24 raw hits per 2.5-kb window, against 16 for all windows). Cause, from the
+digest (`ssearch36-fasta36`, genome-scan-behaviour.md section 5, gate 2): after the best alignment in a window, a further copy is
+reported only above `repeat_thresh`, which is set from `e_cut_r` and grows with the window length. Weaker second copies in
+long windows are cut, and short windows keep them. So the production search misses about 2 % of the loci per chromosome
+that it would accept, and 1-kb windows find them while running 1.6-1.9x faster.

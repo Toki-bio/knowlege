@@ -27,7 +27,8 @@ accept() { if [ $2 = A ]; then awk -F'\t' 'BEGIN{OFS="\t"} $6>=65 && ($8-$7+1)>=
   fi | sort -k1,1 -k2,2n | bedtools merge -i -; }
 cov() { bedtools coverage -a $1 -b $2 | awk -F'\t' -v l="$3" '{n++; if($NF>=0.8) y++} END{printf "%s %d of %d (%.4f)\n", l, y, n, y/n}'; }
 
-for v in 2500:2000 1000:700 1000:500; do
+VARS=${VARS:-2500:2000 1000:700 1000:500}; set -- $VARS; BASE=w${1%:*}s${1#*:}
+for v in $VARS; do
   w=${v%:*}; s=${v#*:}; tg=w${w}s${s}
   bedtools makewindows -g g -w $w -s $s | awk -F'\t' '$3-$2>=100' > $tg.bed
   bedtools getfasta -fi chr.fa -bed $tg.bed | awk '/^>/{split(substr($0,2),a,":"); split(a[2],b,"-"); print ">" a[1] ":" b[1]; next} {print}' > $tg.fa
@@ -42,15 +43,15 @@ for v in 2500:2000 1000:700 1000:500; do
   for r in A B; do accept n_$tg.tsv $r > acc_${tg}_$r.bed; echo "  rule $r loci: $(awk 'END{print NR}' acc_${tg}_$r.bed)"; done
   rm -f part_*.fa $tg.fa
 done
-# fair truth from the 2.5-kb run (as in mm_last_test.sh)
-cov truth.bed acc_w2500s2000_B.bed "T1 by 2.5 kb B:"
-bedtools coverage -a truth.bed -b acc_w2500s2000_B.bed | awk -F'\t' 'BEGIN{OFS="\t"} $NF>=0.8{print $1,$2,$3,$4}' > truth_ss.bed
-for tg in w1000s700 w1000s500; do
+# fair truth from the base run (first of VARS)
+cov truth.bed acc_${BASE}_B.bed "T1 by base B:"
+bedtools coverage -a truth.bed -b acc_${BASE}_B.bed | awk -F'\t' 'BEGIN{OFS="\t"} $NF>=0.8{print $1,$2,$3,$4}' > truth_ss.bed
+for tg in $(for v in ${VARS#* }; do echo w${v%:*}s${v#*:}; done); do
   for r in A B; do
     cov truth_ss.bed acc_${tg}_$r.bed "T2 ($(awk 'END{print NR}' truth_ss.bed)) by $tg $r:"
-    cov acc_w2500s2000_$r.bed acc_${tg}_$r.bed "2.5-kb $r loci kept by $tg:"
-    cov acc_${tg}_$r.bed acc_w2500s2000_$r.bed "$tg $r loci kept by 2.5 kb:"
+    cov acc_${BASE}_$r.bed acc_${tg}_$r.bed "base $r loci kept by $tg:"
+    cov acc_${tg}_$r.bed acc_${BASE}_$r.bed "$tg $r loci kept by base:"
   done
 done
-rm -f chr.fa chr.fa.fai *.tab
+rm -f chr.fa chr.fa.fai
 echo; cat times.txt; echo DONE $(date)

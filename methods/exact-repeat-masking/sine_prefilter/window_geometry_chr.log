@@ -1,0 +1,36 @@
+chromosome NC@U@080169.1 127350028 bp; truth copies 73999
+TIME w3000s2000 190.2 s (63675 windows, 191 Mb searched)
+  alignment rows: 954038
+  rule A loci: 77508
+  rule B loci: 72881
+TIME w1000s600 116.3 s (212250 windows, 212 Mb searched)
+  alignment rows: 1194608
+  rule A loci: 78281
+  rule B loci: 73779
+TIME w1000s700 99.4 s (181929 windows, 182 Mb searched)
+  alignment rows: 1024544
+  rule A loci: 78256
+  rule B loci: 73740
+T1 by base B: 72122 of 73999 (0.9746)
+T2 (72122) by w1000s600 A: 71404 of 72122 (0.9900)
+base A loci kept by w1000s600: 77494 of 77508 (0.9998)
+w1000s600 A loci kept by base: 77270 of 78281 (0.9871)
+T2 (72122) by w1000s600 B: 72118 of 72122 (0.9999)
+base B loci kept by w1000s600: 72804 of 72881 (0.9989)
+w1000s600 B loci kept by base: 71955 of 73779 (0.9753)
+T2 (72122) by w1000s700 A: 71397 of 72122 (0.9899)
+base A loci kept by w1000s700: 77477 of 77508 (0.9996)
+w1000s700 A loci kept by base: 77261 of 78256 (0.9873)
+T2 (72122) by w1000s700 B: 72116 of 72122 (0.9999)
+base B loci kept by w1000s700: 72767 of 72881 (0.9984)
+w1000s700 B loci kept by base: 71944 of 73740 (0.9756)
+
+TIME w3000s2000 190.2 s (63675 windows, 191 Mb searched)
+TIME w1000s600 116.3 s (212250 windows, 212 Mb searched)
+TIME w1000s700 99.4 s (181929 windows, 182 Mb searched)
+DONE Sun Dec 13 09:08:42 MSK 2026
+
+#### new_loci_check.sh
+new: 1608 loci, 1608 with any hit, 700 pass one-HSP rule A
+ctrl: 1608 loci, 1608 with any hit, 833 pass one-HSP rule A
+535M	/home/toki/tmp/sine_win
