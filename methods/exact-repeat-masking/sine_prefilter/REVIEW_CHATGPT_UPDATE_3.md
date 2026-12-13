@@ -31,7 +31,7 @@ ChatGPT ranked first the risk that `-E 1e-6` censors the scores before sear fits
 | N runs | valid, open | the chromosome is 0.86 % N (1,093,663 bp). `shuffle()` keeps every character, so the Ns of a gap are scattered through a shuffled window. How ssearch36 scores N, and whether a hit can cross a gap, are untested |
 | Hidden cap on hits reported per library sequence | already handled | ssearch36 lists only about 47-50 k library sequences per query. sear splits any part above `SEAR_MAX_SEQS` = 25,000 windows into pieces (`sear` lines 586-602) |
 | Window order changes the cut | known | update 2. Name-sorted, coordinate-based sampling is still to be tested |
-| Thread count | open | not tested. Earlier repeat runs gave identical BEDs, but all with the same thread count |
+| Thread count | done 2026-12-13 | 1, 4, 8, 16, 32 threads: 0 of 24 output files differ from a 16-thread run, cuts identical (SINEderella docs/WINDOW_SIZE.md) |
 | Very short terminal windows | band safe (0.52 bit at most); calibration effect untested | update 3, fact 4 |
 | `-Q` | agreed, not a scoring option | - |
 | Timing: measure per stage and per process before calling round 1 noise | agreed, open | - |
