@@ -136,3 +136,22 @@ claim "`-z 1` gives the same loci on the depleted bank" held on *D. valentini*, 
 rescue at `-z 11` the time equals regular mode (the rescue scans nearly the same bases) and 1,336 regular loci (1.8 %) are
 still missed; 441 of the 998 missed entirely lie within 300 bp of a found locus (minus-bank edge cut), the rest are not traced.
 Fast mode is on a branch only; the run's sear (b9228fc) has no `--mode`, so no finished run is affected.
+
+## Where ssearch36 spends its time on the hedgehog (2026-12-13)
+
+Asked by ChatGPT's review of update 1 (it proposed SWIPE, Parasail 8-bit or GPU Smith-Waterman to make each scanned base
+cheaper). Same chromosome, the same 63,675 windows, the 8 consensuses in one call per part, 16 threads, `-z 3 -E 1e-6`
+(therioserver:/home/toki/tmp/sine_split/, script `sf_check.sh` in the session; window files deleted):
+
+| ssearch36 output | time |
+|---|---|
+| alignments (`-m 8C`, as sear runs it): 810,948 alignment rows | 139.1 s |
+| scores only (`-d 0 -b 100000`): the SIMD scan alone | 10.3 s |
+
+**Reading:** the SIMD score scan is 7 % of the time; 93 % is the scalar re-alignment that ssearch36 does for every reported hit
+over the whole window (`sw_walign`, digest `ssearch36-fasta36`). The same split was 50 of 400 s on *D. valentini*
+(`projects/sine-search-strategy.md` section 6). So a faster scan (SWIPE, Parasail, GPU) can save at most about 7 % here. The
+cost is in the 810,948 alignments, about 1.6 per window and consensus, and the production search does need several
+alignments per window. ssearch36 already uses Farrar's striped SSE2 kernel with 8-bit lanes and a 16-bit fallback; it has
+no AVX2 path. What could cut the 93 %: re-align only a small box around each hit (the score pass gives the end; a reverse
+pass gives the start), or use shorter windows (1 kb was 20 % faster than 2.5 kb on *D. valentini*, with the same loci). Not tested.
