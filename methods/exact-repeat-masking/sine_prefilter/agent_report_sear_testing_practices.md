@@ -80,3 +80,7 @@ Thresholds are my proposals, not settled facts. "Hedgehog" = *Erinaceus europaeu
 - `sear_multi` and `benchmark_sear.sh` (single against multi-query comparison): the script header read only; no stored result found.
 
 STATE: done. Report complete, ten tests listed, nothing run on a server, no repository changed, no commit or push.
+
+## Results (2026-12-13)
+
+Tests 1-3 were run on the hedgehog chromosome NC_080169.1. Results: SINEderella branch `sear-window-size`, `docs/WINDOW_SIZE.md`, section "Tests 1-3 of the testing plan" (https://github.com/Toki-bio/SINEderella/blob/sear-window-size/docs/WINDOW_SIZE.md).
