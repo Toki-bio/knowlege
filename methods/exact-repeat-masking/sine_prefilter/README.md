@@ -243,3 +243,9 @@ one call, my acceptance rules, no sear cut). The real `sear` (SINEderella branch
 
 What holds: 1-kb windows are 1.6x faster with the same loci. sear's per-query cut is unstable: it moves 2-6 bits with
 the window size and with the genome region that the 2,000 shuffled windows come from, and 2 bits moved one family by 5 %.
+
+## Handoff for a fresh, independent attempt (2026-12-13)
+
+Private repository https://github.com/Toki-bio/sear-speed-handoff (local C:\work\sear-speed-handoff): the question, chromosome
+NC_080169.1, the 8 queries, main sear and its 76,079 reference loci, for a Claude session without our context. Its
+`run_reference.sh` reproduced 76,079 of 76,079 loci on therioserver (336 s, 16 threads). No result from it yet.
