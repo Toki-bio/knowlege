@@ -122,6 +122,38 @@ fixes, because a correct fix can break a neighbour no task looked at.
 
 The scripts of this run: [glm-audit-pipeline/](glm-audit-pipeline/README.md).
 
+## Two independent sessions checking each other (literature digest, 2026-12-13)
+
+Question: how should two Claude sessions (different accounts, one shared private Git repository) exchange work so that
+each checks the other? Sources opened 2026-12-13; quotes verbatim.
+
+- **Anthropic, multi-agent research system** (engineering post, read in full via fetch). Agents store work outside the
+  conversation: "Subagents call tools to store their work in external systems, then pass lightweight references back to
+  the coordinator." On judging: "evaluate whether it achieved the correct final state" rather than the process. Limit:
+  "LLM agents are not yet great at coordinating and delegating to other agents in real time".
+  <details><summary>More</summary>Orchestrator-worker design; each subagent brief needs an objective, output format, tools and task
+  boundaries (vague briefs led to duplicated searches); multi-agent runs used about 15x the tokens of chat. Weakness: a
+  vendor's description of its own product, no controlled comparison published.</details>
+- **Claude Code best practices** (code.claude.com/docs/en/best-practices, read in full). "A second session is also the
+  easiest independent reviewer you can get." "A fresh reviewer does help, because it hasn't seen your reasoning". Warning:
+  "A reviewer that's asked to find problems will always find *something*."
+  <details><summary>More</summary>Reviewer gets a definition of done (a SPEC file) to compare against; read-only reviewer
+  enforced by tool limits rather than prompt. Weakness: practice advice, no measurements given.</details>
+- **Cemri et al. 2025, "Why Do Multi-Agent LLM Systems Fail?"** (NeurIPS 2025; abstract only),
+  DOI [10.48550/arXiv.2503.13657](https://doi.org/10.48550/arXiv.2503.13657). 1,600+ annotated traces from 7 frameworks,
+  14 failure modes in 3 groups: system design, inter-agent misalignment, task verification.
+  <details><summary>More</summary>Per-mode definitions not read (abstract only): source request, full text section 3.</details>
+- **Choi, Zhu, Li 2025, "Debate or Vote"** (NeurIPS 2025 spotlight; abstract only),
+  DOI [10.48550/arXiv.2508.17536](https://doi.org/10.48550/arXiv.2508.17536): "Majority Voting alone accounts for most of
+  the performance gains typically attributed to MAD" (multi-agent debate).
+  <details><summary>More</summary>Several 2026 preprints found by search (not opened) report agents abandoning correct answers to join
+  a majority; listed as unchecked. Weakness: benchmark question answering, not multi-hour research tasks; whether it
+  transfers to two sessions doing separate runs is not tested.</details>
+
+What this means for the two-session setup: keep the sessions' answers independent and compare final results (vote,
+not debate); exchange files and references, not reasoning; a check tests a stated claim against a rerun, not an open
+search for problems. Applied in https://github.com/Toki-bio/sear-speed-handoff `PROTOCOL.md` (private).
+
 ## Sources
 
 - [RULER effective length, survey table (arXiv 2503.17407)](https://arxiv.org/pdf/2503.17407)
