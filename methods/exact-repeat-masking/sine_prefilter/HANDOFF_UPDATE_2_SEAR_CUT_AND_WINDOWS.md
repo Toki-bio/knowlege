@@ -36,9 +36,11 @@ Full record with every number: `docs/WINDOW_SIZE.md` in the SINEderella reposito
 | 1 kb, 300-bp overlap | 1.9x faster (plain ssearch36 test, update 1) | 114 loci lost | overlap shorter than the longest query (349 bp) |
 | 1 kb, 500-bp overlap | no gain (plain ssearch36 test, update 1) | nothing lost | windows add up to 2x the genome |
 
-- **The overlap must be longer than the longest query.** A copy is accepted only if one window holds >= 80 % of the query
-  length. So the right overlap depends on query length, and for longer SINEs 1-kb windows gain less. sear now warns when
-  a query is longer than the overlap. We have not tested queries longer than 349 bp with 1-kb windows.
+- **The overlap depends on query length** (corrected after the reviews, 2026-12-13). A copy is accepted only if one window
+  holds a hit of >= 80 % of the query length. A copy of genomic span s needs an overlap of at least 1.6 L - s: 0.6 L for a
+  full-length copy, 0.8 L for the shortest accepted one (s = 0.8 L). The first version said the overlap must exceed L, which
+  is conservative. sear still warns when a query is longer than the overlap. We have not tested queries longer than 349 bp
+  with 1-kb windows.
 - **Correction to update 1:** there, plain ssearch36 with 1-kb windows found 1,824 extra loci, and we blamed ssearch36's
   `repeat_thresh` gate. In the real sear, with the cut held equal, 1-kb windows add only 21 loci. A looser `e_cut_r` in
   3-kb windows recovers none. So that explanation does not hold for sear.
@@ -113,7 +115,7 @@ Full record with every number: `docs/WINDOW_SIZE.md` in the SINEderella reposito
    for whole-number scores with the low tail unreported (a censored likelihood that treats the scores as discrete, a
    generalised extreme value fit)? About 1.7 bits of spread remains. What is the right target: a fixed spread in bits, or
    a fixed share of loci?
-3. **Window overlap.** The overlap has to exceed the query length because of the >= 80 % rule. Is there a layout that
+3. **Window overlap.** The overlap has to be at least about 0.8 x the query length because of the >= 80 % rule. Is there a layout that
    decouples the two, for example joining hits across adjacent windows before the length rule, so that short windows
    work for long queries?
 4. **Raw score cost.** Is there a cheaper exact way to get the raw SW score from `-m 8C` columns? Matches from identity x
