@@ -112,3 +112,27 @@ they reach 57-73 % of what ssearch36 finds; Qwen's expected ">= 99 % recall" fai
 11x slower than ssearch36. fasta36 is 14x faster than ssearch36 here but keeps only 92 % (75 % of the unassigned copies), much
 less than on *D. valentini* (99.7 %, `projects/sine-search-strategy.md`): the hedgehog has far more old copies. That is
 why `sear --mode fast` adds an ssearch36 rescue round; its gain on the hedgehog was not measured here.
+
+## `sear --mode fast` on the same hedgehog chromosome (2026-12-13)
+
+`sear_fast_test.sh`, log `sear_fast_chr.log` (therioserver:/home/toki/tmp/sine_fast/full/). The real `sear`, each of the 8
+consensuses searched alone (as SINEderella step 1 does), chromosome NC_080169.1, 16 threads. fr and ff are the same script
+(branch fast-mode-2, e20eb0b, 2026-11-01) and differ only in the mode; cur is the sear of the run itself (b9228fc). Loci =
+hits of all consensuses merged; recall = copy >= 80 % covered. Smoke test on NW_026647136.1 (2.3 Mb): all three find 806 of
+the 808 T2 copies.
+
+| run | time | loci | T1 (73,999 run copies) | T2 (72,128) | regular (fr) loci kept |
+|---|---|---|---|---|---|
+| fr: regular (ssearch36 `-z 11` every round) | 209 s | 75,175 | 0.9938 | 0.9973 | 1 |
+| ff: fast (fasta36 round 1, ssearch36 `-z 1` rescue) | 161 s | 70,900 | 0.9380 | 0.9471 | 0.924 |
+| ff11: fast, rescue round at `-z 11` (scratch copy, one line changed) | 204 s | 74,660 | 0.9882 | 0.9921 | 0.982 |
+| cur: the run's sear (`-z 3` + shuffled cut, pieces of 25,000) | 257 s | 76,079 | 0.9940 | 0.9975 | – |
+
+**Reading:** on the hedgehog fast mode is not lossless and not faster. The loss is in family e1 (e1-2: 17,283 regular hits,
+8,283 fast): fasta36 claims only about half of its copies, and the ssearch36 rescue round at `-z 1` finds almost nothing,
+because `-z 1` fits the statistics to the library's own scores and the windows are full of the query family. Direct check on
+the same 3,184 windows: e1-2 and e2-1 give 0 hits at `-z 1` against 1,521 and 4,507 accepted hits at `-z 11`. The 2026-10
+claim "`-z 1` gives the same loci on the depleted bank" held on *D. valentini*, where copies are sparse, not here. With the
+rescue at `-z 11` the time equals regular mode (the rescue scans nearly the same bases) and 1,336 regular loci (1.8 %) are
+still missed; 441 of the 998 missed entirely lie within 300 bp of a found locus (minus-bank edge cut), the rest are not traced.
+Fast mode is on a branch only; the run's sear (b9228fc) has no `--mode`, so no finished run is affected.

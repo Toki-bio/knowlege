@@ -1,0 +1,59 @@
+chromosome NC@U@080169.1 127350028 bp; /home/toki/miniforge3/envs/sinederella/bin/ssearch36
+/home/toki/miniforge3/envs/sinederella/bin/fasta36
+8 consensuses
+truth copies T1: 73999
+TIME fr 209.0 s
+TIME ff 161.1 s
+TIME cur 257.4 s
+fr: 217826 merged hits over consensuses, 75175 loci
+ff: 197983 merged hits over consensuses, 70900 loci
+cur: 222629 merged hits over consensuses, 76079 loci
+
+== recall (copy/locus >= 80 % covered)
+T1 by fr: 73540 of 73999 (0.9938)
+T2 by fr: 71933 of 72128 (0.9973)
+T1 by ff: 69411 of 73999 (0.9380)
+T2 by ff: 68314 of 72128 (0.9471)
+T1 by cur: 73557 of 73999 (0.9940)
+T2 by cur: 71948 of 72128 (0.9975)
+fr loci covered by ff: 69449 of 75175 (0.9238)
+ff loci covered by fr: 70295 of 70900 (0.9915)
+cur loci covered by ff: 69359 of 76079 (0.9117)
+cur loci covered by fr: 74930 of 76079 (0.9849)
+fr loci missed by ff (coverage < 0.8), first 20:
+NC@U@080169.1	3083	3278	0	0	195	0.0000000
+NC@U@080169.1	7800	7943	0	0	143	0.0000000
+NC@U@080169.1	26054	26211	0	0	157	0.0000000
+NC@U@080169.1	62205	62383	0	0	178	0.0000000
+NC@U@080169.1	68339	68511	0	0	172	0.0000000
+NC@U@080169.1	73755	74046	1	156	291	0.5360824
+NC@U@080169.1	94859	95087	0	0	228	0.0000000
+NC@U@080169.1	95735	96136	1	284	401	0.7082294
+NC@U@080169.1	137737	138090	1	203	353	0.5750708
+NC@U@080169.1	163560	163677	0	0	117	0.0000000
+NC@U@080169.1	197869	197995	0	0	126	0.0000000
+NC@U@080169.1	201592	201763	0	0	171	0.0000000
+NC@U@080169.1	230607	230837	1	182	230	0.7913043
+NC@U@080169.1	239973	240120	0	0	147	0.0000000
+NC@U@080169.1	269877	270028	0	0	151	0.0000000
+NC@U@080169.1	343122	343282	0	0	160	0.0000000
+NC@U@080169.1	362194	362349	1	113	155	0.7290323
+NC@U@080169.1	407362	407495	0	0	133	0.0000000
+NC@U@080169.1	420676	420872	0	0	196	0.0000000
+NC@U@080169.1	452068	452319	0	0	251	0.0000000
+
+TIME fr 209.0 s
+TIME ff 161.1 s
+TIME cur 257.4 s
+DONE Sun Dec 13 08:28:11 MSK 2026
+
+#### zt (same 3,184 windows, -z 11 vs -z 1) and ff11 (rescue round at -z 11) were run by hand; outputs:
+e1-1 len 159 -z 11: rows 1903, pass id65+len0.8 943
+e1-1 len 159 -z 1: rows 238, pass id65+len0.8 233
+e1-2 len 175 -z 11: rows 4850, pass id65+len0.8 1521
+e1-2 len 175 -z 1: rows 0, pass id65+len0.8 0
+e2-1 len 196 -z 11: rows 6863, pass id65+len0.8 4507
+e2-1 len 196 -z 1: rows 0, pass id65+len0.8 0
+TIME ff11 204.3 s
+ff11 loci 74660; fr loci not covered by ff11: 1336
+580M	/home/toki/tmp/sine_fast
