@@ -37,9 +37,15 @@ points that are checkable or new, each followed by the check (->). GLM's reading
       >= 0.8 L. Example: 72.08 % identity, 157 bp, 63.3 bits (about 131 raw), where an ungapped alignment would score
       about 389.
     - Every query shows the same: e2-3longB 1,975 of 11,552 loci below its floor of 517 raw.
-    - So either ssearch36's identity column leaves gap columns out, or sear's merge reports the highest identity and the
-      longest length from different hits. `bedtools merge ... -o max` takes each column's maximum separately, and the
-      filter `$7 >= Homology && $4 >= flen` is applied to the merged row. Which of the two holds is not yet checked.
+    - **Test 1 (2026-12-13, therioserver `/home/toki/tmp/sear_idtest/idt.sh`):** 298 of these loci (evenly sampled) were
+      searched again (+-50 bp, same command, `-m 8CB`). ssearch36's identity column is 100 M / (M + X): it **leaves gap
+      columns out** (345 of 345 hits agree with that, 10 with 100 M / alignment length, those 10 being ungapped). The
+      length column does include gap columns. Every one of the 298 loci rests on one hit that passes both filters itself;
+      none needs hits merged. The passing hits score 92-235 raw (median 143). Example: identity 72.66, length 138, 35
+      mismatches, 10 single-base gaps (identity counting gaps would be 67.39).
+    - So the merge does not mix hits. The floor fails because the 65 % identity rule ignores gaps: a hit with many gaps
+      passes it at a low score. This is a property of sear's filter worth knowing; whether gaps should count is a design
+      question for the owner.
     - Either way the cut does clip accepted loci, as the cut-rule comparison already showed (e1-1 loci change up to 15 %
       with the cut).
 - **Qwen, "+5/-4 scores are matched to about 65 % identity":** ln(4p) / ln(4(1-p)/3) = -5/4 gives p = 0.65.
@@ -47,8 +53,9 @@ points that are checkable or new, each followed by the check (->). GLM's reading
   lower floor would also need other scores (for example +4/-3).
 - **Qwen, "identity rounding gives errors of +-9 raw" in the formula from the identity column:**
   -> This assumes identity is printed to 0.1 %. ssearch36 prints 2 decimals (for example 89.31), which gives the match
-  count exactly for alignments shorter than about 10,000 bp. The open point is the one above: whether the identity counts
-  gap columns. The formula is only exact if it does.
+  count exactly for alignments shorter than about 10,000 bp. But test 1 shows the identity leaves gap columns out, so the
+  formula M = identity x length is wrong for gapped hits. An exact route from `-m 8C` would be M = X x identity / (100 -
+  identity), then G = length - M - X; it fails when X = 0. Not tested; BTOP stays the safe source.
 - **Qwen, "the residual 1.66-bit spread is 2-3x the simulated least-squares spread, so composition mixture":**
   -> Possible. Our replicates mix file orders (different windows) with seeds. Untested; a per-GC-bin fit would show it.
 - **Qwen, "sample the calibration windows by genomic coordinate, cached, to remove the file-order effect":**
@@ -64,8 +71,7 @@ points that are checkable or new, each followed by the check (->). GLM's reading
 
 ## Proposed tests collected (none run yet)
 
-1. Does sear's identity exclude gap columns, or does the merge mix hits? (decides Qwen's floor and the identity-column
-   formula). Cheap: BTOP of the example loci.
+1. Done (test 1 above): the identity excludes gap columns; the merge does not mix hits.
 2. A per-locus acceptance rule on one hit, against the current max-per-column merge: how many loci change.
 3. Discrete Gumbel likelihood, with censoring (ChatGPT) or without censoring (permissive E, Qwen), and L-moments, on the
    saved replicates.
