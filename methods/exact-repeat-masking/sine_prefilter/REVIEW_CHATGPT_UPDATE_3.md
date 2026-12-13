@@ -40,5 +40,5 @@ ChatGPT ranked first the risk that `-E 1e-6` censors the scores before sear fits
 
 - No new finding. Its one high-priority claim (E censoring) is refuted, and its hit-cap concern was already handled
   in the code.
-- Useful as a checklist. Still open: N handling in the null and across gaps, thread determinism, a robust estimator,
+- Useful as a checklist. N handling and thread determinism tested since (no effect found). Still open: a robust estimator,
   reporting of gap fraction, and per-stage timing.
