@@ -190,3 +190,16 @@ its overlap from the query length (log: "Query length = 159 bp, overlap = 127 bp
     slower than 2.5 kb on *D. valentini*; 1 kb is 1.48x faster here).
 - **Untested and cheap:** the share of transitions in the oldest copies, which decides whether RY (purine/pyrimidine)
   seeds could work; re-binning recall by identity and coverage instead of `sim_ratio`.
+
+## Qwen's second reply to update 1 (2026-12-13), checked against our files
+
+It agrees with section 3 of the handoff and adds only proposals; there are no new facts to check. Against what we have measured:
+- **blastn word 7:** measured on *D. valentini* in 2026-10. With the default 2/-3 scoring it kept 0.79 of the 60-70 % identity
+  bin, and 0.87 with 1/-1 scoring (`projects/sine-search-strategy.md` 7). Not lossless.
+- **"fasta36's losses may not be the seed":** consistent with 7.1 there (ktup 1-6 give the same recall; the loss is the
+  banded alignment). Its statistics were `-z 3`, not library-fitted.
+- **Weight-8 spaced-seed two-hit prefilter and SIMD (Parasail/SSW) benchmark:** the scan is 7 % of ssearch36's time here, and
+  the re-alignment cost grows with hits x target length. A prefilter that keeps every copy keeps every hit, so it helps only
+  as far as its candidate regions are shorter than the windows. That is the same lever as shorter windows (1 kb: 1.48x).
+- **The two-tier validation plan** (stratified recall, audits of skipped regions, spike-ins, downstream stability) is generic
+  and agrees with ChatGPT's.
