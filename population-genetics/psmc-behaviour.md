@@ -39,7 +39,7 @@ is the number of recombinations (about: stretches) expected in that interval (`a
 least about 10 per parameter. **Before reading any curve, drop the steps below that.** This removes unsupported
 spikes, not biased input.
 
-## One observed case (talpid moles and desmans, public reads, 2026-12; re-analysis in progress)
+## One observed case (talpid moles and desmans, public reads, 2026-12)
 
 | *Scalopus aquaticus* comparison | Support in youngest steps | Largest relative size |
 |---|---|---|
@@ -64,3 +64,16 @@ without them it uses depth >= 3 and no maximum.
   effect to increased recent population sizes." (Li & Durbin, supplement 1.2)
 
 **Interactive toy** (flat true history, damage the data and watch the curve): <https://toki-bio.github.io/zooinformatics_course/lessons/04-demography/#s03-br-h>
+
+## A hump on the animal's own assembly: what was tried (*Scalopus aquaticus*, 2026-12)
+
+| Change to the input | Effect on the hump |
+|---|---|
+| Stricter depth filter, duplicates marked, mapping quality 30 | none |
+| Repeats masked | lower peak, but random masking of the same size lowers it as much |
+| Heterozygote-free stretches of 100 kb or more hidden (12 % of windows) | none; only the youngest step rises (control: same blocks hidden at random) |
+| Three `-p` patterns | none |
+
+- Masking part of each window with `seqtk seq -M` leaves windows "called" with fewer sites, so fewer contain a heterozygote and
+  the whole curve shrinks. Always compare with a random mask of the same size.
+- A hump that survives all of this is in the data. One genome cannot tell growth and crash from population subdivision.
