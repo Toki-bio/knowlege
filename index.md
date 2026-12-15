@@ -12,6 +12,7 @@ Method pages: [TE annotation pipelines read from source: EarlGrey, RepeatModeler
 ## Literature digests
 
 Catalogues of published papers, with verbatim quotes, DOIs and a note on whether each paper was read in full or as abstract only.
+- [GABA-transaminase deficiency (*ABAT*): published patients and variants](genomics/gaba-transaminase-deficiency-abat/) — 18 sources (8 in full text): every published family and variant, apparent homozygosity that was an exon deletion (Tsuji 2010), how a founder allele was argued from a 4.5-Mb homozygous region (Alammary 2026), functional tests, markers
 - [Mourning gecko (*Lepidodactylus lugubris*): diploid and triploid clones, hybrid origin](genomics/lepidodactylus-lugubris-ploidy/) — parthenogenetic clone complex (3n = 66 triploids, *L. moestus* maternal ancestor, new triploids from diploid clone × male), what this means for genome ploidy checks, demography and duplicated BUSCOs; 8 sources, abstract only, one contradiction marked (compiled 2026-12-11).
 - [Two independent AI sessions checking each other](software/llm-orchestration-limited-context.md#two-independent-sessions-checking-each-other-literature-digest-2026-12-13) — shared files and references instead of messages, fresh reviewer without the other side's reasoning, majority vote over debate, checks of stated claims only; 4 sources (2 read in full, 2 abstract only) (compiled 2026-12-13).
 
