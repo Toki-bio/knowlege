@@ -10,6 +10,14 @@ type: literature-digest
 
 GABA is gamma-aminobutyric acid, the main inhibitory neurotransmitter. GABA-transaminase (gene *ABAT*, chromosome 16) breaks it down. Deficiency (OMIM 613163) is a recessive disease with early encephalopathy, hypotonia, seizures, excessive sleep and movement disorder. Alammary 2026 counts "at least 17 cases" before its own three.
 
+<!-- lit-index:start -->
+<nav class="lit-index" markdown="0">
+<h2 id="index-of-works">Index of works (8)</h2>
+<p class="lit-index-sec">Sources read in full text</p>
+<ol><li value="1"><a href="#src-1">Alammary et al. 2026 - Three siblings, nonsense variant, founder effect proposed</a></li><li value="2"><a href="#src-2">Tsuji et al. 2010 - Japanese infant; apparent homozygosity was an exon deletion</a></li><li value="3"><a href="#src-3">Besse et al. 2015 - Mexican siblings; <em>ABAT</em> is also needed for mitochondrial DNA</a></li><li value="4"><a href="#src-4">Besse et al. 2016 - Milder case; variants tested in cells</a></li><li value="5"><a href="#src-5">Hegde et al. 2019 - Two brothers from India, survival to adulthood</a></li><li value="6"><a href="#src-6">Oshi et al. 2021 - Neonate of first-cousin parents</a></li><li value="7"><a href="#src-7">Kennedy et al. 2019 - Plasma and urine markers</a></li><li value="8"><a href="#src-8">Yasir et al. 2023 - Computer modelling of known variants</a></li></ol>
+</nav>
+<!-- lit-index:end -->
+
 ## What the literature shows, in short
 
 - **Variants are private to families.** Each report below has its own variant or pair of variants; I found no variant shared by unrelated families in the sources read, except that Kennedy 2019 re-describes patients of Besse 2015 and 2016 (same genotypes).
@@ -39,7 +47,11 @@ Variant names are copied as each paper wrote them (older papers use transcript N
 
 Koenig 2017 describes a series of 10 patients; its patient table was not accessible, so overlap with the rows above is not resolved.
 
-## 1. Alammary et al. 2026: three siblings, nonsense variant, founder effect proposed
+## Sources read in full text
+
+<hr class="entry-sep" id="src-1">
+
+### Alammary et al. (2026). Three siblings, nonsense variant, founder effect proposed
 
 Alammary D. et al. 2026. Identification of Additional Cases of Severe Neonatal GABA-Transaminase Deficiency. *JIMD Reports* 67. [doi:10.1002/jmd2.70069](https://doi.org/10.1002/jmd2.70069) (PMC12820413, CC BY). Read in full.
 
@@ -59,7 +71,9 @@ Three siblings with severe neonatal disease and early death, all homozygous for 
 
 **Weaknesses and contradictions:** the founder claim rests on one family; the microarray data are "not shown"; no carrier screening in the community; the authors write "Further evidence is needed to prove this".
 
-## 2. Tsuji et al. 2010: Japanese infant; apparent homozygosity was an exon deletion
+<hr class="entry-sep" id="src-2">
+
+### Tsuji et al. (2010). Japanese infant; apparent homozygosity was an exon deletion
 
 Tsuji M. et al. 2010. A new case of GABA transaminase deficiency facilitated by proton MR spectroscopy. *Journal of Inherited Metabolic Disease* 33: 85-90. [doi:10.1007/s10545-009-9022-9](https://doi.org/10.1007/s10545-009-9022-9) (PMC2828554, CC BY-NC). Read in full.
 
@@ -77,7 +91,9 @@ Third patient (second family) described. Raised GABA in the basal ganglia on pro
 
 **Weaknesses and contradictions:** none found.
 
-## 3. Besse et al. 2015: Mexican siblings; *ABAT* is also needed for mitochondrial DNA
+<hr class="entry-sep" id="src-3">
+
+### Besse et al. (2015). Mexican siblings; *ABAT* is also needed for mitochondrial DNA
 
 Besse A. et al. 2015. The GABA transaminase, ABAT, is essential for mitochondrial nucleoside metabolism. *Cell Metabolism* 21: 417-427. [doi:10.1016/j.cmet.2015.02.008](https://doi.org/10.1016/j.cmet.2015.02.008) (PMC4757431, author manuscript). Read in full.
 
@@ -93,7 +109,9 @@ Two affected siblings homozygous for a missense variant. The paper shows that th
 
 **Weaknesses and contradictions:** none found. No statement on carrier frequency in the population of origin.
 
-## 4. Besse et al. 2016: milder case; variants tested in cells
+<hr class="entry-sep" id="src-4">
+
+### Besse et al. (2016). Milder case; variants tested in cells
 
 Besse A. et al. 2016. Personalized medicine approach confirms a milder case of ABAT deficiency. *Molecular Brain* 9. [doi:10.1186/s13041-016-0273-8](https://doi.org/10.1186/s13041-016-0273-8) (PMC5131463, CC BY). Read in full.
 
@@ -109,7 +127,9 @@ Boy of European ancestry, parents not related, no seizures at 18 months. Two mis
 
 **Weaknesses and contradictions:** none found.
 
-## 5. Hegde et al. 2019: two brothers from India, survival to adulthood
+<hr class="entry-sep" id="src-5">
+
+### Hegde et al. (2019). Two brothers from India, survival to adulthood
 
 Hegde A.U. et al. 2019. GABA Transaminase Deficiency With Survival Into Adulthood. *Journal of Child Neurology* 34: 216-220. [doi:10.1177/0883073818823359](https://doi.org/10.1177/0883073818823359) (PMC7292229, author manuscript). Read in full.
 
@@ -125,7 +145,9 @@ Brothers aged 21 and 15 years with intractable epilepsy and movement disorder; b
 
 **Weaknesses and contradictions:** no population frequency and no discussion of founder origin found in the text.
 
-## 6. Oshi et al. 2021: neonate of first-cousin parents
+<hr class="entry-sep" id="src-6">
+
+### Oshi et al. (2021). Neonate of first-cousin parents
 
 Oshi A. et al. 2021. GABA transaminase deficiency. Case report and literature review. *Clinical Case Reports* 9: 1295-1298. [doi:10.1002/ccr3.3753](https://doi.org/10.1002/ccr3.3753) (PMC7981681, CC BY). Read in full.
 
@@ -140,7 +162,9 @@ Neonate with epileptic encephalopathy, homozygous p.Gly106Ser, which also alters
 
 **Weaknesses and contradictions:** writes that Jaeken 1984 described "two consanguineous sibs", while the abstract of Medina-Kauwe 1999 ([doi:10.1023/a:1005500122231](https://doi.org/10.1023/a:1005500122231)) speaks of "a single Flemish child" documented until then; the 1984 abstract mentions a girl and a brother who died at one year. The 1984 paper was not read in full.
 
-## 7. Kennedy et al. 2019: plasma and urine markers
+<hr class="entry-sep" id="src-7">
+
+### Kennedy et al. (2019). Plasma and urine markers
 
 Kennedy A.D. et al. 2019. 2-Pyrrolidinone and Succinimide as Clinical Screening Biomarkers for GABA-Transaminase Deficiency: Anti-seizure Medications Impact Accurate Diagnosis. *Frontiers in Neuroscience* 13: 394. [doi:10.3389/fnins.2019.00394](https://doi.org/10.3389/fnins.2019.00394) (PMC6517487, CC BY). Read in full. Corrigendum [doi:10.3389/fnins.2019.01344](https://doi.org/10.3389/fnins.2019.01344) not read.
 
@@ -156,7 +180,9 @@ Four patients. 2-pyrrolidinone and succinimide are raised and can serve as scree
 
 **Weaknesses and contradictions:** the second homozygous variant in patient 4 shows that a child of related parents can carry more than one candidate; the paper does not resolve its contribution.
 
-## 8. Yasir et al. 2023: computer modelling of known variants
+<hr class="entry-sep" id="src-8">
+
+### Yasir et al. (2023). Computer modelling of known variants
 
 Yasir M. et al. 2023. Computational Exploration of the Effects of Mutations on GABA Aminotransferase in GABA Aminotransferase Deficiency. *International Journal of Molecular Sciences* 24: 10933. [doi:10.3390/ijms241310933](https://doi.org/10.3390/ijms241310933) (PMC10342115, CC BY). Read for its list of variants only.
 
@@ -164,7 +190,7 @@ Yasir M. et al. 2023. Computational Exploration of the Effects of Mutations on G
 
 **Weaknesses and contradictions:** modelling only, no measurements.
 
-## 9. Abstract-only sources
+## Abstract-only sources
 
 - Jaeken J. et al. 1984. *Neuropediatrics* 15: 165-169. [doi:10.1055/s-2008-1052362](https://doi.org/10.1055/s-2008-1052362). First description: a girl with raised GABA in cerebrospinal fluid (4.8 against 0.04-0.12 µmol/l in controls) and deficient liver enzyme; a brother with a similar picture had died at one year.
 - Medina-Kauwe L.K. et al. 1998. *Neurobiology of Disease* 5: 89-96. [doi:10.1006/nbdi.1998.0184](https://doi.org/10.1006/nbdi.1998.0184). First variant, R220K. "Although some patients are the offspring of consanguineous marriages, most are not."
