@@ -595,6 +595,94 @@ Discrepancies to keep in mind: *E. macularius* is 42.18% in 2016 and 47.98% in t
 
 Alföldi 2011 Supplementary Table 8; Vonk 2013 SI Appendix; Castoe 2013 SI Table S6; Castoe 2011 GBE; Liu 2015 Supplementary Tables 7–8; Georges 2015 clade-level LINE split; Koochekian 2022 Supplementary Table S3; Ludington 2023 Table S6 and Fig. 2; Kolora 2019 supplementary numbers; Gemmell 2020 extended data; Green 2014 Supplementary Table S7; Shaffer 2013; and assembly-based LINE totals for *Podarcis*, *Zootoca*, *Varanus*, *Heloderma*, *Thamnophis*, *Crotalus*, *Sceloporus*, skinks and chameleons (CR1 only is available for most through Gable Table S1).
 
+## LINE repertoire: which LINE clades are present in which squamate lineage
+
+Compiled 2026-12-15 from full text parsed from Europe PMC (Ruggiero & Boissinot 2020; Gable 2024; Suh 2014/2015; Ivancevic 2016; Pasquesi 2018; Tollis & Boissinot 2013; Ruggiero 2017; Boissinot & Sookdeo 2016; Chalopin 2015; Gemmell 2020 and Alföldi 2011, the last two read only for LINE sentences). Cells marked **(S)** come from a fetch-tool summary, not raw text, so treat them as lower confidence: Walsh 2013, Ivancevic 2018, Castoe 2013, Kojima 2020, and Novick 2009 (abstract only). **NS** means not stated in the pages read. Absence of a clade in this table is not evidence of absence from the genome.
+
+**Coverage in one line.** *Anolis carolinensis* is the only squamate with a full clade-by-clade LINE description. For all other lineages the sources give CR1 (Gable 2024), a few BovB statements, and the three-family summary of Pasquesi 2018. Per-species LINE clade calls sit in supplements that were not obtained.
+
+**Citation corrections found on the way.**
+
+- Ruggiero & Boissinot 2020 is *Mobile DNA* 11:14, DOI 10.1186/s13100-020-00209-9 (PMC7140322). The DOI 10.1186/s13100-020-00212-0 belongs to Dupeyron et al. (pogo) and must not be used for it.
+- Ruggiero & Boissinot 2020 is not a multi-lineage squamate study: its 193 consensus sequences come from recently active families (< 5% divergence) in 14 mammals, *Anolis carolinensis*, *Xenopus* and 5 fish; the only squamate is *Anolis*.
+- Suh et al. was published online in 2014 (DOI 10.1093/gbe/evu256) and appears as GBE 7(1); Gable cites it as 2015.
+- Kórdis & Gubensek: *Eur J Biochem* 246:772 (1997), *Toxicon* 36:1585 (1998), *PNAS* 95:10704 (1998, "Unusual horizontal transfer of a LINE between distant vertebrate classes"); only titles were seen, not content.
+
+### Iguania: *Anolis carolinensis*
+
+| Clade | Status | Source |
+| --- | --- | --- |
+| CR1 | Present; 4 families, nearly identical; 1,594 copies, 117 full-length (FL); 27,802 polymorphic insertions; recent activity | Ruggiero 2017, Table 1 (Novick 2009 data) |
+| L2 | Present and most diverse; 17 families, 3,800 copies, 380 FL; all families polymorphic; GC-rich; most carry a second ORF of unknown domain | Ruggiero 2017, Table 1; Ruggiero & Boissinot 2020, Fig. 3 |
+| RTE (RTE-1) | Present; 2,853 polymorphic insertions, 1,774 FL | Ruggiero 2017, Tables 3–4 |
+| RTE/BovB ("RTEBovB") | Present but nearly extinct; 514 polymorphisms, 8 FL | Ruggiero 2017 |
+| BovB | About 1.36% of the genome | Walsh 2013 (S) |
+| L1 | Present, low copy; 20 families, 806 copies, 170 FL; two sub-clades; recent | Ruggiero 2017, Table 1; Boissinot & Sookdeo 2016, Fig. 3 |
+| R4 | Present; 2 families, 3,000 copies, 994 FL | Ruggiero 2017, Table 1 |
+| Dong/Rex6 | "Strongly represented" in anole; absent from birds, alligator, turtle, frog | Chalopin 2015 |
+| Jockey | Detected in anole and alligator only among the tetrapods examined | Chalopin 2015 |
+| Penelope | 7 recently active consensus sequences | Ruggiero & Boissinot 2020, Table 1 |
+| I clade | 1 consensus sequence | Ruggiero & Boissinot 2020, Table 1 |
+| Rex1/Babar | NS for anole (no Rex1 in the lizard rows) | Ruggiero & Boissinot 2020 |
+| Tx1, Daphne, Crack, Proto2, Zorro, Neptune, Kiri, R1/LOA | NS | none of the pages read |
+
+- Alföldi 2011 reports the main LINE groups as L1, L2, CR1, RTE and R4, mostly recent insertions (divergence 0.00–0.76%). Its "LINE 27%" is not a genome share (see the LINE content section).
+- Full-length CR1 counts in Gable Table 1: 1,756 FL versus 31,640 truncated for *A. carolinensis*.
+- Source conflict: Tollis & Boissinot 2013's introduction lists "CR1, R2, L2, RTE, L1", whereas Ruggiero 2017, Alföldi 2011, Ruggiero & Boissinot 2020 and the Novick 2009 abstract say R4. Chalopin 2015 says R2 is absent from most terrestrial tetrapods.
+
+**Other Iguania.** *Pogona vitticeps*: CR1 present (54 FL, 18,032 truncated); also one of the ten representative CR1 landscapes in Gable Fig. 4. *Laudakia sacra*: 6,516 FL and 40,026 truncated CR1. Every other clade is NS.
+
+### Gekkota
+
+- CR1 present (Gable Table 1): *Eublepharis* 2,063 FL and 37,126 truncated; *Gekko japonicus* 1,805 and 67,648; *Sphaerodactylus townsendi* 3,130 and 50,002; *Euleptes* 894 and 48,871.
+- Geckos and the dibamid carry "Lizard-A" CR1 subfamilies, the outgroup to the squamate-specific CR1 clade (Gable Fig. 5). A CR1/L3 subfamily from *Gekko gecko* ("Tokay-L3") groups with mammalian L3 with 100% support; Gable proposes a squamate-to-mammal horizontal transfer, whereas Suh reads mammalian L3 as shared ancestry plus loss (a source conflict).
+- BovB: the Lord Howe Island gecko BovB falls in the second squamate clade (Walsh 2013 (S)). Other clades NS.
+
+### Scincoidea, Lacertoidea, Anguimorpha, Dibamia
+
+- **Skinks and cordylids:** *Hemicordylus capensis* is a high-copy CR1 outlier (2,360 FL, 77,170 truncated; apparently older expansion, about 187.5 My by the authors' estimate). BovB was sequenced in *Tiliqua rugosa* and *Egernia stokesii* (Walsh 2013 (S)); their BovB status was not explicitly seen. Everything else NS; Gable sampled only 4 species here.
+- **Lacertidae:** CR1 present, few FL copies (87–1,743) against 17,000–25,000 truncated in *Lacerta* and *Podarcis*. **Gymnophthalmidae** (*Calyptommatus*, *Tretioscincus*) are high-copy CR1 outliers. Other clades NS.
+- **Teiidae and Amphisbaenia:** NS in every source read. Gable's seven clades (Iguania, Anguimorpha, Serpentes, Lacertoidea, Scincoidea, Gekkota, Dibamia) include no amphisbaenian, and Teiidae is not mentioned.
+- **Anguimorpha:** CR1 present: *Heloderma* 5,960 FL and 73,910 truncated; *Varanus komodoensis* 1,474 and 56,387; *V. salvator* 4,329 and 56,221; *Shinisaurus* is a representative landscape. Other clades NS.
+- **Dibamia:** *Dibamus bouretti* has species-specific CR1 subfamilies and Lizard-A (Gable).
+
+### Snakes
+
+- **General (Pasquesi 2018):** squamates carry three similarly abundant, active LINE families, CR1, BovB and L2; CR1 averages 5.1% of the genome; Rex LINEs are a very small fraction. Rex elements show AATAG microsatellite enrichment at their 3′ ends in all squamate genomes sampled (Fig. 2b). Per-species percentages are in Supplementary Data 4 (see the LINE content section).
+- **Henophidia (boas, pythons):** CR1 low copy and lacking in many; *Boa constrictor* shows limited activity in every divergence bin; *Python bivittatus* 15 FL and 13,589 truncated; *Simalia boeleni* has the smallest CR1 count (83,654). Python BovB in Repbase lacks the CR1-like ends found in viper BovB (Walsh 2013 (S)). Suh: python is a lepidosaur with only CR1 group C.
+- **Colubroidea:** CR1-L3 ("snake1") expanded almost exclusively here and seeds microsatellites; the AATAG increase is 74.73-fold and CR1-L3 adjacency has p < 2.2e-16 (Pasquesi; Castoe 2013 (S)). *Achalinus jinggangensis* (Xenodermidae) has 1,161,213 CR1 copies, over 18% of the genome. Colubroid BovB came from the tick *Amblyomma limbatum* (Pasquesi Fig. 3). FL CR1 is very low in *Pantherophis* (0–79) and high in *Ahaetulla* (1,664).
+- **Viperidae:** CR1 subfamilies Viperid-A and Viperid-B are unique to vipers (Gable). BovB is described as widespread in snake genomes and found in *Vipera* PLA2 genes (Kórdis & Gubensek, titles only); a viper and a cobra BovB share over 80% identity with bed bug BovB (Ivancevic 2018 (S)).
+- **Elapidae:** CR1 FL *Notechis* 3,797, *Pseudonaja* 2,181; *Bungarus multicinctus* is a representative landscape. Cobra BovB noted (Ivancevic 2018 (S)).
+- **Scolecophidia:** *Argyrophis diardii* (648,249 CR1 copies) has the largest share of CR1 at < 10% divergence (Gable).
+
+### Comparison taxa
+
+| Taxon | Findings | Source |
+| --- | --- | --- |
+| Tuatara | L2 about 10% of the genome (main LINE); CR1 about 4%, "rare", some potentially active; L1 < 1%; a tuatara L2 subfamily is absent from other lepidosaurs but common in monotremes; 4 CR1 subfamilies sit with tuatara, turtle, crocodilian and mammal CR1 | Gemmell 2020 Fig. 2; Gable |
+| Turtles | CR1 has all ancient groups except E; A, B and G active in painted and sea turtles, B and G in softshell; BovB not found, and turtle and tuatara give false BovB hits | Suh Fig. 4; Walsh 2013 (S) |
+| Crocodilians | CR1 has all groups except B; group E active (mainly CR1-7/7B); Jockey and Penelope present | Suh; Chalopin |
+| Birds | CR1 group A only, with group F relics; one conserved full-length L1 in most birds; BovB not found | Suh; Ivancevic 2016 |
+| Mammals | L1 dominates; CR1/L3 is group C and relict; monotremes lack L1, have BovB and CR1 groups B and G only; ruminants, Afrotheria and marsupials carry BovB | Ivancevic 2016; Ivancevic 2018 (S); Suh; Gable |
+
+### Gains, losses and horizontal transfers
+
+- **CR1 lineages (Suh):** at least seven amniote CR1 lineages (A–G) in the amniote ancestor; birds kept A (plus F relics), crocodilians all except B, turtles all except E, lepidosaurs only C (based on anole, python and king cobra).
+- **CR1 in squamates (Gable):** 114 squamate subfamilies from 63 species plus 4 in tuatara (118 lepidosaur in total). An "Ancient-Squam" clade in 16 genomes, with at least one species from each of the seven clades, is sister to tuatara, turtle, crocodilian and mammal CR1 and is absent from other squamate genomes (inferred loss). A squamate-specific clade has 79% bootstrap. Net squamate CR1 copy-number rate is negative (mean −19.1 copies/My). About 97% of CR1 inserts are truncated. Henophidian CR1 loss is inferred from ancestral-state reconstruction. This resolves the earlier check on the 114 figure: it is the squamate subfamily count.
+- **BovB transfers:** at least 9 interspecies transfers (Walsh 2013 (S)); 72 of 759 species and 67 transfer clusters (Ivancevic 2018 (S)); Pasquesi names ticks (*Amblyomma limbatum*, *Bothriocroton hydrosauri*), lizard to mammal, snake to mammal and snake to lizard, and a 1,691-nt internal deletion in the *B. hydrosauri* BovB.
+- **Rex1:** one frog Rex1 is 78% similar to its closest fish relative, suggesting ancient horizontal transfer or a shared source (Ruggiero & Boissinot 2020).
+- **Activity proxies:** only full-length counts, no ORF-integrity tests; Gable extracted ORF2 reverse-transcriptase sequences for subfamily trees. Tuatara CR1 is called potentially active (Gemmell). Anole CR1 and L1 have two ORFs; lizard L2 usually has a second ORF without a conserved domain, acquired independently twice. Full-length anole LINE insertions have lower allele frequency than truncated ones (Ruggiero 2017; Tollis & Boissinot 2013). Expression data: NS in every source read.
+
+### Other conflicts between sources
+
+- Suh says lepidosaurs keep only CR1 group C, while Gable's "Ancient-Squam" clade is deeper and sister to the non-squamate CR1 clade; the sampling differs, so they are not necessarily contradictory.
+- *Anolis* BovB: about 1.36% (Walsh 2013 (S)), only a near-extinct RTE-BovB family (Ruggiero 2017), and BovB as one of three abundant squamate LINEs (Pasquesi). These may be different measures.
+- Kojima 2020 (S) groups BovB under RTE; Pasquesi and others treat it as separate.
+
+### Could not obtain
+
+Kapitonov & Jurka Repbase Reports on *Anolis* LINEs (girinst.org blocks robots); Dfam taxonomy listing for Squamata; Kojima & Jurka 2011; full text of Novick 2009, Walsh 2013, Castoe 2013, Malik 1999 and Kórdis & Gubensek 1997–99; Gable Supplementary Table 1 per-species subfamily membership and Fig. 5 lists; Pasquesi Supplementary Data 4 and 9 (per-species LINE percentages); Ivancevic 2016 supplement (per-species L1 calls); any data on Teiidae, Amphisbaenia, Daphne, Crack, Proto2, Zorro, Neptune, Kiri, R1/LOA or Tx1 in squamates; and any squamate-specific L1-loss study (the only L1-extinction paper found concerns perissodactyls, not read for squamates).
+
 ## Shedlock's retroposon and CR1 papers: what was read
 
 Two of the six works could be read in full, one only through a text summary, and the two core retroposon reviews stayed behind publisher blocks, so only their abstracts are verified. Evidence level is stated per paper. Nothing was filled from memory.
@@ -697,4 +785,4 @@ Checked 2026-12-15. Routes that worked: publisher APIs (eLife), Crossref, NCBI E
 
 ---
 
-*Compiled 2026-12-15 from papers opened in one research session; read level is stated per entry. Status when saved: the LINE repertoire matrix (presence/absence of LINE clades by lineage) and a retrieval pass for sources still marked not obtained were still in progress; they will be added to this page when finished.*
+*Compiled 2026-12-15 from papers opened in one research session; read level is stated per entry. Status when saved: a retrieval pass for sources still marked not obtained was in progress; its results and a manual-fetch list will be added to this page when finished.*
