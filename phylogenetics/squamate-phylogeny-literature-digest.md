@@ -783,6 +783,123 @@ Checked 2026-12-15. Routes that worked: publisher APIs (eLife), Crossref, NCBI E
 
 **Still blocked after this pass:** snake TE results in Peng et al. 2023 (Cell); the Nikoonejad Fard & Tollis chapter; LINE or TE results in Vonk et al. 2013; LINE detail in the skink preprint; the Feiner chapter; Estes 1988. The Shedlock 2000 and 2004 reviews are covered in their own section above.
 
+## Third pass: phylogeny and retroposon sources re-checked (2026-12-15)
+
+Each item says what was opened. Nothing here is from memory.
+
+**Gable et al. 2024 (full text via Europe PMC XML).**
+
+- Confirmed in the main text: "114 total squamate CR1 subfamilies from 63 squamate species, along with 4 total tuatara CR1 subfamilies". The Methods give 118, which is the same set counted with the 4 tuatara subfamilies ("118 lepidosaur CR1 subfamilies").
+- The CR1 tree has 244 amniote CR1 subfamily consensus sequences; the 106 Repbase sequences are 36 avian, 69 crocodilian, 15 turtle and 3 mammalian, with *Xenopus* as outgroup.
+- Squamate subfamilies fall in two clades: "Ancient-Squam" (100% bootstrap, 16 squamate genomes, sister to a clade of tuatara, turtle, crocodilian and mammalian CR1) and a large squamate-specific clade (79% bootstrap). Mammalian L3 elements are sister to gecko Tokay-L3 with 100% support.
+- **Suh groups A–G are not mentioned anywhere in the Gable text** (no hits for "group C"). The check I proposed earlier, whether all squamate CR1 subfamilies fall in Suh's group C, is therefore not answered by Gable. Reading the tree description, the Ancient-Squam clade sits outside the tuatara/turtle/crocodilian/mammal clade, so it is at least not obviously the same lineage as group C; this is my reading, not a statement in the paper. The text does not support "all squamate CR1 fall in group C".
+
+**Suh et al. (*Genome Biol Evol* 7(1), PMC4316615; online 2014; full text via Europe PMC XML).**
+
+- Abstract: at least seven ancient CR1 lineages in the amniote ancestor; birds and lepidosaurs retained the fewest and have smaller genomes.
+- Results: "the CR1 landscapes of lepidosaurs contain only CR1 group C elements", resembling therian mammals; in monotremes only groups B and G are detectable. Within group C, therian L3 elements are closest to, or nested within, lepidosaurian CR1 subfamilies.
+- Species behind the landscape analysis: 4 crocodilians, 2 birds, 4 turtles, 3 lepidosaurs (anole, python and a third taxon from Vonk 2013) and 3 mammals. The group-C statement therefore rests on three lepidosaur genomes. Group classification of all subfamilies is in its Supplementary Table S3.
+
+**Title et al. 2024, *Science* (accepted manuscript from the Helsinki repository, http://hdl.handle.net/10138/588720; the *Science* page was challenged).**
+
+- Backbone phylogeny of 1,018 squamate species, "an average of 4.4 Mb across 4,945 loci per taxon" in the main text (the abstract says 5,400 loci), used as a scaffold for a species-level dated tree of 6,885 of 10,759 squamate taxa. Node dates came from a 134-tip phylogenomic subtree with 31 fossil calibrations, used as secondary calibrations.
+- **Tree-building method (maximum likelihood versus coalescent, partitioning, software) is NOT STATED in the readable text.** The Materials and Methods are in a supplement not obtained. The reference list includes SqCL (Singhal), MAFFT, RAxML v8, ASTRAL-III, ExaML v3, IQ-TREE 2, treePL and PAML, which are hints only, not evidence of how each was used.
+- Data: Zenodo 8250112 (scripts) and record 10604802 (data, 1.98 GB; its README places trees under "1.tree\_inference > mainTrees"); not downloaded.
+
+**Burbrink et al. 2020, *Syst Biol* (DOI 10.1093/sysbio/syz062).** Abstract only: 289 samples covering 75 families. The number of loci is NOT STATED in the abstract; the full text and Dryad were blocked.
+
+**Shedlock works, access status.**
+
+- Shedlock 2006 *Syst Biol* is titled "Phylogenomic investigation of CR1 LINE diversity in reptiles" (PMID 17345672); Semantic Scholar lists a bronze open PDF at OUP, but OUP returned a Cloudflare challenge.
+- Shedlock & Okada 2000 and Shedlock, Takahashi & Okada 2004 are closed in Unpaywall, OpenAlex and Semantic Scholar; the 2004 title is "SINEs of speciation: tracking lineages with retroposons" (PMID 16701320).
+- PNAS 2007 (PMC1815256): the PMC page text was read; Europe PMC full text errored and the six supplementary PDFs return a download interstitial or reCAPTCHA. Main-text statement: reptile genomes have "≈24-fold to ≈4-fold" more MIR-like SINEs and ">4-fold to 1.5-fold" more CR1-like LINEs than chicken. SI Table 1 (repeat copy numbers) remains unseen.
+- Shedlock, Milinkovitch & Okada 2000 (*Syst Biol* 49:808–817) is "SINE evolution, missing data, and the origin of whales", DOI 10.1080/106351500750049851; open-access status not checked. Sasaki et al. 2006 was not checked.
+
+**Estes, de Queiroz & Gauthier 1988.** No open scan or record found (Internet Archive search returned no hits; OpenAlex returned unrelated works; Semantic Scholar rate-limited).
+
+### Manual fetch list (phylogeny and retroposon sources)
+
+| Item | DOI or URL | What to get | Why blocked |
+| --- | --- | --- | --- |
+| Shedlock & Okada 2000, *BioEssays* 22:148–160 | [10.1002/(SICI)1521-1878(200002)22:2<148::AID-BIES6>3.0.CO;2-Z](<https://doi.org/10.1002/(SICI)1521-1878(200002)22:2%3C148::AID-BIES6%3E3.0.CO;2-Z>) | full PDF | closed access |
+| Shedlock, Takahashi & Okada 2004, *TREE* 19:545–553 | [10.1016/j.tree.2004.08.002](https://doi.org/10.1016/j.tree.2004.08.002) | full PDF | closed access |
+| Shedlock 2006, *Syst Biol* 55:902–911 | [10.1080/10635150601091924](https://doi.org/10.1080/10635150601091924); PDF: https://academic.oup.com/sysbio/article-pdf/55/6/902/24201110/55-6-902.pdf | full PDF | OUP Cloudflare challenge |
+| Shedlock, Milinkovitch & Okada 2000, *Syst Biol* 49:808–817 | [10.1080/106351500750049851](https://doi.org/10.1080/106351500750049851) | full PDF | not checked |
+| Sasaki et al. 2006, *Syst Biol* 55:912–927 | search by title | full PDF | not checked |
+| Shedlock et al. 2007 PNAS supplementary | https://pmc.ncbi.nlm.nih.gov/articles/instance/1815256/bin/pnas\_0606204104\_1.pdf (files \_1 to \_6; the DOI is read from file names) | SI Table 1 (repeat copy numbers) | PMC interstitial or reCAPTCHA |
+| Burbrink et al. 2020 | [10.1093/sysbio/syz062](https://doi.org/10.1093/sysbio/syz062); https://academic.oup.com/sysbio/article/69/3/502/5572776 | locus count in Methods | OUP Cloudflare; Dryad 403 |
+| Title et al. 2024 supplement | DOI 10.1126/science.adh2449; Zenodo 8250112 and 10604802 | Materials and Methods and tree-inference section | supplement not in the accepted manuscript |
+| Suh et al. Supplementary Table S3 | PMC4316615 supplementary data | group A–G assignment of each subfamily (to map Gable's 118 subfamilies) | not requested |
+| Estes, de Queiroz & Gauthier 1988 | none | any scan or citation page | no open record |
+
+## Fourth pass: repeat tables from genome-paper supplements (2026-12-15)
+
+These supplement values were parsed from files opened in this pass, and they update the earlier LINE content section. "NOT STATED" means absent from what was opened. Percentages are not comparable across papers: pipelines differ (Repbase versus de novo libraries), and some tables merge clades (for example "L2/CR1/Rex" or "RTE/Bov-B" in one row).
+
+**Resolved: Alföldi 2011 *Anolis carolinensis* "LINE 27%".** The main text still cannot settle it (Supplementary Table 8 is blocked). The arithmetic does: 27% LINE plus 16% SINE is 43%, above the "approximately 30%" mobile-element total, so the two cannot both be shares of the genome (my inference). Independent same-assembly (anoCar2) figures: Liu 2015 SI Table 9 gives LINE 14.93%, SINE 6.14%, DNA 9.52%, LTR 3.12%, unknown 18.01%, total TE 45.43%; Kolora 2019 Table S4 gives LINE 13.14%, SINE 4.19%, DNA 9.5%. Liu's Repbase-only split for *Anolis*: CR1 1.946%, L2 0.614%, RTE 0.957%, L1 0.17%.
+
+### Gecko, bearded dragon, horned lizard, wall lizards, skink
+
+| Species, source | LINE total % | Clade split (% of genome) | Total repeat | Note |
+| --- | --- | --- | --- | --- |
+| *Gekko japonicus*, Liu 2015 Suppl. Tables 7, 8, 10 (LNDG00000000) | 14.02 (357,416,401 bp) | de novo: CR1 3.959, L2 2.79, RTE 1.14, L1 1.705; Repbase-only: CR1 3.359, RTE 1.753, L2 0.638, L1 0.348 | 48.94 (1,247,674,559 bp); TE 48.02 | combined TEs: DNA 1.56, LTR 3.17, SINE 7.83, unknown 25.70; BovB and R4 not listed |
+| *Pogona vitticeps*, Georges 2015 Table 5 (ERZ094017) | 12.22 (213,508,152 bp) | not in paper | 39.47 (Table 4) | combined: DNA 4.04, SINE 3.27, LTR 1.60, unknown 16.27, total 37.63 |
+| *Pogona*, computed by the agent from the GigaDB RepeatMasker GFF (not published numbers) | n/a | RTE-BovB 3.84, CR1 1.61, L2 0.62, RTE 0.55, L1 0.08 (Penelope 7,036,089 bp; Rex-Babar 1,043,193 bp; Jockey 268,678 bp; R1 172,790 bp) | n/a | genome size 1,747.4 Mb derived from Table 4, so approximate; GFF total 183,962,902 bp exceeds the 174,011,206 bp in Table 4, so the GFF is not identical to the paper's table |
+| *Phrynosoma platyrhinos*, Koochekian 2022 Table S3 (PRJNA685451) | 16.90 | L2/CR1/Rex 8.50; RTE/Bov-B 4.39; L1/CIN4 2.04; R2/R4/NeSL 0.03; R1/LOA/Jockey 0.00; Penelope 1.89 | 44.45 masked; interspersed 42.35 | SINE 4.72, LTR 2.22 (Gypsy/DIRS1 0.77, Ty1/Copia 0.42, retroviral 0.30, BEL/Pao 0.04), DNA 10.80, unclassified 7.72; CR1 and L2 not separated |
+| *Lacerta viridis* / *L. bilineata*, Kolora 2019 Table S5 (assembly accession NOT STATED) | tetrapod library 8.88 / 8.54; de novo 12.85 / 13.21 | not broken out | 38.4 / 38.2 | SINE 2.66 / 2.65; LTR 0.44 / 0.74 (de novo 1.20 / 1.81); DNA 1.62 / 1.64; repeat GFFs on Zenodo 1219810 not downloaded |
+| *Plestiodon fasciatus*, Hoffman 2025, *G3* (PMC12958808; assembly rPleFas1.1) | 9.3 | CR1/L2/BovB split only in Fig. 2 pies (NOT STATED in text) | 46.7 | unclassified 23.3, DNA 7.0; a LINE-rich region on chromosome 2 |
+
+The skink preprint is now confirmed as published in *G3* (DOI 10.1093/g3journal/jkaf302). Cross-paper checks from Liu 2015 SI Table 9 (the same authors' pipeline; TE total / LINE / LTR %): *Pelodiscus sinensis* 40.83 / 11.55 / 1.55; *Chelonia mydas* 36.21 / 11.91 / 2.56; *Alligator sinensis* 37.93 / 29.13 / 10.29; *Python bivittatus* 27.83 / 12.15 / 0.89.
+
+Kolora 2019 Table S4 (RepeatMasker, tetrapod library; SINE / LINE / DNA %): alligator 0.6 / 12.41 / 16.24; *Anolis carolinensis* 4.19 / 13.14 / 9.5; *Chelonia mydas* 1.89 / 11.97 / 8.09; chicken 0.08 / 7.02 / 1.05; *Gekko japonicus* 3.91 / 10.45 / 0.72; *Python bivittatus* 1.2 / 6.98 / 1.12; human 8.78 / 14.76 / 1.29. The *Lacerta* rows in that table appear to list the two species in swapped order relative to Table S5; the agent reported them as shown.
+
+### Sea snakes: Ludington 2023, Table S6 (BMC Biol; *Hydrophis*)
+
+Sheet "S6 - RM tables"; values are % of the masked genome, so they differ from % of genome. The sheet groups Rex-Babar and RTE-BovB under a "Penelope" heading for three species, so "LINE total" is not uniform across columns.
+
+| Species | LINE total | CR1 | L1 | L2 | R4 | RTE-BovB | Rex-Babar | LTR | DNA | SINE |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| *H. major* | 1.81 | 1.29 | 0.22 | 0.18 | 0.11 | 0.22 | 0.39 | 26.37 | 25.96 | 0.15 |
+| *H. ornatus* | 3.41 | 1.48 | 0.51 | 0.25 | not shown | 0.29 | 0.40 | 27.58 | 22.79 | 0.18 |
+| *H. curtus* (West) | 2.25 | 1.25 | 0.51 | 0.30 | 0.18 | 0.26 | 0.38 | 27.32 | 23.35 | 0.17 |
+| *H. elegans* | 1.81 | 1.06 | 0.38 | 0.24 | 0.12 | 0.29 | 0.40 | 25.54 | 26.38 | 0.15 |
+
+Total interspersed: 60.28 / 56.67 / 56.19 / 58.01 (major, ornatus, curtus West, elegans). Gypsy 15.99 / 18.37 / 16.11 / 15.09 and Copia 4.84 / 4.34 / 4.53 / 5.39 in the same order. In *H. ornatus* the RTE-BovB and Rex-Babar rows are inside the LINE total of 3.41. The main reading is that sea-snake repeat content is dominated by DNA transposons and LTR elements, not LINEs, which contrasts with the 15.66–28.74% LINE range reported for snakes by Liang et al. (sauropsid preprint); the two use different pipelines and the Ludington values are % of masked sequence. LTR insertion ages begin about 12.5 Mya, with a peak at 2.5–5 Mya (Ludington main text).
+
+### Tuatara and turtle
+
+- **Tuatara, Gemmell 2020, SI Table 4.1** (assembly GCA\_003113815.1; ab initio library / RepeatModeler library, % of genome): L2 10.022 / 11.507; CR1 3.797 / 3.498; RTE 0.729 / 2.290; L1 0.706 / 0.681; SINE 0.771 / 0.647; other non-LTR 0.501 / 0.514; non-LTR total 16.526 / 19.137; ERV 0.770 / 0.267; DNA 8.470 / 9.645; LTR (DIRS/Gypsy/other) 3.955 / 6.005; unknown 24.929 / 14.911; total 57.806 / 51.329. There is no BovB row (RTE and RTE/BovB not split). The SI prose says about 64% repetitive while its own table total is 57.806%; both are stated here as seen.
+- **Painted turtle, Shaffer 2013, Table S3** (AHGY00000000; RepeatMasker, % of genome; read from an embedded image): LINEs 5.52 (143.05 Mb), of which L2\_CR1\_Rex 5.25, R1\_LOA\_Jockey 0.04, RTE\_Bov-B 0.13, L1\_CIN4 0.08; SINEs 1.75; LTR 0.77; DNA 0.93; total interspersed 9.11; bases masked 9.82%. CR1 and L2 are combined.
+- **Crocodilians, Green 2014:** about 37.5% of each genome is TE (Table S7, not obtained); the words "CR1" and "LINE" do not occur in the main text; 1,269 TEs in the library; less than 2% of the genome arose after the Longirostres/alligator split.
+
+### Snake genomes still without LINE numbers
+
+- **Vonk 2013 (king cobra) and Castoe 2013 (python):** supplements blocked. Castoe 2011 (*GBE*, PMC3157835) was opened: CR1 LINEs are "more than four times as frequent in the copperhead" and Bov-B LINEs "similarly abundant in both genomes"; the numbers are in Fig. 2 and supplementary Table S8, which were not obtained.
+- **Peng et al. 2023 (*Cell*):** opened as the author-deposited submitted version (Zenodo 10.5281/zenodo.8070670). Text: TEs comprise 35%–55% of the snake genomes, and LINE/CR1 and LINE/L2 are the main drivers of genome expansion (Fig. 2B). Per-species values are in Fig. 2B and Table S1, not in that PDF.
+
+### Horizontal transfer and sea-snake TEs
+
+- **Galbraith et al. 2020 (*GBE*, PMC7846101), full text.** *Aipysurus laevis* carries seven subfamilies of horizontally transferred LINEs, transcribed and so probably active, all absent from other amniotes in a search of 600 metazoan genomes; closest hits are in fish and marine invertebrates at 75–85% pairwise identity; one similar LINE occurs in sea kraits (marine transition about 25 Ma); marine transition in sea snakes at most 18 Ma; 13 candidate HTT-affected genes including ADCY4.
+- **Peng et al. 2020 (*MBE*, *Hydrophis curtus*):** abstract only, which says nothing about Copia and Gypsy dates of about 7 and 12 Ma. That claim, repeated in the second-pass section from the eLife preprint's discussion, is therefore still unverified here. A 2025 *Mobile DNA* paper (PMC11889832) reports over 7,000 Copia copies in *H. curtus* and Copia in 23 of 24 squamates; I have not opened it myself.
+- **Nikoonejad Fard & Tollis 2025 chapter:** abstract only; no squamate numbers; its reference list cites the Gable bioRxiv preprint (10.1101/2024.02.09.579686), which is the preprint of the Gable 2024 paper already read.
+
+### Manual fetch list (genome-paper supplements)
+
+| Item | DOI and page | File or table wanted | Why blocked |
+| --- | --- | --- | --- |
+| Alföldi 2011 *Nature* | [10.1038/nature10390](https://doi.org/10.1038/nature10390); https://pmc.ncbi.nlm.nih.gov/articles/PMC3184186/ | Supplementary Table 8 (and Table 7) inside NIHMS314563-supplement-Figures\_\_Tables\_\_Methods.pdf; also Table\_S4-S7.xls | PMC reCAPTCHA; Europe PMC bin returns 403 |
+| Vonk 2013 PNAS | [10.1073/pnas.1314702110](https://doi.org/10.1073/pnas.1314702110); PMC3870661 | SI Appendix PDF, repeat table (file name not verified) | publisher bars XML; PMC and PNAS challenged |
+| Castoe 2013 PNAS | [10.1073/pnas.1314475110](https://doi.org/10.1073/pnas.1314475110); PMC3870669 | SI Appendix Table S6 (python repeats) | same |
+| Castoe 2011 *GBE* | [10.1093/gbe/evr043](https://doi.org/10.1093/gbe/evr043); PMC3157835 | supplementary Table S8 and Fig. S4 | Europe PMC archive holds figure images only |
+| Green 2014 *Science* | [10.1126/science.1254449](https://doi.org/10.1126/science.1254449); PMC4386873 | NIHMS676208-supplement-Supplement.docx (Table S7, Table S9) | PMC challenge |
+| Peng et al. 2023 *Cell* | [10.1016/j.cell.2023.05.030](https://doi.org/10.1016/j.cell.2023.05.030) | supplemental Table S1 and Fig. 2B source data (file name not found) | Cloudflare on cell.com; Zenodo copy has no tables |
+| Peng et al. 2020 *MBE* | [10.1093/molbev/msaa043](https://doi.org/10.1093/molbev/msaa043) | transposon section (Copia and Gypsy ages) | closed access |
+| Hoffman 2025 *G3* | [10.1093/g3journal/jkaf302](https://doi.org/10.1093/g3journal/jkaf302) | per-family LINE split: annotation under PRJNA1278702 or https://github.com/jomhoff/Chromosome-level\_genome\_assembly (named in the paper, not opened) | only Fig. 2 pies in the text |
+| Kolora 2019 | [GigaDB 10.5524/100533](https://doi.org/10.5524/100533); Zenodo 10.5281/zenodo.1219810 | viridis\_Repeats.gff (35.5 MB) and bilineata\_Repeats.gff (32.5 MB) | not downloaded; would give CR1/L2/BovB per species |
+| Gable 2024 | Zenodo 10.5281/zenodo.10521011 | RepMask.out.tar.gz (16.7 GB) | not downloaded; per-species RepeatMasker output |
+| Pasquesi 2018 | PMC6050309 | Supplementary Data 4 and 9: re-check the rows with TE above total repeat | opened, with transcription errors |
+| Ivancevic 2016 | PMC supplement | per-species L1 calls | not obtained |
+
 ---
 
-*Compiled 2026-12-15 from papers opened in one research session; read level is stated per entry. Status when saved: a retrieval pass for sources still marked not obtained was in progress; its results and a manual-fetch list will be added to this page when finished.*
+*Compiled 2026-12-15 from papers opened in one research session; read level is stated per entry. Three retrieval passes at the end of the page list what was opened late and what still needs a manual fetch (tables with DOIs and file names).*
