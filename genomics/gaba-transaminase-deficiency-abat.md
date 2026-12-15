@@ -25,6 +25,7 @@ GABA is gamma-aminobutyric acid, the main inhibitory neurotransmitter. GABA-tran
 - **A founder allele was proposed once** (Alammary 2026), from two observations: parents not related, and only a small homozygous region (about 4.5 Mb) around *ABAT*. The authors say it is not proven.
 - **Homozygous missense variants in children of related parents** are the common picture (Besse 2015, Hegde 2019, Kennedy 2019 patient 4, Oshi 2021); none of these claims a founder allele.
 - **Population controls**: Tsuji 2010 tested 210 control chromosomes; later papers cite absence from ExAC, the Exome Sequencing Project and the 1000 Genomes Project.
+- **A new missense variant is "of uncertain significance" until chemistry or an enzyme test supports it.** Besse 2016: "since both were missense variants, by the guidelines of American College of Medical Genetics these are considered variants of uncertain significance (VUS)"; and "All cases were demonstrated to have elevated GABA in CSF or brain." Two later reports rest on family genetics alone: Hegde 2019 ("MR spectroscopy with GABA editing and CSF GABA quantification were not available") and Oshi 2021 (exome plus Sanger in the trio).
 - **Function of a new missense variant can be measured**: expression of patient variants in cells (Besse 2016; Ambrosini 2025, ten variants).
 - **Biochemical markers**: GABA in cerebrospinal fluid, urine and by proton magnetic resonance spectroscopy; 2-pyrrolidinone and succinimide in plasma and urine (Kennedy 2019).
 
@@ -34,8 +35,8 @@ Variant names are copied as each paper wrote them (older papers use transcript N
 
 | Report | Origin as stated | Parents related | Genotype as written | Read as |
 |---|---|---|---|---|
-| Jaeken 1984; Medina-Kauwe 1998, 1999 | Flemish child | not found in the abstracts | R220K, heterozygous, from the father; second variant c.1433T>C found later (Tsuji 2010, Table 1 footnote) | abstracts |
-| Tsuji 2010 | Japanese | no | 275G>A and a deletion of one exon; first presumed homozygous | full text |
+| Jaeken 1984; Medina-Kauwe 1998, 1999 | Flemish child | not found in the abstracts | c.659G>A, p.Arg220Lys with c.1433T>C, p.Leu478Pro (as given in Tsuji 2010, Table 1) | abstracts |
+| Tsuji 2010 | Japanese | no | c.275G>A, p.Arg92Gln with a deletion of one exon (c.199-?_316+?); first presumed homozygous | full text |
 | Besse 2015 | Mexican, two siblings | distant, self-reported | homozygous c.631C>T, p.Leu211Phe | full text |
 | Louro 2016 | not stated in the abstract | not stated in the abstract | homozygous c.888G>T, p.Gln296His | abstract |
 | Besse 2016 | European | no | c.454C>T, p.Pro152Ser and c.1393G>C, p.Gly465Arg | full text |
@@ -81,7 +82,7 @@ Third patient (second family) described. Raised GABA in the basal ganglia on pro
 
 <details><summary>Broader coverage</summary>
 
-- GABA in the basal ganglia 2.9 mmol/l in the patient against 0.8 mmol/l in a control (Fig. 2).
+- GABA in the basal ganglia 2.9 mmol/l in the patient against 0.8 mmol/l in a control (Fig. 2); normal 1.1 ± 0.3 mmol/l, n = 9. Enzyme activity in white cells 2 against 23-64 in controls (Table 1).
 - "compound heterozygosity for a deletion of one exon and a missense mutation, 275G>A, which was not detected in 210 control chromosomes" (Abstract)
 - "In our patient, a presumed homozygous mutation was detected by direct sequence analysis; however, this was in contrast to the findings in DNA of the mother. The heterozygous mutation could not be detected in DNA of the father, therefore, a specific multiplex probe amplification test was developed." (Table 1, footnote e)
 - Table 1 footnote d: the authors identified the second variant (c.1433T>C) in the first described patient of Jaeken 1984.
@@ -121,6 +122,7 @@ Boy of European ancestry, parents not related, no seizures at 18 months. Two mis
 
 - NM_000663.4 c.454C>T, p.Pro152Ser (mother) and c.1393G>C, p.Gly465Arg (father), confirmed by Sanger sequencing.
 - "Neither variant was observed in ExAC, Exome Sequencing Project or 1000 genomes project." (Results)
+- Cerebrospinal fluid free GABA 247 nmol/L (reference 17-67). "all known patient mutations inhibit GABA-T activity to less than 30% of normal activity, except for three" (Discussion).
 - Six variants were built by site-directed mutagenesis: c.631C>T, c.275G>A, c.1433T>C, c.659G>A, c.454C>T, c.1393G>C (Methods).
 
 </details>
@@ -140,6 +142,7 @@ Brothers aged 21 and 15 years with intractable epilepsy and movement disorder; b
 - c.1490G>A, p.R497H, written as chr16:8875215 G>A, exon 16 (Table 1).
 - "healthy parents of third degree consanguinity" (Case summary)
 - First recorded survival into adolescence and adulthood.
+- No biochemical confirmation: "MR spectroscopy with GABA editing and CSF GABA quantification were not available" (Discussion).
 
 </details>
 
