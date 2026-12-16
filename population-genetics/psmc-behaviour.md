@@ -78,18 +78,19 @@ without them it uses depth >= 3 and no maximum.
   the whole curve shrinks. Always compare with a random mask of the same size.
 - A hump that survives all of this is in the data. One genome cannot tell growth and crash from population subdivision.
 
-## The time ceiling `-t` (*Galemys pyrenaicus*, one animal with very few heterozygotes, 2026-12)
+## The starting time limit `-t` (*Galemys pyrenaicus*, one animal with very few heterozygotes, 2026-12)
 
-`-t` (default 15) is the oldest time in units of 2N0, and N0 comes from the heterozygosity of the same genome. With 0.21 % of windows heterozygous
-(N0 about 1,900) the default ceiling ends at about 116,000 years (g = 2): every older coalescence is piled into the last step, which then
-shows a spike (328,000) with fewer than 10 expected recombinations in the steps before it. Rerun with `-t 100` and `-t 400`:
+`-t` (default 15, units of 2N0) is only the **starting** value of the oldest time. PSMC optimises it together with the population sizes and
+theta0, and prints the fitted value on the `MT` line (source: `core.c`, `aux.c`, `cli.c` of the lh3/psmc program). With 0.21 % of windows
+heterozygous the result depends on where the optimiser started:
 
-| ceiling | what the curve shows |
-|---|---|
-| 15 | small sizes up to about 55,000 years, then one spike |
-| 100 | small sizes to about 100,000 years, hump at 260,000, peak 292,000 |
-| 400 | same shape, hump at 360,000, peak 712,000 |
+| `-t` given | fitted `MT` | last step begins (years, mu 5e-9, g 2) | what the curve shows |
+|---|---|---|---|
+| 15 | 250 | about 116,000 | small sizes, then one spike (328,000) that holds all older coalescences |
+| 100 | 1,481 | about 1 million | hump at 260,000 years, peak 292,000 |
+| 400 | 4,339 | about 6.4 million | hump at 360,000 years, peak 712,000 |
 
-- Position of the hump agrees, its height does not, so only the position can be read.
-- Check the time of the last step (`RS` rows) before reading any low-heterozygosity genome, and rerun with a higher `-t`.
+- The position of the hump roughly agrees between starts, its height does not: read the position only.
+- For a genome with very few heterozygotes, run at least two or three `-t` values and compare. Check `MT` and the start time of the last `RS` row.
+- A human-like or mole-like genome (Scalopus, 3 % of windows heterozygous) ended at `MT` 21 from a start of 15.
 
