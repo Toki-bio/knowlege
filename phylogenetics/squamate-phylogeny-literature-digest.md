@@ -838,6 +838,8 @@ These supplement values were parsed from files opened in this pass, and they upd
 
 **Resolved: Alföldi 2011 *Anolis carolinensis* "LINE 27%".** The main text still cannot settle it (Supplementary Table 8 is blocked). The arithmetic does: 27% LINE plus 16% SINE is 43%, above the "approximately 30%" mobile-element total, so the two cannot both be shares of the genome (my inference). Independent same-assembly (anoCar2) figures: Liu 2015 SI Table 9 gives LINE 14.93%, SINE 6.14%, DNA 9.52%, LTR 3.12%, unknown 18.01%, total TE 45.43%; Kolora 2019 Table S4 gives LINE 13.14%, SINE 4.19%, DNA 9.5%. Liu's Repbase-only split for *Anolis*: CR1 1.946%, L2 0.614%, RTE 0.957%, L1 0.17%.
 
+**Update 2026-12-17: Supplementary Table 8 read (cloud browser).** The 53-page supplement PDF (NIHMS314563-supplement-Figures\_\_Tables\_\_Methods.pdf) opened in the cloud browser and was read from the page images. Supplementary Table 8, “Mobile Element Summary”, gives for the whole genome (“All”), counts and bases: DNA elements 761,055 / 155,059,719; LINEs 729,088 / 216,907,076; LTR elements 32,394 / 52,277,785; low complexity 702,802 / 73,380,666; SINEs 441,402 / 91,046,748; unclassified 58,534 / 13,331,420; totals 2,725,275 / 602,003,414. The table also splits macrochromosomes, microchromosomes and unplaced sequence (digits read from a page image, so a one-digit misread is possible). **My arithmetic on those numbers:** LINE is 729,088 of 2,725,275 elements, 26.75%, and SINE is 441,402, 16.20%, which match the text’s “27%” and “16%”. So those percentages are shares of element *counts* (copies), not of genome bases. In bases, LINEs are 216.9 Mb, which is 12.2% of the 1.78 Gb assembly and 36.0% of the 602.0 Mb total (that total includes low-complexity sequence); SINEs are 91.0 Mb, 5.1% of the assembly; the whole table covers 33.8% of the assembly. The base-level LINE share of about 12% agrees with the independent anoCar2 figures above (13–15%). Do not quote 27% as a share of the genome. The inference that the percentages are count shares is mine, because the paper does not say so.
+
 ### Gecko, bearded dragon, horned lizard, wall lizards, skink
 
 | Species, source | LINE total % | Clade split (% of genome) | Total repeat | Note |
@@ -887,7 +889,7 @@ Total interspersed: 60.28 / 56.67 / 56.19 / 58.01 (major, ornatus, curtus West, 
 
 | Item | DOI and page | File or table wanted | Why blocked |
 | --- | --- | --- | --- |
-| Alföldi 2011 *Nature* | [10.1038/nature10390](https://doi.org/10.1038/nature10390); https://pmc.ncbi.nlm.nih.gov/articles/PMC3184186/ | Supplementary Table 8 (and Table 7) inside NIHMS314563-supplement-Figures\_\_Tables\_\_Methods.pdf; also Table\_S4-S7.xls | PMC reCAPTCHA; Europe PMC bin returns 403 |
+| Alföldi 2011 *Nature* | [10.1038/nature10390](https://doi.org/10.1038/nature10390); https://pmc.ncbi.nlm.nih.gov/articles/PMC3184186/ | Obtained 2026-12-17 (Table 8 read in the cloud browser; no fetch needed) | PMC reCAPTCHA; Europe PMC bin returns 403 |
 | Vonk 2013 PNAS | [10.1073/pnas.1314702110](https://doi.org/10.1073/pnas.1314702110); PMC3870661 | SI Appendix PDF, repeat table (file name not verified) | publisher bars XML; PMC and PNAS challenged |
 | Castoe 2013 PNAS | [10.1073/pnas.1314475110](https://doi.org/10.1073/pnas.1314475110); PMC3870669 | SI Appendix Table S6 (python repeats) | same |
 | Castoe 2011 *GBE* | [10.1093/gbe/evr043](https://doi.org/10.1093/gbe/evr043); PMC3157835 | supplementary Table S8 and Fig. S4 | Europe PMC archive holds figure images only |
@@ -902,4 +904,4 @@ Total interspersed: 60.28 / 56.67 / 56.19 / 58.01 (major, ornatus, curtus West, 
 
 ---
 
-*Compiled 2026-12-15 from papers opened in one research session; read level is stated per entry. Three retrieval passes at the end of the page list what was opened late and what still needs a manual fetch (tables with DOIs and file names).*
+*Compiled 2026-12-15, updated 2026-12-17, from papers opened in research sessions; read level is stated per entry. Retrieval passes at the end of the page list what was opened late and what still needs a manual fetch (tables with DOIs and file names).*
