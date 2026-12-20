@@ -12,13 +12,13 @@ type: literature-digest
 <nav class="lit-index" markdown="0">
 <h2 id="index-of-works">Index of works (29)</h2>
 <p class="lit-index-sec">Penelope-like elements</p>
-<ol><li value="1"><a href="#src-1">Evgen'ev &amp; Arkhipova 2005 - Penelope-like elements - a new class of retroelements</a></li><li value="2"><a href="#src-2">Arkhipova 2006 - Distribution and phylogeny of Penelope-like elements in eukaryotes</a></li><li value="3"><a href="#src-3">Cervera &amp; De la Peña 2014 - Eukaryotic Penelope-like retroelements encode hammerhead ribozyme motifs</a></li><li value="4"><a href="#src-4">Craig et al. 2021 - An ancient clade of Penelope-like retroelements with permuted domains is present in the green lineage and protists, and dominates many invertebrate genomes</a></li><li value="5"><a href="#src-5">Frangieh 2024 - Internal initiation of reverse transcription in a Penelope-like retrotransposon</a></li><li value="6"><a href="#src-6">Bourgeois et al. 2020 - Disentangling the determinants of transposable elements dynamics in vertebrate genomes using empirical evidences and simulations</a></li><li value="7"><a href="#src-7">Card 2019 - Genomic basis of convergent island phenotypes in boa constrictors</a></li><li value="8"><a href="#src-8">Ochkalova 2022 - First genome of rock lizard <em>Darevskia valentini</em> involved in formation of several parthenogenetic species</a></li></ol>
+<ol><li value="1"><a href="#src-1">Evgen'ev &amp; Arkhipova 2005 - Penelope-like elements - a new class of retroelements</a></li><li value="2"><a href="#src-2">Arkhipova 2006 - Distribution and phylogeny of Penelope-like elements in eukaryotes</a></li><li value="3"><a href="#src-3">Cervera &amp; De la Peña 2014 - Eukaryotic Penelope-like retroelements encode hammerhead ribozyme motifs</a></li><li value="4"><a href="#src-4">Craig et al. 2021 - An ancient clade of Penelope-like retroelements with permuted domains is present in the green lineage and protists, and dominates many invertebrate genomes</a></li><li value="5"><a href="#src-5">Frangieh et al. 2024 - Internal initiation of reverse transcription in a Penelope-like retrotransposon</a></li><li value="6"><a href="#src-6">Bourgeois et al. 2020 - Disentangling the determinants of transposable elements dynamics in vertebrate genomes using empirical evidences and simulations</a></li><li value="7"><a href="#src-7">Card et al. 2019 - Genomic basis of convergent island phenotypes in boa constrictors</a></li><li value="8"><a href="#src-8">Ochkalova et al. 2022 - First genome of rock lizard <em>Darevskia valentini</em> involved in formation of several parthenogenetic species</a></li></ol>
 <p class="lit-index-sec">DIRS and Ngaro (tyrosine-recombinase retroelements)</p>
-<ol><li value="9"><a href="#src-9">Goodwin &amp; Poulter 2004 - A new group of tyrosine recombinase-encoding retrotransposons</a></li><li value="10"><a href="#src-10">Poulter &amp; Goodwin 2005 - DIRS-1 and the other tyrosine recombinase retrotransposons</a></li><li value="11"><a href="#src-11">Poulter &amp; Butler 2015 - Tyrosine recombinase retrotransposons and transposons</a></li><li value="12"><a href="#src-12">Ribeiro 2019 - Study of VIPER and TATE in kinetoplastids and the evolution of tyrosine recombinase retrotransposons</a></li><li value="13"><a href="#src-13">Gazolla 2022 - Evolutionary dynamics of DIRS-like and Ngaro-like retrotransposons in <em>Xenopus laevis</em> and <em>Xenopus tropicalis</em> genomes</a></li><li value="14"><a href="#src-14">Piednoël et al. 2011 - Eukaryote DIRS1-like retrotransposons: an overview</a></li><li value="15"><a href="#src-15">Hunt 2025 - Genome report: first whole genome assembly of <em>Python regius</em> (ball python)</a></li></ol>
+<ol><li value="9"><a href="#src-9">Goodwin &amp; Poulter 2004 - A new group of tyrosine recombinase-encoding retrotransposons</a></li><li value="10"><a href="#src-10">Poulter &amp; Goodwin 2005 - DIRS-1 and the other tyrosine recombinase retrotransposons</a></li><li value="11"><a href="#src-11">Poulter &amp; Butler 2015 - Tyrosine recombinase retrotransposons and transposons</a></li><li value="12"><a href="#src-12">Ribeiro et al. 2019 - Study of VIPER and TATE in kinetoplastids and the evolution of tyrosine recombinase retrotransposons</a></li><li value="13"><a href="#src-13">Gazolla et al. 2022 - Evolutionary dynamics of DIRS-like and Ngaro-like retrotransposons in <em>Xenopus laevis</em> and <em>Xenopus tropicalis</em> genomes</a></li><li value="14"><a href="#src-14">Piednoël et al. 2011 - Eukaryote DIRS1-like retrotransposons: an overview</a></li><li value="15"><a href="#src-15">Hunt et al. 2025 - Genome report: first whole genome assembly of <em>Python regius</em> (ball python)</a></li></ol>
 <p class="lit-index-sec">DNA transposons, MITEs and horizontal transfer</p>
 <ol><li value="16"><a href="#src-16">Novick et al. 2011 - The evolution and diversity of DNA transposons in the genome of the lizard <em>Anolis carolinensis</em></a></li><li value="17"><a href="#src-17">Novick et al. 2010 - Independent and parallel lateral transfer of DNA transposons in tetrapod genomes</a></li><li value="18"><a href="#src-18">Gilbert et al. 2012 - Rampant horizontal transfer of SPIN transposons in squamate reptiles</a></li><li value="19"><a href="#src-19">Castoe et al. 2011 - Discovery of highly divergent repeat landscapes in snake genomes using high-throughput sequencing</a></li><li value="20"><a href="#src-20">Galbraith et al. 2021 - Horizontal transfer and subsequent explosive expansion of a DNA transposon in sea kraits (<em>Laticauda</em>). Biol Lett 17: 20210342</a></li><li value="21"><a href="#src-21">Galbraith et al. 2022 - Horizontal transposon transfer and its implications for the ancestral ecology of hydrophiine snakes</a></li><li value="22"><a href="#src-22">Alderman et al. 2026 - Proliferation of transposable elements on caenophidian snake sex chromosomes</a></li><li value="23"><a href="#src-23">Kojima &amp; Jurka 2011 - Crypton transposons: identification of new diverse families and ancient domestication events</a></li><li value="24"><a href="#src-24">Gemmell et al. 2020 - The tuatara genome reveals ancient features of amniote evolution</a></li></ol>
 <p class="lit-index-sec">Squamate genome and repeat surveys</p>
-<ol><li value="25"><a href="#src-25">Chalopin et al. 2015 - Comparative analysis of transposable elements highlights mobilome diversity and evolution in vertebrates</a></li><li value="26"><a href="#src-26">Pasquesi 2018 - Squamate reptiles challenge paradigms of genomic repeat element evolution set by birds and mammals</a></li><li value="27"><a href="#src-27">Gable et al. 2023 - The state of squamate genomics: past, present, and future of genome research in the most speciose terrestrial vertebrate order</a></li></ol>
+<ol><li value="25"><a href="#src-25">Chalopin et al. 2015 - Comparative analysis of transposable elements highlights mobilome diversity and evolution in vertebrates</a></li><li value="26"><a href="#src-26">Pasquesi et al. 2018 - Squamate reptiles challenge paradigms of genomic repeat element evolution set by birds and mammals</a></li><li value="27"><a href="#src-27">Gable et al. 2023 - The state of squamate genomics: past, present, and future of genome research in the most speciose terrestrial vertebrate order</a></li></ol>
 <p class="lit-index-sec">Helitrons</p>
 <ol><li value="28"><a href="#src-28">Thomas et al. 2010 - Pervasive horizontal transfer of rolling-circle transposons among animals</a></li><li value="29"><a href="#src-29">Li &amp; Pollet 2025 - Impact of a horizontally transferred Helitron family on genome evolution in <em>Xenopus laevis</em></a></li></ol>
 </nav>
@@ -26,10 +26,10 @@ type: literature-digest
 
 ## What the literature says, in short
 
-- Penelope-like elements (PLEs) are present in every squamate genome studied: about 1-2 % of the assembly in six elapid snakes and the boa, and many recent insertions in *Anolis carolinensis*. One *Anolis* PLE is the first PLE shown to be active in vitro.
+- Penelope-like elements (PLEs) are reported in every squamate genome covered by these sources: about 1-2 % of the assembly in six elapid snakes and the boa, and many recent insertions in *Anolis carolinensis*. One *Anolis* PLE is the first PLE shown to be active in vitro.
 - DIRS (a Dictyostelium intermediate repeat sequence element, a retroelement that uses a tyrosine recombinase, YR) is found in squamates but not in birds, mammals or the alligator. Its share varies a lot between snakes: 0.84 % in a copperhead read sample against 0.03 % in a python, and 0.6-1.6 % in six elapid assemblies.
 - No squamate report on Ngaro (the other YR retroelement group, with split direct repeats) was found in any source read; the only tetrapod Ngaro work found is on *Xenopus*.
-- DNA transposons are 2-5 % of snake genomes in most surveys, mostly hAT and Tc1/Mariner. *Anolis* has been studied family by family (67 amplified families, mostly young hAT). Crypton and Dada were not reported for squamates in any source found.
+- DNA transposons make up 1.9 % (python read sample) and 4.6 % (copperhead read sample) in Castoe et al. 2011, and 7.5-9.2 % of five elapid assemblies (18.1 % in the sea krait *Laticauda colubrina*, from one transferred Harbinger) in Galbraith et al. 2022 Table 2; mostly hAT and Tc1/Mariner. *Anolis* has been studied family by family (67 amplified families, mostly young hAT). Crypton and Dada were not reported for squamates in any source found.
 - Horizontal transfer (HT) is common: the hAT element SPIN entered at least 13 times in squamates, Harbinger-Snek reached 8-12 % of sea krait genomes, and Helitron families were passed between lizards, insects, bats and lamprey. No HT of PLE, DIRS or Ngaro involving squamates was found.
 - MITEs (miniature inverted-repeat transposable elements, short non-autonomous DNA transposons that keep their terminal inverted repeats, TIRs) are only reported inside single studies (SPIN MITEs in the copperhead; several MITE-sized hAT and Tc1/Mariner families in *Anolis*). No squamate-wide MITE survey and no source-given size limit for a MITE was found.
 - Annotation traps recur: RepeatMasker's default script files Penelope under LINE; DIRS lacks the long terminal repeats (LTRs) and target site duplications (TSDs) that LTR finders look for; non-autonomous families are missed by library searches; some papers fold PLE and DIRS into LINE and LTR classes, others keep them apart.
@@ -111,7 +111,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-5">
 
-### Frangieh CJ, et al. (2024). Internal initiation of reverse transcription in a Penelope-like retrotransposon. Mobile DNA 15: 12
+### Frangieh CJ et al. (2024). Internal initiation of reverse transcription in a Penelope-like retrotransposon. Mobile DNA 15: 12
 
 [doi:10.1186/s13100-024-00322-z](https://doi.org/10.1186/s13100-024-00322-z) (PMC11167929). Full text.
 
@@ -150,7 +150,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-7">
 
-### Card DC, et al. (2019). Genomic basis of convergent island phenotypes in boa constrictors. Genome Biol Evol 11: 3123-3143
+### Card DC et al. (2019). Genomic basis of convergent island phenotypes in boa constrictors. Genome Biol Evol 11: 3123-3143
 
 [doi:10.1093/gbe/evz226](https://doi.org/10.1093/gbe/evz226) (PMC6836717). Full text.
 
@@ -166,7 +166,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-8">
 
-### Ochkalova S, et al. (2022). First genome of rock lizard *Darevskia valentini* involved in formation of several parthenogenetic species. Genes 13: 1569
+### Ochkalova S et al. (2022). First genome of rock lizard *Darevskia valentini* involved in formation of several parthenogenetic species. Genes 13: 1569
 
 [doi:10.3390/genes13091569](https://doi.org/10.3390/genes13091569) (PMC9498476). Full text; weak source for this topic.
 
@@ -237,7 +237,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-12">
 
-### Ribeiro YC, et al. (2019). Study of VIPER and TATE in kinetoplastids and the evolution of tyrosine recombinase retrotransposons. Mobile DNA 10: 34
+### Ribeiro YC et al. (2019). Study of VIPER and TATE in kinetoplastids and the evolution of tyrosine recombinase retrotransposons. Mobile DNA 10: 34
 
 [doi:10.1186/s13100-019-0175-2](https://doi.org/10.1186/s13100-019-0175-2) (PMC6681497). Abstract only.
 
@@ -253,7 +253,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-13">
 
-### Gazolla CB, et al. (2022). Evolutionary dynamics of DIRS-like and Ngaro-like retrotransposons in *Xenopus laevis* and *Xenopus tropicalis* genomes. G3 12: jkab391
+### Gazolla CB et al. (2022). Evolutionary dynamics of DIRS-like and Ngaro-like retrotransposons in *Xenopus laevis* and *Xenopus tropicalis* genomes. G3 12: jkab391
 
 [doi:10.1093/g3journal/jkab391](https://doi.org/10.1093/g3journal/jkab391) (PMC9210276). Full text (keyword sentences read).
 
@@ -297,7 +297,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-15">
 
-### Hunt DR, et al. (2025). Genome report: first whole genome assembly of *Python regius* (ball python). G3 (Bethesda), jkaf197
+### Hunt DR et al. (2025). Genome report: first whole genome assembly of *Python regius* (ball python). G3 (Bethesda), jkaf197
 
 [doi:10.1093/g3journal/jkaf197](https://doi.org/10.1093/g3journal/jkaf197) (PMC12611248). Full text; weak source for this topic.
 
@@ -379,7 +379,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-19">
 
-### Castoe TA, Hall KT, Guibotsy Mboulas ML, et al. (2011). Discovery of highly divergent repeat landscapes in snake genomes using high-throughput sequencing. Genome Biol Evol 3: 641-653
+### Castoe TA, Hall KT, Guibotsy Mboulas ML et al. (2011). Discovery of highly divergent repeat landscapes in snake genomes using high-throughput sequencing. Genome Biol Evol 3: 641-653
 
 [doi:10.1093/gbe/evr043](https://doi.org/10.1093/gbe/evr043) (PMC3157835). Full text (read in both the Penelope/DIRS and the DNA transposon surveys).
 
@@ -443,7 +443,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-22">
 
-### Alderman et al. (2026). Proliferation of transposable elements on caenophidian snake sex chromosomes. Genome Biol Evol
+### Alderman MG et al. (2026). Proliferation of transposable elements on caenophidian snake sex chromosomes. Genome Biol Evol, evag301 (advance article, 7 Dec 2026; no volume yet)
 
 [doi:10.1093/gbe/evag301](https://doi.org/10.1093/gbe/evag301). Full text; re-checked by the main session. The title is shortened here as on the report page.
 
@@ -455,7 +455,7 @@ type: literature-digest
 
 </details>
 
-⚠ Weaknesses and contradictions: the notes contain only this one statement from it (no separate agent notes); first author and volume are not given in the notes.
+⚠ Weaknesses and contradictions: only this one statement from it is used here (no separate agent notes). Author and date from Crossref (4 authors, first Megan G. Alderman; no volume assigned on 2026-12-21).
 
 <hr class="entry-sep" id="src-23">
 
@@ -476,7 +476,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-24">
 
-### Gemmell NJ, Rutherford K, Prost S, Tollis M, et al. (2020). The tuatara genome reveals ancient features of amniote evolution. Nature 584: 403-409
+### Gemmell NJ, Rutherford K, Prost S, Tollis M et al. (2020). The tuatara genome reveals ancient features of amniote evolution. Nature 584: 403-409
 
 [doi:10.1038/s41586-020-2561-9](https://doi.org/10.1038/s41586-020-2561-9) (PMC7116210). Abstract only.
 
@@ -516,7 +516,7 @@ type: literature-digest
 
 <hr class="entry-sep" id="src-26">
 
-### Pasquesi GIM, et al. (2018). Squamate reptiles challenge paradigms of genomic repeat element evolution set by birds and mammals. Nat Commun 9: 2774
+### Pasquesi GIM et al. (2018). Squamate reptiles challenge paradigms of genomic repeat element evolution set by birds and mammals. Nat Commun 9: 2774
 
 [doi:10.1038/s41467-018-05279-1](https://doi.org/10.1038/s41467-018-05279-1). Full text; re-checked by the main session.
 
@@ -621,4 +621,4 @@ Longer Helitron coverage is on [Helitrons in squamates and how to find them](hel
 13. Gable 2023 Fig. 6 data and its references 101 and 108 ("23 superfamilies").
 14. Gemmell 2020 tuatara full text and supplement: repeat classes including DNA transposons.
 15. Crypton and Dada in squamates: a Repbase or Dfam query or a dedicated paper is needed.
-16. Author lists and volumes flagged unverified in the notes (Hunt 2025 volume, Alderman 2026 first author and volume, Piednoël 2011 co-authors, Frangieh 2024 and Ochkalova 2022 full author lists).
+16. Author lists and volumes flagged unverified in the notes (Hunt 2025 volume, Piednoël 2011 co-authors, Frangieh 2024 and Ochkalova 2022 full author lists).
