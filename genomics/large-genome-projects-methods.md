@@ -3,7 +3,7 @@ title: Large genome projects (birds, vertebrates, mammals, UK/European biodivers
 type: literature-digest
 ---
 
-> Type: literature digest, published papers only. Started 2026-12-11, 17 sources (15 read in full or as PMC author manuscript; 2 abstract only: the 2018 preprint in section 7, and section 17). Each source was opened as full text (Europe PMC / PMC copy) unless the entry says otherwise; quotes are verbatim from the saved text. DOIs checked against Crossref.
+> Type: literature digest, published papers only. Started 2026-12-11, 26 sources (23 read in full or as PMC author manuscript; 3 abstract only: the 2018 preprint in section 7, section 17, and section 18b). Section 18 (Zoonomia 2023 companion papers) added 2026-12-21. Each source was opened as full text (Europe PMC / PMC copy) unless the entry says otherwise; quotes are verbatim from the saved text. DOIs checked against Crossref.
 > Use when the topic is: planning a multi-species genome project, assembly quality standards (contig N50, QV, BUSCO), annotation without RNA, whole-genome alignment of many species, how gene loss was called across many assemblies, data release.
 > Related pages: [Finding genes across squamate genomes](squamate-gene-search-and-absence.md), [ab initio gene finders in squamates](ab-initio-gene-finders-squamates.md), [demographic inference from reptile genomes](../population-genetics/reptile-demographic-inference.md), [HiFi assembly at low coverage](hifi-assembly-low-coverage-combining-assemblers.md).
 
@@ -328,3 +328,138 @@ DOI 10.64898/2026.06.24.732306 (bioRxiv, "The Vertebrate Genomes Project Phase I
 Summary (abstract): "reference genomes for ~95% of vertebrate orders ... totaling 816 species and 1.6 trillion base pairs of main haplotype sequence ... assembled and annotated over an 8-year period (2018-2026) of rapid advances in genome sequencing, assembly, and annotation methods". A 579-species subset was used for comparative analyses: "reconstruct the genome of the last common ancestor of all vertebrates 500 million years ago, identify diverse modes of sex chromosome evolution, reveal clade-specific three-dimensional genome architecture, discover methylated epigenetic landscapes ... provide a framework for studying gene and pseudogene evolution". A third of the subset concerns threatened species ("Approximately a quarter ... Vulnerable to Critically Endangered").
 
 Weaknesses: nothing on methods or quality metrics can be checked from the abstract. Source request: full text, in particular the assembly-pipeline versions and the quality table, and what it says about reptiles.
+
+## 18. Zoonomia 2023 companion papers: what was done with the 241-way alignment
+
+Nine papers of the *Science* 380 (6643) package, read 2026-12-21 (eight in full text from PMC, one abstract only). The overview (Christmas et al.) is section 4; the gene-projection paper (Kirilenko et al., TOGA) is on [Gene loss methods in mammals](gene-loss-methods-mammals.md). Common pattern: the alignment itself was made once; each paper takes something out of it (per-base conservation scores, conserved elements, orthologous sequences, ancestral sequences, neutral sites) and joins it to other data. Supplements were not opened for any of them: software versions, neutral-model details and most tables are source requests.
+
+### 18a. Base-pair constraint and human disease (Sullivan et al. 2023)
+
+DOI 10.1126/science.abn2937. Full text, PMC10259825.
+
+Summary: phyloP scores across 240 placental mammals mark 3.26 % of the human genome as constrained at a false discovery rate of 5 % (phyloP ≥ 2.27); 57.6 % of coding bases and, in absolute terms, mostly noncoding bases. Constrained bases carry a 7.8-fold enrichment of SNP heritability over 63 GWAS. The key methodological point: 43 primates alone were too few for single-base phyloP.
+
+<details><summary>Broader coverage</summary>
+
+- Score and cutoff. "Placental mammalian constraint was estimated using phyloP scores (17) across 240 species for 2,852,623,265 bases in the human genome"; "We defined a base as constrained in mammals if its phyloP score was ≥2.27 [false discovery rate (FDR) 0.05 threshold]. At this threshold, 100,651,377 bases or 3.26% of the human genome is constrained." (Results.)
+- Power depends on total branch length. For primates they switched to phastCons: "phyloP scores were unable to detect single-base constraint in primates owing to lack of power and were too noisy to lead to significant h2 enrichment"; "constraint scores obtained only from primate species have lower resolution (10 to 100 bp; Fig. 2B) because these are based on fewer species (43), from a single mammalian order, and thus have shorter branch length." (Results.)
+- Main numbers: "3.3% of bases in the human genome are significantly constrained, including 57.6% of coding bases. Most constrained bases (80.7%) are noncoding"; heritability enrichment "7.8-fold ... even higher in primates (11.1-fold)". Gene-level score: the fraction of coding bases with phyloP ≥ 2.27.
+- Alignment failures look like missing constraint: the Fig. 4 legend flags "56 genes whose CDS bases are in complex regions that align poorly".
+- Validation needs human data: TOPMed variants, GWAS, ClinVar, ENCODE.
+</details>
+
+Weaknesses / contradictions: "primate constraint has a stronger heritability enrichment than mammalian constraint in noncoding regions" (Discussion), so adding distant species does not simply add information for fast-turnover regulatory sequence. The neutral model and phyloP version are not in the main text.
+
+### 18b. Human regulatory elements across mammals (Andrews et al. 2023)
+
+DOI 10.1126/science.abn7930. **Abstract only** (no open full text found; Europe PMC lists it as subscription).
+
+Summary from the abstract: ENCODE candidate cis-regulatory elements (0.92 million) and transcription factor binding sites (15.6 million) were traced through the alignment; "We identified 439,461 cCREs and 2,024,062 TFBSs under evolutionary constraint"; "About 20% of TFBSs are transposable element-derived and exhibit intricate patterns of gains and losses during primate evolution". Methods and thresholds: source request.
+
+### 18c. Human-specific deletions of conserved elements (Xue et al. 2023)
+
+DOI 10.1126/science.abn2253. Full text, PMC10202372.
+
+Summary: 10,032 short human-specific deletions (mean 2.56 bp) remove conserved bases ("hCONDELs"); a massively parallel reporter assay in six cell types found 800 with species-specific regulatory effects. The discovery used a separate 11-genome Multiz alignment, not the Zoonomia one; Zoonomia phyloP was used afterwards as a filter.
+
+<details><summary>Broader coverage</summary>
+
+- Discovery set. "a chimpanzee (panTro4)–anchored multiple sequence alignment was created using Multiz (v. 11.2)" from 11 genomes; conserved elements by phastCons with a neutral model from phyloFit on fourfold degenerate sites (Methods).
+- Role of Zoonomia. "The Zoonomia alignment was not the same animal sequence alignment that was used to construct the initial 11-species alignment ... At the start of this project, the Zoonomia phyloP scores were not available." (Methods.)
+- Checking that a deletion is real. "Pairwise alignments in general have been known to produce spurious indel calls, and the exact indel position may be misrepresented"; candidates were re-tested with population reads, and 29.1 % were removed as not fixed (Methods).
+- Results: "MPRA identified 800 (7.97%) hCONDELs with significant regulatory differences between species". The authors expect the approach to extend to "hind limb loss in whales or echolocation in bats" (Discussion).
+</details>
+
+Weaknesses / contradictions: hCONDELs "remove sequences that are less constrained than controls" (Results), so they are conserved but not the most conserved. Sullivan et al. (18a) present Xue et al. as the companion test of constraint, but the discovery step does not use the 240-mammal alignment. The two element counts in Results and Methods (1,371,766 and 1,398,973) are not reconciled in the text read.
+
+### 18d. Human accelerated regions and 3D genome (Keough et al. 2023)
+
+DOI 10.1126/science.abm1696. Full text, PMC10999243.
+
+Summary: a new Nextflow pipeline (AcceleratedRegionsNF, built on PHAST) tests conserved elements for faster change on one chosen branch. On the human branch it found 312 accelerated regions ("zooHARs"), 141 on the chimpanzee branch; they were then related to human-specific structural variants and to new Hi-C in human and chimpanzee neural progenitor cells.
+
+<details><summary>Broader coverage</summary>
+
+- Method. "This required optimizing modeling parameters in the PHAST software package for large, multiple-sequence alignments"; "we ran AcceleratedRegionsNF (29) on the genome-wide, multiple-sequence alignments of 241 mammals ... specifying the branch from the chimpanzee-human ancestor to modern humans as the lineage to test for acceleration and using a false discovery rate threshold of 5%" (Results; Methods).
+- Results: 312 zooHARs, "86% also have signatures of positive selection"; of 276 tested in a reporter assay, "139 (50.1%)" drove expression.
+- Assembly quality changes the count, in the authors' words: fewer chimpanzee accelerated regions "may instead be attributable to the lower quality of the chimpanzee reference genome and the strict quality control filtering".
+</details>
+
+Weaknesses / contradictions: the link between accelerated regions and structural variants is correlative ("we cannot rule out the possibility that the accelerated region changed before the structural variant"), and "most TADs containing hsSVs with high disruption scores do not contain zooHARs". Pipeline versions sit in ref 29 (source request).
+
+### 18e. A dated tree from the alignment (Foley et al. 2023)
+
+DOI 10.1126/science.abl8189. Full text, PMC10233747.
+
+Summary: species trees from nearly neutral sites chosen by phyloP, 2,164 locus trees from 100-kb windows, and divergence times from 316 independent 100-kb windows with MCMCtree and 37 soft-bounded fossil calibrations. Placental origin about 102 million years ago. Three reference views of the alignment (human, dog, reconstructed root) were used to limit reference bias.
+
+<details><summary>Broader coverage</summary>
+
+- Reference bias. "a human-referenced alignment (HRA), a dog-referenced alignment (DRA), and a root-referenced alignment (RRA) that was imputed from the inferred placental ancestor" (Results).
+- Neutral sites. "we also identified conserved, accelerated, and nearly neutral evolving SNPs from a distribution of HRA sites ranked by PhyloP conservation scores"; SVDquartets on sites "spaced by a minimum of 1 kb" (Results).
+- Dating. "estimated molecular time trees using MCMCtree in PAML ... from 316 independent 100-kb windows spread across the three autosomes and the X chromosome, using 37 soft-bounded fossil calibrations for 65 taxa" (Results).
+- Admitted limits: "Because of the absence of nonplacental outgroups in our alignment, the root position was assumed"; some ordinal dates were sensitive "to different fossil calibration strategies".
+</details>
+
+Weaknesses / contradictions: the authors contrast their dates with studies that gave superordinal splits 10-15 million years younger (refs 8, 10, 32, not opened). No outgroup outside placentals in the alignment.
+
+### 18f. Transposable elements in 248 assemblies (Osmanski et al. 2023)
+
+DOI 10.1126/science.abn1430. Full text, PMC11103246.
+
+Summary: not an alignment analysis. RepeatModeler on 248 assemblies, 1 to 19 rounds of manual curation per species, 25,676 consensus sequences (8,263 new, deposited in Dfam). TE content 27.6-74.5 %; recent accumulation (under 4 % divergence) varies far more than total content. Assemblies with contig N50 below 20 kb were not used for discovery.
+
+<details><summary>Broader coverage</summary>
+
+- Recipe. Consensus from up to 50 BLAST hits "aligning BLAST hits with MUSCLE, trimming alignments with trimAl (-gt 0.6 -cons 60)"; "Files that resulted in <10 BLAST hits were discarded"; artefacts removed: processed pseudogenes (152), small-RNA models (49), "More than 210 models were such artifacts" (tandem SINE joins) (Methods).
+- Assembly quality floor and check. Assemblies with "a low N50 value (<20,000)" were excluded, "This left us with 205 species as substrates"; "lower-quality assemblies as measured by N50 or BUSCO completeness did not yield lower or higher rates of observed TE accumulation (figs. S1 and S2)".
+- Age scale. Young TEs = "K2P genetic distances <4% ... approximates 20 million years or less since insertion, based on a general mammalian neutral mutation rate of 2.2 x 10-9".
+</details>
+
+Weaknesses / contradictions: one mutation rate for all species ("limits the accuracy of species-specific temporal estimations", authors); "Partially overlapping fragments of potentially the same TE were not addressed". Compare Gable et al. 2023 (section 13), who write that assembly quality "can greatly affect the estimation of genomic repeats"; Osmanski et al. report no effect on recent-TE rates in their set.
+
+### 18g. Demographic history, diversity and extinction risk from single genomes (Wilder et al. 2023)
+
+DOI 10.1126/science.abn5856. Full text, PMC10184782.
+
+Summary: one genome per species (240 species) gives PSMC history, heterozygosity, runs of homozygosity and substitutions against reconstructed ancestors; threatened species had smaller historical effective population size (mean 18,950 vs 27,839). Genomic features alone predicted threat status with AUROC 0.69-0.82, ecological traits alone 0.88.
+
+<details><summary>Broader coverage</summary>
+
+- Data. "The genome assemblies varied in quality, with contig N50 values ranging from 1 KB to 56 MB"; short reads "usually from the reference individual" (Materials and methods).
+- Tools. "BWA mem (version 0.7.15) ... GATK (version 3.6)"; "PSMC (version 0.6.5-r67)" on "scaffolds >50KB in length"; runs of homozygosity from "the ratio of heterozygous to callable positions in non-overlapping, 50-kb windows" with a two-component Gaussian mixture model.
+- Use of the alignment. Substitutions per species from "halBranchMutations tool in the Comparative Genomics Toolkit" against "the closest reconstructed ancestral sequence"; functional classes from phyloP > 2.27 and SnpEff on lifted human exons.
+- Performance. "Models including only genomic features and no ecological variables (17 models; AUROC ranged from 0.69–0.82) performed worse than models including only ecological variables (1 model; AUROC 0.88)".
+</details>
+
+Weaknesses / contradictions: "the limitations of assuming that single genomes are representative of a species" (authors); "species with proportionally fewer substitutions at evolutionarily conserved sites were more likely to be threatened (phyloglm, p=1.38e-05; fig. S4C)", opposite to the missense result, discussed as possible purging. One mammalian mutation rate for all PSMC scaling.
+
+### 18h. Enhancers to traits with machine learning (Kaplow et al. 2023, TACIT)
+
+DOI 10.1126/science.abm7993. Full text, PMC10322212.
+
+Summary: neural networks trained on open-chromatin data from a few species predict enhancer activity at orthologous regions (taken from the Cactus alignment) in 222 mammals; phylogenetic regression with permutations then links predicted activity to traits. For brain size, a conservation-rate method (RERconverge) found one region; TACIT found 49 motor cortex regions.
+
+<details><summary>Broader coverage</summary>
+
+- Why the Cactus alignment: orthologs found "using the Zoonomia Cactus alignment, as this alignment is reference-free and can account for multiple types of structural rearrangements, including translocations and inversions" (Results).
+- Requirements: "TACIT requires enhancer activity data from at least two species" (Discussion); phenotypes for 158 species (brain size residuals).
+- Statistics: phylolm/phyloglm, phylogenetic permulations, Benjamini-Hochberg "q < 0.15", chosen as tolerant because associations are "in part as hypotheses".
+- Comparison: RERconverge "found no associated proteins and only one associated OCR".
+</details>
+
+Weaknesses / contradictions: predictions are "limited to identifiable orthologs of experimentally identified candidate enhancers", and unalignable enhancers "are more common when applying TACIT to more distantly related species" (Discussion). FDR 0.15 is permissive.
+
+### 18i. One historic dog genome read against the constraint track (Moon et al. 2023)
+
+DOI 10.1126/science.abn5887. Full text, PMC10184777.
+
+Summary: a 40.4x genome from a taxidermied sled dog (Balto) was compared with 688 modern dog and wolf genomes; the alignment was used only through phyloP constraint on the dog-referenced view, to rank which of the dog's variants are likely to matter. Constrained missense variants were enriched in tissue-development genes (3.02-fold, FDR p = 0.013).
+
+<details><summary>Broader coverage</summary>
+
+- Constraint use. "We identified evolutionarily constrained bases using phyloP evolutionary constraint scores from the dog-referenced version of the 240 species Zoonomia alignment"; cutoffs "phyloP score above the FDR 0.05 cutoff of 2.56" and 3.52 for FDR 0.01 (Results; Methods).
+- One genome per population: "we selected one individual at random from each breed or population (57 dogs total)" to define rare variants.
+</details>
+
+Weaknesses / contradictions: "Balto was no more likely to carry such variants than dogs from 54 other populations (fig. S6)" (authors); the enrichment is one individual against a gene-set background among many tests. Note the dog-referenced FDR 5 % cutoff (2.56) differs from the human-referenced one (2.27, section 18a): the cutoff depends on the reference view.
